@@ -1352,7 +1352,7 @@ export const LEGACY_COMPONENT_ID_ALIASES: Record<string, ComponentId> = {
   'progress-skeleton': 'progress',
   'ai-workspace': 'ai-fine-tune',
 
-  // 12 个 staging 系统中被归一化合并的 raw componentKey
+  // 兼容历史组件键名，统一解析为 SpecCraft 组件 ID
   'extended-fab': 'float-button',
   'fab-menu': 'float-button',
   'navigation-rail': 'sidebar-nav',

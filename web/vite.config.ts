@@ -13,7 +13,7 @@ export default defineConfig({
     fs: {
       // 仅允许开发服务器访问 web 目录与必要的 UI设计规范 目录，不放开整个上级目录
       strict: true,
-      allow: [webRoot, uiSpecDir]
+      allow: [webRoot, uiSpecDir, path.resolve(webRoot, '../packages/cli/src')]
     },
     port: 5173
   },

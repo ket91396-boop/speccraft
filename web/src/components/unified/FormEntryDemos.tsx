@@ -189,7 +189,7 @@ export function UnifiedSearchBarDemo() {
 }
 
 export function UnifiedSelectDemo() {
-  const options = ['华东生产集群 (cn-east-1)', '华北灾备集群 (cn-north-2)', '预发灰度集群 (staging)', '海外新加坡节点 (ap-sg)']
+  const options = ['华东生产集群 (cn-east-1)', '华北灾备集群 (cn-north-2)', '预发灰度集群 (preprod)', '海外新加坡节点 (ap-sg)']
   const [open, setOpen] = useState(true)
   const [selected, setSelected] = useState<string[]>([options[0]])
   const [filter, setFilter] = useState('')

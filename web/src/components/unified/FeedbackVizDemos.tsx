@@ -339,7 +339,7 @@ export function UnifiedTourDemo() {
   const [step, setStep] = useState(0)
   const [active, setActive] = useState(true)
   const targets = [
-    { name: '① 风格切换器', desc: '顶部随时切换 15 套高保真或线框风格，组件形态同步重塑。' },
+    { name: '① 风格切换器', desc: '顶部随时切换 3 套高保真或线框风格，组件形态同步重塑。' },
     { name: '② 条件筛选栏', desc: '组合维度快速过滤列表，清空后自动折叠零占位。' },
     { name: '③ 导出报告', desc: '将当前视图配置与统计数据一键打包交付团队。' }
   ]

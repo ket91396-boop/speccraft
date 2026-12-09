@@ -26,6 +26,7 @@ import { AiCopilotTemplate } from '../components/templates/AiCopilotTemplate'
 import { RuleConfigFormTemplate } from '../components/templates/RuleConfigFormTemplate'
 import { SettingsRbacTemplate } from '../components/templates/SettingsRbacTemplate'
 import { WorkflowKanbanTemplate } from '../components/templates/WorkflowKanbanTemplate'
+import type { RouteTarget } from './HomePage'
 import '../styles/templates.css'
 
 interface TemplatesPageProps {
@@ -36,6 +37,7 @@ interface TemplatesPageProps {
   onSelectAccent: (accentId: string) => void
   onOpenTemplate: (id: TemplateId) => void
   onBackToList: () => void
+  onNavigate: (target: RouteTarget) => void
 }
 
 const TEMPLATE_SHORT_LABELS: Record<TemplateId, string> = {
@@ -54,7 +56,8 @@ export function TemplatesPage({
   onSelectStyle,
   onSelectAccent,
   onOpenTemplate,
-  onBackToList
+  onBackToList,
+  onNavigate
 }: TemplatesPageProps) {
   const { showToast } = useToast()
   const activeStyle = getStyleById(styleId)
@@ -111,6 +114,10 @@ export function TemplatesPage({
   if (!currentTemplate) {
     return (
       <div className="site-container page-body section-stack">
+        <nav className="row" aria-label="风格与样板" style={{ gap: 16 }}>
+          <a href="#/styles" onClick={(event) => { event.preventDefault(); onNavigate({ page: 'styles' }) }}>王牌风格</a>
+          <a href="#/templates" aria-current="page">6 套交互样板</a>
+        </nav>
         <div className="page-hero" style={{ marginBottom: 0 }}>
           <div>
             <span className="page-eyebrow">
@@ -230,7 +237,7 @@ export function TemplatesPage({
   return (
     <div className="site-container" style={{ paddingTop: 22, paddingBottom: 68 }}>
       <div className="section-stack" style={{ gap: 16 }}>
-        {/* 顶部控制条：返回列表 + 单行样板切换 + 桌面/窄屏切换 + 15 套风格切换 + 一键复制整页开局 Prompt */}
+        {/* 顶部控制条：返回列表 + 单行样板切换 + 桌面/窄屏切换 + 3 套风格切换 + 一键复制整页开局 Prompt */}
         <div className="tpl-preview-toolbar">
           <div className="tpl-preview-left">
             <button
@@ -286,10 +293,10 @@ export function TemplatesPage({
               </button>
             </div>
 
-            {/* 15 套全站风格实时切换 */}
+            {/* 3 套全站风格实时切换 */}
             <div style={{ width: 196 }}>
               <CustomSelect
-                ariaLabel="切换全站 15 套视觉风格"
+                ariaLabel="切换全站 3 套视觉风格"
                 size="sm"
                 value={activeStyle.id}
                 onChange={onSelectStyle}
@@ -333,7 +340,7 @@ export function TemplatesPage({
           </div>
         </div>
 
-        {/* 实时交互样板舞台（跟随桌面/窄屏宽度与全站 15 套风格换肤） */}
+        {/* 实时交互样板舞台（跟随桌面/窄屏宽度与全站 3 套风格换肤） */}
         <div className={`tpl-stage-shell ${viewportMode === 'narrow' ? 'is-narrow' : ''}`}>
           <div className="tpl-stage-chrome">
             <div className="tpl-chrome-dots" aria-hidden="true">
@@ -362,11 +369,7 @@ export function TemplatesPage({
               <OpsDashboardTemplate narrow={viewportMode === 'narrow'} />
             )}
             {currentTemplate.id === 'ai-copilot-workspace' && (
-              <AiCopilotTemplate
-                narrow={viewportMode === 'narrow'}
-                styleId={activeStyle.id}
-                isDark={activeStyle.isDark}
-              />
+              <AiCopilotTemplate narrow={viewportMode === 'narrow'} />
             )}
             {currentTemplate.id === 'rule-config-form' && (
               <RuleConfigFormTemplate narrow={viewportMode === 'narrow'} />

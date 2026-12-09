@@ -1,7 +1,6 @@
 import craftedStudioTokensRaw from '../../../UI设计规范/styles/精雕素白-晴蓝/tokens.css?raw'
 import minimalBwTokensRaw from '../../../UI设计规范/styles/极简黑白/tokens.css?raw'
 import wireframeTokensRaw from '../../../UI设计规范/styles/低保真线框-灰阶/tokens.css?raw'
-import type { StagingSystemId } from '../utils/stagingLoader'
 import type { StyleComponentsCssKey } from '../utils/styleCssLoader'
 
 export interface ColorSwatch {
@@ -29,7 +28,6 @@ export interface AccentPreset {
 
 export interface StyleTheme {
   id: string
-  stagingSystemId?: StagingSystemId
   name: string
   folderName: string
   /** 是否在 UI设计规范/styles/<folderName>/ 下拥有独立专属目录 */
@@ -83,7 +81,6 @@ export interface StyleTheme {
 export const STYLE_THEMES: StyleTheme[] = [
   {
     id: 'crafted-studio-blue',
-    stagingSystemId: 'beautifului',
     name: '精雕素白 · Beautiful UI',
     folderName: '精雕素白-晴蓝',
     badge: 'Beautiful UI',
@@ -203,7 +200,6 @@ export const STYLE_THEMES: StyleTheme[] = [
   },
   {
     id: 'minimal-bw',
-    stagingSystemId: 'vercel-geist',
     name: '极简黑白 · Vercel Geist',
     folderName: '极简黑白',
     badge: 'Vercel Geist',

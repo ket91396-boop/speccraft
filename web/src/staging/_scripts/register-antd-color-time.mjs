@@ -1,4 +1,0 @@
-import fs from 'node:fs/promises';const file='/Users/kt/Desktop/UIWEB/web/src/staging/systems/antd/registry.ts';let text=await fs.readFile(file,'utf8');text="import { ColorPickerDemo, TimePickerDemo } from './components/ColorAndTime';\n"+text;text=text.replace('export const SYSTEM_REGISTRY: StagedComponentEntry[] = [',`export const SYSTEM_REGISTRY: StagedComponentEntry[] = [
-{componentKey:'color-picker',title:'ColorPicker',category:'表单录入',officialUrl:'https://ant.design/components/color-picker-cn',anatomyDiff:['紧凑颜色触发器与独立浮层，二维 HSV 和两条滑块分离。','HEX 编辑、RGB/HSL 实时转换、透明度和品牌预设分别控制；未实现所有颜色字符串输入解析。'],Component:ColorPickerDemo},
-{componentKey:'time-picker',title:'TimePicker',category:'表单录入',officialUrl:'https://ant.design/components/time-picker-cn',anatomyDiff:['56px 时/分/秒列，224px 滚动区域与底部此刻/确定操作。','范围输入分为起止时间，方向键选择与结束早于开始的校验。'],Component:TimePickerDemo},
-`);await fs.writeFile(file,text);

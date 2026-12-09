@@ -134,7 +134,7 @@ export function AiEngineCompareStage({
     if (el) {
       el.scrollIntoView({ behavior: 'smooth', block: 'start' })
     } else {
-      onNavigate({ page: 'builder' })
+      onNavigate({ page: 'verify' })
     }
   }
 
@@ -145,7 +145,7 @@ export function AiEngineCompareStage({
           <span className="ed-eyebrow">AI ENGINE SHOWCASE · REAL RUNTIME CONTRAST</span>
           <h2>普通 AI 直出（翻车态）vs SpecCraft 引擎生成（成品态）</h2>
           <p className="ed-sub">
-            同屏对比真实业务场景「研发变更审批与发布台」，点击左侧复选框或切换下方 15 套皮肤即可现场验证差异。
+            同屏对比真实业务场景「研发变更审批与发布台」，点击左侧复选框或切换下方 3 套皮肤即可现场验证差异。
           </p>
         </div>
 
@@ -161,9 +161,9 @@ export function AiEngineCompareStage({
         </div>
       </div>
 
-      {/* Inline 15-style + Accent sync bar */}
+      {/* 三套王牌风格与主题色实时切换 */}
       <div className="sc-compare-bar">
-        <div className="sc-compare-styles" role="group" aria-label="对比区实时切换 15 套风格">
+        <div className="sc-compare-styles" role="group" aria-label="对比区实时切换 3 套风格">
           {STYLE_THEMES.map((theme) => {
             const on = theme.id === activeStyle.id
             return (
@@ -309,7 +309,7 @@ export function AiEngineCompareStage({
             )}
 
             <ul className="sc-compare-notes is-err">
-              <li>写死 `#FFFFFF` 浅色卡片（切换暗黑风格立即刺眼对比崩坏 · R046）</li>
+              <li>写死 `#FFFFFF` 浅色卡片（无法跟随当前风格的语义色板 · R046）</li>
               <li>出现「原型演示 / 模拟数据 / 张三 / null / **Markdown**」占位文案（R001/R004/R017）</li>
               <li>原生 `&lt;select&gt;`、操作列外露 4 个按钮带「查看详情」、勾选复选框误弹详情（R018/R019/R023/R073）</li>
             </ul>
@@ -534,7 +534,7 @@ export function AiEngineCompareStage({
             )}
 
             <ul className="sc-compare-notes is-ok">
-              <li>全量语义 CSS Token 驱动：一键切换 15 套皮肤与暗黑风格零破绽（R046）</li>
+              <li>全量语义 CSS Token 驱动：实时切换 3 套王牌风格与主题色（R046）</li>
               <li>自绘 `CustomSelect` 浮层 + 无筛选条件零高度收敛 + 复选框点击防误触（R023/R037/R073）</li>
               <li>操作列严格收敛「1 主 + 1 次 + ···」与 Esc 优先级栈，通过 `speccraft audit --runtime`（R018/R019/R072）</li>
             </ul>

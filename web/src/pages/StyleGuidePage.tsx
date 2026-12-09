@@ -13,14 +13,16 @@ import {
 } from '../data/styles'
 import { buildStyleInitPrompt } from '../utils/promptBuilder'
 import { getCachedStyleComponentsCss, loadStyleComponentsCss } from '../utils/styleCssLoader'
-import { StyleNativeForm, StyleNativeTable } from '../components/StyleNativePrimitives'
+import { UnifiedComponentViewport } from '../components/unified'
 import { useToast } from '../components/ToastProvider'
+import type { RouteTarget } from './HomePage'
 
 interface StyleGuidePageProps {
   styleId: string
   accentId: string
   onSelectStyle: (id: string) => void
   onSelectAccent: (accentId: string) => void
+  onNavigate: (target: RouteTarget) => void
 }
 
 const SWATCH_GROUPS: ColorSwatch['group'][] = [
@@ -34,7 +36,8 @@ export function StyleGuidePage({
   styleId,
   accentId,
   onSelectStyle,
-  onSelectAccent
+  onSelectAccent,
+  onNavigate
 }: StyleGuidePageProps) {
   const style = getStyleById(styleId)
   const activeAccent = getAccentPreset(style, accentId)
@@ -125,6 +128,10 @@ export function StyleGuidePage({
 
   return (
     <div className="site-container page-body section-stack">
+      <nav className="row" aria-label="风格与样板" style={{ gap: 16 }}>
+        <a href="#/styles" aria-current="page">王牌风格</a>
+        <a href="#/templates" onClick={(event) => { event.preventDefault(); onNavigate({ page: 'templates' }) }}>6 套交互样板</a>
+      </nav>
       <div className="page-hero" style={{ marginBottom: 0 }}>
         <div>
           <span className="page-eyebrow">
@@ -205,13 +212,13 @@ export function StyleGuidePage({
               <div className="row" style={{ justifyContent: 'space-between' }}>
                 <b style={{ fontSize: 13 }}>{style.nativeSignature.tableLabel}</b>
               </div>
-              <StyleNativeTable styleId={style.id} />
+              <UnifiedComponentViewport componentId="table" styleId={style.id} inheritAccent />
             </div>
             <div className="section-stack" style={{ gap: 8 }}>
               <div className="row" style={{ justifyContent: 'space-between' }}>
                 <b style={{ fontSize: 13 }}>{style.nativeSignature.formLabel}</b>
               </div>
-              <StyleNativeForm styleId={style.id} />
+              <UnifiedComponentViewport componentId="form" styleId={style.id} inheritAccent />
             </div>
           </div>
 

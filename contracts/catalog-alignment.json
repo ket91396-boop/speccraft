@@ -96,8 +96,7 @@
         "sky",
         "ink",
         "emerald"
-      ],
-      "stagingSystemId": "beautifului"
+      ]
     },
     {
       "id": "minimal-bw",
@@ -109,8 +108,7 @@
       "accentIds": [
         "ink",
         "blue"
-      ],
-      "stagingSystemId": "vercel-geist"
+      ]
     },
     {
       "id": "wireframe-gray",

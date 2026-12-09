@@ -1,9 +1,0 @@
-{
-  "verifiedAt": "2026-12-04",
-  "projectTypecheck": { "command": "cd web && npx tsc --noEmit", "passed": true },
-  "stagingTypecheck": { "command": "cd web && npx tsc --noEmit -p src/staging/check-staging.tsconfig.json", "passed": true },
-  "mainBuild": { "command": "cd web && npm run build", "passed": true, "modules": 1640, "jsKB": 1328.10, "cssKB": 41.92, "warnings": ["Chunk larger than 500 kB"] },
-  "stagingBuild": { "command": "cd web && npx vite build --config src/staging/preview-build.config.ts", "passed": true, "modules": 1809, "jsKB": 1360.51, "cssKB": 940.35, "output": "_scripts/preview-build", "warnings": ["Chunk larger than 500 kB"] },
-  "protectedFiles": { "fileCount": 41, "includes": ["web/src/pages/**", "web/src/data/**", "web/src/components/**", "web/src/styles/site.css", "web/package.json", "web/package-lock.json"], "sha256Before": "442847c25e935883622d24498684d3f41d931d87f4b89f7beb636f2907188c47", "sha256After": "442847c25e935883622d24498684d3f41d931d87f4b89f7beb636f2907188c47", "unchanged": true },
-  "note": "Build commands regenerate dist and archived preview output. No protected source or dependency configuration changed. Full pixel/state equivalence is not implied."
-}

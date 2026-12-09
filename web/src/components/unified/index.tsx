@@ -2,7 +2,6 @@ import React, { Component, lazy, Suspense } from 'react'
 import { RefreshCw } from 'lucide-react'
 import { ComponentId } from '../../data/componentsCatalog'
 import { getStyleById } from '../../data/styles'
-import { UnifiedThemeContext } from '../BeautifulThemeBridge'
 
 type DemoGroupKey =
   | 'general'
@@ -201,15 +200,13 @@ export function UnifiedComponentViewport({
       <UnifiedErrorBoundary resetKey={`${theme.id}:${componentId}`}>
         <Suspense
           fallback={
-            <div className="stg-host-loading">
+            <div className="section-stack" role="status">
               <div className="skel" style={{ width: '38%', height: 16 }} />
               <div className="skel" style={{ width: '100%', height: 84 }} />
             </div>
           }
         >
-          <UnifiedThemeContext.Provider value={{ styleId: theme.id, isDark: theme.isDark }}>
-            <Demo key={`${theme.id}:${componentId}`} />
-          </UnifiedThemeContext.Provider>
+          <Demo key={`${theme.id}:${componentId}`} />
         </Suspense>
       </UnifiedErrorBoundary>
     </div>

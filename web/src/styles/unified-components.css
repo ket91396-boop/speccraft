@@ -1,56 +1,49 @@
-/* ============================================================
-   SpecCraft · 15 套风格统一作用域组件样式（.uni-scope）
-   确保：
-   1. 任何风格的 95 项全量组件均具备独立作用域变量，双风格并排对比互不串色。
-   2. 不同风格不仅换色，还真实改变圆角、边框、阴影、输入态、按钮质感与表格/导航形态。
-   3. 当 [data-inherit-accent="true"] 时，品牌主色自动响应顶部实时切换的主题色预设。
-   ============================================================ */
-
+/* SpecCraft 自有统一组件：直接继承当前三套风格的语义变量。 */
 .uni-scope {
-  --u-bg: #F7F9FB;
-  --u-panel: #F7F9FB;
-  --u-surface: #FFFFFF;
-  --u-surface-2: #FAFBFC;
-  --u-fill: #EEF1F5;
-  --u-hover: #F5F8FA;
-  --u-line: #E3E8EE;
-  --u-line-2: #EEF1F5;
-  --u-line-h: #C9D2DB;
-  --u-ink: #101C28;
-  --u-ink-2: #4A5A6B;
-  --u-ink-3: #8896A5;
-  --u-brand: #0E9F8E;
-  --u-brand-d: #0A7A6D;
-  --u-brand-2: #22D3B6;
-  --u-brand-bg: #E6F6F3;
-  --u-brand-line: #BCE4DD;
-  --u-brand-ring: rgba(14, 159, 142, .16);
-  --u-btn-bg: linear-gradient(180deg, #17AE9C, #0C8E7F);
-  --u-btn-bg-h: linear-gradient(180deg, #14A594, #0A8173);
-  --u-btn-ink: #FFFFFF;
-  --u-btn-line: #0B8577;
-  --u-btn-sh: 0 1px 2px rgba(10, 120, 105, .32), inset 0 1px 0 rgba(255, 255, 255, .22);
-  --u-ok: #12945A;
-  --u-ok-bg: #E1F5EB;
-  --u-warn: #E09400;
-  --u-warn-ink: #A66B00;
-  --u-warn-bg: #FFF4DB;
-  --u-err: #D92D20;
-  --u-err-bg: #FDECEA;
-  --u-info: #2563EB;
-  --u-info-bg: #E8EFFD;
-  --u-r-card: 14px;
-  --u-r-ctl: 9px;
+  --u-bg: var(--canvas, var(--bg));
+  --u-panel: var(--panel);
+  --u-surface: var(--surface);
+  --u-surface-2: var(--surface-2);
+  --u-fill: var(--fill);
+  --u-hover: var(--hover);
+  --u-line: var(--line);
+  --u-line-2: var(--line-2);
+  --u-line-h: var(--line-h);
+  --u-ink: var(--ink);
+  --u-ink-2: var(--ink-2);
+  --u-ink-3: var(--ink-3);
+  --u-brand: var(--brand);
+  --u-brand-d: var(--brand-d);
+  --u-brand-2: var(--brand-2);
+  --u-brand-bg: var(--brand-bg);
+  --u-brand-line: var(--brand-line);
+  --u-brand-ring: var(--brand-ring);
+  --u-btn-bg: var(--btn-primary-bg);
+  --u-btn-bg-h: var(--btn-primary-bg-h);
+  --u-btn-ink: white;
+  --u-btn-line: var(--btn-primary-line);
+  --u-btn-sh: var(--sh-sm);
+  --u-ok: var(--ok);
+  --u-ok-bg: var(--ok-bg);
+  --u-warn: var(--warn);
+  --u-warn-ink: var(--warn-ink);
+  --u-warn-bg: var(--warn-bg);
+  --u-err: var(--error);
+  --u-err-bg: var(--error-bg);
+  --u-info: var(--info);
+  --u-info-bg: var(--info-bg);
+  --u-r-card: 10px;
+  --u-r-ctl: 8px;
   --u-r-tag: 999px;
-  --u-r-btn: 9px;
+  --u-r-btn: 999px;
   --u-bw: 1px;
-  --u-sh-card: 0 1px 2px rgba(16, 28, 40, .04), 0 3px 10px rgba(16, 28, 40, .04);
-  --u-sh-pop: 0 16px 40px rgba(12, 24, 36, .18), 0 2px 8px rgba(12, 24, 36, .08);
+  --u-sh-card: var(--sh-card);
+  --u-sh-pop: var(--shadow-lg);
   --u-ctl-h: 34px;
-  --u-font: "Inter", "PingFang SC", "HarmonyOS Sans SC", -apple-system, sans-serif;
-  --u-mono: "JetBrains Mono", "SF Mono", ui-monospace, Menlo, Consolas, monospace;
-
+  --u-font: var(--sans);
+  --u-mono: var(--mono);
   position: relative;
+  min-width: 0;
   font-family: var(--u-font);
   font-size: 13px;
   line-height: 1.55;
@@ -60,535 +53,25 @@
   border-radius: var(--u-r-card);
   padding: 16px;
   font-variant-numeric: tabular-nums;
-  overflow: visible;
+  overflow-wrap: anywhere;
 }
-
 .uni-scope *,
 .uni-scope *::before,
 .uni-scope *::after {
   box-sizing: border-box;
 }
-
-/* 当当前风格与顶栏一致时，实时同步用户选中的主题色预设 */
-.uni-scope[data-inherit-accent="true"] {
-  --u-brand: var(--brand);
-  --u-brand-d: var(--brand-d);
-  --u-brand-2: var(--brand-2);
-  --u-brand-bg: var(--brand-bg);
-  --u-brand-line: var(--brand-line);
-  --u-brand-ring: var(--brand-ring);
-}
-
-/* ==================== 15 套风格专属变量与结构覆盖 ==================== */
-
-/* 1. 浅色悬浮 · B端标准 */
-.uni-scope[data-uni-style="light-float-teal"] {
-  --u-bg: radial-gradient(520px 260px at 0% 0%, rgba(214, 240, 236, .65), transparent 65%), #F4F7FA;
-  --u-surface: #FFFFFF;
-  --u-surface-2: #FAFBFC;
-  --u-r-card: 14px;
-  --u-r-ctl: 9px;
-  --u-r-btn: 9px;
-}
-.uni-scope[data-uni-style="light-float-teal"][data-inherit-accent="true"] {
-  --u-btn-bg: var(--btn-primary-bg);
-  --u-btn-bg-h: var(--btn-primary-bg-h);
-  --u-btn-line: var(--btn-primary-line);
-}
-
-/* 2. 精雕素白 · Beautiful UI */
-.uni-scope[data-uni-style="crafted-studio-blue"] {
-  --u-bg: #F1F2F3;
-  --u-surface: #FFFFFF;
-  --u-surface-2: #F7F8F9;
-  --u-fill: #ECEDEF;
-  --u-hover: #F5F6F8;
-  --u-line: #E5E7EB;
-  --u-line-2: #F0F1F3;
-  --u-line-h: #D0D3D9;
-  --u-ink: #1F2124;
-  --u-ink-2: #62656B;
-  --u-ink-3: #9A9DA3;
-  --u-brand: #0285FF;
-  --u-brand-d: #0070DD;
-  --u-brand-2: #3BA0FF;
-  --u-brand-bg: #E9F3FF;
-  --u-brand-line: #BBD9FF;
-  --u-brand-ring: rgba(2, 133, 255, .16);
-  --u-btn-bg: linear-gradient(180deg, #1E94FF, #0285FF);
-  --u-btn-bg-h: linear-gradient(180deg, #0D8AFF, #0070DD);
-  --u-btn-line: #0070DD;
-  --u-btn-sh: 0 2px 6px rgba(2, 133, 255, .26), inset 0 1px 0 rgba(255, 255, 255, .28);
-  --u-info: #0891B2;
-  --u-info-bg: #E6F7FA;
-  --u-r-card: 10px;
-  --u-r-ctl: 8px;
-  --u-r-btn: 999px;
-  --u-sh-card: 0 1px 1px rgba(0, 0, 0, .03), 0 4px 14px rgba(0, 0, 0, .04), 0 0 0 1px rgba(0, 0, 0, .03);
-}
-.uni-scope[data-uni-style="crafted-studio-blue"] .uni-input,
-.uni-scope[data-uni-style="crafted-studio-blue"] .uni-select {
-  background: var(--u-surface-2);
-}
-
-/* 3. 色阶柔和 · Material 3 */
-.uni-scope[data-uni-style="material-tonal-violet"] {
-  --u-bg: #F3EDF7;
-  --u-surface: #FEF7FF;
-  --u-surface-2: #F7F2FA;
-  --u-fill: #E8DEF8;
-  --u-hover: #EFE7F6;
-  --u-line: #CAC4D0;
-  --u-line-2: #E7E0EC;
-  --u-line-h: #938F99;
-  --u-ink: #1D1B20;
-  --u-ink-2: #49454F;
-  --u-ink-3: #79747E;
-  --u-brand: #6750A4;
-  --u-brand-d: #4F378B;
-  --u-brand-2: #8C74C9;
-  --u-brand-bg: #EADDFF;
-  --u-brand-line: #D0BCFF;
-  --u-brand-ring: rgba(103, 80, 164, .18);
-  --u-btn-bg: #6750A4;
-  --u-btn-bg-h: #4F378B;
-  --u-btn-line: #6750A4;
-  --u-btn-sh: none;
-  --u-r-card: 16px;
-  --u-r-ctl: 10px;
-  --u-r-btn: 999px;
-  --u-sh-card: none;
-}
-.uni-scope[data-uni-style="material-tonal-violet"] .uni-input,
-.uni-scope[data-uni-style="material-tonal-violet"] .uni-textarea {
-  background: #ECE6F0;
-  border: 0;
-  border-bottom: 1.5px solid #79747E;
-  border-radius: 6px 6px 0 0;
-}
-.uni-scope[data-uni-style="material-tonal-violet"] .uni-input:focus,
-.uni-scope[data-uni-style="material-tonal-violet"] .uni-textarea:focus {
-  border-bottom-color: var(--u-brand);
-  box-shadow: none;
-}
-
-/* 4. 瑞士直角 · IBM Carbon */
-.uni-scope[data-uni-style="carbon-sharp-grid"] {
-  --u-bg: #F4F4F4;
-  --u-surface: #FFFFFF;
-  --u-surface-2: #F4F4F4;
-  --u-fill: #E0E0E0;
-  --u-hover: #E8E8E8;
-  --u-line: #E0E0E0;
-  --u-line-2: #ECECEC;
-  --u-line-h: #8D8D8D;
-  --u-ink: #161616;
-  --u-ink-2: #525252;
-  --u-ink-3: #6F6F6F;
-  --u-brand: #0F62FE;
-  --u-brand-d: #0043CE;
-  --u-brand-2: #4589FF;
-  --u-brand-bg: #EDF5FF;
-  --u-brand-line: #A6C8FF;
-  --u-brand-ring: rgba(15, 98, 254, .24);
-  --u-btn-bg: #0F62FE;
-  --u-btn-bg-h: #0043CE;
-  --u-btn-line: #0F62FE;
-  --u-btn-sh: none;
-  --u-r-card: 0px;
-  --u-r-ctl: 0px;
-  --u-r-btn: 0px;
-  --u-sh-card: none;
-}
-.uni-scope[data-uni-style="carbon-sharp-grid"] .uni-input,
-.uni-scope[data-uni-style="carbon-sharp-grid"] .uni-select,
-.uni-scope[data-uni-style="carbon-sharp-grid"] .uni-textarea {
-  background: #F4F4F4;
-  border: 0;
-  border-bottom: 1px solid #8D8D8D;
-}
-.uni-scope[data-uni-style="carbon-sharp-grid"] .uni-input:focus,
-.uni-scope[data-uni-style="carbon-sharp-grid"] .uni-textarea:focus {
-  outline: 2px solid var(--u-brand);
-  outline-offset: -2px;
-  box-shadow: none;
-}
-
-/* 5. 通透磨砂 · Apple HIG */
-.uni-scope[data-uni-style="frosted-glass-apple"] {
-  --u-bg: radial-gradient(480px 260px at 10% 0%, #C8DEFF 0%, transparent 65%), radial-gradient(420px 260px at 95% 100%, #DFD2FA 0%, transparent 60%), #E7ECF3;
-  --u-surface: rgba(255, 255, 255, .78);
-  --u-surface-2: rgba(255, 255, 255, .56);
-  --u-fill: rgba(15, 23, 42, .06);
-  --u-hover: rgba(15, 23, 42, .05);
-  --u-line: rgba(15, 23, 42, .10);
-  --u-line-2: rgba(15, 23, 42, .06);
-  --u-line-h: rgba(15, 23, 42, .22);
-  --u-ink: #1D1D1F;
-  --u-ink-2: #515154;
-  --u-ink-3: #86868B;
-  --u-brand: #007AFF;
-  --u-brand-d: #005EC4;
-  --u-brand-2: #4DA3FF;
-  --u-brand-bg: rgba(0, 122, 255, .12);
-  --u-brand-line: rgba(0, 122, 255, .30);
-  --u-brand-ring: rgba(0, 122, 255, .20);
-  --u-btn-bg: linear-gradient(180deg, #1E8AFF, #007AFF);
-  --u-btn-bg-h: linear-gradient(180deg, #0E7CF2, #005EC4);
-  --u-btn-line: #0066D6;
-  --u-btn-sh: 0 2px 8px rgba(0, 122, 255, .24), inset 0 1px 0 rgba(255, 255, 255, .32);
-  --u-info: #0EA5E9;
-  --u-info-bg: rgba(14, 165, 233, .12);
-  --u-r-card: 16px;
-  --u-r-ctl: 9px;
-  --u-r-btn: 9px;
-  --u-sh-card: 0 8px 24px rgba(15, 23, 42, .06), inset 0 1px 0 rgba(255, 255, 255, .9);
-}
-.uni-scope[data-uni-style="frosted-glass-apple"] .uni-card {
-  backdrop-filter: blur(16px) saturate(160%);
-}
-
-/* 6. 商家务实 · Shopify Polaris */
-.uni-scope[data-uni-style="polaris-merchant-green"] {
-  --u-bg: #F1F1F1;
-  --u-surface: #FFFFFF;
-  --u-surface-2: #F7F7F7;
-  --u-fill: #EBEBEB;
-  --u-hover: #F5F5F5;
-  --u-line: #E3E3E3;
-  --u-line-2: #EFEFEF;
-  --u-line-h: #B5B5B5;
-  --u-ink: #303030;
-  --u-ink-2: #616161;
-  --u-ink-3: #8A8A8A;
-  --u-brand: #008060;
-  --u-brand-d: #006E52;
-  --u-brand-2: #00A47C;
-  --u-brand-bg: #E3F1DF;
-  --u-brand-line: #95C9B4;
-  --u-brand-ring: rgba(0, 128, 96, .18);
-  --u-btn-bg: linear-gradient(180deg, #008F6B, #007557);
-  --u-btn-bg-h: linear-gradient(180deg, #008060, #00664B);
-  --u-btn-line: #005C43;
-  --u-btn-sh: inset 0 1px 0 rgba(255, 255, 255, .22), inset 0 -2px 0 rgba(0, 0, 0, .18), 0 1px 2px rgba(0, 0, 0, .10);
-  --u-r-card: 12px;
-  --u-r-ctl: 8px;
-  --u-r-btn: 8px;
-  --u-sh-card: 0 1px 0 rgba(0, 0, 0, .06), 0 2px 6px rgba(0, 0, 0, .04);
-}
-.uni-scope[data-uni-style="polaris-merchant-green"] .uni-btn:not(.uni-btn-primary):not(.uni-btn-ghost):not(.uni-btn-danger) {
-  box-shadow: inset 0 -1px 0 #C4C4C4, 0 1px 1px rgba(0, 0, 0, .04);
-  border-color: #CCCCCC;
-}
-
-/* 7. 极简黑白 · Vercel Geist */
 .uni-scope[data-uni-style="minimal-bw"] {
-  --u-bg: #FAFAFA;
-  --u-surface: #FFFFFF;
-  --u-surface-2: #F5F5F5;
-  --u-fill: #F2F2F2;
-  --u-hover: #F5F5F5;
-  --u-line: #EAEAEA;
-  --u-line-2: #F0F0F0;
-  --u-line-h: #CCCCCC;
-  --u-ink: #111111;
-  --u-ink-2: #555555;
-  --u-ink-3: #8F8F8F;
-  --u-brand: #111111;
-  --u-brand-d: #000000;
-  --u-brand-2: #555555;
-  --u-brand-bg: #F2F2F2;
-  --u-brand-line: #D4D4D4;
-  --u-brand-ring: rgba(0, 0, 0, .12);
-  --u-btn-bg: #111111;
-  --u-btn-bg-h: #2E2E2E;
-  --u-btn-line: #111111;
-  --u-btn-sh: none;
   --u-r-card: 8px;
   --u-r-ctl: 6px;
   --u-r-btn: 6px;
   --u-sh-card: none;
 }
-
-/* 8. 蚂蚁企业 · Ant Design + X */
-.uni-scope[data-uni-style="antd-enterprise"] {
-  --u-bg: #F5F5F5;
-  --u-surface: #FFFFFF;
-  --u-surface-2: #FAFAFA;
-  --u-fill: #F5F5F5;
-  --u-hover: #F5F7FA;
-  --u-line: #E6E8EB;
-  --u-line-2: #F0F0F0;
-  --u-line-h: #D9D9D9;
-  --u-ink: #1F1F1F;
-  --u-ink-2: #595959;
-  --u-ink-3: #8C8C8C;
-  --u-brand: #1677FF;
-  --u-brand-d: #0958D9;
-  --u-brand-2: #4096FF;
-  --u-brand-bg: #E6F4FF;
-  --u-brand-line: #91CAFF;
-  --u-brand-ring: rgba(22, 119, 255, .16);
-  --u-btn-bg: #1677FF;
-  --u-btn-bg-h: #4096FF;
-  --u-btn-line: #1677FF;
-  --u-btn-sh: 0 2px 0 rgba(5, 145, 255, .10);
-  --u-r-card: 8px;
-  --u-r-ctl: 6px;
-  --u-r-btn: 6px;
-  --u-ctl-h: 32px;
-  --u-sh-card: 0 1px 2px rgba(0, 0, 0, .03), 0 1px 6px -1px rgba(0, 0, 0, .03);
-}
-
-/* 9. 腾讯企业 · TDesign */
-.uni-scope[data-uni-style="tdesign-tencent"] {
-  --u-bg: #F3F4F7;
-  --u-surface: #FFFFFF;
-  --u-surface-2: #F3F3F3;
-  --u-fill: #EEEEEE;
-  --u-hover: #F3F3F3;
-  --u-line: #DCDCDC;
-  --u-line-2: #EEEEEE;
-  --u-line-h: #C5C5C5;
-  --u-ink: #18191C;
-  --u-ink-2: rgba(0, 0, 0, .62);
-  --u-ink-3: rgba(0, 0, 0, .42);
-  --u-brand: #0052D9;
-  --u-brand-d: #003CAB;
-  --u-brand-2: #366EF4;
-  --u-brand-bg: #ECF2FE;
-  --u-brand-line: #B5C7FF;
-  --u-brand-ring: rgba(0, 82, 217, .16);
-  --u-btn-bg: #0052D9;
-  --u-btn-bg-h: #366EF4;
-  --u-btn-line: #0052D9;
-  --u-btn-sh: none;
-  --u-r-card: 6px;
-  --u-r-ctl: 3px;
-  --u-r-btn: 3px;
-  --u-ctl-h: 32px;
-  --u-sh-card: 0 1px 10px rgba(0, 0, 0, .04);
-}
-
-/* 10. 暗夜丝绒 · Linear */
-.uni-scope[data-uni-style="linear-dark"] {
-  color-scheme: dark;
-  --u-bg: #101012;
-  --u-surface: #1A1A1E;
-  --u-surface-2: #222227;
-  --u-fill: #27272E;
-  --u-hover: #24242B;
-  --u-line: #2B2B32;
-  --u-line-2: #232329;
-  --u-line-h: #3C3C46;
-  --u-ink: #EEEDF1;
-  --u-ink-2: #B0AFBA;
-  --u-ink-3: #8A8994;
-  --u-brand: #6B65D8;
-  --u-brand-d: #A39FF5;
-  --u-brand-2: #8D88EB;
-  --u-brand-bg: rgba(107, 101, 216, .18);
-  --u-brand-line: rgba(107, 101, 216, .42);
-  --u-brand-ring: rgba(107, 101, 216, .28);
-  --u-btn-bg: linear-gradient(180deg, #7771E3, #5E58C8);
-  --u-btn-bg-h: linear-gradient(180deg, #8781ED, #6B65D8);
-  --u-btn-line: #6B65D8;
-  --u-btn-sh: inset 0 1px 0 rgba(255, 255, 255, .16), 0 2px 6px rgba(0, 0, 0, .35);
-  --u-ok: #34D399;
-  --u-ok-bg: rgba(52, 211, 153, .14);
-  --u-warn: #FBBF24;
-  --u-warn-ink: #FCD34D;
-  --u-warn-bg: rgba(251, 191, 36, .14);
-  --u-err: #F87171;
-  --u-err-bg: rgba(248, 113, 113, .15);
-  --u-info: #60A5FA;
-  --u-info-bg: rgba(96, 165, 250, .14);
-  --u-r-card: 8px;
-  --u-r-ctl: 6px;
-  --u-r-btn: 6px;
-  --u-ctl-h: 30px;
-  --u-sh-card: inset 0 1px rgba(255, 255, 255, .05), 0 8px 20px rgba(0, 0, 0, .35);
-  --u-sh-pop: 0 18px 48px rgba(0, 0, 0, .65), 0 0 0 1px #3C3C46;
-}
-
-/* 11. 金融精雕 · Stripe */
-.uni-scope[data-uni-style="stripe-fintech"] {
-  --u-bg: #F6F9FC;
-  --u-surface: #FFFFFF;
-  --u-surface-2: #F7FAFC;
-  --u-fill: #EDF2F7;
-  --u-hover: #F4F7FA;
-  --u-line: #E6EBF1;
-  --u-line-2: #EFF3F7;
-  --u-line-h: #CBD5E1;
-  --u-ink: #0A2540;
-  --u-ink-2: #425466;
-  --u-ink-3: #6B7C93;
-  --u-brand: #635BFF;
-  --u-brand-d: #4B45C6;
-  --u-brand-2: #807BFF;
-  --u-brand-bg: #F0EFFF;
-  --u-brand-line: #C5C2FF;
-  --u-brand-ring: rgba(99, 91, 255, .18);
-  --u-btn-bg: #635BFF;
-  --u-btn-bg-h: #4B45C6;
-  --u-btn-line: #635BFF;
-  --u-btn-sh: 0 4px 12px rgba(99, 91, 255, .28), 0 1px 3px rgba(0, 0, 0, .08);
-  --u-r-card: 10px;
-  --u-r-ctl: 7px;
-  --u-r-btn: 7px;
-  --u-sh-card: 0 6px 12px -2px rgba(50, 50, 93, .08), 0 3px 7px -3px rgba(0, 0, 0, .06);
-}
-
-/* 12. 无框文档 · Notion */
-.uni-scope[data-uni-style="notion-blocks"] {
-  --u-bg: #FFFFFF;
-  --u-surface: #FFFFFF;
-  --u-surface-2: #F7F7F5;
-  --u-fill: #F1F1EF;
-  --u-hover: #F1F1EF;
-  --u-line: #E9E9E7;
-  --u-line-2: #F1F1EF;
-  --u-line-h: #DFDFDC;
-  --u-ink: #37352F;
-  --u-ink-2: #686660;
-  --u-ink-3: #9B9A97;
-  --u-brand: #2383E2;
-  --u-brand-d: #1A6AC2;
-  --u-brand-2: #529CCA;
-  --u-brand-bg: #EBF5FE;
-  --u-brand-line: #B5D7F8;
-  --u-brand-ring: rgba(35, 131, 226, .16);
-  --u-btn-bg: #2383E2;
-  --u-btn-bg-h: #1A6AC2;
-  --u-btn-line: #2383E2;
-  --u-btn-sh: none;
-  --u-r-card: 5px;
-  --u-r-ctl: 4px;
-  --u-r-btn: 4px;
-  --u-ctl-h: 30px;
-  --u-sh-card: none;
-}
-
-/* 13. 新粗野主义 · Neo-Brutalism */
-.uni-scope[data-uni-style="neo-brutalism"] {
-  --u-bg: #FFFDF5;
-  --u-surface: #FFFFFF;
-  --u-surface-2: #FFF8D6;
-  --u-fill: #FEF3C7;
-  --u-hover: #FFF3B0;
-  --u-line: #000000;
-  --u-line-2: #000000;
-  --u-line-h: #000000;
-  --u-ink: #000000;
-  --u-ink-2: #1F1F1F;
-  --u-ink-3: #4A4A4A;
-  --u-brand: #111111;
-  --u-brand-d: #000000;
-  --u-brand-2: #FFDC58;
-  --u-brand-bg: #FFDC58;
-  --u-brand-line: #000000;
-  --u-brand-ring: rgba(0, 0, 0, .2);
-  --u-btn-bg: #FFDC58;
-  --u-btn-bg-h: #F5CE3E;
-  --u-btn-ink: #000000;
-  --u-btn-line: #000000;
-  --u-btn-sh: 3px 3px 0 #000000;
-  --u-r-card: 0px;
-  --u-r-ctl: 0px;
-  --u-r-btn: 0px;
-  --u-r-tag: 0px;
-  --u-bw: 2px;
-  --u-sh-card: 4px 4px 0 #000000;
-  --u-sh-pop: 5px 5px 0 #000000;
-}
-.uni-scope[data-uni-style="neo-brutalism"] .uni-btn:active {
-  transform: translate(2px, 2px);
-  box-shadow: 1px 1px 0 #000000 !important;
-}
-.uni-scope[data-uni-style="neo-brutalism"] .uni-btn {
-  box-shadow: 2px 2px 0 #000000;
-  font-weight: 700;
-}
-
-/* 14. 深色专业 · 暗夜控制台 */
-.uni-scope[data-uni-style="dark-pro-indigo"] {
-  color-scheme: dark;
-  --u-bg: #0A0D14;
-  --u-surface: #161B26;
-  --u-surface-2: #1A202C;
-  --u-fill: #212836;
-  --u-hover: #1D2330;
-  --u-line: #252C3A;
-  --u-line-2: #1E2431;
-  --u-line-h: #363F52;
-  --u-ink: #E7EAF0;
-  --u-ink-2: #A9B1C1;
-  --u-ink-3: #747E92;
-  --u-brand: #7C7FFF;
-  --u-brand-d: #A9ABFF;
-  --u-brand-2: #A78BFA;
-  --u-brand-bg: rgba(124, 127, 255, .14);
-  --u-brand-line: rgba(124, 127, 255, .38);
-  --u-brand-ring: rgba(124, 127, 255, .28);
-  --u-btn-bg: linear-gradient(180deg, #8B8EFF, #6A6DF2);
-  --u-btn-bg-h: linear-gradient(180deg, #9598FF, #7376F5);
-  --u-btn-line: #6366F1;
-  --u-btn-sh: 0 2px 8px rgba(99, 102, 241, .38);
-  --u-ok: #34D399;
-  --u-ok-bg: rgba(52, 211, 153, .14);
-  --u-warn: #FBBF24;
-  --u-warn-ink: #FCD34D;
-  --u-warn-bg: rgba(251, 191, 36, .14);
-  --u-err: #F87171;
-  --u-err-bg: rgba(248, 113, 113, .14);
-  --u-info: #60A5FA;
-  --u-info-bg: rgba(96, 165, 250, .14);
-  --u-r-card: 12px;
-  --u-r-ctl: 8px;
-  --u-r-btn: 8px;
-  --u-sh-card: 0 1px 2px rgba(0, 0, 0, .3), 0 0 0 1px rgba(255, 255, 255, .02);
-  --u-sh-pop: 0 20px 56px rgba(0, 0, 0, .62), 0 0 0 1px #363F52;
-}
-
-/* 15. 低保真线框 · 需求评审 */
 .uni-scope[data-uni-style="wireframe-gray"] {
-  --u-bg: #F2F2F2;
-  --u-surface: #FFFFFF;
-  --u-surface-2: #F7F7F7;
-  --u-fill: #EBEBEB;
-  --u-hover: #F2F2F2;
-  --u-line: #CFCFCF;
-  --u-line-2: #E2E2E2;
-  --u-line-h: #9E9E9E;
-  --u-ink: #222222;
-  --u-ink-2: #555555;
-  --u-ink-3: #8C8C8C;
-  --u-brand: #333333;
-  --u-brand-d: #222222;
-  --u-brand-2: #777777;
-  --u-brand-bg: #E8E8E8;
-  --u-brand-line: #BDBDBD;
-  --u-brand-ring: rgba(0, 0, 0, .12);
-  --u-btn-bg: #333333;
-  --u-btn-bg-h: #1F1F1F;
-  --u-btn-line: #333333;
-  --u-btn-sh: none;
-  --u-ok: #444444;
-  --u-ok-bg: #E6E6E6;
-  --u-warn: #6B6B6B;
-  --u-warn-ink: #444444;
-  --u-warn-bg: #EBEBEB;
-  --u-err: #C0392B;
-  --u-err-bg: #F6E3E1;
-  --u-info: #555555;
-  --u-info-bg: #EBEBEB;
   --u-r-card: 6px;
   --u-r-ctl: 4px;
   --u-r-btn: 4px;
   --u-r-tag: 4px;
   --u-sh-card: none;
-  --u-sh-pop: 0 0 0 1px #9E9E9E, 0 8px 20px rgba(0, 0, 0, .10);
 }
 .uni-scope[data-uni-style="wireframe-gray"] .uni-chart-area,
 .uni-scope[data-uni-style="wireframe-gray"] .uni-media-box {
@@ -729,7 +212,7 @@
 .uni-btn.uni-btn-danger.solid {
   background: var(--u-err);
   border-color: var(--u-err);
-  color: #FFFFFF;
+  color: white;
 }
 
 .uni-input,
@@ -909,7 +392,7 @@
   width: 16px;
   height: 16px;
   border-radius: 50%;
-  background: #FFFFFF;
+  background: white;
   box-shadow: 0 1px 2px rgba(0, 0, 0, .25);
   transition: left 0.16s;
 }
@@ -970,8 +453,8 @@
 }
 
 .uni-code {
-  background: #0E1520;
-  color: #D7E3EB;
+  background: var(--u-surface-2);
+  color: var(--u-ink);
   border: 1px solid var(--u-line);
   border-radius: var(--u-r-ctl);
   padding: 10px 12px;
@@ -1078,4 +561,9 @@
   background: linear-gradient(90deg, var(--u-fill) 25%, var(--u-hover) 50%, var(--u-fill) 75%);
   background-size: 200% 100%;
   animation: uni-shimmer 1.5s infinite;
+}
+
+.uni-scope :focus-visible { outline: 2px solid var(--u-brand); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  .uni-scope *, .uni-scope *::before, .uni-scope *::after { animation: none !important; transition: none !important; }
 }

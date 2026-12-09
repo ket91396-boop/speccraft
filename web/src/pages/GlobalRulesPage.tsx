@@ -38,7 +38,10 @@ import { GlobalRuleSceneComparison, hasGlobalRuleScene } from '../components/Glo
 import { useToast } from '../components/ToastProvider'
 import { useEscLayer } from '../hooks/useEscStack'
 import type { RouteTarget } from './HomePage'
+import { CORE_FIRST_PASS_RULES } from '../../../packages/cli/src/core-rules.mjs'
 import '../styles/global-rules.css'
+
+const FIRST_PASS_RULE_IDS = new Set(CORE_FIRST_PASS_RULES.flatMap((rule) => rule.ruleIds))
 
 interface GlobalRulesPageProps {
   styleId: string
@@ -73,6 +76,7 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
   const [categoryFilter, setCategoryFilter] = useState<CategoryFilter>('all')
   const [severityFilter, setSeverityFilter] = useState<SeverityFilter>('all')
   const [keyword, setKeyword] = useState('')
+  const [firstPassOnly, setFirstPassOnly] = useState(false)
   const [viewMode, setViewMode] = useState<'compact' | 'detailed'>('compact')
   const [visualsOpen, setVisualsOpen] = useState(true)
   const [collapsedGroups, setCollapsedGroups] = useState<Record<string, boolean>>({})
@@ -144,6 +148,7 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
   const filteredRules = useMemo(() => {
     const kw = keyword.trim().toLowerCase()
     return rules.filter((item) => {
+      if (firstPassOnly && !FIRST_PASS_RULE_IDS.has(item.code ?? '')) return false
       if (categoryFilter === 'custom' && !item.isCustom) return false
       if (categoryFilter !== 'all' && categoryFilter !== 'custom' && item.category !== categoryFilter) {
         return false
@@ -155,7 +160,7 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
       }
       return true
     })
-  }, [rules, categoryFilter, severityFilter, keyword])
+  }, [rules, categoryFilter, severityFilter, keyword, firstPassOnly])
 
   // 仅展示有真实界面场景的规则；内置规则逐条覆盖，自定义规则不伪造通用示意。
   const visibleComparisons = filteredRules.filter((item) => item.visualId || hasGlobalRuleScene(item.id))
@@ -168,9 +173,10 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
   }, [filteredRules])
 
   const hasActiveFilters =
-    categoryFilter !== 'all' || severityFilter !== 'all' || keyword.trim().length > 0
+    firstPassOnly || categoryFilter !== 'all' || severityFilter !== 'all' || keyword.trim().length > 0
 
   const resetFilters = () => {
+    setFirstPassOnly(false)
     setCategoryFilter('all')
     setSeverityFilter('all')
     setKeyword('')
@@ -800,6 +806,17 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
         </div>
       </div>
 
+      <section className="section-stack" aria-label="首轮铁律快捷筛选" style={{ gap: 10 }}>
+        <div className="row" style={{ gap: 8, flexWrap: 'wrap' }}>
+          <button type="button" className={`chip ${firstPassOnly ? 'on' : ''}`} aria-pressed={firstPassOnly} onClick={() => { resetFilters(); setFirstPassOnly(!firstPassOnly) }}>15 条首轮铁律</button>
+          <button type="button" className={`chip ${!firstPassOnly ? 'on' : ''}`} aria-pressed={!firstPassOnly} onClick={resetFilters}>完整规则库</button>
+          <span className="hint">首轮 15 条与 CLI 同源；其余规则按需检索，由审计兜底。</span>
+        </div>
+        {firstPassOnly && <ol className="section-stack" style={{ paddingLeft: 24, gap: 8 }}>
+          {CORE_FIRST_PASS_RULES.map((rule) => <li key={rule.index}><b>[{rule.tag}]</b> {rule.text}</li>)}
+        </ol>}
+      </section>
+
       <section className="swiss-section gr-shell">
         {/* 筛选工具区：复用全站统一 CatalogFilterBar 契约 */}
         <CatalogFilterBar
@@ -832,6 +849,7 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
             hasActiveFilters ? (
               <div className="gr-active-filters">
                 <div className="gr-active-chips">
+                  {firstPassOnly && <span className="gr-filter-chip"><span>首轮铁律关联规则</span><button type="button" aria-label="移除首轮筛选" onClick={() => setFirstPassOnly(false)}><X style={{ width: 11, height: 11 }} /></button></span>}
                   {categoryFilter !== 'all' && (
                     <span className="gr-filter-chip">
                       <span>

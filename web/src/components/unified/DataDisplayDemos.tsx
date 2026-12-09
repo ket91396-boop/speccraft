@@ -15,7 +15,7 @@ import {
   ZoomIn,
   ZoomOut
 } from 'lucide-react'
-import { encodeQrV1 } from '../../staging/systems/qr'
+import { encodeQrV1 } from '../../utils/qr'
 
 export function UnifiedTableDemo() {
   const [checked, setChecked] = useState<string[]>(['r1'])
@@ -392,7 +392,7 @@ export function UnifiedCarouselDemo() {
   const slides = [
     { title: '01 · 智能经营诊断周报上线', desc: '每周一自动汇总异常波动与下钻原因' },
     { title: '02 · 多集群日志检索提速 4 倍', desc: '支持正则切片与毫秒级上下文定位' },
-    { title: '03 · 15 套风格一键高保真交付', desc: '线框与高保真无缝切换对比评审' }
+    { title: '03 · 3 套风格一键高保真交付', desc: '线框与高保真无缝切换对比评审' }
   ]
 
   return (
@@ -671,7 +671,7 @@ export function UnifiedDeveloperMediaDemo() {
 export function UnifiedBlockEditorDemo() {
   const [view, setView] = useState<'doc' | 'board'>('doc')
   const [todos, setTodos] = useState([
-    { text: '统一 15 套风格的组件全量覆盖', done: true },
+    { text: '统一 3 套风格的组件全量覆盖', done: true },
     { text: '补充线框图与暗黑模式样式验收', done: false }
   ])
 

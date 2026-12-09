@@ -1,6 +1,0 @@
-import fs from 'node:fs/promises';
-const dir='/Users/kt/Desktop/UIWEB/web/src/staging/systems/apple-hig';
-const catalog=JSON.parse(await fs.readFile(dir+'/catalog.json','utf8'));
-const results=[];
-for(let start=0;start<catalog.entries.length;start+=8){await Promise.all(catalog.entries.slice(start,start+8).map(async entry=>{const slug=new URL(entry.officialUrl).pathname.split('/').at(-1);const response=await fetch(`https://developer.apple.com/tutorials/data/design/human-interface-guidelines/${slug}.json`);if(!response.ok){results.push({title:entry.title,slug,status:response.status,macOS:'unknown'});return;}const data=await response.json();const platforms=data.metadata?.platforms??[];const text=JSON.stringify(data.primaryContentSections??[]);results.push({title:entry.title,slug,platforms,macOS:platforms.some(p=>/macOS/i.test(p.name))?'yes':text.includes('macOS')?'mentioned':platforms.length?'not-listed':'unknown',source:entry.officialUrl});}));console.log('Apple topics '+Math.min(start+8,catalog.entries.length)+'/'+catalog.entries.length);}
-results.sort((a,b)=>a.title.localeCompare(b.title));await fs.writeFile(dir+'/platform-audit.json',JSON.stringify(results,null,2));console.log(JSON.stringify(results.map(r=>({title:r.title,macOS:r.macOS})),null,2));

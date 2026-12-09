@@ -1,6 +1,6 @@
 /* ============================================================
    SpecCraft · 全局 UI 铁律专页样式
-   全语义 CSS 变量驱动，完整适配 15 套风格（含深色、直角 Carbon、线框、Neo-Brutalism）
+   全语义 CSS 变量驱动，适配精雕素白、极简黑白、低保真线框
    ============================================================ */
 
 @keyframes gr-fade-in {
@@ -1382,7 +1382,7 @@
   max-width: 420px;
 }
 
-/* ---------- 15 套风格专项适配 ---------- */
+/* ---------- 风格专项适配 ---------- */
 [data-style="carbon-sharp-grid"] .gr-visual-card,
 [data-style="carbon-sharp-grid"] .gr-rule-card,
 [data-style="carbon-sharp-grid"] .gr-compact-list,

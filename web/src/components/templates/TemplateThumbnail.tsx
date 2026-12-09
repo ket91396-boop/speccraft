@@ -6,7 +6,7 @@ interface Props {
 }
 
 /**
- * 宽画幅精致结构缩略图（全语义 CSS 变量驱动，实时跟随 15 套风格与深色模式换肤）
+ * 宽画幅精致结构缩略图（全语义 CSS 变量驱动，实时跟随 3 套王牌风格换肤）
  */
 export function TemplateThumbnail({ templateId }: Props) {
   if (templateId === 'list-detail-workbench') {

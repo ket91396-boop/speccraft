@@ -73,7 +73,7 @@ export function StyleSwitcher({
         />
         <span className="style-switcher-label">
           {activeStyle.name.includes(' · ')
-            ? activeStyle.name.split(' · ')[1]
+            ? activeStyle.name.split(' · ')[0]
             : activeStyle.name}
         </span>
         <ChevronDown style={{ width: 13, height: 13, opacity: 0.65, flex: 'none' }} />

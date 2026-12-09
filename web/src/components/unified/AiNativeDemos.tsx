@@ -1,653 +1,134 @@
-import { useState } from 'react'
-import {
-  Check,
-  Copy,
-  FileCode,
-  Folder,
-  Paperclip,
-  Play,
-  ThumbsDown,
-  ThumbsUp
-} from 'lucide-react'
-import { BeautifulThemeBridge } from '../BeautifulThemeBridge'
-import { LoadingStatePrimitive } from '../../staging/systems/beautifului/components/01_LoadingState'
-import { ThinkingPrimitive } from '../../staging/systems/beautifului/components/02_Thinking'
-import { StreamingTextPrimitive } from '../../staging/systems/beautifului/components/03_StreamingText'
-import { ApprovalCardPrimitive } from '../../staging/systems/beautifului/components/04_ApprovalCard'
-import { ToolChipsPrimitive } from '../../staging/systems/beautifului/components/05_ToolChips'
-import { TaskRowsPrimitive } from '../../staging/systems/beautifului/components/06_TaskRows'
-import { PromptBarPrimitive } from '../../staging/systems/beautifului/components/08_PromptBar'
-import { RecommendationCardPrimitive } from '../../staging/systems/beautifului/components/09_RecommendationCard'
-import { ContextCardsPrimitive } from '../../staging/systems/beautifului/components/10_ContextCards'
-import { DiffTablePrimitive } from '../../staging/systems/beautifului/components/11_DiffTable'
-import { SidebarNavPrimitive } from '../../staging/systems/beautifului/components/14_SidebarNav'
-import { SearchPrimitive } from '../../staging/systems/beautifului/components/15_Search'
-import { FlowchartPrimitive } from '../../staging/systems/beautifului/components/16_Flowchart'
-import { InsightCardsPrimitive } from '../../staging/systems/beautifului/components/17_InsightCards'
-import { CodeBlockPrimitive } from '../../staging/systems/beautifului/components/18_CodeBlock'
-import { FineTuneCardPrimitive } from '../../staging/systems/beautifului/components/19_FineTuneCard'
-import { SelectionActionsPrimitive } from '../../staging/systems/beautifului/components/20_SelectionActions'
-import { AgentScreenPrimitive } from '../../staging/systems/beautifului/components/21_AgentScreen'
+import { useEffect, useState } from 'react'
+import { Check, Copy, Paperclip, ThumbsDown, ThumbsUp } from 'lucide-react'
+import { CustomSelect } from '../CustomSelect'
+
+const ANSWER = '已定位支付网关超时与发布变更相关。建议先核对连接池参数，再由值班负责人确认回滚。'
 
 export function UnifiedAiChatDemo() {
-  return (
-    <BeautifulThemeBridge>
-      <StreamingTextPrimitive
-        fill
-        loop={false}
-        content={[
-          { text: '华东网关 14:20 的超阈值重试' },
-          { text: '导致连接池打满，建议将' },
-          { text: 'upstream_keepalive_timeout' },
-          { text: '恢复为 30s。' },
-          { text: '', cite: true },
-          { text: '预计 60 秒内 5xx 占比回落至 0.2% 以下。' }
-        ]}
-        followUps={['对比华北备节点近 1 小时握手耗时', '生成 #REL-4812 配置回滚清单']}
-        labels={{ sources: '3 条引用来源', followUps: '继续追问' }}
-      />
-    </BeautifulThemeBridge>
-  )
+  const [text, setText] = useState(ANSWER)
+  const [running, setRunning] = useState(false)
+  useEffect(() => {
+    if (!running) return
+    const timer = window.setInterval(() => setText((value) => {
+      if (value.length >= ANSWER.length) { setRunning(false); return value }
+      return ANSWER.slice(0, value.length + 2)
+    }), 40)
+    return () => window.clearInterval(timer)
+  }, [running])
+  return <div className="uni-card uni-stack"><b>支付网关排障助手</b><p aria-live="polite">{text || '正在组织结论…'}</p><button type="button" className="uni-btn sm" onClick={() => { if (running) setRunning(false); else { setText(''); setRunning(true) } }}>{running ? '停止生成' : '重新生成'}</button></div>
 }
 
 export function UnifiedAiConversationsDemo() {
-  const [activeTitle, setActiveTitle] = useState('排查华东网关 5xx 突增')
-  return (
-    <BeautifulThemeBridge className="flex justify-center">
-      <SidebarNavPrimitive
-        fill
-        className="h-[310px] rounded-[12px] border border-[var(--line)] bg-[var(--surface-2)]"
-        recents={[
-          { id: 'c1', label: '排查华东网关 5xx 突增' },
-          { id: 'c2', label: '订单主库慢查询索引评估' },
-          { id: 'c3', label: '灰度发布回滚确认清单' },
-          { id: 'c4', label: '压测链路响应基线对比' }
-        ]}
-        activeTitle={activeTitle}
-        onPick={(_, label) => setActiveTitle(label)}
-        footerLabel="新建排障会话"
-      />
-    </BeautifulThemeBridge>
-  )
+  const [active, setActive] = useState('支付网关超时排查')
+  const [sessions, setSessions] = useState(['支付网关超时排查', '订单慢查询评估'])
+  return <div className="uni-card uni-stack"><button type="button" className="uni-btn sm" onClick={() => { const title = `排障会话 ${sessions.length + 1}`; setSessions([title, ...sessions]); setActive(title) }}>新建会话</button>{sessions.map((title) => <button key={title} type="button" className={`uni-btn ${active === title ? 'uni-btn-on' : ''}`} onClick={() => setActive(title)}>{title}</button>)}</div>
 }
 
 export function UnifiedAiThoughtDemo() {
-  const [variant, setVariant] = useState<'Steps' | 'Reasoning' | 'Coding'>('Steps')
-  return (
-    <div className="uni-stack">
-      <div className="uni-seg" style={{ alignSelf: 'flex-start' }}>
-        {(['Steps', 'Reasoning', 'Coding'] as const).map((v) => (
-          <button
-            key={v}
-            type="button"
-            className={variant === v ? 'on' : ''}
-            onClick={() => setVariant(v)}
-          >
-            {v}
-          </button>
-        ))}
-      </div>
-      <BeautifulThemeBridge>
-        <ThinkingPrimitive
-          key={variant}
-          variant={variant}
-          active="正在推演根因…"
-          done="已思考 2.4 秒 · 完成 3 步溯源"
-          rows={[
-            { primary: '聚合监控时间窗与错误码分布', secondary: '504 超时' },
-            { primary: '拉取 gateway-east 发布变更记录', secondary: '#REL-4812', mono: true },
-            { primary: '比对华北备节点延迟基线', secondary: 'P95 118ms' }
-          ]}
-        />
-      </BeautifulThemeBridge>
-    </div>
-  )
+  return <details className="uni-card"><summary>已完成 3 步证据分析</summary><ol><li>核对告警时间窗口</li><li>比对发布变更记录</li><li>整理回滚与复检建议</li></ol></details>
 }
 
 export function UnifiedAiToolCallsDemo() {
-  return (
-    <BeautifulThemeBridge>
-      <ToolChipsPrimitive
-        className="max-w-none"
-        labels={{ header: '2 次工具调用 · 变更 1 个文件', more: '+1 更多' }}
-        steps={[
-          {
-            icon: 'read',
-            label: '读取慢查询日志',
-            chip: 'OrderService.ts',
-            mono: true,
-            detailMono: true,
-            detail: [{ text: '命中 142 条 UpstreamTimeout，timeoutMs 硬编码为 800ms。' }]
-          },
-          {
-            icon: 'write',
-            label: '更新超时配置',
-            chip: 'gateway.yaml',
-            mono: true,
-            detailMono: true,
-            detail: [{ text: '+ upstream_keepalive_timeout: 30s;', tone: 'add' }]
-          }
-        ]}
-        diffs={[{ file: 'gateway.yaml', add: 4, del: 1 }]}
-        diffLines={{
-          'gateway.yaml': [
-            { text: 'upstream unionpay_02 {', tone: 'ctx' },
-            { text: '  keepalive_timeout: 5s;', tone: 'del' },
-            { text: '  keepalive_timeout: 30s;', tone: 'add' }
-          ]
-        }}
-      />
-    </BeautifulThemeBridge>
-  )
+  return <div className="uni-stack">{['读取 gateway-east 日志', '比较 gateway.yaml 变更'].map((title) => <details key={title} className="uni-subcard"><summary>{title}</summary><p>执行完成，结果已关联到当前会话。</p><code>trace-gateway-east-04</code></details>)}</div>
 }
 
 export function UnifiedAiPromptsDemo() {
   const [picked, setPicked] = useState('')
-  const cards = [
-    { title: '定位 5xx 突发根因', desc: '对比近 1 小时变更记录与异常堆栈' },
-    { title: '生成高保真原型规范', desc: '输出表单校验与表格操作列约束' },
-    { title: '总结今日值班交接单', desc: '按故障、预警、待跟进三类归档' }
-  ]
-
-  return (
-    <div className="uni-card uni-stack">
-      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0,1fr))', gap: 8 }}>
-        {cards.map((c) => (
-          <button
-            key={c.title}
-            type="button"
-            className="uni-subcard"
-            style={{
-              textAlign: 'left',
-              cursor: 'pointer',
-              borderColor: picked === c.title ? 'var(--u-brand)' : undefined
-            }}
-            onClick={() => setPicked(c.title)}
-          >
-            <b>{c.title}</b>
-            <div className="uni-muted">{c.desc}</div>
-          </button>
-        ))}
-      </div>
-      {picked && (
-        <div className="uni-tag brand" style={{ alignSelf: 'flex-start' }}>
-          已填入指令：「{picked}」
-        </div>
-      )}
-    </div>
-  )
+  return <div className="uni-card uni-stack">{['定位网关超时根因', '生成回滚检查清单', '总结值班交接事项'].map((title) => <button type="button" key={title} className="uni-btn" onClick={() => setPicked(title)}>{title}</button>)}{picked && <p role="status">已选择：{picked}</p>}</div>
 }
 
 export function UnifiedAiPromptBarDemo() {
-  const [variant, setVariant] = useState<'Rounded' | 'Pill'>('Rounded')
-  const [lastSent, setLastSent] = useState('')
-
-  return (
-    <div className="uni-stack">
-      <div className="uni-between">
-        <span className="uni-muted uni-mono" style={{ fontSize: 11.5 }}>@ 引用 · / 命令</span>
-        <div className="uni-seg">
-          <button
-            type="button"
-            className={variant === 'Rounded' ? 'on' : ''}
-            onClick={() => setVariant('Rounded')}
-          >
-            Rounded
-          </button>
-          <button
-            type="button"
-            className={variant === 'Pill' ? 'on' : ''}
-            onClick={() => setVariant('Pill')}
-          >
-            Pill
-          </button>
-        </div>
-      </div>
-      <BeautifulThemeBridge>
-        <PromptBarPrimitive
-          variant={variant}
-          demo={false}
-          placeholder="描述任务，输入 @ 关联日志/指标或 / 触发快捷指令…"
-          sources={[
-            { key: 'attach', name: '上传文件', desc: '从本地附加日志或截图', glyph: 'clip', attach: true },
-            { key: 'logs', name: '生产日志库', desc: 'gateway-east / 504 明细', glyph: 'layers' },
-            { key: 'metrics', name: '指标时序库', desc: 'P95 延迟与 5xx 曲线', glyph: 'chart', connect: true }
-          ]}
-          commands={[
-            { key: 'root-cause', name: '/root-cause', desc: '定位故障根因' },
-            { key: 'rollback', name: '/rollback', desc: '生成回滚清单' }
-          ]}
-          models={[
-            { key: 'sprinkles-5', name: 'SpecCraft Pro', tag: '旗舰', flagship: true },
-            { key: 'vanilla-1', name: 'SpecCraft Fast', tag: '均衡' }
-          ]}
-          onSend={(txt) => setLastSent(txt)}
-        />
-      </BeautifulThemeBridge>
-      {lastSent && <div className="uni-tag brand">已发送：{lastSent}</div>}
-    </div>
-  )
+  const [text, setText] = useState('')
+  const [model, setModel] = useState('pro')
+  const [sent, setSent] = useState('')
+  return <form className="uni-card uni-stack" onSubmit={(event) => { event.preventDefault(); if (text.trim()) { setSent(text.trim()); setText('') } }}><label>排障指令<textarea className="uni-textarea" value={text} onChange={(event) => setText(event.target.value)} placeholder="描述需要排查的问题" /></label><div className="uni-between"><CustomSelect ariaLabel="选择助手模型" value={model} onChange={setModel} options={[{ value: 'pro', label: 'SpecCraft Pro' }, { value: 'fast', label: 'SpecCraft Fast' }]} /><button type="submit" className="uni-btn uni-btn-primary" disabled={!text.trim()}>发送</button></div>{sent && <p role="status">已发送：{sent}</p>}</form>
 }
 
 export function UnifiedAiAttachmentsDemo() {
-  const [items, setItems] = useState([
-    { id: 1, name: 'gateway-trace.json', size: '124 KB', kind: 'JSON' },
-    { id: 2, name: 'topology-screen.png', size: '480 KB', kind: 'IMG' }
-  ])
-
-  return (
-    <div className="uni-card uni-stack">
-      <div className="uni-between">
-        <b>附件横轨 ({items.length})</b>
-        <button
-          type="button"
-          className="uni-btn sm"
-          onClick={() =>
-            setItems((p) => [
-              ...p,
-              { id: Date.now(), name: `dump-${p.length + 1}.log`, size: '64 KB', kind: 'LOG' }
-            ])
-          }
-        >
-          <Paperclip style={{ width: 12, height: 12 }} />
-          <span>添加附件</span>
-        </button>
-      </div>
-      <div className="uni-row" style={{ flexWrap: 'nowrap', overflowX: 'auto', paddingBottom: 4 }}>
-        {items.map((it) => (
-          <div key={it.id} className="uni-subcard uni-row" style={{ flex: 'none', padding: '6px 10px' }}>
-            <span className="uni-tag brand">{it.kind}</span>
-            <div>
-              <div className="uni-mono" style={{ fontSize: 11.5 }}>{it.name}</div>
-              <div className="uni-muted" style={{ fontSize: 10.5 }}>{it.size}</div>
-            </div>
-            <button
-              type="button"
-              className="uni-btn uni-btn-ghost sm"
-              style={{ padding: '0 4px' }}
-              onClick={() => setItems((p) => p.filter((x) => x.id !== it.id))}
-            >
-              ×
-            </button>
-          </div>
-        ))}
-      </div>
-    </div>
-  )
+  const [files, setFiles] = useState(['gateway-trace.json', 'release-4812.diff'])
+  return <div className="uni-card uni-stack"><label className="uni-row"><Paperclip size={14} />添加附件<input type="file" multiple onChange={(event) => setFiles((items) => [...items, ...Array.from(event.target.files ?? []).map((file) => file.name)])} /></label>{files.map((file, index) => <div className="uni-between" key={`${file}-${index}`}><span>{file}</span><button type="button" className="uni-btn sm" aria-label={`移除 ${file}`} onClick={() => setFiles(files.filter((_, i) => i !== index))}>移除</button></div>)}</div>
 }
 
 export function UnifiedAiFileFolderDemo() {
-  const [open, setOpen] = useState(true)
-  const [sel, setSel] = useState('schema.sql')
-  const files = [
-    { name: 'schema.sql', preview: 'CREATE INDEX idx_orders_created ON orders(created_at);' },
-    { name: 'rollback.sh', preview: 'kubectl rollout undo deployment/pay-gateway -n prod' }
-  ]
-
-  return (
-    <div className="uni-card uni-stack">
-      <button
-        type="button"
-        className="uni-between"
-        style={{ border: 0, background: 'none', cursor: 'pointer', color: 'var(--u-ink)', padding: 0 }}
-        onClick={() => setOpen((v) => !v)}
-      >
-        <span className="uni-row">
-          <Folder style={{ width: 15, height: 15, color: 'var(--u-brand)' }} />
-          <b>patch-bundle (2 个生成文件)</b>
-        </span>
-        <span className="uni-muted">{open ? '收起' : '展开'}</span>
-      </button>
-      {open && (
-        <div className="uni-row">
-          {files.map((f) => (
-            <button
-              key={f.name}
-              type="button"
-              className={`uni-chip ${sel === f.name ? 'on' : ''}`}
-              onClick={() => setSel(f.name)}
-            >
-              <FileCode style={{ width: 12, height: 12 }} />
-              <span className="uni-mono">{f.name}</span>
-            </button>
-          ))}
-        </div>
-      )}
-      <div className="uni-code">{files.find((f) => f.name === sel)?.preview}</div>
-    </div>
-  )
+  return <details className="uni-card" open><summary>回滚补丁目录 · 2 个文件</summary><details><summary>gateway.yaml</summary><pre className="uni-code">keepalive_timeout: 30s</pre></details><details><summary>verify.sh</summary><pre className="uni-code">speccraft audit src/index.html --runtime --fix-prompt</pre></details></details>
 }
 
 export function UnifiedAiActionsDemo() {
   const [vote, setVote] = useState<'up' | 'down' | null>(null)
   const [copied, setCopied] = useState(false)
-
-  return (
-    <div className="uni-card uni-between">
-      <div className="uni-row" style={{ gap: 4 }}>
-        <button
-          type="button"
-          className="uni-btn uni-btn-ghost sm"
-          onClick={() => {
-            setCopied(true)
-            window.setTimeout(() => setCopied(false), 1200)
-          }}
-        >
-          {copied ? (
-            <Check style={{ width: 13, height: 13, color: 'var(--u-ok)' }} />
-          ) : (
-            <Copy style={{ width: 13, height: 13 }} />
-          )}
-          <span>{copied ? '已复制' : '复制'}</span>
-        </button>
-        <button
-          type="button"
-          className={`uni-btn sm ${vote === 'up' ? 'uni-btn-on' : 'uni-btn-ghost'}`}
-          onClick={() => setVote((v) => (v === 'up' ? null : 'up'))}
-        >
-          <ThumbsUp style={{ width: 13, height: 13 }} />
-        </button>
-        <button
-          type="button"
-          className={`uni-btn sm ${vote === 'down' ? 'uni-btn-on' : 'uni-btn-ghost'}`}
-          onClick={() => setVote((v) => (v === 'down' ? null : 'down'))}
-        >
-          <ThumbsDown style={{ width: 13, height: 13 }} />
-        </button>
-      </div>
-      <span className="uni-muted">
-        {vote === 'up' ? '已记录有帮助反馈' : vote === 'down' ? '已记录需改进反馈' : 'AI 回复尾部动作条'}
-      </span>
-    </div>
-  )
+  const copy = async () => { try { await navigator.clipboard.writeText(ANSWER); setCopied(true) } catch { setCopied(false) } }
+  return <div className="uni-row"><button type="button" className="uni-btn sm" onClick={copy}>{copied ? <Check size={14} /> : <Copy size={14} />}{copied ? '已复制' : '复制结论'}</button><button type="button" className="uni-btn sm" aria-label="有帮助" aria-pressed={vote === 'up'} onClick={() => setVote(vote === 'up' ? null : 'up')}><ThumbsUp size={14} /></button><button type="button" className="uni-btn sm" aria-label="需改进" aria-pressed={vote === 'down'} onClick={() => setVote(vote === 'down' ? null : 'down')}><ThumbsDown size={14} /></button>{vote && <span role="status">已记录反馈</span>}</div>
 }
 
 export function UnifiedAiApprovalDemo() {
-  return (
-    <BeautifulThemeBridge>
-      <ApprovalCardPrimitive
-        questions={[
-          {
-            q: '确认采用哪种网关止损策略？',
-            type: 'radio',
-            options: [
-              '方案 A：回滚 keepalive 至 30s（预计 60 秒恢复）',
-              '方案 B：先将 east-04 权重调降至 20%',
-              '方案 C：冻结发布并转人工值班复核'
-            ]
-          },
-          {
-            q: '需要同步更新哪些告警检查项？',
-            type: 'check',
-            options: ['长连接复用率门禁', '5xx 自动熔断阈值', '值班企微群播报']
-          }
-        ]}
-        labels={{
-          skip: '跳过',
-          continue: '继续',
-          send: '确认执行',
-          customPlaceholder: '补充其他要求…',
-          sentMessage: '审批指令已提交执行'
-        }}
-      />
-    </BeautifulThemeBridge>
-  )
+  const [choice, setChoice] = useState('rollback')
+  const [approved, setApproved] = useState(false)
+  return <div className="uni-card uni-stack"><b>确认网关止损策略</b>{[{ id: 'rollback', label: '回滚连接池配置' }, { id: 'manual', label: '转值班负责人复核' }].map((item) => <label key={item.id} className="uni-row"><input type="radio" name="ai-approval" checked={choice === item.id} onChange={() => { setChoice(item.id); setApproved(false) }} />{item.label}</label>)}<button type="button" className="uni-btn uni-btn-primary" disabled={approved} onClick={() => setApproved(true)}>{approved ? '已确认策略' : '确认执行'}</button></div>
 }
 
 export function UnifiedAiLoadingDemo() {
-  const [mode, setMode] = useState<'Drive' | 'Dots' | 'Orbit'>('Drive')
-  return (
-    <div className="uni-between" style={{ gap: 12, flexWrap: 'wrap' }}>
-      <BeautifulThemeBridge className="w-auto">
-        <LoadingStatePrimitive variant={mode} label="正在检索上下文与指标轨迹…" />
-      </BeautifulThemeBridge>
-      <div className="uni-seg">
-        {(['Drive', 'Dots', 'Orbit'] as const).map((m) => (
-          <button key={m} type="button" className={mode === m ? 'on' : ''} onClick={() => setMode(m)}>
-            {m}
-          </button>
-        ))}
-      </div>
-    </div>
-  )
+  const [running, setRunning] = useState(true)
+  return <div className="uni-between"><span role="status">{running ? '正在检索日志与指标…' : '检索已停止'}</span><button type="button" className="uni-btn sm" onClick={() => setRunning(!running)}>{running ? '停止' : '重新检索'}</button></div>
 }
 
 export function UnifiedAiTasksDemo() {
-  const [view, setView] = useState<'Capsules' | 'List'>('Capsules')
-  return (
-    <div className="uni-stack">
-      <div className="uni-between" style={{ justifyContent: 'flex-end' }}>
-        <div className="uni-seg">
-          <button type="button" className={view === 'Capsules' ? 'on' : ''} onClick={() => setView('Capsules')}>
-            Capsules
-          </button>
-          <button type="button" className={view === 'List' ? 'on' : ''} onClick={() => setView('List')}>
-            List
-          </button>
-        </div>
-      </div>
-      <BeautifulThemeBridge>
-        <TaskRowsPrimitive
-          variant={view}
-          className="max-w-none"
-          labels={{ completed: '已完成', failed: '失败' }}
-        />
-      </BeautifulThemeBridge>
-    </div>
-  )
+  const [done, setDone] = useState(false)
+  return <div className="uni-card uni-stack"><span>日志聚合：已完成</span><span>变更关联：已完成</span><div className="uni-between"><span>回滚复核：{done ? '已完成' : '待确认'}</span><button type="button" className="uni-btn sm" onClick={() => setDone(!done)}>{done ? '重新复核' : '标记完成'}</button></div></div>
 }
 
 export function UnifiedAiRecommendationDemo() {
-  return (
-    <BeautifulThemeBridge>
-      <RecommendationCardPrimitive
-        labels={{
-          title: '是否将支付网关超时阈值恢复为 30s？',
-          alternatives: '备选方案',
-          otherOptions: '其他可选方案',
-          accepted: '已采纳配置'
-        }}
-      />
-    </BeautifulThemeBridge>
-  )
+  const [accepted, setAccepted] = useState(false)
+  return <div className="uni-card uni-stack"><b>建议恢复网关保活参数</b><p>依据：发布变更与错误日志的时间窗口一致。执行前需值班负责人确认。</p><button type="button" className="uni-btn uni-btn-primary" disabled={accepted} onClick={() => setAccepted(true)}>{accepted ? '已采纳，等待复检' : '采纳建议'}</button></div>
 }
 
 export function UnifiedAiContextCardsDemo() {
-  return (
-    <BeautifulThemeBridge>
-      <ContextCardsPrimitive
-        className="max-w-none"
-        labels={{ header: '命中知识切片', count: '2' }}
-        chunks={[
-          {
-            title: 'SRE 限流熔断操作手册',
-            chars: '128 字符',
-            body: '当 P99 延迟连续 3 分钟超过 1,200ms 时，先对非核心查询接口执行 50% 限流，并保留支付核心通路配额。',
-            source: 'SRE_Playbook_v3.pdf',
-            badge: 'PDF',
-            tone: 'bg-red'
-          },
-          {
-            title: '十二月集群活跃度快照',
-            chars: '96 字符',
-            body: '华东集群共有 60 个核心节点，其中 12 个节点长连接复用率低于 85%，建议排查上游保活参数。',
-            source: 'cluster_metrics.csv',
-            badge: 'CSV',
-            tone: 'bg-green'
-          }
-        ]}
-        highlightTerms={['P99', '限流', '复用率', '保活']}
-      />
-    </BeautifulThemeBridge>
-  )
+  return <div className="uni-stack">{[{ title: '网关超时日志', source: 'gateway-east-04.log', body: '发布后连接复用率下降，需要核对保活配置。' }, { title: '发布变更单', source: 'REL-4812', body: '连接保活从 30s 调整为 5s。' }].map((item) => <details key={item.title} className="uni-subcard" open><summary>{item.title}</summary><p>{item.body}</p><small>来源：{item.source}</small></details>)}</div>
 }
 
 export function UnifiedAiDiffTableDemo() {
-  return (
-    <BeautifulThemeBridge>
-      <DiffTablePrimitive />
-    </BeautifulThemeBridge>
-  )
+  const [applied, setApplied] = useState(false)
+  return <div className="uni-card uni-stack"><table className="uni-table"><thead><tr><th>配置项</th><th>变更前</th><th>变更后</th></tr></thead><tbody><tr><td>连接保活</td><td>5s</td><td>30s</td></tr></tbody></table><button type="button" className="uni-btn uni-btn-primary" disabled={applied} onClick={() => setApplied(true)}>{applied ? '补丁已应用' : '确认应用补丁'}</button></div>
 }
 
 export function UnifiedAiCommandSearchDemo() {
-  return (
-    <BeautifulThemeBridge>
-      <SearchPrimitive />
-    </BeautifulThemeBridge>
-  )
+  const [query, setQuery] = useState('')
+  const [picked, setPicked] = useState('')
+  const commands = ['检索网关日志', '关联发布记录', '生成复检清单'].filter((item) => item.includes(query))
+  return <div className="uni-card uni-stack"><input className="uni-input" aria-label="搜索助手指令" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="搜索指令" />{commands.map((item) => <button key={item} type="button" className="uni-btn" onClick={() => setPicked(item)}>{item}</button>)}{!commands.length && <span>没有匹配指令，请更换关键词。</span>}{picked && <span role="status">已执行：{picked}</span>}</div>
 }
 
 export function UnifiedAiFlowchartDemo() {
-  return (
-    <BeautifulThemeBridge>
-      <FlowchartPrimitive />
-    </BeautifulThemeBridge>
-  )
+  const [active, setActive] = useState('核对告警')
+  return <div className="uni-card uni-stack">{['核对告警', '关联变更', '人工确认', '审计复检'].map((step) => <button key={step} type="button" className={`uni-btn ${active === step ? 'uni-btn-on' : ''}`} onClick={() => setActive(step)}>{step}</button>)}<span role="status">当前节点：{active}</span></div>
 }
 
 export function UnifiedAiInsightCardsDemo() {
-  return (
-    <BeautifulThemeBridge>
-      <InsightCardsPrimitive labels={{ title: '业务洞察' }} />
-    </BeautifulThemeBridge>
-  )
+  const [index, setIndex] = useState(0)
+  const insights = ['网关错误集中在同一发布窗口', '华北备用节点可作为对照组', '回滚后需要重新采集指标验证']
+  return <div className="uni-card uni-stack"><b>排障洞察 {index + 1} / {insights.length}</b><p>{insights[index]}</p><div className="uni-row"><button type="button" className="uni-btn sm" disabled={index === 0} onClick={() => setIndex(index - 1)}>上一条</button><button type="button" className="uni-btn sm" disabled={index === insights.length - 1} onClick={() => setIndex(index + 1)}>下一条</button></div></div>
 }
 
 export function UnifiedAiCodeBlockDemo() {
-  return (
-    <BeautifulThemeBridge>
-      <CodeBlockPrimitive
-        className="max-w-none"
-        variant="Diff"
-        filename="timeoutPolicy.ts"
-        lines={[
-          'export const gatewayPolicy = {',
-          '  timeoutMs: 3000,',
-          '  retries: 2',
-          '}'
-        ]}
-        diff={[
-          { old: 1, cur: 1, type: 'ctx', pieces: [{ text: 'export const gatewayPolicy = {' }] },
-          {
-            old: 2,
-            cur: null,
-            type: 'del',
-            pieces: [{ text: '  timeoutMs: ' }, { text: '800', change: 'del' }, { text: ',' }]
-          },
-          {
-            old: null,
-            cur: 2,
-            type: 'add',
-            pieces: [{ text: '  timeoutMs: ' }, { text: '3000', change: 'add' }, { text: ',' }]
-          },
-          { old: 3, cur: 3, type: 'ctx', pieces: [{ text: '  retries: 2' }] },
-          { old: 4, cur: 4, type: 'ctx', pieces: [{ text: '}' }] }
-        ]}
-        labels={{ copy: '复制', copied: '已复制' }}
-      />
-    </BeautifulThemeBridge>
-  )
+  const [diff, setDiff] = useState(true)
+  return <div className="uni-card uni-stack"><button type="button" className="uni-btn sm" onClick={() => setDiff(!diff)}>{diff ? '查看完整代码' : '查看变更 Diff'}</button><pre className="uni-code">{diff ? '- timeoutMs: 800\n+ timeoutMs: 3000' : 'export const policy = {\n  timeoutMs: 3000\n}'}</pre></div>
 }
 
 export function UnifiedAiFineTuneDemo() {
-  return (
-    <BeautifulThemeBridge>
-      <FineTuneCardPrimitive
-        labels={{
-          title: '布局参数检查器',
-          layout: '布局',
-          type: '形态',
-          placeholder: '选择形态',
-          adjust: '拖动标签调节',
-          edited: '已微调'
-        }}
-      />
-    </BeautifulThemeBridge>
-  )
+  const [width, setWidth] = useState(320)
+  return <div className="uni-card uni-stack"><label>内容宽度 {width}px<input className="uni-input" type="range" min={240} max={480} value={width} onChange={(event) => setWidth(Number(event.target.value))} /></label><div className="uni-subcard" style={{ width, maxWidth: '100%' }}>实时布局预览</div></div>
 }
 
 export function UnifiedAiSelectionActionsDemo() {
-  return (
-    <BeautifulThemeBridge>
-      <SelectionActionsPrimitive
-        text={{
-          lead: '核心链路诊断结论：',
-          original: '由于上游数据库连接池瞬间打满，导致支付请求响应时间拉长。',
-          rewrite: '上游连接池满载引发下游支付请求排队超时，建议立即恢复保活参数。'
-        }}
-        labels={{ keep: '保留改写', discard: '放弃', placeholder: '输入改写要求' }}
-      />
-    </BeautifulThemeBridge>
-  )
+  const [rewritten, setRewritten] = useState(false)
+  return <div className="uni-card uni-stack"><p>{rewritten ? '连接池满载导致请求排队超时，建议恢复保活参数后复检。' : '上游连接池异常，支付请求响应变慢。'}</p><button type="button" className="uni-btn sm" onClick={() => setRewritten(!rewritten)}>{rewritten ? '放弃改写' : '精简并改写'}</button></div>
 }
 
 export function UnifiedAiAgentScreenDemo() {
-  const [variant, setVariant] = useState<'Working' | 'Loading' | 'Paused'>('Working')
-  return (
-    <div className="uni-stack">
-      <div className="uni-seg" style={{ alignSelf: 'flex-start' }}>
-        {(['Working', 'Loading', 'Paused'] as const).map((v) => (
-          <button
-            key={v}
-            type="button"
-            className={variant === v ? 'on' : ''}
-            onClick={() => setVariant(v)}
-          >
-            {v === 'Paused' ? '接管暂停' : v}
-          </button>
-        ))}
-      </div>
-      <BeautifulThemeBridge>
-        <AgentScreenPrimitive variant={variant} />
-      </BeautifulThemeBridge>
-    </div>
-  )
+  const [paused, setPaused] = useState(false)
+  return <div className="uni-card uni-stack"><div className="uni-between"><b>网关排障工作区</b><span className="uni-tag">{paused ? '已暂停' : '执行中'}</span></div><div className="uni-code">读取日志 → 比对变更 → 等待人工确认</div><button type="button" className="uni-btn sm" onClick={() => setPaused(!paused)}>{paused ? '继续执行' : '暂停并接管'}</button></div>
 }
 
 export function UnifiedAiLabelDemo() {
-  const [open, setOpen] = useState(true)
-  const [manual, setManual] = useState(false)
-
-  return (
-    <div className="uni-card uni-stack">
-      <div className="uni-between">
-        <div className="uni-row">
-          <b>推荐补偿金额：¥ 120.00</b>
-          <button
-            type="button"
-            className="uni-btn sm"
-            style={{ height: 22, padding: '0 7px', fontWeight: 700, borderColor: 'var(--u-brand)' }}
-            onClick={() => setOpen((v) => !v)}
-          >
-            AI
-          </button>
-        </div>
-        <span className="uni-tag">{manual ? '已人工接管' : 'AI 自动推导'}</span>
-      </div>
-      {open && (
-        <div className="uni-pop uni-stack" style={{ gap: 6 }}>
-          <b>AI 生成可解释性声明</b>
-          <div className="uni-muted">模型：SpecCraft-Risk-v4 · 依据：近 30 日同类工单赔付均值与 SLA 违约时长。</div>
-          <button
-            type="button"
-            className="uni-btn sm"
-            style={{ alignSelf: 'flex-start' }}
-            onClick={() => setManual((v) => !v)}
-          >
-            {manual ? '切回 AI 建议' : '转为人工接管编辑'}
-          </button>
-        </div>
-      )}
-    </div>
-  )
-}
-
-export function UnifiedGenericFallback({ title }: { title: string }) {
-  return (
-    <div className="uni-card uni-row">
-      <Play style={{ width: 14, height: 14 }} />
-      <span>{title}</span>
-    </div>
-  )
+  const [open, setOpen] = useState(false)
+  return <div className="uni-card uni-stack"><div className="uni-between"><b>建议恢复连接保活</b><button type="button" className="uni-btn sm" aria-expanded={open} onClick={() => setOpen(!open)}>AI 依据</button></div>{open && <p>依据：当前会话中的发布记录与错误日志。该建议需要人工确认，不直接执行生产变更。</p>}</div>
 }

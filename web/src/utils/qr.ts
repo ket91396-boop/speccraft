@@ -1,5 +1,5 @@
 // QR Code Model 2, version 1, level L, byte mode, fixed mask 0.
-// Capacity: 17 UTF-8 bytes. Shared encoding math only; each system renders its own UI.
+// Capacity: 17 UTF-8 bytes. Pure encoder shared by SpecCraft's QR demo.
 export function encodeQrV1(text: string): boolean[][] {
   const input = new TextEncoder().encode(text);
   if (input.length > 17) throw new Error('Version 1-L byte mode supports at most 17 UTF-8 bytes.');

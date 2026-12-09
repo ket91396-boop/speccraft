@@ -19,7 +19,9 @@ export function buildOneSentenceInstallPrompt(
     `请帮我完成 SpecCraft Skill 与 CLI 本地接入（目标工具：${brandMeta.label}）：`,
     `1) 检查 Node.js >=22 与 npx speccraft（如在当前 SpecCraft 仓库则执行 npm link --workspace=@speccraft/cli 或直接调用 packages/cli/bin/speccraft.js）；`,
     `2) 将仓库 skills/speccraft-prototype、skills/speccraft-engineering、skills/speccraft-audit-gate 安装到 ${brandMeta.skillDir}，并按 skills/integrations/ 复制 ${brandMeta.ruleFile} 门禁配置；`,
-    `3) 运行 node skills/validate-skills.mjs 验证安装通过后，用 speccraft init . --style ${style.id} --accent ${accent.id} --template list-detail-workbench 初始化示例原型并运行 speccraft audit src/index.html --runtime --json 确认退出码为 0。`
+    `3) 运行 node skills/validate-skills.mjs 验证安装；仅未初始化项目执行 speccraft init . --style ${style.id} --accent ${accent.id} --template list-detail-workbench，已有项目不重复 init。`,
+    `4) 先读 AI_RULES.md，运行 speccraft prompt 获取 15 条首轮铁律，复用底座增量开发；其余规则仅按需 speccraft list rules --query <关键词> 检索。`,
+    `5) 交付前运行 speccraft audit src/index.html --runtime --fix-prompt；按修复指令整改并复检至退出码 0，随后 speccraft build --clean --out dist/clean.html。`
   ].join('\n')
 }
 
@@ -28,12 +30,15 @@ export function buildCliQuickCommands(styleId: string, accentId: string): string
     `# 1. 一键初始化零配置 HTML 原型（或加 --target react-tailwind）`,
     `npx speccraft init . --style ${styleId} --accent ${accentId} --template list-detail-workbench`,
     ``,
-    `# 2. 按需切换 15 套风格或导出 React/Tailwind v4 Tokens`,
+    `# 2. 读取首轮 15 条铁律；其余规则按需检索`,
+    `npx speccraft prompt`,
+    ``,
+    `# 3. 切换 3 套王牌风格或导出 React/Tailwind v4 Tokens`,
     `npx speccraft theme ${styleId} --accent ${accentId}`,
     `npx speccraft export tokens --style ${styleId} --format all --out src/styles`,
     ``,
-    `# 3. 静态 + 无头浏览器真机审计（0 通过 / 1 阻断并给 fixPrompt）与纯净交付打包`,
-    `npx speccraft audit src/index.html --runtime --json`,
+    `# 4. 静态 + 真机审计；按修复指令整改并复检至退出码 0 后打包`,
+    `npx speccraft audit src/index.html --runtime --fix-prompt`,
     `npx speccraft build --clean --out dist/clean.html`
   ].join('\n')
 }

@@ -4,9 +4,8 @@ import { COMPONENTS_CATALOG, ComponentId, getComponentCatalogById } from '../dat
 import { buildComponentPrompt, getRuleModuleForComponent } from '../utils/promptBuilder'
 import { ComponentPreviewCard } from '../components/ComponentPreviewCard'
 import { PromptCopyPanel } from '../components/PromptCopyPanel'
-import { SystemNativeStage } from '../components/SystemNativeStage'
+import { UnifiedComponentViewport } from '../components/unified'
 import { useToast } from '../components/ToastProvider'
-import type { ComponentsLibraryView } from './ComponentsPage'
 
 // 按需懒加载 7 项含深层机制验证的专项沙盒（集成至顶部交互台「规范专项验证」页签）
 const FormVerifyLab = lazy(() =>
@@ -39,8 +38,6 @@ interface ComponentDetailPageProps {
   accentId: string
   selectedRuleIds: string[]
   onToggleBundle: (ruleId: string) => void
-  onSelectStyle: (styleId: string) => void
-  onOpenLibrary: (view: ComponentsLibraryView, componentId?: ComponentId) => void
   onBack: () => void
   onSelectComponent: (id: ComponentId) => void
 }
@@ -110,8 +107,6 @@ export function ComponentDetailPage({
   accentId,
   selectedRuleIds,
   onToggleBundle,
-  onSelectStyle,
-  onOpenLibrary,
   onBack,
   onSelectComponent
 }: ComponentDetailPageProps) {
@@ -182,15 +177,13 @@ export function ComponentDetailPage({
         </div>
       </div>
 
-      {/* Section 1: 唯一交互预览台（含 15 风格单/双对照，7 类复杂组件附带第 3 页签「规范专项验证」） */}
-      <SystemNativeStage
-        componentId={item.id}
-        activeStyleId={styleId}
-        onSelectStyle={onSelectStyle}
-        onOpenLibrary={onOpenLibrary}
-        title="多风格交互预览"
-        verifyLab={verifyLab}
-      />
+      <UnifiedComponentViewport componentId={item.id} styleId={styleId} inheritAccent />
+      {verifyLab && (
+        <details className="card">
+          <summary className="card-h">规范专项验证</summary>
+          <div className="card-b">{verifyLab}</div>
+        </details>
+      )}
 
       {/* Section 2 & 3: 统一 Don't / Do 正反红线对比 + AI 改造 Prompt 面板 */}
       <div className="section-stack">
