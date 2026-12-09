@@ -8,46 +8,81 @@
     "templatesSource": "web/src/data/templates.ts"
   },
   "summary": {
-    "stylesCount": 15,
-    "dedicatedStyleFoldersCount": 9,
-    "derivedPresetStylesCount": 6,
-    "diskStyleFoldersCount": 12,
-    "diskFoldersNotMappedAsDedicated": [
-      "暖色活力-橙",
-      "浅色悬浮-科技蓝",
-      "经典侧栏-深海蓝"
-    ],
+    "stylesCount": 3,
+    "dedicatedStyleFoldersCount": 3,
+    "derivedPresetStylesCount": 0,
+    "diskStyleFoldersCount": 3,
+    "diskFoldersNotMappedAsDedicated": [],
     "rulesCount": 106,
     "componentsCount": 95,
     "templatesCount": 6
   },
   "legacyStyleAliases": {
+    "material-tonal-violet": {
+      "styleId": "crafted-studio-blue",
+      "accentId": "sky"
+    },
+    "carbon-sharp-grid": {
+      "styleId": "minimal-bw",
+      "accentId": "blue"
+    },
+    "frosted-glass-apple": {
+      "styleId": "crafted-studio-blue",
+      "accentId": "sky"
+    },
+    "polaris-merchant-green": {
+      "styleId": "crafted-studio-blue",
+      "accentId": "emerald"
+    },
+    "antd-enterprise": {
+      "styleId": "crafted-studio-blue",
+      "accentId": "sky"
+    },
+    "tdesign-tencent": {
+      "styleId": "crafted-studio-blue",
+      "accentId": "sky"
+    },
+    "linear-dark": {
+      "styleId": "minimal-bw",
+      "accentId": "ink"
+    },
+    "stripe-fintech": {
+      "styleId": "crafted-studio-blue",
+      "accentId": "sky"
+    },
+    "notion-blocks": {
+      "styleId": "minimal-bw",
+      "accentId": "ink"
+    },
+    "neo-brutalism": {
+      "styleId": "minimal-bw",
+      "accentId": "ink"
+    },
+    "light-float-teal": {
+      "styleId": "crafted-studio-blue",
+      "accentId": "emerald"
+    },
+    "dark-pro-indigo": {
+      "styleId": "minimal-bw",
+      "accentId": "ink"
+    },
     "light-float-blue": {
-      "styleId": "light-float-teal",
-      "accentId": "tech-blue"
+      "styleId": "crafted-studio-blue",
+      "accentId": "sky"
     },
     "warm-orange": {
-      "styleId": "light-float-teal",
-      "accentId": "warm-orange"
+      "styleId": "crafted-studio-blue",
+      "accentId": "sky"
     },
     "classic-navy": {
-      "styleId": "light-float-teal",
-      "accentId": "navy-blue"
+      "styleId": "crafted-studio-blue",
+      "accentId": "ink"
     }
   },
   "diskStyleFolders": [
     "低保真线框-灰阶",
-    "商家务实-墨绿",
-    "暖色活力-橙",
     "极简黑白",
-    "浅色悬浮-科技蓝",
-    "浅色悬浮-青绿",
-    "深色专业-靛紫",
-    "瑞士直角-工业蓝",
-    "精雕素白-晴蓝",
-    "经典侧栏-深海蓝",
-    "色阶柔和-莫兰迪",
-    "通透磨砂-极光蓝"
+    "精雕素白-晴蓝"
   ],
   "styles": [
     {
@@ -65,62 +100,6 @@
       "stagingSystemId": "beautifului"
     },
     {
-      "id": "material-tonal-violet",
-      "name": "色阶柔和 · Material 3",
-      "sourceType": "dedicated-folder",
-      "baseFolder": "色阶柔和-莫兰迪",
-      "componentsCssKey": "material-morandi",
-      "isDark": false,
-      "accentIds": [
-        "morandi-violet",
-        "sage-green",
-        "terracotta"
-      ],
-      "stagingSystemId": "material3"
-    },
-    {
-      "id": "carbon-sharp-grid",
-      "name": "瑞士直角 · IBM Carbon",
-      "sourceType": "dedicated-folder",
-      "baseFolder": "瑞士直角-工业蓝",
-      "componentsCssKey": "carbon-sharp",
-      "isDark": false,
-      "accentIds": [
-        "ibm-blue",
-        "carbon-teal",
-        "carbon-magenta"
-      ],
-      "stagingSystemId": "carbon"
-    },
-    {
-      "id": "frosted-glass-apple",
-      "name": "通透磨砂 · Apple HIG",
-      "sourceType": "dedicated-folder",
-      "baseFolder": "通透磨砂-极光蓝",
-      "componentsCssKey": "frosted-apple",
-      "isDark": false,
-      "accentIds": [
-        "system-blue",
-        "apple-purple",
-        "graphite"
-      ],
-      "stagingSystemId": "apple-hig"
-    },
-    {
-      "id": "polaris-merchant-green",
-      "name": "商家务实 · Shopify Polaris",
-      "sourceType": "dedicated-folder",
-      "baseFolder": "商家务实-墨绿",
-      "componentsCssKey": "polaris-merchant",
-      "isDark": false,
-      "accentIds": [
-        "merchant-green",
-        "polaris-charcoal",
-        "polaris-blue"
-      ],
-      "stagingSystemId": "polaris"
-    },
-    {
       "id": "minimal-bw",
       "name": "极简黑白 · Vercel Geist",
       "sourceType": "dedicated-folder",
@@ -128,117 +107,10 @@
       "componentsCssKey": "minimal-bw",
       "isDark": false,
       "accentIds": [
-        "pure-black",
-        "vercel-blue",
-        "linear-indigo"
+        "ink",
+        "blue"
       ],
       "stagingSystemId": "vercel-geist"
-    },
-    {
-      "id": "antd-enterprise",
-      "name": "蚂蚁企业 · Ant Design + X",
-      "sourceType": "derived-preset",
-      "baseFolder": "浅色悬浮-青绿",
-      "componentsCssKey": "crafted-studio",
-      "isDark": false,
-      "accentIds": [
-        "antd-blue",
-        "antd-cyan"
-      ],
-      "stagingSystemId": "antd"
-    },
-    {
-      "id": "tdesign-tencent",
-      "name": "腾讯企业 · TDesign",
-      "sourceType": "derived-preset",
-      "baseFolder": "浅色悬浮-青绿",
-      "componentsCssKey": "crafted-studio",
-      "isDark": false,
-      "accentIds": [
-        "td-blue",
-        "td-emerald"
-      ],
-      "stagingSystemId": "tdesign"
-    },
-    {
-      "id": "linear-dark",
-      "name": "暗夜丝绒 · Linear",
-      "sourceType": "derived-preset",
-      "baseFolder": "深色专业-靛紫",
-      "componentsCssKey": "dark-pro-indigo",
-      "isDark": true,
-      "accentIds": [
-        "linear-indigo",
-        "linear-sky"
-      ],
-      "stagingSystemId": "linear"
-    },
-    {
-      "id": "stripe-fintech",
-      "name": "金融精雕 · Stripe",
-      "sourceType": "derived-preset",
-      "baseFolder": "精雕素白-晴蓝",
-      "componentsCssKey": "crafted-studio",
-      "isDark": false,
-      "accentIds": [
-        "stripe-indigo",
-        "stripe-mint"
-      ],
-      "stagingSystemId": "stripe"
-    },
-    {
-      "id": "notion-blocks",
-      "name": "无框文档 · Notion",
-      "sourceType": "derived-preset",
-      "baseFolder": "极简黑白",
-      "componentsCssKey": "crafted-studio",
-      "isDark": false,
-      "accentIds": [
-        "notion-blue",
-        "notion-ink"
-      ],
-      "stagingSystemId": "notion"
-    },
-    {
-      "id": "neo-brutalism",
-      "name": "新粗野主义 · Neo-Brutalism",
-      "sourceType": "derived-preset",
-      "baseFolder": "极简黑白",
-      "componentsCssKey": "crafted-studio",
-      "isDark": false,
-      "accentIds": [
-        "brutal-yellow",
-        "brutal-pink",
-        "brutal-sky"
-      ],
-      "stagingSystemId": "neo-brutalism"
-    },
-    {
-      "id": "light-float-teal",
-      "name": "浅色悬浮 · B端标准",
-      "sourceType": "dedicated-folder",
-      "baseFolder": "浅色悬浮-青绿",
-      "componentsCssKey": "light-float-teal",
-      "isDark": false,
-      "accentIds": [
-        "teal",
-        "tech-blue",
-        "warm-orange",
-        "navy-blue"
-      ]
-    },
-    {
-      "id": "dark-pro-indigo",
-      "name": "深色专业 · 暗夜控制台",
-      "sourceType": "dedicated-folder",
-      "baseFolder": "深色专业-靛紫",
-      "componentsCssKey": "dark-pro-indigo",
-      "isDark": true,
-      "accentIds": [
-        "indigo",
-        "cyber-cyan",
-        "matrix-green"
-      ]
     },
     {
       "id": "wireframe-gray",
@@ -248,8 +120,7 @@
       "componentsCssKey": "wireframe-gray",
       "isDark": false,
       "accentIds": [
-        "charcoal",
-        "blueprint-blue"
+        "gray"
       ]
     }
   ],

@@ -10,10 +10,10 @@
   "isDark": false,
   "hasWireframeExtras": false,
   "tagline": "参考 Vercel Geist：1px 极细建筑实线网格、黑白双极高对比、Mono 部署日志流、Copyable CLI 条与零模糊清晰边界。",
-  "defaultAccentId": "pure-black",
+  "defaultAccentId": "ink",
   "accents": [
     {
-      "id": "pure-black",
+      "id": "ink",
       "name": "极简纯黑（原版）",
       "isDefault": true,
       "brand": "#111111",
@@ -24,7 +24,7 @@
       "brandRing": "rgba(0,0,0,.10)"
     },
     {
-      "id": "vercel-blue",
+      "id": "blue",
       "name": "Geist 电光蓝",
       "isDefault": false,
       "brand": "#0070F3",
@@ -37,26 +37,10 @@
       "btnBgH": "#005AD1",
       "btnLine": "#0070F3",
       "btnSh": "rgba(0,112,243,.16)"
-    },
-    {
-      "id": "linear-indigo",
-      "name": "Linear 靛紫",
-      "isDefault": false,
-      "brand": "#5E6AD2",
-      "brandD": "#4852B3",
-      "brand2": "#7C86E8",
-      "brandBg": "#EEF0FC",
-      "brandLine": "#C6CBF5",
-      "brandRing": "rgba(94,106,210,.15)",
-      "btnBg": "#5E6AD2",
-      "btnBgH": "#4852B3",
-      "btnLine": "#5E6AD2",
-      "btnSh": "rgba(94,106,210,.18)"
     }
   ],
   "accentOverrideFiles": {
-    "vercel-blue": "styles/minimal-bw/accents/vercel-blue.css",
-    "linear-indigo": "styles/minimal-bw/accents/linear-indigo.css"
+    "blue": "styles/minimal-bw/accents/blue.css"
   },
   "previewPalette": {
     "bg": "#F5F5F5",
@@ -90,7 +74,7 @@
     "target": "AI 应用 / 开发者 / 效率 SaaS"
   },
   "suitableFor": [
-    "效率工具、开发者产品、AI 应用、内容 / 知识管理 SaaS",
+    "极简效率后台、开发者产品、AI 应用、内容 / 知识管理 SaaS",
     "设计敏感型客户，追求类似 Linear / Vercel / Notion 的克制观感"
   ],
   "notSuitableFor": [

@@ -131,8 +131,8 @@ test('Track A full lifecycle: init -> list -> add -> theme -> export -> build ->
     ], tmpDir);
     assert.equal(initRes.exitCode, 0, initRes.stderr);
     const initData = JSON.parse(initRes.stdout);
-    assert.equal(initData.style, 'light-float-teal');
-    assert.equal(initData.accent, 'tech-blue');
+    assert.equal(initData.style, 'crafted-studio-blue');
+    assert.equal(initData.accent, 'sky');
     assert.equal(initData.aliasMatched, 'light-float-blue');
 
     const configPath = path.join(tmpDir, 'speccraft.config.json');
@@ -140,13 +140,13 @@ test('Track A full lifecycle: init -> list -> add -> theme -> export -> build ->
     assertObjectMatchesSchema(config, schema);
 
     const indexHtml = await fs.readFile(path.join(tmpDir, 'src/index.html'), 'utf8');
-    assert.match(indexHtml, /data-sc-style="light-float-teal"/);
+    assert.match(indexHtml, /data-sc-style="crafted-studio-blue"/);
     assert.match(indexHtml, /href="\.\/styles\/tokens\.css"/);
     assert.match(indexHtml, /src="\.\/runtime\/sc-runtime\.js"/);
 
     // 2. list queries
     const listStyles = JSON.parse(runBin(['list', 'styles', '--json'], tmpDir).stdout);
-    assert.equal(listStyles.count, 15);
+    assert.equal(listStyles.count, 3);
     const listComps = JSON.parse(runBin(['list', 'components', '--query', 'modal', '--json'], tmpDir).stdout);
     assert.ok(listComps.count >= 1);
     const listTemplates = JSON.parse(runBin(['list', 'templates', '--json'], tmpDir).stdout);
@@ -170,21 +170,21 @@ test('Track A full lifecycle: init -> list -> add -> theme -> export -> build ->
     const customPagePath = path.join(tmpDir, 'src/custom-page.html');
     await fs.writeFile(
       customPagePath,
-      '<!doctype html><html lang="zh-CN" data-sc-style="light-float-teal"><body><h1>Custom Page</h1></body></html>\n',
+      '<!doctype html><html lang="zh-CN" data-sc-style="crafted-studio-blue"><body><h1>Custom Page</h1></body></html>\n',
       'utf8'
     );
 
     // 5. theme switch (preserves tokensOverride & updates HTML attrs)
-    const themeRes = runBin(['theme', 'carbon-sharp-grid', '--json'], tmpDir);
+    const themeRes = runBin(['theme', 'minimal-bw', '--json'], tmpDir);
     assert.equal(themeRes.exitCode, 0, themeRes.stderr);
     const updatedConfig = JSON.parse(await fs.readFile(configPath, 'utf8'));
-    assert.equal(updatedConfig.style, 'carbon-sharp-grid');
+    assert.equal(updatedConfig.style, 'minimal-bw');
     assertObjectMatchesSchema(updatedConfig, schema);
 
     const updatedTokensCss = await fs.readFile(path.join(tmpDir, 'src/styles/tokens.css'), 'utf8');
     assert.match(updatedTokensCss, /--sc-custom-gap:\s*18px;/);
     const themedCustomHtml = await fs.readFile(customPagePath, 'utf8');
-    assert.match(themedCustomHtml, /data-sc-style="carbon-sharp-grid"/);
+    assert.match(themedCustomHtml, /data-sc-style="minimal-bw"/);
 
     // 6. export tokens --format all (and cross-style override test)
     const exportRes = runBin(['export', 'tokens', '--format', 'all', '--out', 'dist/tokens', '--json'], tmpDir);
@@ -275,7 +275,7 @@ test('Track B react-tailwind init and component snippet export', async () => {
       '--name',
       'react-admin',
       '--style',
-      'linear-dark',
+      'minimal-bw',
       '--target',
       'react-tailwind',
       '--json'
@@ -285,7 +285,7 @@ test('Track B react-tailwind init and component snippet export', async () => {
     const config = JSON.parse(await fs.readFile(path.join(tmpDir, 'speccraft.config.json'), 'utf8'));
     assertObjectMatchesSchema(config, schema);
     assert.equal(config.target, 'react-tailwind');
-    assert.equal(config.style, 'linear-dark');
+    assert.equal(config.style, 'minimal-bw');
 
     await fs.access(path.join(tmpDir, 'src/styles/tailwind.theme.css'));
     await fs.access(path.join(tmpDir, 'src/styles/tokens.json'));
@@ -337,7 +337,7 @@ test('Remote Registry hot-refresh via --registry-url', async () => {
   try {
     const remoteList = await runBinAsync(['list', 'styles', '--registry-url', baseUrl, '--json'], tmpDir);
     assert.equal(remoteList.exitCode, 0, remoteList.stderr);
-    assert.equal(JSON.parse(remoteList.stdout).count, 15);
+    assert.equal(JSON.parse(remoteList.stdout).count, 3);
 
     const initRes = await runBinAsync(['init', '.', '--name', 'remote-upgrade-demo', '--style', 'crafted-studio-blue'], tmpDir);
     assert.equal(initRes.exitCode, 0, initRes.stderr);
@@ -410,7 +410,7 @@ test('Zero-dependency MCP stdio server responds cleanly to initialize, tools/lis
   assert.equal(byId.get(2).result.tools.length, 6);
 
   const listPayload = JSON.parse(byId.get(3).result.content[0].text);
-  assert.equal(listPayload.count, 15);
+  assert.equal(listPayload.count, 3);
 
   const compPayload = JSON.parse(byId.get(4).result.content[0].text);
   assert.match(compPayload.reactSnippetCode, /AiApprovalCard/);

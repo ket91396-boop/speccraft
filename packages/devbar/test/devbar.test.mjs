@@ -123,15 +123,56 @@ async function runInHeadlessChrome(htmlPath) {
       const ignoreAttr = host.getAttribute('data-sc-ignore-audit');
       const z = Number(getComputedStyle(host).zIndex);
 
+      const readStyleSnapshot = () => {
+        const btnPrimary = document.querySelector('.btn.primary');
+        const side = document.querySelector('.side');
+        const top = document.querySelector('.top');
+        const card = document.querySelector('.card');
+        const navActive = document.querySelector('.nav a.on');
+        const btnCs = btnPrimary ? getComputedStyle(btnPrimary) : null;
+        const bodyCs = getComputedStyle(document.body);
+        const sideCs = side ? getComputedStyle(side) : null;
+        const topCs = top ? getComputedStyle(top) : null;
+        const cardCs = card ? getComputedStyle(card) : null;
+        const navCs = navActive ? getComputedStyle(navActive) : null;
+        return {
+          styleId: document.documentElement.getAttribute('data-sc-style'),
+          btnPrimaryRadius: btnCs ? btnCs.borderRadius : '',
+          btnPrimaryBg: btnCs ? btnCs.backgroundColor : '',
+          bodyBgImage: bodyCs.backgroundImage,
+          sideBorderRightStyle: sideCs ? sideCs.borderRightStyle : '',
+          topBorderBottomStyle: topCs ? topCs.borderBottomStyle : '',
+          cardRadius: cardCs ? cardCs.borderRadius : '',
+          cardBoxShadow: cardCs ? cardCs.boxShadow : '',
+          navActiveBg: navCs ? navCs.backgroundColor : '',
+          navActiveShadow: navCs ? navCs.boxShadow : ''
+        };
+      };
+
+      const craftedInitial = readStyleSnapshot();
+
       let themeEventFired = null;
       document.addEventListener('speccraft:theme-change', (e) => { themeEventFired = e.detail; });
 
-      // Open theme panel and switch to dark-pro-indigo
+      // Open theme panel and switch to minimal-bw
       shadow.querySelector('[data-panel="theme"]').click();
       const styleCount = shadow.querySelectorAll('[data-style-option]').length;
-      shadow.querySelector('[data-style-option="dark-pro-indigo"]').click();
+      shadow.querySelector('[data-style-option="minimal-bw"]').click();
+      const minimalSnapshot = readStyleSnapshot();
       const appliedStyle = document.documentElement.getAttribute('data-sc-style');
       const liveCssText = document.getElementById('sc-devbar-live-tokens')?.textContent || '';
+      const liveComponentsCssText = document.getElementById('sc-devbar-live-components')?.textContent || '';
+
+      // Switch to wireframe-gray
+      shadow.querySelector('[data-style-option="wireframe-gray"]').click();
+      const wireframeSnapshot = readStyleSnapshot();
+
+      // Switch back to crafted-studio-blue to verify full restoration
+      shadow.querySelector('[data-style-option="crafted-studio-blue"]').click();
+      const craftedRestored = readStyleSnapshot();
+
+      // Switch back to minimal-bw for remaining assertions
+      shadow.querySelector('[data-style-option="minimal-bw"]').click();
 
       // Enable Audit Overlay
       shadow.querySelector('[data-panel="audit"]').click();
@@ -156,7 +197,14 @@ async function runInHeadlessChrome(htmlPath) {
         z,
         styleCount,
         appliedStyle,
-        hasDarkBgToken: liveCssText.includes('#0A0D14'),
+        hasMinimalBrandToken: liveCssText.includes('--brand:#111'),
+        hasLiveComponentsCss: liveComponentsCssText.length > 0,
+        snapshots: {
+          craftedInitial,
+          minimalSnapshot,
+          wireframeSnapshot,
+          craftedRestored
+        },
         themeEventFired,
         highlightCount,
         highlightBadges,
@@ -194,7 +242,7 @@ test('dist/sc-devbar.js exists, compiles cleanly, and is valid classic browser J
   new vm.Script(src, { filename: 'sc-devbar.js' });
 });
 
-test('createDevBarState manages 15 styles, accents, collapse, panels, hotkey, and fix prompt', () => {
+test('createDevBarState manages 3 styles, accents, collapse, panels, hotkey, and fix prompt', () => {
   const catalog = JSON.parse(
     fs.readFileSync(path.join(REPO_ROOT, 'contracts/catalog-alignment.json'), 'utf8')
   );
@@ -212,9 +260,9 @@ test('createDevBarState manages 15 styles, accents, collapse, panels, hotkey, an
   const events = [];
   store.subscribe((_st, reason) => events.push(reason));
 
-  store.setStyle('light-float-teal', 'tech-blue');
-  assert.equal(store.getState().styleId, 'light-float-teal');
-  assert.equal(store.getState().accentId, 'tech-blue');
+  store.setStyle('minimal-bw', 'blue');
+  assert.equal(store.getState().styleId, 'minimal-bw');
+  assert.equal(store.getState().accentId, 'blue');
 
   store.toggleCollapsed(true);
   assert.equal(store.getState().collapsed, true);
@@ -257,18 +305,49 @@ test('buildDevBarInjectionBlock and stripDevBarBlock cleanly inject and strip De
   assert.ok(!cleaned.includes('__SPECCRAFT_DEVBAR_CONFIG__'));
 });
 
-test('DevBar renders in Shadow DOM over real headless Chrome CDP, switches 15 styles live, highlights violations, and coexists with Axhub', async () => {
+test('DevBar renders in Shadow DOM over real headless Chrome CDP, switches 3 styles live, highlights violations, and coexists with Axhub', async () => {
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'sc-devbar-page-'));
   const htmlPath = path.join(tmpDir, 'proto.html');
   try {
+    const craftedTokensCss = fs.readFileSync(
+      path.join(REPO_ROOT, 'packages/registry/dist/styles/crafted-studio-blue/tokens.css'),
+      'utf8'
+    );
+    const craftedComponentsCss = fs.readFileSync(
+      path.join(REPO_ROOT, 'packages/registry/dist/styles/crafted-studio-blue/components.css'),
+      'utf8'
+    );
+
     const html = `<!DOCTYPE html>
 <html lang="zh-CN" data-sc-app data-sc-style="crafted-studio-blue" data-sc-accent="sky">
-<head><meta charset="UTF-8" /><title>DevBar Test</title></head>
+<head>
+  <meta charset="UTF-8" />
+  <title>DevBar Test</title>
+  <style data-sc-inlined="tokens.css" data-sc-ignore-audit="true">${craftedTokensCss}</style>
+  <style data-sc-inlined="components.css" data-sc-ignore-audit="true">${craftedComponentsCss}</style>
+</head>
 <body>
-  <main data-sc-main>
-    <p>包含禁用词：模拟数据</p>
-    <select aria-label="原生下拉"><option>A</option></select>
-  </main>
+  <div class="app">
+    <aside class="side">
+      <nav class="nav">
+        <a class="on" href="#overview">概览</a>
+      </nav>
+    </aside>
+    <main class="main" data-sc-main>
+      <header class="top">
+        <h1>控制台</h1>
+        <button class="btn primary" type="button">新建项目</button>
+      </header>
+      <div class="pad">
+        <div class="card">
+          <div class="card-b">
+            <p>包含禁用词：模拟数据</p>
+            <select aria-label="原生下拉"><option>A</option></select>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
   <div id="__axhub_annotation_host__"><p>模拟数据 inside axhub must be ignored</p></div>
   <!-- SPECCRAFT:DEVBAR:START -->
   <div id="speccraft-devbar" data-sc-devbar data-sc-ignore-audit="true"></div>
@@ -283,10 +362,49 @@ test('DevBar renders in Shadow DOM over real headless Chrome CDP, switches 15 st
     assert.equal(result.ok, true, result.reason);
     assert.equal(result.ignoreAttr, 'true');
     assert.ok(result.z >= 9000 && result.z <= 9099, `Expected z-index in 9000..9099, got ${result.z}`);
-    assert.equal(result.styleCount, 15);
-    assert.equal(result.appliedStyle, 'dark-pro-indigo');
-    assert.equal(result.hasDarkBgToken, true);
-    assert.deepEqual(result.themeEventFired, { styleId: 'dark-pro-indigo', accentId: 'indigo' });
+    assert.equal(result.styleCount, 3);
+    assert.equal(result.appliedStyle, 'minimal-bw');
+    assert.equal(result.hasMinimalBrandToken, true);
+    assert.equal(result.hasLiveComponentsCss, true);
+    assert.deepEqual(result.themeEventFired, { styleId: 'minimal-bw', accentId: 'ink' });
+
+    const { craftedInitial, minimalSnapshot, wireframeSnapshot, craftedRestored } = result.snapshots;
+
+    // 1. crafted-studio-blue initial state
+    assert.equal(craftedInitial.btnPrimaryRadius, '999px');
+    assert.ok(
+      craftedInitial.bodyBgImage.includes('repeating-linear-gradient'),
+      `Expected crafted-studio-blue diagonal stripe background, got ${craftedInitial.bodyBgImage}`
+    );
+    assert.equal(craftedInitial.sideBorderRightStyle, 'dashed');
+    assert.equal(craftedInitial.topBorderBottomStyle, 'dashed');
+    assert.notEqual(craftedInitial.cardBoxShadow, 'none');
+
+    // 2. switched to minimal-bw: pill radius -> <= 8px, stripes cleared, solid borders, flat card
+    const minimalRadiusPx = Number.parseFloat(minimalSnapshot.btnPrimaryRadius);
+    assert.ok(
+      Number.isFinite(minimalRadiusPx) && minimalRadiusPx <= 8,
+      `Expected minimal-bw .btn.primary borderRadius <= 8px, got ${minimalSnapshot.btnPrimaryRadius}`
+    );
+    assert.ok(
+      !minimalSnapshot.bodyBgImage.includes('repeating-linear-gradient'),
+      `Expected minimal-bw body backgroundImage without repeating-linear-gradient, got ${minimalSnapshot.bodyBgImage}`
+    );
+    assert.equal(minimalSnapshot.sideBorderRightStyle, 'solid');
+    assert.equal(minimalSnapshot.topBorderBottomStyle, 'solid');
+    assert.equal(minimalSnapshot.cardBoxShadow, 'none');
+
+    // 3. switched to wireframe-gray: 4px radius, zero shadow, dashed side border
+    assert.equal(wireframeSnapshot.btnPrimaryRadius, '4px');
+    assert.equal(wireframeSnapshot.cardRadius, '4px');
+    assert.equal(wireframeSnapshot.cardBoxShadow, 'none');
+    assert.equal(wireframeSnapshot.sideBorderRightStyle, 'dashed');
+    assert.ok(!wireframeSnapshot.bodyBgImage.includes('repeating-linear-gradient'));
+
+    // 4. switched back to crafted-studio-blue: restored pill button & diagonal stripe
+    assert.equal(craftedRestored.btnPrimaryRadius, '999px');
+    assert.ok(craftedRestored.bodyBgImage.includes('repeating-linear-gradient'));
+
     assert.equal(result.highlightCount, 2, `Expected 2 highlights (R001 + R073, skipping axhub/devbar), got ${JSON.stringify(result.highlightBadges)}`);
     assert.equal(result.collapsedExists, true);
     assert.equal(result.expandedBack, true);

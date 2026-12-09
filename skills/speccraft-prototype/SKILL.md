@@ -21,7 +21,7 @@ speccraft list templates --json
 speccraft list components --query <keyword> --json
 speccraft list rules --query <ruleOrKeyword> --json
 ```
-- Select one of the 15 canonical style IDs (e.g. `crafted-studio-blue`, `carbon-sharp-grid`, `frosted-glass-apple`, `linear-dark`, `light-float-teal`, `dark-pro-indigo`, `wireframe-gray`) and one of the 6 templates (`list-detail-workbench`, `ops-monitoring-dashboard`, `ai-copilot-workspace`, `rule-config-form`, `settings-rbac-center`, `workflow-approval-kanban`).
+- Select one of the 3 canonical style IDs (`crafted-studio-blue`, `minimal-bw`, `wireframe-gray`) and one of the 6 templates (`list-detail-workbench`, `ops-monitoring-dashboard`, `ai-copilot-workspace`, `rule-config-form`, `settings-rbac-center`, `workflow-approval-kanban`).
 
 ### 3. Initialize Scaffold (Do Not Reimplement Base Runtime)
 ```bash

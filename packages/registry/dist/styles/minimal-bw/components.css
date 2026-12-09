@@ -1,10 +1,10 @@
 /* ============================================================
    风格：极简黑白 · 组件样式 components.css
    依赖：同目录 tokens.css 必须先加载。
-   结构：上半部分由 _工具/sync_components.py 从「浅色悬浮-青绿」母版自动生成（写死色已替换为变量），
-         类名与母版完全一致，原型换风格只需换这两份 css；
+   结构：上半部分由 _工具/sync_components.py 从「_base/components.base.css」唯一基座自动生成（写死色已替换为变量），
+         类名与基座完全一致，原型换风格只需换这两份 css；
          下半部分「风格专属覆盖」是本风格独有的差异，手工维护。
-   不要直接改上半部分：改母版后重新运行 sync_components.py。
+   不要直接改上半部分：改 _base/components.base.css 后重新运行 sync_components.py。
    ============================================================ */
 *{box-sizing:border-box;margin:0;padding:0;scrollbar-width:thin;scrollbar-color:var(--line-h) transparent}
 *::-webkit-scrollbar{width:10px;height:10px}
@@ -497,30 +497,58 @@ kbd{font:11px var(--mono);border:1px solid var(--line);border-bottom-width:2px;b
 .ai-screen-frame{position:relative;aspect-ratio:16/10;border-radius:14px;border:1px solid var(--line);background:var(--surface-2);overflow:hidden}
 
 /* ================= 风格专属覆盖（本标记以下由各风格自行维护，sync_components.py 会原样保留） ================= */
-/* 极简：主面板贴近窗口、细线分层、当前态用"灰底"而不是"白卡片 + 阴影" */
-body{background:var(--bg)}
-.brand .logo{filter:none}
-.main{margin:8px 8px 8px 0;border-radius:12px;border-color:var(--line);box-shadow:0 1px 2px rgba(0,0,0,.03)}
-.top h1{font-weight:600;letter-spacing:-.02em}
-.card{border-radius:10px}
-.card-h h3{font-weight:600}
-.btn,.input,.select,textarea.input{border-radius:7px}
-.btn.sm,.select.sm{border-radius:6px}
-.btn.primary{background:var(--brand);color:#fff;box-shadow:none}
-.btn.primary:hover{background:var(--btn-primary-bg-h)}
-.btn.on,.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
-.nav a{border-radius:7px;height:34px}
-.nav a.on{background:var(--tint-2);box-shadow:none}
-.nav a.on .i{color:var(--ink)}
+/* 极简黑白：纯白/极浅灰平面画布 + 1px 实线网格 + 6-7px 克制圆角 + 纯黑实心主按钮 + 浅灰底导航激活态 */
+body{background-color:var(--bg);background-image:none;letter-spacing:0;font-feature-settings:normal}
+.side{background:transparent;border-right:1px solid var(--line)}
+.brand .logo,img,.kpi .spark{filter:none}
+.main{margin:8px 8px 8px 0;border-radius:10px;border:1px solid var(--line);background:var(--panel);box-shadow:none}
+.top{height:56px;background:var(--panel);border-bottom:1px solid var(--line);backdrop-filter:none}
+.top h1{font-size:18px;font-weight:600;letter-spacing:-.02em}
+.top .sub{background:var(--fill);color:var(--ink-2);border-radius:6px;font-size:12px}
+.tabbar{background:var(--panel);border-bottom:1px solid var(--line)}
 .tabs button.on::after,.tabbar button.on::after{height:2px;background:var(--ink)}
-.seg{border-radius:8px}.seg button{border-radius:6px}
+.card{border-radius:8px;border:1px solid var(--line);background:var(--surface);box-shadow:none}
+.card-h{padding:13px 16px;border-bottom:1px solid var(--line-2)}
+.card-h h3{font-size:13.5px;font-weight:600}
+.card-b{padding:14px 16px 16px}
+.btn{height:32px;padding:0 13px;border-radius:7px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:12.5px;font-weight:500;box-shadow:none}
+.btn:hover{background:var(--hover);border-color:var(--line-h);box-shadow:none}
+.btn:active{transform:translateY(.5px)}
+.btn.sm,.select.sm{height:28px;padding:0 10px;border-radius:6px;font-size:12px}
+.btn.primary{border-radius:7px;padding:0 14px;border:1px solid var(--btn-primary-line);background:var(--btn-primary-bg);color:#fff;box-shadow:none}
+.btn.primary:hover{background:var(--btn-primary-bg-h);border-color:var(--btn-primary-bg-h);box-shadow:none}
+.btn.primary.sm{border-radius:6px;padding:0 10px}
+.btn.ghost{border:1px solid transparent;background:transparent;color:var(--ink-2);box-shadow:none}
+.btn.ghost:hover{background:var(--hover);color:var(--ink);box-shadow:none}
+.btn.danger{border:1px solid var(--error-line);color:var(--error);background:var(--surface);box-shadow:none}
+.btn.danger:hover{background:var(--error-bg);border-color:var(--error-line);box-shadow:none}
+.btn.danger.solid{border-radius:7px;border:1px solid var(--error);background:var(--error);color:#fff;box-shadow:none}
+.btn.on,.chip.on{background:var(--ink);border:1px solid var(--ink);color:#fff;box-shadow:none}
+.chip{height:26px;padding:0 10px;border-radius:6px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);box-shadow:none}
+.chip:hover{background:var(--hover);border-color:var(--line-h);color:var(--ink);box-shadow:none}
+.nav a{border-radius:7px;height:34px;font-size:13px}
+.nav a:hover{background:var(--hover);color:var(--ink)}
+.nav a.on{background:var(--tint-2);color:var(--ink);font-weight:600;box-shadow:none}
+.nav a.on .i{color:var(--ink)}
+.input,.select,textarea.input{height:32px;border-radius:7px;border:1px solid var(--line);background-color:var(--surface);box-shadow:none}
+textarea.input{height:auto;padding:8px 11px}
+.input:hover,.select:hover,textarea.input:hover{border-color:var(--line-h);background-color:var(--surface)}
+.select.open,.input:focus,.select:focus,textarea.input:focus{border-color:var(--ink);background-color:var(--surface);box-shadow:0 0 0 3px var(--brand-ring)}
+.tbl th{background:var(--surface-2);color:var(--ink-2);font-size:12px;font-weight:500;padding:9px 14px;border-bottom:1px solid var(--line);border-right:0}
+.tbl td{padding:11px 14px;font-size:12.5px;border-bottom:1px solid var(--line-2);border-right:0}
+.tbl tbody tr:hover{background:var(--hover)}
+.seg{border-radius:7px}.seg button{border-radius:6px}.seg button.on{background:var(--surface);color:var(--ink);box-shadow:0 0 0 1px var(--line)}
 .tag{border-radius:6px}
-.drawer,.modal{border-radius:14px}
-.pop,.selmenu{border-radius:10px}
+.lv{border-radius:5px}
+.drawer,.modal{border-radius:12px;border:1px solid var(--line);box-shadow:var(--shadow-lg)}
+.pop,.selmenu{border-radius:8px;border:1px solid var(--line);box-shadow:var(--shadow-lg)}
+.toast{border-radius:8px}
+.kpi .tile{border-radius:7px}
 .kpi .v{font-weight:600;letter-spacing:-.03em}
 .avatar{background:#111;box-shadow:none}
 .rkn.t{background:#111}
 .stepper .s.on i,.step.on i{box-shadow:none}
 .switch.on{background:var(--ink)}
-.select.open,.input:focus,.select:focus,textarea.input:focus{border-color:var(--ink)}
+.ai-box{border-radius:8px;border-style:solid}
+.empty .art{border:0;background:transparent;border-radius:0}
 .table-row-actions .tra-primary{color:var(--ink);text-decoration:underline;text-underline-offset:3px}

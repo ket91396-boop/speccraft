@@ -166,8 +166,8 @@ for (const rel of schemaFiles) {
 console.log('\n2. Cross-checking contracts/catalog-alignment.json against upstream sources:');
 const catalog = parsed['contracts/catalog-alignment.json'];
 
-check('Catalog counts: 15 styles, 106 rules, 95 components, 6 templates', () => {
-  assert.equal(catalog.styles.length, 15);
+check('Catalog counts: 3 styles, 106 rules, 95 components, 6 templates', () => {
+  assert.equal(catalog.styles.length, 3);
   assert.equal(catalog.rules.length, 106);
   assert.equal(catalog.components.length, 95);
   assert.equal(catalog.templates.length, 6);
@@ -185,18 +185,18 @@ check('No duplicate IDs across styles, rules, components, and templates', () => 
   uniq(catalog.templates.map((t) => t.id), 'templates.id');
 });
 
-check('15 styles match web/src/data/styles.ts (id, name, sourceType, baseFolder, componentsCssKey, accentIds) & UI设计规范/styles/', () => {
+check('3 styles match web/src/data/styles.ts (id, name, sourceType, baseFolder, componentsCssKey, accentIds) & UI设计规范/styles/', () => {
   const stylesTs = fs.readFileSync(path.join(ROOT, 'web/src/data/styles.ts'), 'utf8');
   const styleBlockStart = stylesTs.indexOf('export const STYLE_THEMES');
   const styleBlockEnd = stylesTs.indexOf('const LEGACY_STYLE_MAP');
   const styleBlock = stylesTs.slice(styleBlockStart, styleBlockEnd);
   const styleEntries = styleBlock.split(/\n  \{\n    id: /).slice(1);
-  assert.equal(styleEntries.length, 15, 'Expected 15 entries in STYLE_THEMES');
+  assert.equal(styleEntries.length, 3, 'Expected 3 entries in STYLE_THEMES');
 
   const diskFolders = fs
     .readdirSync(path.join(ROOT, 'UI设计规范/styles'))
     .filter((f) => fs.statSync(path.join(ROOT, 'UI设计规范/styles', f)).isDirectory() && !f.startsWith('_'));
-  assert.equal(diskFolders.length, 12, 'Expected 12 style folders in UI设计规范/styles/');
+  assert.equal(diskFolders.length, 3, 'Expected 3 style folders in UI设计规范/styles/');
 
   styleEntries.forEach((block, idx) => {
     const id = block.match(/^'([^']+)'/)?.[1];

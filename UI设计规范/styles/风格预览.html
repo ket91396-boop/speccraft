@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>原型风格预览</title>
 <!-- 风格切换只换这两份 css；所有风格类名一致 -->
-<link id="css-tokens" rel="stylesheet" href="浅色悬浮-青绿/tokens.css">
-<link id="css-comp" rel="stylesheet" href="浅色悬浮-青绿/components.css">
+<link id="css-tokens" rel="stylesheet" href="精雕素白-晴蓝/tokens.css">
+<link id="css-comp" rel="stylesheet" href="精雕素白-晴蓝/components.css">
 <style>
   /* 预览页自身的小件（不属于任何风格） */
   .switcher{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:45;display:flex;gap:4px;padding:5px;border-radius:14px;background:rgba(20,22,28,.88);backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.25);font:12.5px/1 "PingFang SC",sans-serif;max-width:calc(100vw - 24px);overflow-x:auto}
@@ -220,10 +220,10 @@
 
 <script>
 const STYLES=[
-  ['浅色悬浮-青绿','#0E9F8E'],['浅色悬浮-科技蓝','#2B63F0'],['暖色活力-橙','#F2600C'],
-  ['极简黑白','#111'],['精雕素白-晴蓝','#0285FF'],['色阶柔和-莫兰迪','#6750A4'],
-  ['瑞士直角-工业蓝','#0F62FE'],['通透磨砂-极光蓝','#007AFF'],['商家务实-墨绿','#008060'],
-  ['经典侧栏-深海蓝','#0E2341'],['深色专业-靛紫','#7C7FFF'],['低保真线框-灰阶','#9E9E9E']];
+  ['精雕素白-晴蓝','#0285FF'],
+  ['极简黑白','#111111'],
+  ['低保真线框-灰阶','#9E9E9E']
+];
 function use(name){
   document.getElementById('css-tokens').href=name+'/tokens.css';
   document.getElementById('css-comp').href=name+'/components.css';

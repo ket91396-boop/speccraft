@@ -1,35 +1,83 @@
 {
   "schemaVersion": "1.0.0",
   "registryVersion": "0.1.0",
-  "generatedAt": "2026-12-09T06:21:09.248Z",
+  "generatedAt": "2026-12-09T07:55:13.260Z",
   "sourceHashes": {
-    "catalogAlignment": "d5c5c7972b129e9e661f5144fd2cdb84d9c48820f799f5280116f086f62b187a",
+    "catalogAlignment": "cb5e9937752440ddaa039af5abc1e91f6962b231f9a813a3d3e8e01a66226dfb",
     "globalRulesMd": "109b8dfb16fc53c4bd16e0a56b189aff36b5e1b139e9269ca471230c9076f1af",
-    "stylesTs": "5f91261efd86b1dc592b0920ab0b84b03b629a042c441c6b714de04a46415eef",
+    "stylesTs": "5da44e77878da9a6286e828a28a064e48486c4bf698213a8ed0d837bce8633ef",
     "globalRulesTs": "507c0f0a7453d31a34079d39e74b0e149444c7ec446bee46a89f31769a16c747",
     "rulesTs": "4f560879722a5bc5dfb38cc4d36c0ebbebeabbc3be4d4c04db486ab9b5756c82",
     "componentsCatalogTs": "9552013a26dc59a9659ccb08f93ad1cea5da84a69d4cf00b227ff0270df6b778",
     "templatesTs": "07e0b8e9c6ea0bdc77120b5cfa669012154b773b5417f9a789a4db455f86ba92",
-    "upstreamStylesDir": "f7020dc59e488506584a765d16350036c5aa5d45a8408096100f40d8766efb2c"
+    "upstreamStylesDir": "7347a6a0ef96c7b448158b03fcc098a3c17d4203d44bf30f56aeeb6d4a55e524"
   },
   "counts": {
-    "styles": 15,
+    "styles": 3,
     "rules": 106,
     "components": 95,
     "templates": 6
   },
   "legacyStyleAliases": {
+    "material-tonal-violet": {
+      "styleId": "crafted-studio-blue",
+      "accentId": "sky"
+    },
+    "carbon-sharp-grid": {
+      "styleId": "minimal-bw",
+      "accentId": "blue"
+    },
+    "frosted-glass-apple": {
+      "styleId": "crafted-studio-blue",
+      "accentId": "sky"
+    },
+    "polaris-merchant-green": {
+      "styleId": "crafted-studio-blue",
+      "accentId": "emerald"
+    },
+    "antd-enterprise": {
+      "styleId": "crafted-studio-blue",
+      "accentId": "sky"
+    },
+    "tdesign-tencent": {
+      "styleId": "crafted-studio-blue",
+      "accentId": "sky"
+    },
+    "linear-dark": {
+      "styleId": "minimal-bw",
+      "accentId": "ink"
+    },
+    "stripe-fintech": {
+      "styleId": "crafted-studio-blue",
+      "accentId": "sky"
+    },
+    "notion-blocks": {
+      "styleId": "minimal-bw",
+      "accentId": "ink"
+    },
+    "neo-brutalism": {
+      "styleId": "minimal-bw",
+      "accentId": "ink"
+    },
+    "light-float-teal": {
+      "styleId": "crafted-studio-blue",
+      "accentId": "emerald"
+    },
+    "dark-pro-indigo": {
+      "styleId": "minimal-bw",
+      "accentId": "ink"
+    },
     "light-float-blue": {
-      "styleId": "light-float-teal",
-      "accentId": "tech-blue"
+      "styleId": "crafted-studio-blue",
+      "accentId": "sky"
     },
     "warm-orange": {
-      "styleId": "light-float-teal",
-      "accentId": "warm-orange"
+      "styleId": "crafted-studio-blue",
+      "accentId": "sky"
     },
     "classic-navy": {
-      "styleId": "light-float-teal",
-      "accentId": "navy-blue"
+      "styleId": "crafted-studio-blue",
+      "accentId": "ink"
     }
   },
   "styles": [
@@ -96,254 +144,6 @@
       }
     },
     {
-      "id": "material-tonal-violet",
-      "name": "色阶柔和 · Material 3",
-      "sourceType": "dedicated-folder",
-      "baseFolder": "色阶柔和-莫兰迪",
-      "componentsCssKey": "material-morandi",
-      "stagingSystemId": "material3",
-      "isDark": false,
-      "tagline": "参考 Google Material Design 3：同色相 Tonal 色阶分层列表 + 悬浮 FAB、浮动标签填充输入框与带对勾分段选择器。",
-      "defaultAccentId": "morandi-violet",
-      "accents": [
-        {
-          "id": "morandi-violet",
-          "name": "莫兰迪紫（Baseline）",
-          "isDefault": true,
-          "brand": "#6750A4",
-          "brandD": "#4F378B",
-          "brand2": "#8C74C9",
-          "brandBg": "#EADDFF",
-          "brandLine": "#D0BCFF",
-          "brandRing": "rgba(103,80,164,.18)"
-        },
-        {
-          "id": "sage-green",
-          "name": "鼠尾草绿",
-          "isDefault": false,
-          "brand": "#386A20",
-          "brandD": "#22510C",
-          "brand2": "#5A9140",
-          "brandBg": "#B8F397",
-          "brandLine": "#9ED67F",
-          "brandRing": "rgba(56,106,32,.18)",
-          "btnBg": "#386A20",
-          "btnBgH": "#2B5317",
-          "btnLine": "#386A20",
-          "btnSh": "rgba(56,106,32,.2)"
-        },
-        {
-          "id": "terracotta",
-          "name": "陶土绯红",
-          "isDefault": false,
-          "brand": "#9C4146",
-          "brandD": "#7D292F",
-          "brand2": "#BF6468",
-          "brandBg": "#FFDAD9",
-          "brandLine": "#F5B8B6",
-          "brandRing": "rgba(156,65,70,.18)",
-          "btnBg": "#9C4146",
-          "btnBgH": "#803237",
-          "btnLine": "#9C4146",
-          "btnSh": "rgba(156,65,70,.2)"
-        }
-      ],
-      "paths": {
-        "metaJson": "styles/material-tonal-violet/meta.json",
-        "tokensCss": "styles/material-tonal-violet/tokens.css",
-        "componentsCss": "styles/material-tonal-violet/components.css",
-        "tailwindV4Css": "exports/material-tonal-violet/tailwind-v4.css",
-        "tokensJson": "exports/material-tonal-violet/tokens.json",
-        "cssVarsCss": "exports/material-tonal-violet/css-vars.css"
-      }
-    },
-    {
-      "id": "carbon-sharp-grid",
-      "name": "瑞士直角 · IBM Carbon",
-      "sourceType": "dedicated-folder",
-      "baseFolder": "瑞士直角-工业蓝",
-      "componentsCssKey": "carbon-sharp",
-      "stagingSystemId": "carbon",
-      "isDark": false,
-      "tagline": "参考 IBM Carbon Gray 10：0px 绝对锐利直角、勾选行顶部滑出整条实色 Batch Action Bar、可展开详情行与底线输入框。",
-      "defaultAccentId": "ibm-blue",
-      "accents": [
-        {
-          "id": "ibm-blue",
-          "name": "IBM Blue 60（原版）",
-          "isDefault": true,
-          "brand": "#0F62FE",
-          "brandD": "#0043CE",
-          "brand2": "#4589FF",
-          "brandBg": "#EDF5FF",
-          "brandLine": "#A6C8FF",
-          "brandRing": "rgba(15,98,254,.24)"
-        },
-        {
-          "id": "carbon-teal",
-          "name": "工业青 Teal 60",
-          "isDefault": false,
-          "brand": "#007D79",
-          "brandD": "#005D5D",
-          "brand2": "#08BDBA",
-          "brandBg": "#D9FBFB",
-          "brandLine": "#9EF0F0",
-          "brandRing": "rgba(0,125,121,.22)",
-          "btnBg": "#007D79",
-          "btnBgH": "#005D5D",
-          "btnLine": "#007D79",
-          "btnSh": "transparent"
-        },
-        {
-          "id": "carbon-magenta",
-          "name": "警示洋红 Magenta 60",
-          "isDefault": false,
-          "brand": "#D02670",
-          "brandD": "#9F1853",
-          "brand2": "#EE5396",
-          "brandBg": "#FFF0F7",
-          "brandLine": "#FFAFD2",
-          "brandRing": "rgba(208,38,112,.22)",
-          "btnBg": "#D02670",
-          "btnBgH": "#9F1853",
-          "btnLine": "#D02670",
-          "btnSh": "transparent"
-        }
-      ],
-      "paths": {
-        "metaJson": "styles/carbon-sharp-grid/meta.json",
-        "tokensCss": "styles/carbon-sharp-grid/tokens.css",
-        "componentsCss": "styles/carbon-sharp-grid/components.css",
-        "tailwindV4Css": "exports/carbon-sharp-grid/tailwind-v4.css",
-        "tokensJson": "exports/carbon-sharp-grid/tokens.json",
-        "cssVarsCss": "exports/carbon-sharp-grid/css-vars.css"
-      }
-    },
-    {
-      "id": "frosted-glass-apple",
-      "name": "通透磨砂 · Apple HIG",
-      "sourceType": "dedicated-folder",
-      "baseFolder": "通透磨砂-极光蓝",
-      "componentsCssKey": "frosted-apple",
-      "stagingSystemId": "apple-hig",
-      "isDark": false,
-      "tagline": "参考 Apple HIG 与 Microsoft Fluent 2：macOS 分组磨砂列表（彩色方圆图标 + 内缩分割线）、极光云母底与内嵌开关设置项。",
-      "defaultAccentId": "system-blue",
-      "accents": [
-        {
-          "id": "system-blue",
-          "name": "System Blue（原版）",
-          "isDefault": true,
-          "brand": "#007AFF",
-          "brandD": "#005EC4",
-          "brand2": "#4DA3FF",
-          "brandBg": "rgba(0,122,255,.11)",
-          "brandLine": "rgba(0,122,255,.28)",
-          "brandRing": "rgba(0,122,255,.22)"
-        },
-        {
-          "id": "apple-purple",
-          "name": "System Purple",
-          "isDefault": false,
-          "brand": "#AF52DE",
-          "brandD": "#8944AB",
-          "brand2": "#DA8FFF",
-          "brandBg": "rgba(175,82,222,.12)",
-          "brandLine": "rgba(175,82,222,.28)",
-          "brandRing": "rgba(175,82,222,.22)",
-          "btnBg": "linear-gradient(180deg,#C066EC,#A042CE)",
-          "btnBgH": "linear-gradient(180deg,#B054DD,#8F36BC)",
-          "btnLine": "#8F36BC",
-          "btnSh": "rgba(175,82,222,.26)"
-        },
-        {
-          "id": "graphite",
-          "name": "macOS 石墨灰",
-          "isDefault": false,
-          "brand": "#515154",
-          "brandD": "#1D1D1F",
-          "brand2": "#86868B",
-          "brandBg": "rgba(81,81,84,.10)",
-          "brandLine": "rgba(81,81,84,.24)",
-          "brandRing": "rgba(81,81,84,.18)",
-          "btnBg": "linear-gradient(180deg,#68686C,#4A4A4E)",
-          "btnBgH": "linear-gradient(180deg,#58585C,#3A3A3E)",
-          "btnLine": "#3A3A3E",
-          "btnSh": "rgba(29,29,31,.22)"
-        }
-      ],
-      "paths": {
-        "metaJson": "styles/frosted-glass-apple/meta.json",
-        "tokensCss": "styles/frosted-glass-apple/tokens.css",
-        "componentsCss": "styles/frosted-glass-apple/components.css",
-        "tailwindV4Css": "exports/frosted-glass-apple/tailwind-v4.css",
-        "tokensJson": "exports/frosted-glass-apple/tokens.json",
-        "cssVarsCss": "exports/frosted-glass-apple/css-vars.css"
-      }
-    },
-    {
-      "id": "polaris-merchant-green",
-      "name": "商家务实 · Shopify Polaris",
-      "sourceType": "dedicated-folder",
-      "baseFolder": "商家务实-墨绿",
-      "componentsCssKey": "polaris-merchant",
-      "stagingSystemId": "polaris",
-      "isDark": false,
-      "tagline": "参考 Shopify Polaris：带视图标签的 IndexTable、标志性 3D 微立体倒角按钮、两栏注释表单（左说明右白卡）与顶部 Save Bar。",
-      "defaultAccentId": "merchant-green",
-      "accents": [
-        {
-          "id": "merchant-green",
-          "name": "商家墨绿（经典）",
-          "isDefault": true,
-          "brand": "#008060",
-          "brandD": "#006E52",
-          "brand2": "#00A47C",
-          "brandBg": "#E3F1DF",
-          "brandLine": "#95C9B4",
-          "brandRing": "rgba(0,128,96,.18)"
-        },
-        {
-          "id": "polaris-charcoal",
-          "name": "新版炭黑（Admin v12）",
-          "isDefault": false,
-          "brand": "#303030",
-          "brandD": "#1A1A1A",
-          "brand2": "#616161",
-          "brandBg": "#EBEBEB",
-          "brandLine": "#CCCCCC",
-          "brandRing": "rgba(48,48,48,.16)",
-          "btnBg": "linear-gradient(180deg,#404040,#242424)",
-          "btnBgH": "linear-gradient(180deg,#303030,#1A1A1A)",
-          "btnLine": "#1A1A1A",
-          "btnSh": "rgba(26,26,26,.28)"
-        },
-        {
-          "id": "polaris-blue",
-          "name": "商务蓝",
-          "isDefault": false,
-          "brand": "#2C6ECB",
-          "brandD": "#1F5199",
-          "brand2": "#4B8AE6",
-          "brandBg": "#EBF5FA",
-          "brandLine": "#A4C8F0",
-          "brandRing": "rgba(44,110,203,.18)",
-          "btnBg": "linear-gradient(180deg,#3479DB,#225FB8)",
-          "btnBgH": "linear-gradient(180deg,#2C6ECB,#1B4F9E)",
-          "btnLine": "#1A4B96",
-          "btnSh": "rgba(44,110,203,.26)"
-        }
-      ],
-      "paths": {
-        "metaJson": "styles/polaris-merchant-green/meta.json",
-        "tokensCss": "styles/polaris-merchant-green/tokens.css",
-        "componentsCss": "styles/polaris-merchant-green/components.css",
-        "tailwindV4Css": "exports/polaris-merchant-green/tailwind-v4.css",
-        "tokensJson": "exports/polaris-merchant-green/tokens.json",
-        "cssVarsCss": "exports/polaris-merchant-green/css-vars.css"
-      }
-    },
-    {
       "id": "minimal-bw",
       "name": "极简黑白 · Vercel Geist",
       "sourceType": "dedicated-folder",
@@ -352,10 +152,10 @@
       "stagingSystemId": "vercel-geist",
       "isDark": false,
       "tagline": "参考 Vercel Geist：1px 极细建筑实线网格、黑白双极高对比、Mono 部署日志流、Copyable CLI 条与零模糊清晰边界。",
-      "defaultAccentId": "pure-black",
+      "defaultAccentId": "ink",
       "accents": [
         {
-          "id": "pure-black",
+          "id": "ink",
           "name": "极简纯黑（原版）",
           "isDefault": true,
           "brand": "#111111",
@@ -366,7 +166,7 @@
           "brandRing": "rgba(0,0,0,.10)"
         },
         {
-          "id": "vercel-blue",
+          "id": "blue",
           "name": "Geist 电光蓝",
           "isDefault": false,
           "brand": "#0070F3",
@@ -379,21 +179,6 @@
           "btnBgH": "#005AD1",
           "btnLine": "#0070F3",
           "btnSh": "rgba(0,112,243,.16)"
-        },
-        {
-          "id": "linear-indigo",
-          "name": "Linear 靛紫",
-          "isDefault": false,
-          "brand": "#5E6AD2",
-          "brandD": "#4852B3",
-          "brand2": "#7C86E8",
-          "brandBg": "#EEF0FC",
-          "brandLine": "#C6CBF5",
-          "brandRing": "rgba(94,106,210,.15)",
-          "btnBg": "#5E6AD2",
-          "btnBgH": "#4852B3",
-          "btnLine": "#5E6AD2",
-          "btnSh": "rgba(94,106,210,.18)"
         }
       ],
       "paths": {
@@ -406,428 +191,6 @@
       }
     },
     {
-      "id": "antd-enterprise",
-      "name": "蚂蚁企业 · Ant Design + X",
-      "sourceType": "derived-preset",
-      "baseFolder": "浅色悬浮-青绿",
-      "componentsCssKey": "crafted-studio",
-      "stagingSystemId": "antd",
-      "isDark": false,
-      "tagline": "Ant Design 5.x + AntD X 企业级标准：6px 标准圆角、#1677FF 蚂蚁蓝主色、清晰必填星号表单与双栏联动日历。",
-      "defaultAccentId": "antd-blue",
-      "accents": [
-        {
-          "id": "antd-blue",
-          "name": "蚂蚁蓝 #1677FF",
-          "isDefault": true,
-          "brand": "#1677FF",
-          "brandD": "#0958D9",
-          "brand2": "#4096FF",
-          "brandBg": "#E6F4FF",
-          "brandLine": "#91CAFF",
-          "brandRing": "rgba(22,119,255,.16)"
-        },
-        {
-          "id": "antd-cyan",
-          "name": "极客青 #13C2C2",
-          "isDefault": false,
-          "brand": "#13C2C2",
-          "brandD": "#08979C",
-          "brand2": "#36CFC9",
-          "brandBg": "#E6FFFB",
-          "brandLine": "#87E8DE",
-          "brandRing": "rgba(19,194,194,.16)"
-        }
-      ],
-      "paths": {
-        "metaJson": "styles/antd-enterprise/meta.json",
-        "tokensCss": "styles/antd-enterprise/tokens.css",
-        "componentsCss": "styles/antd-enterprise/components.css",
-        "tailwindV4Css": "exports/antd-enterprise/tailwind-v4.css",
-        "tokensJson": "exports/antd-enterprise/tokens.json",
-        "cssVarsCss": "exports/antd-enterprise/css-vars.css"
-      }
-    },
-    {
-      "id": "tdesign-tencent",
-      "name": "腾讯企业 · TDesign",
-      "sourceType": "derived-preset",
-      "baseFolder": "浅色悬浮-青绿",
-      "componentsCssKey": "crafted-studio",
-      "stagingSystemId": "tdesign",
-      "isDark": false,
-      "tagline": "腾讯企业级设计体系：#0052D9 腾讯蓝主色、3px/6px 精密圆角、带确定底栏的时间选择器与高密度企业表格。",
-      "defaultAccentId": "td-blue",
-      "accents": [
-        {
-          "id": "td-blue",
-          "name": "腾讯蓝 #0052D9",
-          "isDefault": true,
-          "brand": "#0052D9",
-          "brandD": "#003CAB",
-          "brand2": "#366EF4",
-          "brandBg": "#ECF2FE",
-          "brandLine": "#B5C7FF",
-          "brandRing": "rgba(0,82,217,.16)"
-        },
-        {
-          "id": "td-emerald",
-          "name": "云服务绿 #00A870",
-          "isDefault": false,
-          "brand": "#00A870",
-          "brandD": "#008858",
-          "brand2": "#2BA471",
-          "brandBg": "#E3F9E9",
-          "brandLine": "#92DAB2",
-          "brandRing": "rgba(0,168,112,.16)"
-        }
-      ],
-      "paths": {
-        "metaJson": "styles/tdesign-tencent/meta.json",
-        "tokensCss": "styles/tdesign-tencent/tokens.css",
-        "componentsCss": "styles/tdesign-tencent/components.css",
-        "tailwindV4Css": "exports/tdesign-tencent/tailwind-v4.css",
-        "tokensJson": "exports/tdesign-tencent/tokens.json",
-        "cssVarsCss": "exports/tdesign-tencent/css-vars.css"
-      }
-    },
-    {
-      "id": "linear-dark",
-      "name": "暗夜丝绒 · Linear",
-      "sourceType": "derived-preset",
-      "baseFolder": "深色专业-靛紫",
-      "componentsCssKey": "dark-pro-indigo",
-      "stagingSystemId": "linear",
-      "isDark": true,
-      "tagline": "Linear 暗夜丝绒键盘流：微紫炭灰多阶表面（#101012 → #17171A → #202024）、顶部 1px 内高光与行内快捷键 C/L/S 弹层。",
-      "defaultAccentId": "linear-indigo",
-      "accents": [
-        {
-          "id": "linear-indigo",
-          "name": "Linear 暮紫 #6B65D8",
-          "isDefault": true,
-          "brand": "#6B65D8",
-          "brandD": "#8D88EB",
-          "brand2": "#A39FF5",
-          "brandBg": "rgba(107,101,216,.18)",
-          "brandLine": "rgba(107,101,216,.42)",
-          "brandRing": "rgba(107,101,216,.28)"
-        },
-        {
-          "id": "linear-sky",
-          "name": "电光天蓝 #38BDF8",
-          "isDefault": false,
-          "brand": "#38BDF8",
-          "brandD": "#7DD3FC",
-          "brand2": "#BAE6FD",
-          "brandBg": "rgba(56,189,248,.16)",
-          "brandLine": "rgba(56,189,248,.38)",
-          "brandRing": "rgba(56,189,248,.25)"
-        }
-      ],
-      "paths": {
-        "metaJson": "styles/linear-dark/meta.json",
-        "tokensCss": "styles/linear-dark/tokens.css",
-        "componentsCss": "styles/linear-dark/components.css",
-        "tailwindV4Css": "exports/linear-dark/tailwind-v4.css",
-        "tokensJson": "exports/linear-dark/tokens.json",
-        "cssVarsCss": "exports/linear-dark/css-vars.css"
-      }
-    },
-    {
-      "id": "stripe-fintech",
-      "name": "金融精雕 · Stripe",
-      "sourceType": "derived-preset",
-      "baseFolder": "精雕素白-晴蓝",
-      "componentsCssKey": "crafted-studio",
-      "stagingSystemId": "stripe",
-      "isDark": false,
-      "tagline": "Stripe 金融精雕体系：#F6F9FC 冰冷画布、#635BFF 标志靛紫、#0A2540 深海墨字、Checkout 拼合输入组与多维弥散投影。",
-      "defaultAccentId": "stripe-indigo",
-      "accents": [
-        {
-          "id": "stripe-indigo",
-          "name": "Stripe 靛紫 #635BFF",
-          "isDefault": true,
-          "brand": "#635BFF",
-          "brandD": "#4B45C6",
-          "brand2": "#807BFF",
-          "brandBg": "#F0EFFF",
-          "brandLine": "#C5C2FF",
-          "brandRing": "rgba(99,91,255,.18)"
-        },
-        {
-          "id": "stripe-mint",
-          "name": "金融青 #00D4B6",
-          "isDefault": false,
-          "brand": "#00A68C",
-          "brandD": "#00826D",
-          "brand2": "#00D4B6",
-          "brandBg": "#E6FAF6",
-          "brandLine": "#9FE6D8",
-          "brandRing": "rgba(0,166,140,.18)"
-        }
-      ],
-      "paths": {
-        "metaJson": "styles/stripe-fintech/meta.json",
-        "tokensCss": "styles/stripe-fintech/tokens.css",
-        "componentsCss": "styles/stripe-fintech/components.css",
-        "tailwindV4Css": "exports/stripe-fintech/tailwind-v4.css",
-        "tokensJson": "exports/stripe-fintech/tokens.json",
-        "cssVarsCss": "exports/stripe-fintech/css-vars.css"
-      }
-    },
-    {
-      "id": "notion-blocks",
-      "name": "无框文档 · Notion",
-      "sourceType": "derived-preset",
-      "baseFolder": "极简黑白",
-      "componentsCssKey": "crafted-studio",
-      "stagingSystemId": "notion",
-      "isDark": false,
-      "tagline": "Notion 块级无框极简风：温暖素纸白 #FFFFFF、暖炭墨 #37352F、去卡片阴影的文档流、Property 属性行与 Database 多视图切换。",
-      "defaultAccentId": "notion-blue",
-      "accents": [
-        {
-          "id": "notion-blue",
-          "name": "Notion 柔蓝 #2383E2",
-          "isDefault": true,
-          "brand": "#2383E2",
-          "brandD": "#1A6AC2",
-          "brand2": "#529CCA",
-          "brandBg": "#EBF5FE",
-          "brandLine": "#B5D7F8",
-          "brandRing": "rgba(35,131,226,.16)"
-        },
-        {
-          "id": "notion-ink",
-          "name": "素墨炭黑 #37352F",
-          "isDefault": false,
-          "brand": "#37352F",
-          "brandD": "#191917",
-          "brand2": "#6B6860",
-          "brandBg": "#F1F1EF",
-          "brandLine": "#DFDFDC",
-          "brandRing": "rgba(55,53,47,.12)"
-        }
-      ],
-      "paths": {
-        "metaJson": "styles/notion-blocks/meta.json",
-        "tokensCss": "styles/notion-blocks/tokens.css",
-        "componentsCss": "styles/notion-blocks/components.css",
-        "tailwindV4Css": "exports/notion-blocks/tailwind-v4.css",
-        "tokensJson": "exports/notion-blocks/tokens.json",
-        "cssVarsCss": "exports/notion-blocks/css-vars.css"
-      }
-    },
-    {
-      "id": "neo-brutalism",
-      "name": "新粗野主义 · Neo-Brutalism",
-      "sourceType": "derived-preset",
-      "baseFolder": "极简黑白",
-      "componentsCssKey": "crafted-studio",
-      "stagingSystemId": "neo-brutalism",
-      "isDark": false,
-      "tagline": "新粗野主义高反差视觉：2px 纯黑实线边框、明黄/粉/天蓝撞色块、4px 硬偏移实心阴影与按压位移吃掉投影的物理手感。",
-      "defaultAccentId": "brutal-yellow",
-      "accents": [
-        {
-          "id": "brutal-yellow",
-          "name": "明黄撞色 #FFDC58",
-          "isDefault": true,
-          "brand": "#FFDC58",
-          "brandD": "#000000",
-          "brand2": "#FF90E8",
-          "brandBg": "#FFF3B0",
-          "brandLine": "#000000",
-          "brandRing": "rgba(0,0,0,.22)",
-          "btnBg": "#FFDC58",
-          "btnBgH": "#F5CE3E",
-          "btnLine": "#000000",
-          "btnSh": "#000000"
-        },
-        {
-          "id": "brutal-pink",
-          "name": "芭比粉 #FF90E8",
-          "isDefault": false,
-          "brand": "#FF90E8",
-          "brandD": "#000000",
-          "brand2": "#A6D8FF",
-          "brandBg": "#FFE3FA",
-          "brandLine": "#000000",
-          "brandRing": "rgba(0,0,0,.22)",
-          "btnBg": "#FF90E8",
-          "btnBgH": "#F774DB",
-          "btnLine": "#000000",
-          "btnSh": "#000000"
-        },
-        {
-          "id": "brutal-sky",
-          "name": "波普蓝 #A6D8FF",
-          "isDefault": false,
-          "brand": "#A6D8FF",
-          "brandD": "#000000",
-          "brand2": "#FFDC58",
-          "brandBg": "#DFF0FF",
-          "brandLine": "#000000",
-          "brandRing": "rgba(0,0,0,.22)",
-          "btnBg": "#A6D8FF",
-          "btnBgH": "#85C7FA",
-          "btnLine": "#000000",
-          "btnSh": "#000000"
-        }
-      ],
-      "paths": {
-        "metaJson": "styles/neo-brutalism/meta.json",
-        "tokensCss": "styles/neo-brutalism/tokens.css",
-        "componentsCss": "styles/neo-brutalism/components.css",
-        "tailwindV4Css": "exports/neo-brutalism/tailwind-v4.css",
-        "tokensJson": "exports/neo-brutalism/tokens.json",
-        "cssVarsCss": "exports/neo-brutalism/css-vars.css"
-      }
-    },
-    {
-      "id": "light-float-teal",
-      "name": "浅色悬浮 · B端标准",
-      "sourceType": "dedicated-folder",
-      "baseFolder": "浅色悬浮-青绿",
-      "componentsCssKey": "light-float-teal",
-      "isDark": false,
-      "tagline": "真实 B 端项目沉淀母版：20px 圆角悬浮面板 + 白色投影侧栏、TableRowActions 规范操作列与“如果/则”渐进展开表单（内含青绿/科技蓝/活力橙/深海蓝 4 套主色预设）。",
-      "defaultAccentId": "teal",
-      "accents": [
-        {
-          "id": "teal",
-          "name": "青绿（运维监控母版）",
-          "isDefault": true,
-          "brand": "#0E9F8E",
-          "brandD": "#0A7A6D",
-          "brand2": "#22D3B6",
-          "brandBg": "#E6F6F3",
-          "brandLine": "#BCE4DD",
-          "brandRing": "rgba(14,159,142,.15)",
-          "btnBg": "linear-gradient(180deg,#17AE9C,#0C8E7F)",
-          "btnBgH": "linear-gradient(180deg,#14A594,#0A8173)",
-          "btnLine": "#0B8577",
-          "btnSh": "rgba(10,120,105,.35)"
-        },
-        {
-          "id": "tech-blue",
-          "name": "科技蓝（SaaS / CRM）",
-          "isDefault": false,
-          "brand": "#2B63F0",
-          "brandD": "#1D4ED8",
-          "brand2": "#4F8BFF",
-          "brandBg": "#EBF1FF",
-          "brandLine": "#C3D5FD",
-          "brandRing": "rgba(43,99,240,.16)",
-          "btnBg": "linear-gradient(180deg,#3B73F7,#2457E0)",
-          "btnBgH": "linear-gradient(180deg,#336AF0,#1F4FD3)",
-          "btnLine": "#2152D6",
-          "btnSh": "rgba(33,82,214,.35)"
-        },
-        {
-          "id": "warm-orange",
-          "name": "活力橙（电商 / 运营）",
-          "isDefault": false,
-          "brand": "#F2600C",
-          "brandD": "#C94A04",
-          "brand2": "#FF843D",
-          "brandBg": "#FFF0E6",
-          "brandLine": "#FFD1B5",
-          "brandRing": "rgba(242,96,12,.16)",
-          "btnBg": "linear-gradient(180deg,#FF711F,#E05306)",
-          "btnBgH": "linear-gradient(180deg,#F2600C,#C94A04)",
-          "btnLine": "#C94A04",
-          "btnSh": "rgba(224,83,6,.32)"
-        },
-        {
-          "id": "navy-blue",
-          "name": "深海蓝（政企 / ERP）",
-          "isDefault": false,
-          "brand": "#1F5FBF",
-          "brandD": "#174A99",
-          "brand2": "#3B7DE0",
-          "brandBg": "#E8F0FB",
-          "brandLine": "#BBD1F4",
-          "brandRing": "rgba(31,95,191,.16)",
-          "btnBg": "#1F5FBF",
-          "btnBgH": "#174A99",
-          "btnLine": "#174A99",
-          "btnSh": "rgba(31,95,191,.28)"
-        }
-      ],
-      "paths": {
-        "metaJson": "styles/light-float-teal/meta.json",
-        "tokensCss": "styles/light-float-teal/tokens.css",
-        "componentsCss": "styles/light-float-teal/components.css",
-        "tailwindV4Css": "exports/light-float-teal/tailwind-v4.css",
-        "tokensJson": "exports/light-float-teal/tokens.json",
-        "cssVarsCss": "exports/light-float-teal/css-vars.css"
-      }
-    },
-    {
-      "id": "dark-pro-indigo",
-      "name": "深色专业 · 暗夜控制台",
-      "sourceType": "dedicated-folder",
-      "baseFolder": "深色专业-靛紫",
-      "componentsCssKey": "dark-pro-indigo",
-      "isDark": true,
-      "tagline": "深底亮度台阶分层（#0A0D14 < #10141D < #161B26）：左侧告警级别色带实时事件流、等宽命令输入框与半透明状态标签。",
-      "defaultAccentId": "indigo",
-      "accents": [
-        {
-          "id": "indigo",
-          "name": "靛紫（原版）",
-          "isDefault": true,
-          "brand": "#7C7FFF",
-          "brandD": "#A9ABFF",
-          "brand2": "#9E9FFF",
-          "brandBg": "rgba(124,127,255,.14)",
-          "brandLine": "rgba(124,127,255,.32)",
-          "brandRing": "rgba(124,127,255,.24)"
-        },
-        {
-          "id": "cyber-cyan",
-          "name": "极客青",
-          "isDefault": false,
-          "brand": "#06B6D4",
-          "brandD": "#67E8F9",
-          "brand2": "#22D3EE",
-          "brandBg": "rgba(6,182,212,.14)",
-          "brandLine": "rgba(6,182,212,.32)",
-          "brandRing": "rgba(6,182,212,.24)",
-          "btnBg": "linear-gradient(180deg,#0891B2,#0E7490)",
-          "btnBgH": "linear-gradient(180deg,#06B6D4,#0891B2)",
-          "btnLine": "#0E7490",
-          "btnSh": "rgba(6,182,212,.28)"
-        },
-        {
-          "id": "matrix-green",
-          "name": "终端绿",
-          "isDefault": false,
-          "brand": "#10B981",
-          "brandD": "#6EE7B7",
-          "brand2": "#34D399",
-          "brandBg": "rgba(16,185,129,.14)",
-          "brandLine": "rgba(16,185,129,.32)",
-          "brandRing": "rgba(16,185,129,.24)",
-          "btnBg": "linear-gradient(180deg,#10B981,#059669)",
-          "btnBgH": "linear-gradient(180deg,#34D399,#10B981)",
-          "btnLine": "#059669",
-          "btnSh": "rgba(16,185,129,.28)"
-        }
-      ],
-      "paths": {
-        "metaJson": "styles/dark-pro-indigo/meta.json",
-        "tokensCss": "styles/dark-pro-indigo/tokens.css",
-        "componentsCss": "styles/dark-pro-indigo/components.css",
-        "tailwindV4Css": "exports/dark-pro-indigo/tailwind-v4.css",
-        "tokensJson": "exports/dark-pro-indigo/tokens.json",
-        "cssVarsCss": "exports/dark-pro-indigo/css-vars.css"
-      }
-    },
-    {
       "id": "wireframe-gray",
       "name": "低保真线框 · 需求评审",
       "sourceType": "dedicated-folder",
@@ -835,10 +198,10 @@
       "componentsCssKey": "wireframe-gray",
       "isDark": false,
       "tagline": "全灰阶、零渐变、零阴影、小圆角：自带骨架线（.wf-line）、虚线待定区（.wf-box）、蓝色批注锚点（.wf-no）与黄色评审便签（.wf-sticky）。",
-      "defaultAccentId": "charcoal",
+      "defaultAccentId": "gray",
       "accents": [
         {
-          "id": "charcoal",
+          "id": "gray",
           "name": "纯灰阶（推荐）",
           "isDefault": true,
           "brand": "#333333",
@@ -847,21 +210,6 @@
           "brandBg": "#EBEBEB",
           "brandLine": "#BDBDBD",
           "brandRing": "rgba(51,51,51,.14)"
-        },
-        {
-          "id": "blueprint-blue",
-          "name": "蓝图线框蓝",
-          "isDefault": false,
-          "brand": "#2F6FEB",
-          "brandD": "#1F4EB8",
-          "brand2": "#5C92F5",
-          "brandBg": "#EBF2FF",
-          "brandLine": "#B3CBFA",
-          "brandRing": "rgba(47,111,235,.15)",
-          "btnBg": "#2F6FEB",
-          "btnBgH": "#1F4EB8",
-          "btnLine": "#1F4EB8",
-          "btnSh": "none"
         }
       ],
       "paths": {
@@ -2788,96 +2136,12 @@
         "tokensJson": "exports/crafted-studio-blue/tokens.json",
         "cssVarsCss": "exports/crafted-studio-blue/css-vars.css"
       },
-      "material-tonal-violet": {
-        "tokensCss": "styles/material-tonal-violet/tokens.css",
-        "componentsCss": "styles/material-tonal-violet/components.css",
-        "tailwindV4Css": "exports/material-tonal-violet/tailwind-v4.css",
-        "tokensJson": "exports/material-tonal-violet/tokens.json",
-        "cssVarsCss": "exports/material-tonal-violet/css-vars.css"
-      },
-      "carbon-sharp-grid": {
-        "tokensCss": "styles/carbon-sharp-grid/tokens.css",
-        "componentsCss": "styles/carbon-sharp-grid/components.css",
-        "tailwindV4Css": "exports/carbon-sharp-grid/tailwind-v4.css",
-        "tokensJson": "exports/carbon-sharp-grid/tokens.json",
-        "cssVarsCss": "exports/carbon-sharp-grid/css-vars.css"
-      },
-      "frosted-glass-apple": {
-        "tokensCss": "styles/frosted-glass-apple/tokens.css",
-        "componentsCss": "styles/frosted-glass-apple/components.css",
-        "tailwindV4Css": "exports/frosted-glass-apple/tailwind-v4.css",
-        "tokensJson": "exports/frosted-glass-apple/tokens.json",
-        "cssVarsCss": "exports/frosted-glass-apple/css-vars.css"
-      },
-      "polaris-merchant-green": {
-        "tokensCss": "styles/polaris-merchant-green/tokens.css",
-        "componentsCss": "styles/polaris-merchant-green/components.css",
-        "tailwindV4Css": "exports/polaris-merchant-green/tailwind-v4.css",
-        "tokensJson": "exports/polaris-merchant-green/tokens.json",
-        "cssVarsCss": "exports/polaris-merchant-green/css-vars.css"
-      },
       "minimal-bw": {
         "tokensCss": "styles/minimal-bw/tokens.css",
         "componentsCss": "styles/minimal-bw/components.css",
         "tailwindV4Css": "exports/minimal-bw/tailwind-v4.css",
         "tokensJson": "exports/minimal-bw/tokens.json",
         "cssVarsCss": "exports/minimal-bw/css-vars.css"
-      },
-      "antd-enterprise": {
-        "tokensCss": "styles/antd-enterprise/tokens.css",
-        "componentsCss": "styles/antd-enterprise/components.css",
-        "tailwindV4Css": "exports/antd-enterprise/tailwind-v4.css",
-        "tokensJson": "exports/antd-enterprise/tokens.json",
-        "cssVarsCss": "exports/antd-enterprise/css-vars.css"
-      },
-      "tdesign-tencent": {
-        "tokensCss": "styles/tdesign-tencent/tokens.css",
-        "componentsCss": "styles/tdesign-tencent/components.css",
-        "tailwindV4Css": "exports/tdesign-tencent/tailwind-v4.css",
-        "tokensJson": "exports/tdesign-tencent/tokens.json",
-        "cssVarsCss": "exports/tdesign-tencent/css-vars.css"
-      },
-      "linear-dark": {
-        "tokensCss": "styles/linear-dark/tokens.css",
-        "componentsCss": "styles/linear-dark/components.css",
-        "tailwindV4Css": "exports/linear-dark/tailwind-v4.css",
-        "tokensJson": "exports/linear-dark/tokens.json",
-        "cssVarsCss": "exports/linear-dark/css-vars.css"
-      },
-      "stripe-fintech": {
-        "tokensCss": "styles/stripe-fintech/tokens.css",
-        "componentsCss": "styles/stripe-fintech/components.css",
-        "tailwindV4Css": "exports/stripe-fintech/tailwind-v4.css",
-        "tokensJson": "exports/stripe-fintech/tokens.json",
-        "cssVarsCss": "exports/stripe-fintech/css-vars.css"
-      },
-      "notion-blocks": {
-        "tokensCss": "styles/notion-blocks/tokens.css",
-        "componentsCss": "styles/notion-blocks/components.css",
-        "tailwindV4Css": "exports/notion-blocks/tailwind-v4.css",
-        "tokensJson": "exports/notion-blocks/tokens.json",
-        "cssVarsCss": "exports/notion-blocks/css-vars.css"
-      },
-      "neo-brutalism": {
-        "tokensCss": "styles/neo-brutalism/tokens.css",
-        "componentsCss": "styles/neo-brutalism/components.css",
-        "tailwindV4Css": "exports/neo-brutalism/tailwind-v4.css",
-        "tokensJson": "exports/neo-brutalism/tokens.json",
-        "cssVarsCss": "exports/neo-brutalism/css-vars.css"
-      },
-      "light-float-teal": {
-        "tokensCss": "styles/light-float-teal/tokens.css",
-        "componentsCss": "styles/light-float-teal/components.css",
-        "tailwindV4Css": "exports/light-float-teal/tailwind-v4.css",
-        "tokensJson": "exports/light-float-teal/tokens.json",
-        "cssVarsCss": "exports/light-float-teal/css-vars.css"
-      },
-      "dark-pro-indigo": {
-        "tokensCss": "styles/dark-pro-indigo/tokens.css",
-        "componentsCss": "styles/dark-pro-indigo/components.css",
-        "tailwindV4Css": "exports/dark-pro-indigo/tailwind-v4.css",
-        "tokensJson": "exports/dark-pro-indigo/tokens.json",
-        "cssVarsCss": "exports/dark-pro-indigo/css-vars.css"
       },
       "wireframe-gray": {
         "tokensCss": "styles/wireframe-gray/tokens.css",

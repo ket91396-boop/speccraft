@@ -6,6 +6,7 @@
 
   var STORAGE_KEY = 'speccraft_devbar_prefs_v1';
   var LIVE_STYLE_ID = 'sc-devbar-live-tokens';
+  var LIVE_COMPONENTS_STYLE_ID = 'sc-devbar-live-components';
 
   function safeReadPrefs() {
     try {
@@ -72,18 +73,28 @@
       appEl.setAttribute('data-sc-accent', accent ? accent.id : '');
     }
 
+    var styleParent = d.head || d.documentElement;
     var liveStyle = d.getElementById(LIVE_STYLE_ID);
     if (!liveStyle) {
       liveStyle = d.createElement('style');
       liveStyle.id = LIVE_STYLE_ID;
       liveStyle.setAttribute('data-sc-ignore-audit', 'true');
-      (d.head || d.documentElement).appendChild(liveStyle);
+      styleParent.appendChild(liveStyle);
     }
     var css = theme.tokensCss || '';
     if (accent && !accent.isDefault) {
       css += buildAccentOverrides(accent);
     }
     liveStyle.textContent = css;
+
+    var liveComponentsStyle = d.getElementById(LIVE_COMPONENTS_STYLE_ID);
+    if (!liveComponentsStyle) {
+      liveComponentsStyle = d.createElement('style');
+      liveComponentsStyle.id = LIVE_COMPONENTS_STYLE_ID;
+      liveComponentsStyle.setAttribute('data-sc-ignore-audit', 'true');
+      styleParent.appendChild(liveComponentsStyle);
+    }
+    liveComponentsStyle.textContent = theme.componentsOverrideCss || '';
 
     // Update components.css <link> if it follows `/styles/<styleId>/components.css` convention
     var links = d.querySelectorAll('link[rel="stylesheet"]');
@@ -329,7 +340,7 @@
       if (!st.collapsed && st.activePanel === 'theme') {
         var panel = d.createElement('div');
         panel.className = 'panel';
-        panel.innerHTML = '<div class="ph"><span>换肤切换（15 套体系）</span><span class="mono" style="font-size:11px;opacity:.75">' + st.styleId + '</span></div>';
+        panel.innerHTML = '<div class="ph"><span>换肤切换（' + THEMES_CATALOG.length + ' 套体系）</span><span class="mono" style="font-size:11px;opacity:.75">' + st.styleId + '</span></div>';
 
         var grid = d.createElement('div');
         grid.className = 'theme-grid';

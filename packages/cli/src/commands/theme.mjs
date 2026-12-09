@@ -45,7 +45,7 @@ export async function runTheme(args) {
 
   const styleInput = parsed.positionals[0];
   if (!styleInput) {
-    throw new CliUsageError('A styleId argument is required. Try: speccraft theme carbon-sharp-grid');
+    throw new CliUsageError('A styleId argument is required. Try: speccraft theme minimal-bw');
   }
 
   const { configPath, projectDir, config } = await loadProjectConfig(process.cwd());

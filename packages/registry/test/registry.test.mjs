@@ -124,7 +124,7 @@ test('manifest.json aligns 100% with contracts/catalog-alignment.json counts, ID
     fs.readFileSync(path.join(REPO_ROOT, 'contracts/catalog-alignment.json'), 'utf8')
   );
 
-  assert.deepEqual(manifest.counts, { styles: 15, rules: 106, components: 95, templates: 6 });
+  assert.deepEqual(manifest.counts, { styles: 3, rules: 106, components: 95, templates: 6 });
   assert.deepEqual(manifest.legacyStyleAliases, catalog.legacyStyleAliases);
 
   assert.deepEqual(
@@ -149,7 +149,7 @@ test('all files declared in manifest.json, tokenExports, and llms.txt exist and 
   const manifest = loadManifest();
   assertNonEmptyFile('llms.txt');
   const llms = loadLlmsIndex();
-  assert.ok(llms.includes('15 styles') && llms.includes('106 global rules'));
+  assert.ok(llms.includes('3 styles') && llms.includes('106 global rules'));
 
   for (const s of manifest.styles) {
     for (const rel of Object.values(s.paths)) {
@@ -176,9 +176,9 @@ test('all files declared in manifest.json, tokenExports, and llms.txt exist and 
   }
 });
 
-test('all 15 styles pass CSS variable completeness, non-teal leakage check, and accent overrides', () => {
+test('all 3 styles pass CSS variable completeness, non-teal leakage check, and accent overrides', () => {
   const styles = listStyles();
-  assert.equal(styles.length, 15);
+  assert.equal(styles.length, 3);
 
   for (const s of styles) {
     const cssBundle = getStyleCss(s.id);
@@ -199,7 +199,7 @@ test('all 15 styles pass CSS variable completeness, non-teal leakage check, and 
   }
 });
 
-test('all 15 styles have valid Track B exports (css-vars.css, tailwind-v4.css, tokens.json)', () => {
+test('all 3 styles have valid Track B exports (css-vars.css, tailwind-v4.css, tokens.json)', () => {
   for (const s of listStyles()) {
     const cssVars = getTokenExport(s.id, 'css-vars');
     assertBalancedBraces(cssVars, `${s.id}/css-vars.css`);
@@ -224,13 +224,13 @@ test('all 15 styles have valid Track B exports (css-vars.css, tailwind-v4.css, t
 
 test('consumer API loads rules, components, templates, and legacy aliases accurately', () => {
   assert.deepEqual(resolveStyleId('light-float-blue'), {
-    styleId: 'light-float-teal',
-    accentId: 'tech-blue'
+    styleId: 'crafted-studio-blue',
+    accentId: 'sky'
   });
 
   const legacyStyle = getStyle('light-float-blue');
-  assert.equal(legacyStyle.id, 'light-float-teal');
-  assert.equal(legacyStyle.resolvedAccentId, 'tech-blue');
+  assert.equal(legacyStyle.id, 'crafted-studio-blue');
+  assert.equal(legacyStyle.resolvedAccentId, 'sky');
 
   const rules = listRules({ severity: 'must' });
   assert.equal(rules.length, 79);

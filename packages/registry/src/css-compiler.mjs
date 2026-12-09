@@ -7,13 +7,7 @@ import path from 'node:path';
  */
 export const COMPONENTS_CSS_KEY_TO_FOLDER = {
   'crafted-studio': '精雕素白-晴蓝',
-  'material-morandi': '色阶柔和-莫兰迪',
-  'carbon-sharp': '瑞士直角-工业蓝',
-  'frosted-apple': '通透磨砂-极光蓝',
-  'polaris-merchant': '商家务实-墨绿',
   'minimal-bw': '极简黑白',
-  'light-float-teal': '浅色悬浮-青绿',
-  'dark-pro-indigo': '深色专业-靛紫',
   'wireframe-gray': '低保真线框-灰阶'
 };
 
@@ -42,85 +36,7 @@ export const FORBIDDEN_TEAL_VALUES = [
 export const OVERRIDE_MARK =
   '/* ================= 风格专属覆盖（本标记以下由各风格自行维护，sync_components.py 会原样保留） ================= */';
 
-const DERIVED_STYLE_OVERRIDES = {
-  'antd-enterprise': `/* 衍生预设覆写：蚂蚁企业 · Ant Design + X（6px 标准圆角、#1677FF 蚂蚁蓝） */
-.card,.panel{border-radius:8px}
-.btn,.input,.select,textarea.input{border-radius:6px}
-.btn.primary{border-radius:6px;box-shadow:0 2px 0 rgba(5,145,255,.1)}
-.drawer,.modal{border-radius:8px}
-.tag,.chip{border-radius:6px}
-.records-stage,.records-shell{border-radius:8px}`,
-
-  'tdesign-tencent': `/* 衍生预设覆写：腾讯企业 · TDesign（3px/6px 精密圆角、#0052D9 腾讯蓝） */
-.card,.panel{border-radius:6px}
-.btn,.input,.select,textarea.input{border-radius:3px}
-.btn.primary{border-radius:3px;box-shadow:none}
-.drawer,.modal{border-radius:6px}
-.tag,.chip{border-radius:3px}`,
-
-  'linear-dark': `/* 衍生预设覆写：暗夜丝绒 · Linear（微紫深炭阶、6px 锐利圆角与顶部 1px 高光） */
-.card,.panel{border-radius:8px;box-shadow:var(--sh-card)}
-.btn,.input,.select,textarea.input{border-radius:6px;height:30px}
-.btn.primary{border-radius:6px}
-.drawer,.modal{border-radius:8px}
-.tbl td,.tbl th{padding:7px 12px}`,
-
-  'stripe-fintech': `/* 衍生预设覆写：金融精雕 · Stripe（#F6F9FC 冷白画布、8px 圆角与蓝调弥散阴影） */
-.card,.panel{border-radius:8px;box-shadow:var(--sh-card)}
-.btn,.input,.select,textarea.input{border-radius:8px}
-.btn.primary{border-radius:8px}
-.drawer,.modal{border-radius:12px}`,
-
-  'notion-blocks': `/* 衍生预设覆写：无框文档 · Notion（#FFFFFF 暖素白、4px 微圆角、去卡片重阴影） */
-.card,.panel{border-radius:4px;box-shadow:none;border-color:var(--line)}
-.btn,.input,.select,textarea.input{border-radius:4px;box-shadow:none}
-.btn.primary{border-radius:4px}
-.drawer,.modal{border-radius:6px}`,
-
-  'neo-brutalism': `/* 衍生预设覆写：新粗野主义 · Neo-Brutalism（2px 纯黑实边 + 零模糊硬偏移黑影） */
-.card,.panel,.records-shell{border-radius:0;border:2px solid #000000;box-shadow:var(--sh-card)}
-.btn,.input,.select,textarea.input{border-radius:0;border:2px solid #000000}
-.btn.primary{border-radius:0;background:var(--brand-2);color:#000000;border:2px solid #000000;box-shadow:4px 4px 0 #000000}
-.btn.primary:hover{background:var(--brand-bg);transform:translate(1px,1px);box-shadow:3px 3px 0 #000000}
-.btn.primary:active{transform:translate(4px,4px);box-shadow:none}
-.drawer,.modal{border-radius:0;border:2px solid #000000;box-shadow:var(--shadow-lg)}
-.tag,.chip{border-radius:0;border:1.5px solid #000000}`
-};
-
-/**
- * Supplemental tokens for `light-float-teal` (`浅色悬浮-青绿`) so that Track B exports
- * and accent switching have a complete token set matching derived styles while preserving
- * every original declaration in `UI设计规范/styles/浅色悬浮-青绿/tokens.css`.
- */
-const LIGHT_FLOAT_TEAL_SUPPLEMENTAL_VARS = {
-  '--canvas': '#EDF1F5',
-  '--surface-2': '#FAFBFC',
-  '--line-h': '#C9D2DB',
-  '--line-soft': 'rgba(16,28,40,.06)',
-  '--fill': '#EEF1F5',
-  '--hover': '#F0F4F7',
-  '--hover-2': '#E3E8EE',
-  '--tint': 'rgba(16,28,40,.05)',
-  '--tint-2': 'rgba(16,28,40,.07)',
-  '--glass': 'rgba(255,255,255,.86)',
-  '--glass-2': 'rgba(255,255,255,.66)',
-  '--scrim': 'rgba(14,26,38,.30)',
-  '--tip-bg': '#101C28',
-  '--ink-4': '#9AA6B3',
-  '--brand-2': '#22D3B6',
-  '--brand-ring': 'rgba(14,159,142,.15)',
-  '--brand-sel': '#BFE8E1',
-  '--brand-on-dark': '#7FE3C5',
-  '--btn-primary-bg': 'linear-gradient(180deg,#17AE9C,#0C8E7F)',
-  '--btn-primary-bg-h': 'linear-gradient(180deg,#14A594,#0A8173)',
-  '--btn-primary-line': '#0B8577',
-  '--btn-primary-sh': 'rgba(10,120,105,.35)',
-  '--error-ink': '#8C1D14',
-  '--error-line': '#F2C6C1',
-  '--warn-ink': '#A66B00',
-  '--warn-line': '#F2D58A',
-  '--ok-line': '#A9DEC4'
-};
+const DERIVED_STYLE_OVERRIDES = {};
 
 /**
  * Parses `:root { ... }` custom properties from a CSS string, stripping comments.
@@ -197,24 +113,8 @@ export function compileStyleCss(style, catalogEntry, upstreamStylesDir) {
 
   if (catalogEntry.sourceType === 'dedicated-folder') {
     const folderPath = path.join(upstreamStylesDir, catalogEntry.baseFolder);
-    const rawTokens = fs.readFileSync(path.join(folderPath, 'tokens.css'), 'utf8');
-    const rawComponents = fs.readFileSync(path.join(folderPath, 'components.css'), 'utf8');
-
-    if (style.id === 'light-float-teal') {
-      const { vars: origVars } = parseRootVars(rawTokens);
-      const missingEntries = Object.entries(LIGHT_FLOAT_TEAL_SUPPLEMENTAL_VARS).filter(
-        ([k]) => !origVars.has(k)
-      );
-      const suppBlock = missingEntries.map(([k, v]) => `  ${k}: ${v};`).join('\n');
-      const closeIdx = rawTokens.lastIndexOf('}');
-      tokensCss =
-        closeIdx !== -1 && missingEntries.length > 0
-          ? `${rawTokens.slice(0, closeIdx).trimEnd()}\n  /* SpecCraft W1 补全变量（与衍生体系同构） */\n${suppBlock}\n}\n`
-          : rawTokens;
-    } else {
-      tokensCss = rawTokens;
-    }
-    componentsCss = rawComponents;
+    tokensCss = fs.readFileSync(path.join(folderPath, 'tokens.css'), 'utf8');
+    componentsCss = fs.readFileSync(path.join(folderPath, 'components.css'), 'utf8');
   } else {
     // Derived preset: merge CSS source folder's base tokens + baseFolder's tokens + style.tokensCss overrides
     const cssFolderTokens = fs.readFileSync(
@@ -302,21 +202,18 @@ export function validateStyleCss(styleId, tokensCss, componentsCss) {
     throw new Error(`Style "${styleId}" has undefined CSS variables in components.css: ${missing.join(', ')}`);
   }
 
-  let residualTeal = [];
-  if (styleId !== 'light-float-teal') {
-    const sharedPart = (componentsCss.includes(OVERRIDE_MARK)
-      ? componentsCss.split(OVERRIDE_MARK)[0]
-      : componentsCss
-    ).toLowerCase();
-    const tokensLower = tokensCss.toLowerCase();
-    residualTeal = FORBIDDEN_TEAL_VALUES.filter(
-      (val) => sharedPart.includes(val.toLowerCase()) || tokensLower.includes(val.toLowerCase())
+  const sharedPart = (componentsCss.includes(OVERRIDE_MARK)
+    ? componentsCss.split(OVERRIDE_MARK)[0]
+    : componentsCss
+  ).toLowerCase();
+  const tokensLower = tokensCss.toLowerCase();
+  const residualTeal = FORBIDDEN_TEAL_VALUES.filter(
+    (val) => sharedPart.includes(val.toLowerCase()) || tokensLower.includes(val.toLowerCase())
+  );
+  if (residualTeal.length > 0) {
+    throw new Error(
+      `Style "${styleId}" contains residual teal master values: ${residualTeal.join(', ')}`
     );
-    if (residualTeal.length > 0) {
-      throw new Error(
-        `Style "${styleId}" contains residual teal master values: ${residualTeal.join(', ')}`
-      );
-    }
   }
 
   return { usedCount: used.length, definedCount: defined.size, missing, residualTeal };

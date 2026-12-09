@@ -8,6 +8,16 @@ export const PACKAGE_ROOT = path.resolve(__dirname, '..');
 export const REPO_ROOT = path.resolve(PACKAGE_ROOT, '../..');
 export const DIST_FILE = path.join(PACKAGE_ROOT, 'dist', 'sc-devbar.js');
 
+const OVERRIDE_MARK =
+  '/* ================= 风格专属覆盖（本标记以下由各风格自行维护，sync_components.py 会原样保留） ================= */';
+
+function extractComponentsOverride(componentsCss) {
+  if (!componentsCss) return '';
+  const idx = componentsCss.indexOf(OVERRIDE_MARK);
+  if (idx === -1) return '';
+  return componentsCss.slice(idx + OVERRIDE_MARK.length).trim();
+}
+
 function loadThemesForDevBar(repoRoot) {
   const registryManifestPath = path.join(repoRoot, 'packages/registry/dist/manifest.json');
   if (fs.existsSync(registryManifestPath)) {
@@ -15,13 +25,22 @@ function loadThemesForDevBar(repoRoot) {
     return manifest.styles.map((s) => {
       const tokensPath = path.join(repoRoot, 'packages/registry/dist', s.paths.tokensCss);
       const tokensCss = fs.existsSync(tokensPath) ? fs.readFileSync(tokensPath, 'utf8') : '';
+      const componentsPath = s.paths?.componentsCss
+        ? path.join(repoRoot, 'packages/registry/dist', s.paths.componentsCss)
+        : '';
+      const componentsCss =
+        componentsPath && fs.existsSync(componentsPath)
+          ? fs.readFileSync(componentsPath, 'utf8')
+          : '';
+      const componentsOverrideCss = extractComponentsOverride(componentsCss);
       return {
         id: s.id,
         name: s.name,
         isDark: s.isDark,
         defaultAccentId: s.defaultAccentId,
         accents: s.accents,
-        tokensCss
+        tokensCss,
+        componentsOverrideCss
       };
     });
   }
@@ -33,6 +52,11 @@ function loadThemesForDevBar(repoRoot) {
   return catalog.styles.map((s) => {
     const tokensPath = path.join(repoRoot, 'UI设计规范/styles', s.baseFolder, 'tokens.css');
     const tokensCss = fs.existsSync(tokensPath) ? fs.readFileSync(tokensPath, 'utf8') : '';
+    const componentsPath = path.join(repoRoot, 'UI设计规范/styles', s.baseFolder, 'components.css');
+    const componentsCss = fs.existsSync(componentsPath)
+      ? fs.readFileSync(componentsPath, 'utf8')
+      : '';
+    const componentsOverrideCss = extractComponentsOverride(componentsCss);
     return {
       id: s.id,
       name: s.name,
@@ -49,7 +73,8 @@ function loadThemesForDevBar(repoRoot) {
         brandLine: '#BBD9FF',
         brandRing: 'rgba(2,133,255,.16)'
       })),
-      tokensCss
+      tokensCss,
+      componentsOverrideCss
     };
   });
 }

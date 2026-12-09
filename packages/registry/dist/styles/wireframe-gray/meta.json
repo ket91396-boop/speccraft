@@ -9,10 +9,10 @@
   "isDark": false,
   "hasWireframeExtras": true,
   "tagline": "全灰阶、零渐变、零阴影、小圆角：自带骨架线（.wf-line）、虚线待定区（.wf-box）、蓝色批注锚点（.wf-no）与黄色评审便签（.wf-sticky）。",
-  "defaultAccentId": "charcoal",
+  "defaultAccentId": "gray",
   "accents": [
     {
-      "id": "charcoal",
+      "id": "gray",
       "name": "纯灰阶（推荐）",
       "isDefault": true,
       "brand": "#333333",
@@ -21,26 +21,9 @@
       "brandBg": "#EBEBEB",
       "brandLine": "#BDBDBD",
       "brandRing": "rgba(51,51,51,.14)"
-    },
-    {
-      "id": "blueprint-blue",
-      "name": "蓝图线框蓝",
-      "isDefault": false,
-      "brand": "#2F6FEB",
-      "brandD": "#1F4EB8",
-      "brand2": "#5C92F5",
-      "brandBg": "#EBF2FF",
-      "brandLine": "#B3CBFA",
-      "brandRing": "rgba(47,111,235,.15)",
-      "btnBg": "#2F6FEB",
-      "btnBgH": "#1F4EB8",
-      "btnLine": "#1F4EB8",
-      "btnSh": "none"
     }
   ],
-  "accentOverrideFiles": {
-    "blueprint-blue": "styles/wireframe-gray/accents/blueprint-blue.css"
-  },
+  "accentOverrideFiles": {},
   "previewPalette": {
     "bg": "#F2F2F2",
     "sideBg": "#F2F2F2",

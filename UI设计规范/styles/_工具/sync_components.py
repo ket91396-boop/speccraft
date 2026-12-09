@@ -1,26 +1,26 @@
 #!/usr/bin/env python3
 """
-风格组件同步工具：以「浅色悬浮-青绿/components.css」为唯一母版，生成其它风格的 components.css。
+风格组件同步工具：以「_base/components.base.css」为唯一组件基座，生成 3 套正式风格的 components.css。
 
 为什么需要它：
-  青绿母版里有不少写死的颜色（#fff、#FAFBFC、青绿渐变按钮……），直接复制给别的风格会"串色"。
+  基座里保留了部分原始色值（#fff、#FAFBFC、青绿渐变按钮……），直接复制给各风格会"串色"。
   本工具把这些写死值替换成变量（var(--surface) / var(--hover) / var(--btn-primary-bg) ……），
   让所有风格共用同一套类名和组件结构，差异只放在两处：
     1. 各风格自己的 tokens.css（全部变量）
     2. 各风格 components.css 末尾「风格专属覆盖」标记之后的内容（本工具会原样保留）
 
 用法（在任意目录执行）：
-  python3 sync_components.py          # 重新生成所有非青绿风格的 components.css
-  python3 sync_components.py --check  # 只检查：变量是否都在 tokens.css 里定义、是否残留青绿色
+  python3 sync_components.py          # 重新生成所有正式风格的 components.css
+  python3 sync_components.py --check  # 只检查：变量是否都在 tokens.css 里定义、是否残留旧母版色
 
-什么时候跑：改了青绿母版的 components.css 之后跑一次，所有风格自动同步。
-青绿母版本身不会被修改。
+什么时候跑：改了 _base/components.base.css 之后跑一次，所有正式风格自动同步。
+_base/components.base.css 本身不会被修改。
 """
 import os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STYLES = os.path.dirname(HERE)
-MASTER = '浅色悬浮-青绿'
+BASE_CSS = os.path.join(STYLES, '_base', 'components.base.css')
 MARK = '/* ================= 风格专属覆盖（本标记以下由各风格自行维护，sync_components.py 会原样保留） ================= */'
 
 # —— 写死值 → 变量。按顺序替换，先长后短、先具体后笼统 ——
@@ -87,7 +87,7 @@ def tokenize(css):
 
 
 def master_body():
-    src = open(os.path.join(STYLES, MASTER, 'components.css'), encoding='utf8').read()
+    src = open(BASE_CSS, encoding='utf8').read()
     body = src.split('============================================================ */', 1)[1].lstrip('\r\n')
     return tokenize(body)
 
@@ -96,17 +96,17 @@ def header(name):
     return ('/* ============================================================\n'
             f'   风格：{name} · 组件样式 components.css\n'
             '   依赖：同目录 tokens.css 必须先加载。\n'
-            '   结构：上半部分由 _工具/sync_components.py 从「浅色悬浮-青绿」母版自动生成（写死色已替换为变量），\n'
-            '         类名与母版完全一致，原型换风格只需换这两份 css；\n'
+            '   结构：上半部分由 _工具/sync_components.py 从「_base/components.base.css」唯一基座自动生成（写死色已替换为变量），\n'
+            '         类名与基座完全一致，原型换风格只需换这两份 css；\n'
             '         下半部分「风格专属覆盖」是本风格独有的差异，手工维护。\n'
-            '   不要直接改上半部分：改母版后重新运行 sync_components.py。\n'
+            '   不要直接改上半部分：改 _base/components.base.css 后重新运行 sync_components.py。\n'
             '   ============================================================ */\n')
 
 
 def targets():
     for d in sorted(os.listdir(STYLES)):
         p = os.path.join(STYLES, d)
-        if d == MASTER or d.startswith(('_', '.')) or not os.path.isdir(p):
+        if d.startswith(('_', '.')) or not os.path.isdir(p):
             continue
         if os.path.exists(os.path.join(p, 'tokens.css')):
             yield d, p

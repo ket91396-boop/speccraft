@@ -1,10 +1,10 @@
 /* ============================================================
    风格：精雕素白-晴蓝 · 组件样式 components.css
    依赖：同目录 tokens.css 必须先加载。
-   结构：上半部分由 _工具/sync_components.py 从「浅色悬浮-青绿」母版自动生成（写死色已替换为变量），
-         类名与母版完全一致，原型换风格只需换这两份 css；
+   结构：上半部分由 _工具/sync_components.py 从「_base/components.base.css」唯一基座自动生成（写死色已替换为变量），
+         类名与基座完全一致，原型换风格只需换这两份 css；
          下半部分「风格专属覆盖」是本风格独有的差异，手工维护。
-   不要直接改上半部分：改母版后重新运行 sync_components.py。
+   不要直接改上半部分：改 _base/components.base.css 后重新运行 sync_components.py。
    ============================================================ */
 *{box-sizing:border-box;margin:0;padding:0;scrollbar-width:thin;scrollbar-color:var(--line-h) transparent}
 *::-webkit-scrollbar{width:10px;height:10px}
@@ -497,13 +497,13 @@ kbd{font:11px var(--mono);border:1px solid var(--line);border-bottom-width:2px;b
 .ai-screen-frame{position:relative;aspect-ratio:16/10;border-radius:14px;border:1px solid var(--line);background:var(--surface-2);overflow:hidden}
 
 /* ================= 风格专属覆盖（本标记以下由各风格自行维护，sync_components.py 会原样保留） ================= */
-/* 精雕素白-晴蓝：斜线底纹 + 虚线架构分割 + 1px 细线环与 6 级超漫反射阴影 + 晴空蓝胶囊主操作 */
+/* 精雕素白-晴蓝：斜线建筑底纹 + 1px dashed 架构分隔 + 悬浮圆角主面板 + 纯白细线环卡片 + 999px 晴空蓝胶囊主操作 */
 *{scrollbar-color:#D5D8DD transparent}
 *::-webkit-scrollbar-thumb{background:#D5D8DD;background-clip:content-box}
 *::-webkit-scrollbar-thumb:hover{background:#B8BCC2;background-clip:content-box}
-body{background:repeating-linear-gradient(-45deg,transparent 0 10px,var(--stripe) 10px 11px),var(--bg);letter-spacing:-.01em;font-feature-settings:"cv11","ss01"}
+body{background-color:var(--bg);background-image:repeating-linear-gradient(-45deg,transparent 0 10px,var(--stripe) 10px 11px);letter-spacing:-.01em;font-feature-settings:"cv11","ss01"}
 .side{background:var(--panel);border-right:1px dashed var(--line)}
-.brand .logo{filter:none}
+.brand .logo,img,.kpi .spark{filter:none}
 .nav a{height:32px;border-radius:7px;font-size:12.5px;transition:background .14s cubic-bezier(.23,1,.32,1),color .14s,box-shadow .14s}
 .nav a:hover{background:var(--hover);color:var(--ink)}
 .nav a.on{background:var(--surface);color:var(--ink);font-weight:550;box-shadow:0 0 0 1px var(--line-h),var(--sh-sm)}
@@ -517,16 +517,16 @@ body{background:repeating-linear-gradient(-45deg,transparent 0 10px,var(--stripe
 .btn{height:32px;padding:0 13px;border-radius:8px;border:0;background:var(--surface);color:var(--ink);font-size:12.5px;font-weight:500;box-shadow:0 0 0 1px var(--line-h),var(--sh-sm);transition:transform .15s cubic-bezier(.23,1,.32,1),background-color .15s,box-shadow .15s,color .15s}
 .btn:hover{background:var(--surface-2);box-shadow:0 0 0 1px #D2D5DA,var(--sh-sm)}
 .btn:active{transform:scale(.96)}
-.btn.primary{border-radius:999px;padding:0 15px;background:var(--brand);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 1px 2px var(--btn-primary-sh)}
-.btn.primary:hover{background:var(--brand-d);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 1px 3px var(--btn-primary-sh)}
-.btn.ghost{background:transparent;box-shadow:none;color:var(--ink-2)}
+.btn.primary{border-radius:999px;padding:0 15px;border:0;background:var(--btn-primary-bg);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 1px 2px var(--btn-primary-sh)}
+.btn.primary:hover{background:var(--btn-primary-bg-h);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),0 1px 3px var(--btn-primary-sh)}
+.btn.ghost{border:0;background:transparent;box-shadow:none;color:var(--ink-2)}
 .btn.ghost:hover{background:var(--hover);color:var(--ink);box-shadow:none}
 .btn.sm{height:27px;padding:0 11px;font-size:12px;border-radius:7px}
 .btn.primary.sm{border-radius:999px;padding:0 12px}
-.btn.on{background:var(--brand-bg);color:var(--brand-d);box-shadow:0 0 0 1px var(--brand-line)}
-.btn.danger{color:var(--error);background:var(--surface);box-shadow:0 0 0 1px var(--error-line),var(--sh-sm)}
+.btn.on{border:0;background:var(--brand-bg);color:var(--brand-d);box-shadow:0 0 0 1px var(--brand-line)}
+.btn.danger{border:0;color:var(--error);background:var(--surface);box-shadow:0 0 0 1px var(--error-line),var(--sh-sm)}
 .btn.danger:hover{background:var(--error-bg);box-shadow:0 0 0 1px var(--error-line)}
-.btn.danger.solid{border-radius:999px;background:var(--error);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 1px 2px rgba(227,71,76,.28)}
+.btn.danger.solid{border-radius:999px;border:0;background:var(--error);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 1px 2px rgba(227,71,76,.28)}
 .iconbtn{width:28px;height:28px;border-radius:8px;color:var(--ink-3)}
 .iconbtn:hover{background:var(--hover);color:var(--ink)}
 .card{border-radius:10px;border:1px solid var(--line);background:var(--surface);box-shadow:var(--sh-card)}
@@ -542,7 +542,7 @@ body{background:repeating-linear-gradient(-45deg,transparent 0 10px,var(--stripe
 .tbl tbody tr:hover{background:var(--surface-2)}
 .tbl .table-main-name{font-weight:550;letter-spacing:-.01em}
 .table-row-actions .tra-action{border-radius:6px;font-size:12px}
-.table-row-actions .tra-primary{color:var(--brand-d)}
+.table-row-actions .tra-primary{color:var(--brand-d);text-decoration:none}
 .list .li,.list-r .it{padding:10px 12px;margin:0;border-radius:0;border-bottom:1px solid var(--line-2);transition:background .12s}
 .list .li:last-child,.list-r .it:last-child{border-bottom:0}
 .list .li:hover,.list-r .it:hover{background:var(--surface-2)}
@@ -573,9 +573,10 @@ textarea.input{height:auto;padding:8px 11px}
 .pop,.selmenu{border-radius:10px;border:1px solid var(--line);box-shadow:var(--shadow-lg);padding:4px}
 .pop .mi,.selmenu .si{border-radius:6px;font-size:12.5px;padding:7px 9px}
 .toast{border-radius:999px;padding:9px 16px;font-size:12.5px}
-.avatar{background:linear-gradient(135deg,#3BA0FF,#0285FF)}
+.avatar{background:linear-gradient(135deg,var(--brand-2),var(--brand))}
 .rkn.t{background:var(--brand)}
 .ai-box{border-radius:10px;border-style:dashed}
+.empty .art{border:0;background:transparent;border-radius:0}
 kbd{border-radius:5px;background:var(--surface-2);border-color:var(--line-h);border-bottom-width:1px}
 /* beautifului.dev Records Table 与 8 色低饱和粉彩胶囊标签 */
 .records-stage{background:var(--canvas);border-radius:14px;padding:12px;box-shadow:0 0 0 1px var(--line)}

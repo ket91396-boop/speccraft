@@ -39,7 +39,7 @@ export function loadManifest(distDir = DIST_DIR) {
 }
 
 /**
- * Resolves a style ID or legacy alias (e.g. `light-float-blue` -> `{ styleId: 'light-float-teal', accentId: 'tech-blue' }`).
+ * Resolves a style ID or legacy alias (e.g. `light-float-blue` -> `{ styleId: 'crafted-studio-blue', accentId: 'sky' }`).
  */
 export function resolveStyleId(id, distDir = DIST_DIR) {
   const manifest = loadManifest(distDir);
@@ -49,7 +49,7 @@ export function resolveStyleId(id, distDir = DIST_DIR) {
 }
 
 /**
- * Lists all 15 style entries from `manifest.json`.
+ * Lists all canonical style entries from `manifest.json`.
  */
 export function listStyles(distDir = DIST_DIR) {
   return loadManifest(distDir).styles;

@@ -92,7 +92,7 @@ function buildLlmsTxt({ manifest, stylesMeta, templatesList }) {
     '- `speccraft export` — Export Tailwind v4 / CSS Variables / W3C Design Tokens',
     '- `speccraft theme` — Switch style or accent preset',
     '',
-    '## 15 Style Themes',
+    `## ${manifest.counts.styles} Style Themes`,
     ...stylesMeta.map(
       (s) =>
         `- \`${s.id}\` (${s.name}) [${s.sourceType}, ${s.isDark ? 'dark' : 'light'}] — accents: ${s.accents.map((a) => a.id).join(', ')} — \`styles/${s.id}/tokens.css\``
