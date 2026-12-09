@@ -6,6 +6,7 @@ const webRoot = __dirname
 const uiSpecDir = path.resolve(webRoot, '../UI设计规范')
 
 export default defineConfig({
+  base: './',
   plugins: [react()],
   publicDir: 'public',
   server: {

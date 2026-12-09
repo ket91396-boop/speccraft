@@ -309,11 +309,11 @@ ${style.forbidden.map((f) => `- ${f}`).join('\n')}`
         <div className="ed-ai-foot">
           <span className="hint" style={{ fontSize: 12 }}>
             {tool.tagline} · {style.name} ·{' '}
-            <a href="/registry/manifest.json" target="_blank" rel="noreferrer" className="ed-link">
+            <a href="./registry/manifest.json" target="_blank" rel="noreferrer" className="ed-link">
               manifest.json
             </a>
             {' · '}
-            <a href="/llms.txt" target="_blank" rel="noreferrer" className="ed-link">
+            <a href="./llms.txt" target="_blank" rel="noreferrer" className="ed-link">
               llms.txt
             </a>
           </span>

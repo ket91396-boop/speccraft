@@ -12,7 +12,7 @@ on:
         default: true
         type: boolean
       publish_npmjs:
-        description: Publish @ket91396-boop/* packages to npmjs.org (requires NPM_TOKEN)
+        description: Publish @ket91396-boop/* packages to npmjs.org (requires NPM_TOKEN secret)
         required: false
         default: false
         type: boolean
@@ -35,7 +35,7 @@ jobs:
       - name: Verify contracts & skills
         run: |
           npm run verify:contracts
-          node skills/validate-skills.mjs
+          npm run verify:skills
 
       - name: Build & test @speccraft/* workspaces
         run: |
@@ -57,11 +57,16 @@ jobs:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/release.mjs --publish --scope @ket91396-boop --registry https://npm.pkg.github.com --skip-tests
 
-      - name: Publish @ket91396-boop/* to npmjs.org (optional)
-        if: (startsWith(github.ref, 'refs/tags/v') || inputs.publish_npmjs == true) && secrets.NPM_TOKEN != ''
+      - name: Publish @ket91396-boop/* to npmjs.org (when NPM_TOKEN secret exists)
+        if: startsWith(github.ref, 'refs/tags/v') || inputs.publish_npmjs == true
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: node scripts/release.mjs --publish --scope @ket91396-boop --registry https://registry.npmjs.org --skip-tests
+        run: |
+          if [ -n "$NODE_AUTH_TOKEN" ]; then
+            node scripts/release.mjs --publish --scope @ket91396-boop --registry https://registry.npmjs.org --skip-tests
+          else
+            echo "NPM_TOKEN secret not configured; skipping npmjs.org publish."
+          fi
 
       - name: Create GitHub Release
         if: startsWith(github.ref, 'refs/tags/v')
@@ -69,4 +74,4 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           TAG="${GITHUB_REF#refs/tags/}"
-          gh release create "$TAG" --generate-notes --title "SpecCraft $TAG"
+          gh release create "$TAG" --generate-notes --title "SpecCraft $TAG" || echo "Release $TAG already exists"

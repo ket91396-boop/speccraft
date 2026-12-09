@@ -545,10 +545,10 @@ export function AiEngineCompareStage({
       <div className="sc-compare-footer">
         <span className="hint" style={{ fontSize: 12.5 }}>
           线上站点同时挂载机器可读 Registry：
-          <a href="/registry/manifest.json" target="_blank" rel="noreferrer" className="ed-link" style={{ marginLeft: 8 }}>
+          <a href="./registry/manifest.json" target="_blank" rel="noreferrer" className="ed-link" style={{ marginLeft: 8 }}>
             /registry/manifest.json
           </a>
-          <a href="/llms.txt" target="_blank" rel="noreferrer" className="ed-link" style={{ marginLeft: 12 }}>
+          <a href="./llms.txt" target="_blank" rel="noreferrer" className="ed-link" style={{ marginLeft: 12 }}>
             /llms.txt
           </a>
         </span>
