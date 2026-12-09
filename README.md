@@ -55,10 +55,13 @@ speccraft build --clean --out dist/clean.html
 speccraft export tokens --style crafted-studio-blue --format all --out src/styles
 ```
 
-**方式 2：从 GitHub Packages 安装（已随 `v0.1.0` 发布）**
+**方式 2：从 npm / GitHub Packages 安装**
 
 ```bash
-# 在 ~/.npmrc 绑定 @ket91396-boop scope 到 GitHub Packages 并配置 GitHub read:packages Token 后：
+# 1) 公网 npmjs.org（在仓库配置 NPM_TOKEN 并运行 release workflow 发包后可零配置直跑）：
+npx @ket91396/cli init release-console --style crafted-studio-blue --template list-detail-workbench
+
+# 2) GitHub Packages（已随 v0.1.0 发布）：
 npm config set @ket91396-boop:registry https://npm.pkg.github.com
 npx @ket91396-boop/cli init release-console --style crafted-studio-blue --template list-detail-workbench
 ```

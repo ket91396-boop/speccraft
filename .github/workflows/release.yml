@@ -9,12 +9,12 @@ on:
       publish_github_packages:
         description: Publish @ket91396-boop/* packages to GitHub Packages
         required: false
-        default: true
+        default: false
         type: boolean
       publish_npmjs:
-        description: Publish @ket91396-boop/* packages to npmjs.org (requires NPM_TOKEN secret)
+        description: Publish @ket91396/* packages to npmjs.org (requires NPM_TOKEN secret)
         required: false
-        default: false
+        default: true
         type: boolean
 
 jobs:
@@ -48,23 +48,28 @@ jobs:
           npm ci
           npm run build
 
-      - name: Pack dry-run scoped packages (@ket91396-boop/*)
-        run: node scripts/release.mjs --dry-run --scope @ket91396-boop --skip-tests
+      - name: Pack dry-run scoped packages (@ket91396/*)
+        env:
+          NPM_SCOPE: ${{ vars.NPM_SCOPE || '@ket91396' }}
+        run: node scripts/release.mjs --dry-run --scope "$NPM_SCOPE" --skip-tests
 
       - name: Publish @ket91396-boop/* to GitHub Packages
-        if: startsWith(github.ref, 'refs/tags/v') || inputs.publish_github_packages == true
+        if: startsWith(github.ref, 'refs/tags/v') || github.event.inputs.publish_github_packages == 'true'
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/release.mjs --publish --scope @ket91396-boop --registry https://npm.pkg.github.com --skip-tests
 
-      - name: Publish @ket91396-boop/* to npmjs.org (when NPM_TOKEN secret exists)
-        if: startsWith(github.ref, 'refs/tags/v') || inputs.publish_npmjs == true
+      - name: Publish @ket91396/* to npmjs.org (when NPM_TOKEN secret exists)
+        if: startsWith(github.ref, 'refs/tags/v') || github.event.inputs.publish_npmjs == 'true'
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-          NPM_SCOPE: ${{ vars.NPM_SCOPE || '@ket91396-boop' }}
+          NPM_SCOPE: ${{ vars.NPM_SCOPE || '@ket91396' }}
         run: |
           if [ -n "$NODE_AUTH_TOKEN" ]; then
-            node scripts/release.mjs --publish --scope "$NPM_SCOPE" --registry https://registry.npmjs.org --skip-tests
+            TMP_NPMRC="$(mktemp)"
+            trap 'rm -f "$TMP_NPMRC"' EXIT
+            printf '//registry.npmjs.org/:_authToken=%s\nregistry=https://registry.npmjs.org/\n' "$NODE_AUTH_TOKEN" > "$TMP_NPMRC"
+            NPM_CONFIG_USERCONFIG="$TMP_NPMRC" node scripts/release.mjs --publish --scope "$NPM_SCOPE" --registry https://registry.npmjs.org --skip-tests
           else
             echo "NPM_TOKEN secret not configured; skipping npmjs.org publish."
           fi

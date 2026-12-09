@@ -1,18 +1,36 @@
+import fs from 'node:fs';
+
 /**
  * Workspace + scoped package + monorepo fallback loader for `@speccraft/cli`.
- * Supports `@ket91396-boop/*` (scoped GitHub Packages / npm), `@speccraft/*`
- * (workspace install), and direct sibling paths (zero-install dev mode).
+ * Auto-detects its own published npm scope (e.g. `@ket91396` or `@ket91396-boop`)
+ * before trying `@speccraft/*` and sibling monorepo paths.
  */
 
 const cache = new Map();
 
-async function importWithFallback(packageNames, fallbackRelativePath) {
-  const cacheKey = packageNames[0];
-  if (cache.has(cacheKey)) {
-    return cache.get(cacheKey);
+function detectOwnScope() {
+  try {
+    const pkgPath = new URL('../package.json', import.meta.url);
+    const pkg = JSON.parse(fs.readFileSync(pkgPath, 'utf8'));
+    if (typeof pkg.name === 'string' && pkg.name.startsWith('@') && pkg.name.includes('/')) {
+      return pkg.name.slice(0, pkg.name.indexOf('/'));
+    }
+  } catch {
+    // Ignore and fall back to default candidate scopes
+  }
+  return null;
+}
+
+const OWN_SCOPE = detectOwnScope();
+const CANDIDATE_SCOPES = [...new Set([OWN_SCOPE, '@speccraft', '@ket91396', '@ket91396-boop'].filter(Boolean))];
+
+async function importWithFallback(shortName, fallbackRelativePath) {
+  if (cache.has(shortName)) {
+    return cache.get(shortName);
   }
   const promise = (async () => {
-    for (const pkgName of packageNames) {
+    for (const scope of CANDIDATE_SCOPES) {
+      const pkgName = `${scope}/${shortName}`;
       try {
         return await import(pkgName);
       } catch (err) {
@@ -24,22 +42,22 @@ async function importWithFallback(packageNames, fallbackRelativePath) {
     const fallbackUrl = new URL(fallbackRelativePath, import.meta.url).href;
     return await import(fallbackUrl);
   })();
-  cache.set(cacheKey, promise);
+  cache.set(shortName, promise);
   return promise;
 }
 
 export function loadRegistry() {
-  return importWithFallback(['@speccraft/registry', '@ket91396-boop/registry'], '../../registry/src/index.mjs');
+  return importWithFallback('registry', '../../registry/src/index.mjs');
 }
 
 export function loadRuntime() {
-  return importWithFallback(['@speccraft/runtime', '@ket91396-boop/runtime'], '../../runtime/src/index.mjs');
+  return importWithFallback('runtime', '../../runtime/src/index.mjs');
 }
 
 export function loadAuditor() {
-  return importWithFallback(['@speccraft/auditor', '@ket91396-boop/auditor'], '../../auditor/src/index.mjs');
+  return importWithFallback('auditor', '../../auditor/src/index.mjs');
 }
 
 export function loadDevBar() {
-  return importWithFallback(['@speccraft/devbar', '@ket91396-boop/devbar'], '../../devbar/src/index.mjs');
+  return importWithFallback('devbar', '../../devbar/src/index.mjs');
 }
