@@ -588,10 +588,27 @@ export function StyleNativeTable({ styleId, compact = false }: NativeProps) {
     return (
       <div style={{ border: '1px solid var(--line)', borderRadius: 10, background: 'var(--surface)', overflow: 'hidden' }}>
         {(compact ? events.slice(0, 2) : events).map((ev) => (
-          <div key={ev.time} className={`logline ${ev.lv === 'ERROR' ? '故障' : ev.lv === 'WARN' ? '警告' : ''}`} style={{ gridTemplateColumns: '94px 58px 1fr' }}>
-            <span className="t">{ev.time}</span>
+          <div
+            key={ev.time}
+            style={{
+              display: 'grid',
+              gridTemplateColumns: '94px 58px 1fr',
+              gap: 10,
+              alignItems: 'center',
+              padding: '8px 12px',
+              borderBottom: '1px solid var(--line-2)',
+              borderLeft: `3px solid ${
+                ev.lv === 'ERROR' ? 'var(--error)' : ev.lv === 'WARN' ? 'var(--warn)' : 'transparent'
+              }`,
+              fontFamily: 'var(--mono)',
+              fontSize: 12
+            }}
+          >
+            <span style={{ color: 'var(--ink-3)' }}>{ev.time}</span>
             <span className={`lv ${ev.lv}`}>{ev.lv}</span>
-            <span className="m">{ev.svc} · {ev.msg}</span>
+            <span style={{ color: 'var(--ink)', minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+              {ev.svc} · {ev.msg}
+            </span>
           </div>
         ))}
       </div>

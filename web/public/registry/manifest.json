@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "registryVersion": "0.1.0",
-  "generatedAt": "2026-12-09T02:22:52.934Z",
+  "generatedAt": "2026-12-09T06:21:09.248Z",
   "sourceHashes": {
     "catalogAlignment": "d5c5c7972b129e9e661f5144fd2cdb84d9c48820f799f5280116f086f62b187a",
     "globalRulesMd": "109b8dfb16fc53c4bd16e0a56b189aff36b5e1b139e9269ca471230c9076f1af",
@@ -10,7 +10,7 @@
     "rulesTs": "4f560879722a5bc5dfb38cc4d36c0ebbebeabbc3be4d4c04db486ab9b5756c82",
     "componentsCatalogTs": "9552013a26dc59a9659ccb08f93ad1cea5da84a69d4cf00b227ff0270df6b778",
     "templatesTs": "07e0b8e9c6ea0bdc77120b5cfa669012154b773b5417f9a789a4db455f86ba92",
-    "upstreamStylesDir": "72f281b0e352fc27c67807efc8bfe592e1da1c260d922caca38b7d61eefa930b"
+    "upstreamStylesDir": "f7020dc59e488506584a765d16350036c5aa5d45a8408096100f40d8766efb2c"
   },
   "counts": {
     "styles": 15,

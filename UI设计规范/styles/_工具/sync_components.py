@@ -14,7 +14,7 @@
   python3 sync_components.py --check  # 只检查：变量是否都在 tokens.css 里定义、是否残留青绿色
 
 什么时候跑：改了青绿母版的 components.css 之后跑一次，所有风格自动同步。
-青绿母版本身不会被修改（它与原型逐字一致）。
+青绿母版本身不会被修改。
 """
 import os, re, sys
 

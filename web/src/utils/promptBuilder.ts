@@ -161,19 +161,16 @@ export function buildCombinedPrompt(options: CombinedPromptOptions): string {
 
     const dedicated = hasDedicatedStyleFolder(style)
     const folderPath = `UI设计规范/styles/${style.folderName}`
-    const annotationStep = options.selectedRuleIds.includes('annotation')
-      ? `${dedicated ? '4' : '4'}. \`UI设计规范/01-批注与PRD规范.md\`\n`
-      : ''
 
     const step1 = dedicated
       ? `1. \`UI设计规范/README.md\`
 2. \`UI设计规范/00-全局规则.md\`
 3. \`${folderPath}/风格说明.md\`
-${annotationStep}`
+`
       : `1. \`UI设计规范/README.md\`
 2. \`UI设计规范/00-全局规则.md\`
 3. 基础结构样式目录参考 \`${folderPath}/风格说明.md\`（「${style.name}」无独立本地样式目录，以下方内置视觉描述与 CSS 变量为准）
-${annotationStep}`
+`
 
     const accentNote = isDefaultAccent
       ? ''

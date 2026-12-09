@@ -41,7 +41,7 @@ cd ../release-console
 
 # 按需查看风格、切换 15 套皮肤，或从已发布官网热更新皮肤资产
 speccraft list styles --json
-speccraft theme linear-dark
+speccraft theme minimal-bw
 speccraft upgrade --registry-url https://ket91396-boop.github.io/speccraft/registry
 
 # 静态 + 无头 Chrome 真机规范体检（退出码 0 才算过关）
@@ -94,9 +94,9 @@ npx @ket91396-boop/cli init release-console --style crafted-studio-blue --templa
 
 下方两张截图均由本仓 `speccraft init → audit → build → DevBar 实时换肤` 在真实无头 Chrome 中全链路自动采集：
 
-| 默认亮色皮肤（`crafted-studio-blue` + DevBar 评审面板） | 现场一键切换暗色皮肤（`linear-dark` · 零硬编码色破绽） |
+| 精雕素白 · Beautiful UI（`crafted-studio-blue` + DevBar 评审面板） | 现场一键切换极简黑白 · Vercel Geist（`minimal-bw` · 同构零破绽） |
 | :---: | :---: |
-| ![SpecCraft 亮色工作台实机截图](web/public/showcase/release-console-light.png) | ![SpecCraft 暗黑工作台实机截图](web/public/showcase/release-console-dark.png) |
+| ![SpecCraft 精雕素白工作台实机截图](web/public/showcase/release-console-light.png) | ![SpecCraft 极简黑白工作台实机截图](web/public/showcase/release-console-minimal-bw.png) |
 
 ---
 

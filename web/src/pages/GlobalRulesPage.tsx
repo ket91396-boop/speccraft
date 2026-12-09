@@ -1,10 +1,9 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useMemo, useState } from 'react'
 import {
   CheckCircle2,
   ChevronDown,
   ChevronRight,
   Copy,
-  MoreHorizontal,
   Pencil,
   Plus,
   RotateCcw,
@@ -79,8 +78,7 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
   const [collapsedGroups, setCollapsedGroups] = useState<Record<string, boolean>>({})
   const [expandedRuleIds, setExpandedRuleIds] = useState<Record<string, boolean>>({})
 
-  // 可视化对比卡片交互态（正例 ··· 菜单与筛选条零高度对比开关）
-  const [goodMenuOpen, setGoodMenuOpen] = useState(false)
+  // 可视化对比卡片交互态（筛选条零高度对比开关）
   const [filterBarHasChip, setFilterBarHasChip] = useState(false)
 
   // 新增 / 编辑弹窗状态
@@ -93,12 +91,6 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
   // 删除二次确认弹窗状态
   const [deleteTarget, setDeleteTarget] = useState<GlobalRuleItem | null>(null)
 
-  useEscLayer(goodMenuOpen, {
-    id: 'gr-demo-more-menu',
-    priority: 70,
-    close: () => setGoodMenuOpen(false)
-  })
-
   useEscLayer(editorOpen, {
     id: 'gr-custom-editor-modal',
     priority: 60,
@@ -110,13 +102,6 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
     priority: 62,
     close: () => setDeleteTarget(null)
   })
-
-  useEffect(() => {
-    if (!goodMenuOpen) return
-    const close = () => setGoodMenuOpen(false)
-    window.addEventListener('click', close)
-    return () => window.removeEventListener('click', close)
-  }, [goodMenuOpen])
 
   const customCount = useMemo(() => rules.filter((r) => r.isCustom).length, [rules])
 
@@ -322,7 +307,7 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
                 <span>错误做法</span>
               </div>
               <p className="gr-pane-caption">
-                操作列放置“查看详情”+ 4 个同色按钮 + 末尾箭头列，无主次且挤压标题空间。
+                操作列放置“查看详情”按钮且末尾保留纯 &gt; 箭头列，主名称不可点击。
               </p>
               <div className="gr-stage-box">
                 <div className="gr-mini-table">
@@ -335,8 +320,6 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
                     <div className="gr-mini-actions-bad">
                       <span className="gr-mini-btn-same">查看详情</span>
                       <span className="gr-mini-btn-same">编辑</span>
-                      <span className="gr-mini-btn-same">停用</span>
-                      <span className="gr-mini-btn-same">删除</span>
                       <ChevronRight style={{ width: 13, height: 13, color: 'var(--ink-3)' }} />
                     </div>
                   </div>
@@ -350,7 +333,7 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
                 <span>正确做法</span>
               </div>
               <p className="gr-pane-caption">
-                点击加粗主名称打开详情；操作列仅外露 1 主色 + 1 中性次操作，其余收入 ··· 菜单。
+                移除“查看详情”与纯箭头列；加粗主名称可点击/聚焦打开详情，操作列仅留业务动作。
               </p>
               <div className="gr-stage-box">
                 <div className="gr-mini-table">
@@ -368,67 +351,16 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
                       华东夜间限流规则
                     </button>
                     <div className="gr-mini-actions-good">
-                      <button
-                        type="button"
-                        className="gr-act-primary"
-                        onClick={() => showToast('执行主操作：发布')}
-                      >
-                        发布
-                      </button>
+                      <span style={{ fontSize: 11, color: 'var(--ink-3)', marginRight: 6 }}>
+                        点击名称进详情
+                      </span>
                       <button
                         type="button"
                         className="gr-act-secondary"
-                        onClick={() => showToast('执行次操作：编辑')}
+                        onClick={() => showToast('执行业务动作：编辑')}
                       >
                         编辑
                       </button>
-                      <button
-                        type="button"
-                        className="gr-act-more-btn"
-                        aria-label="更多操作"
-                        aria-expanded={goodMenuOpen}
-                        onClick={(e) => {
-                          e.stopPropagation()
-                          setGoodMenuOpen((v) => !v)
-                        }}
-                      >
-                        <MoreHorizontal style={{ width: 14, height: 14 }} />
-                      </button>
-                      {goodMenuOpen && (
-                        <div className="gr-more-menu" onClick={(e) => e.stopPropagation()}>
-                          <button
-                            type="button"
-                            className="gr-more-item"
-                            onClick={() => {
-                              setGoodMenuOpen(false)
-                              showToast('已复制策略配置')
-                            }}
-                          >
-                            复制配置
-                          </button>
-                          <button
-                            type="button"
-                            className="gr-more-item"
-                            onClick={() => {
-                              setGoodMenuOpen(false)
-                              showToast('已转派负责人')
-                            }}
-                          >
-                            转派负责人
-                          </button>
-                          <div className="gr-more-divider" />
-                          <button
-                            type="button"
-                            className="gr-more-item danger"
-                            onClick={() => {
-                              setGoodMenuOpen(false)
-                              showToast('危险操作需弹出二次确认弹窗')
-                            }}
-                          >
-                            删除策略
-                          </button>
-                        </div>
-                      )}
                     </div>
                   </div>
                 </div>
@@ -446,7 +378,7 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
                 <span>错误做法</span>
               </div>
               <p className="gr-pane-caption">
-                顶部挂着原型演示提示条，标题堆砌装饰 Emoji，使用 Test 1 / 张三 敷衍数据。
+                顶部挂着“原型演示 / 模拟数据”提示横幅，区块角标标着“演示数据”。
               </p>
               <div className="gr-stage-box">
                 <div className="gr-bad-banner">
@@ -454,16 +386,16 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
                 </div>
                 <div className="gr-mini-kpi-row">
                   <div className="gr-mini-kpi">
-                    <small>🚀 订单总数</small>
-                    <b>Test 1</b>
+                    <small>本周履约单</small>
+                    <b>1,284</b>
                   </div>
                   <div className="gr-mini-kpi">
-                    <small>✨ 负责人</small>
-                    <b>张三</b>
+                    <small>当班负责人</small>
+                    <b>陈思远</b>
                   </div>
                   <div className="gr-mini-kpi">
-                    <small>🎯 缺省转化</small>
-                    <b>0%</b>
+                    <small>口径标识</small>
+                    <b style={{ fontSize: 12, color: 'var(--error)' }}>演示数据</b>
                   </div>
                 </div>
               </div>
@@ -475,7 +407,7 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
                 <span>正确做法</span>
               </div>
               <p className="gr-pane-caption">
-                真实上线产品口径、真实业务编号与负责人、缺省指标显示 — 不补 0。
+                直接按真实上线产品口径呈现，不挂演示声明横幅或模拟数据角标。
               </p>
               <div className="gr-stage-box">
                 <div className="gr-mini-appbar">
@@ -677,14 +609,14 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
                 <span>错误做法</span>
               </div>
               <p className="gr-pane-caption">
-                最右柱子 Tooltip 飘出图表盖住标题；缺采时段被补成 0 误导均值判断。
+                缺采或无样本时段被自动补成 0，导致折线/柱图跌零并拉低均值判断。
               </p>
-              <div className="gr-stage-box" style={{ paddingTop: 18 }}>
+              <div className="gr-stage-box">
                 <div className="gr-mini-chart-card">
-                  <div style={{ fontSize: 11.5, fontWeight: 600, color: 'var(--ink)' }}>
-                    每小时履约订单量
+                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 11.5, color: 'var(--ink)' }}>
+                    <b>每小时履约订单量</b>
+                    <span style={{ color: 'var(--error)', fontFamily: 'var(--mono)' }}>12:00 缺采 = 0</span>
                   </div>
-                  <div className="gr-mini-tip overflow-bad">1,284（缺少主体与时间）</div>
                   <div className="gr-mini-chart-bars">
                     <div className="gr-mini-bar-col">
                       <div className="gr-mini-bar" style={{ height: '55%' }} />
@@ -715,17 +647,13 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
                 <span>正确做法</span>
               </div>
               <p className="gr-pane-caption">
-                Tooltip 完整钳制在图区内部并输出三段式信息；无样本时间桶显式展示 —。
+                无样本时间桶显式展示 — 并保留空白占位，不伪造 0 值。
               </p>
-              <div className="gr-stage-box" style={{ paddingTop: 18 }}>
+              <div className="gr-stage-box">
                 <div className="gr-mini-chart-card">
-                  <div style={{ fontSize: 11.5, fontWeight: 600, color: 'var(--ink)' }}>
-                    每小时履约订单量
-                  </div>
-                  <div className="gr-mini-tip clamped-good">
-                    <div>华东订单履约</div>
-                    <div style={{ opacity: 0.78 }}>12/06 14:00</div>
-                    <div style={{ fontWeight: 650 }}>1,284 单</div>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 11.5, color: 'var(--ink)' }}>
+                    <b>每小时履约订单量</b>
+                    <span style={{ color: 'var(--ink-3)', fontFamily: 'var(--mono)' }}>12:00 无样本：—</span>
                   </div>
                   <div className="gr-mini-chart-bars">
                     <div className="gr-mini-bar-col">
@@ -764,17 +692,19 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
                 <span>错误做法</span>
               </div>
               <p className="gr-pane-caption">
-                时间与统计无间距贴死成 10:40:1234 次超时；长报错直接穿出右侧白色卡片边框。
+                容器未限制 min-width: 0 与换行，长报错片段直接穿出右侧白色卡片边框。
               </p>
               <div className="gr-stage-box">
                 <div className="gr-overflow-bad-box">
                   <div className="gr-overflow-head">
-                    <span className="gr-overflow-tag">LOG-01</span>
+                    <span className="gr-overflow-tag">ERR-01</span>
                     <b>华东节点 04 上游握手超时</b>
                   </div>
-                  <div className="gr-meta-glued">
+                  <div className="gr-meta-spaced">
                     <span>gateway-prod-east-04</span>
+                    <span>·</span>
                     <span>10:40:12</span>
+                    <span>·</span>
                     <span>34 次超时 / 3min</span>
                   </div>
                   <pre className="gr-pre-overflow-bad">
@@ -790,12 +720,12 @@ export function GlobalRulesPage({ styleId, accentId, onNavigate }: GlobalRulesPa
                 <span>正确做法</span>
               </div>
               <p className="gr-pane-caption">
-                元信息通过 gap 与圆点分隔；容器锁定 min-width: 0 + overflow-wrap: anywhere，文字严丝合缝贴合边框。
+                容器锁定 min-width: 0 + overflow-wrap: anywhere，长文本严丝合缝贴合边框。
               </p>
               <div className="gr-stage-box">
                 <div className="gr-overflow-good-box">
                   <div className="gr-overflow-head">
-                    <span className="gr-overflow-tag">LOG-01</span>
+                    <span className="gr-overflow-tag">ERR-01</span>
                     <b>华东节点 04 上游握手超时</b>
                   </div>
                   <div className="gr-meta-spaced">
