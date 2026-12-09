@@ -1,0 +1,13 @@
+# 仅保留构建所需的 web/ 与 UI设计规范/styles/，禁止把仓库外或无关本地文件上传到 Vercel
+.DS_Store
+node_modules
+dist
+.env
+.env.local
+.env.*.local
+supabase
+*.log
+.git
+.knodo
+.screenshot-images
+.workbuddy

@@ -1,0 +1,16 @@
+/* SpecCraft Accent Override: minimal-bw / vercel-blue (Geist 电光蓝) */
+:root,
+[data-sc-style="minimal-bw"][data-sc-accent="vercel-blue"] {
+  --brand: #0070F3;
+  --brand-d: #0051B3;
+  --brand-2: #3291FF;
+  --brand-bg: #EAF3FF;
+  --brand-line: #B8D6FF;
+  --brand-ring: rgba(0,112,243,.14);
+  --brand-sel: #EAF3FF;
+  --brand-on-dark: #3291FF;
+  --btn-primary-bg: #0070F3;
+  --btn-primary-bg-h: #005AD1;
+  --btn-primary-line: #0070F3;
+  --btn-primary-sh: rgba(0,112,243,.16);
+}

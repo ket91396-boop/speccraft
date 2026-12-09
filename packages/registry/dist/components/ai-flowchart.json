@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-flowchart",
+  "code": "89",
+  "title": "Flowchart Agent 条件工作流画布",
+  "subtitle": "点阵背景画布呈现 Trigger 触发节点与可点击内联胶囊的 If / Else If 条件链。",
+  "category": "AI 原生",
+  "ruleId": "ai-flowchart",
+  "highlights": [
+    "点阵画布",
+    "Trigger 连线",
+    "内联胶囊条件"
+  ],
+  "rules": [
+    "Agent 自动化规则与路由逻辑采用点阵网格背景画布（.ai-flow-canvas）承托节点卡片，建立清晰的空间层次。",
+    "首个 Trigger 触发器节点与后续 If / Else If 条件节点间采用清晰竖向连接线与节点徽章衔接。",
+    "条件句子中的字段、操作符与阈值全部做成可点击切换的内联胶囊标签，点击即切换常用值并实时刷新下方执行表达式预览。"
+  ],
+  "dontText": "Agent 条件路由只能让用户手写复杂的 YAML/JSON 表达式，节点间缺少空间连接引导与直观的点阵画布边界。",
+  "createPrompt": "使用 .ai-flow-canvas 点阵背景设计可视化 Agent 工作流，实现 Trigger 到 If/Else If 内联胶囊条件链。",
+  "refactorPrompt": "请参考 beautifului.dev #16 Flowchart 规范重绘 Agent 规则编排页：引入点阵背景、Trigger 连线卡片以及句子式内联胶囊条件选择器。",
+  "verifyChecks": [
+    "点击任意内联胶囊条件标签可循环或切换规则字段与值",
+    "支持新增 Else If 分支并实时输出对应逻辑表达式"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiFlowchartDemo"
+  }
+}

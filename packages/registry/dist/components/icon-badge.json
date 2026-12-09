@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "icon-badge",
+  "code": "05",
+  "title": "Avatar 头像叠层与 Badge 徽标",
+  "subtitle": "团队协作头像负边距叠层、状态正圆点防拉伸约束与 99+ 溢出数字角标。",
+  "category": "通用基础",
+  "ruleId": "icon-badge",
+  "highlights": [
+    "头像叠层",
+    "99+ 角标",
+    "防挤压圆点"
+  ],
+  "rules": [
+    "头像叠层（.av-group）超过 4 人时折叠为 +N 统计圆头像，每个头像带 2px var(--surface) 描边防止粘连。",
+    "所有状态小圆点必须设置固定宽高与 flex: 0 0 auto，禁止被 Flex 容器挤压成椭圆。",
+    "数字角标（.badge-num）超过 99 时自动显示 99+，0 条未读时隐藏角标不占视觉噪点。"
+  ],
+  "dontText": "状态圆点放在 flex 容器里被挤压成竖向椭圆；未读角标显示 1482 把按钮遮住一半。",
+  "createPrompt": "使用 .av-group 展示协作成员，使用 .badge-num 渲染未读计数并保证状态点严格正圆。",
+  "refactorPrompt": "请规范头像组与数字角标：限制头像叠层数量并加 2px 描边隔离，锁定全部状态圆点为正圆，数字超过 99 截断为 99+。",
+  "verifyChecks": [
+    "窄容器下状态点保持正圆不扁平",
+    "角标数字 > 99 显示 99+"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/GeneralDemos.tsx",
+    "exportName": "UnifiedIconBadgeDemo"
+  }
+}

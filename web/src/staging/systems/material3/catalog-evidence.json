@@ -1,0 +1,462 @@
+{
+  "url": "https://m3.material.io/components",
+  "title": "Components – Material Design 3",
+  "links": [
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/app-bars"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/badges"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/all-buttons"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/button-groups"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/buttons"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/extended-fab"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/fab-menu"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/floating-action-button"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/icon-buttons"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/segmented-buttons"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/split-button"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/cards"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/carousel"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/checkbox"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/chips"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/date-pickers"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/time-pickers"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/dialogs"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/divider"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/lists"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/loading-indicator"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/progress-indicators"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/menus"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/navigation-bar"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/navigation-drawer"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/navigation-rail"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/radio-button"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/scroll-fields"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/search"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/bottom-sheets"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/side-sheets"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/sliders"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/snackbar"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/switch"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/tabs"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/text-fields"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/toolbars"
+    },
+    {
+      "title": "",
+      "url": "https://m3.material.io/components/tooltips"
+    },
+    {
+      "title": "Button groupsButton groups organize buttons and add interactions between them",
+      "url": "https://m3.material.io/components/button-groups/overview"
+    },
+    {
+      "title": "ButtonsButtons prompt most actions in a UI",
+      "url": "https://m3.material.io/components/buttons/overview"
+    },
+    {
+      "title": "Extended FABsExtended floating action buttons (extended FABs) help people take primary actions",
+      "url": "https://m3.material.io/components/extended-fab/overview"
+    },
+    {
+      "title": "FAB menuThe floating action button (FAB) menu opens from a FAB to display multiple related actions",
+      "url": "https://m3.material.io/components/fab-menu/overview"
+    },
+    {
+      "title": "Floating action buttons (FABs)Floating action buttons (FABs) help people take primary actions",
+      "url": "https://m3.material.io/components/floating-action-button/overview"
+    },
+    {
+      "title": "Icon buttonsIcon buttons help people take actions with a single tap",
+      "url": "https://m3.material.io/components/icon-buttons/overview"
+    },
+    {
+      "title": "Segmented buttonsSegmented buttons help people select options, switch views, or sort elements",
+      "url": "https://m3.material.io/components/segmented-buttons/overview"
+    },
+    {
+      "title": "Split buttonsSplit buttons open a menu to give people more options related to an action",
+      "url": "https://m3.material.io/components/split-button"
+    },
+    {
+      "title": "Date pickersDate pickers let people select a date, or a range of dates",
+      "url": "https://m3.material.io/components/date-pickers/overview"
+    },
+    {
+      "title": "Time pickersTime pickers help people select and set a specific time",
+      "url": "https://m3.material.io/components/time-pickers/overview"
+    },
+    {
+      "title": "Loading indicatorLoading indicators show the progress of a process for a short wait time",
+      "url": "https://m3.material.io/components/loading-indicator/overview"
+    },
+    {
+      "title": "Progress indicatorsProgress indicators show the status of a process in real time",
+      "url": "https://m3.material.io/components/progress-indicators/overview"
+    },
+    {
+      "title": "Navigation barNavigation bars let people switch between UI views on smaller devices",
+      "url": "https://m3.material.io/components/navigation-bar/overview"
+    },
+    {
+      "title": "Navigation drawerNavigation drawers let people switch between UI views on larger devices",
+      "url": "https://m3.material.io/components/navigation-drawer/overview"
+    },
+    {
+      "title": "Navigation railNavigation rails let people switch between UI views on mid-sized devices",
+      "url": "https://m3.material.io/components/navigation-rail/overview"
+    },
+    {
+      "title": "Bottom sheetsBottom sheets show secondary content anchored to the bottom of the screen",
+      "url": "https://m3.material.io/components/bottom-sheets/overview"
+    },
+    {
+      "title": "Side sheetsSide sheets show secondary content anchored to the side of the screen",
+      "url": "https://m3.material.io/components/side-sheets/overview"
+    },
+    {
+      "title": "App barsApp bars are placed at the top of the screen to help people navigate through a product",
+      "url": "https://m3.material.io/components/app-bars/overview"
+    },
+    {
+      "title": "BadgesBadges show notifications, counts, or status information on navigation items and icons",
+      "url": "https://m3.material.io/components/badges/overview"
+    },
+    {
+      "title": "CardsCards display content and actions about a single subject",
+      "url": "https://m3.material.io/components/cards/overview"
+    },
+    {
+      "title": "CarouselCarousels show a collection of items that can be scrolled on and off the screen",
+      "url": "https://m3.material.io/components/carousel/overview"
+    },
+    {
+      "title": "CheckboxCheckboxes let users select one or more items from a list, or turn an item on or off",
+      "url": "https://m3.material.io/components/checkbox/overview"
+    },
+    {
+      "title": "ChipsChips help people enter information, make selections, filter content, or trigger actions",
+      "url": "https://m3.material.io/components/chips/overview"
+    },
+    {
+      "title": "DialogsDialogs provide important prompts in a user flow",
+      "url": "https://m3.material.io/components/dialogs/overview"
+    },
+    {
+      "title": "DividerDividers are thin lines that group content in lists or other containers",
+      "url": "https://m3.material.io/components/divider/overview"
+    },
+    {
+      "title": "ListsLists are continuous, vertical indexes of text and images",
+      "url": "https://m3.material.io/components/lists/overview"
+    },
+    {
+      "title": "MenusMenus display a list of choices on a temporary surface",
+      "url": "https://m3.material.io/components/menus/overview"
+    },
+    {
+      "title": "Radio buttonRadio buttons let people select one option from a set of options",
+      "url": "https://m3.material.io/components/radio-button/overview"
+    },
+    {
+      "title": "SearchSearch lets people enter a keyword or phrase to get relevant information",
+      "url": "https://m3.material.io/components/search/overview"
+    },
+    {
+      "title": "SlidersSliders allow users to make selections from a range of values",
+      "url": "https://m3.material.io/components/sliders/overview"
+    },
+    {
+      "title": "SnackbarSnackbars show short updates about app processes at the bottom of the screen",
+      "url": "https://m3.material.io/components/snackbar/overview"
+    },
+    {
+      "title": "SwitchSwitches toggle the selection of an item on and off",
+      "url": "https://m3.material.io/components/switch/overview"
+    },
+    {
+      "title": "TabsTabs organize content across different screens and views",
+      "url": "https://m3.material.io/components/tabs/overview"
+    },
+    {
+      "title": "Text fieldsText fields let users enter text into a UI",
+      "url": "https://m3.material.io/components/text-fields/overview"
+    },
+    {
+      "title": "ToolbarsToolbars display frequently used actions relevant to the current page",
+      "url": "https://m3.material.io/components/toolbars/overview"
+    },
+    {
+      "title": "TooltipsTooltips display brief labels or messages",
+      "url": "https://m3.material.io/components/tooltips/overview"
+    }
+  ],
+  "tokens": {
+    "--mio-theme-display-font-family": "\"Google Sans\", sans-serif",
+    "--mio-theme-v2-display-m-font-weight": "475",
+    "--mio-theme-v2-code-l-font-weight": "400",
+    "--mio-theme-v2-title-s-font-weight": "500",
+    "--mio-theme-v2-hero-sm-font-size": "60px",
+    "--mio-theme-v2-title-l-line-height": "30px",
+    "--mio-theme-v2-headline-s-letter-spacing": "0",
+    "--mio-theme-v2-display-m-font-variation-opsz": "18",
+    "--mio-theme-v2-label-m-font-family": "\"Google Sans Text\", sans-serif",
+    "--mio-theme-v2-headline-m-font-family": "\"Google Sans\", sans-serif",
+    "--mio-theme-v2-label-m-font-size": "12px",
+    "--mio-theme-v2-title-s-font-variation-GRAD": "0",
+    "--mio-theme-v2-title-m-font-size": "16px",
+    "--mio-theme-v2-title-l-font-family": "\"Google Sans Text\", sans-serif",
+    "--mio-theme-v2-hero-sm-line-height": "65px",
+    "--mio-theme-v2-body-s-font-size": "12px",
+    "--mio-theme-v2-display-l-line-height": "64px",
+    "--mio-theme-color-white": "#fff",
+    "--mio-theme-v2-label-s-font-variation-GRAD": "0",
+    "--mio-theme-v2-code-snippet-font-weight": "500",
+    "--mio-theme-v2-code-l-letter-spacing": "0",
+    "--mio-theme-v2-headline-m-font-weight": "475",
+    "--mio-theme-v2-display-xl-font-variation-GRAD": "0",
+    "--mio-theme-v2-title-s-font-size": "14px",
+    "--mio-theme-v2-label-m-font-weight": "500",
+    "--mio-theme-v2-label-m-letter-spacing": ".1px",
+    "--mio-theme-v2-body-s-font-variation-GRAD": "0",
+    "--mio-theme-color-scrim-video-control-pressed": "rgb(255 255 255 / 24%)",
+    "--mio-theme-v2-body-l-line-height": "24px",
+    "--mio-theme-v2-code-snippet-font-family": "\"Google Sans Mono\", sans-serif",
+    "--mio-theme-v2-body-l-letter-spacing": "0",
+    "--mio-theme-v2-label-s-font-size": "11px",
+    "--mio-theme-v2-title-m-font-variation-opsz": "17",
+    "--mio-theme-color-scrim-video-control": "rgb(255 255 255 / 12%)",
+    "--mio-theme-v2-label-m-line-height": "16px",
+    "--mio-theme-v2-title-l-letter-spacing": "0",
+    "--mio-theme-v2-hero-font-weight": "475",
+    "--mio-theme-v2-label-s-font-weight": "500",
+    "--mio-theme-v2-hero-sm-letter-spacing": "0",
+    "--mio-theme-v2-body-s-line-height": "16px",
+    "--mio-theme-v2-code-m-font-weight": "400",
+    "--mio-theme-text-font-family": "\"Google Sans Text\", sans-serif",
+    "--mio-theme-v2-code-snippet-font-size": "15px",
+    "--mio-theme-v2-code-m-font-size": "14px",
+    "--mio-theme-v2-label-l-font-family": "\"Google Sans Text\", sans-serif",
+    "--mio-theme-v2-display-m-letter-spacing": "0",
+    "--mio-theme-v2-headline-l-font-size": "32px",
+    "--mio-theme-v2-headline-l-font-variation-opsz": "18",
+    "--mio-theme-v2-label-l-font-size": "14px",
+    "--mio-theme-v2-display-xl-line-height": "96px",
+    "--mio-theme-v2-hero-sm-font-weight": "475",
+    "--mio-theme-v2-hero-md-letter-spacing": "0",
+    "--mio-theme-v2-display-m-font-family": "\"Google Sans\", sans-serif",
+    "--mio-theme-v2-headline-s-font-family": "\"Google Sans\", sans-serif",
+    "--mio-theme-v2-title-l-font-size": "22px",
+    "--mio-theme-v2-display-l-letter-spacing": "0",
+    "--mio-theme-v2-label-l-font-variation-GRAD": "0",
+    "--mio-theme-v2-code-m-letter-spacing": "0",
+    "--mio-theme-v2-display-m-font-variation-GRAD": "0",
+    "--mio-theme-v2-display-l-font-variation-opsz": "18",
+    "--mio-theme-v2-headline-s-line-height": "32px",
+    "--mio-theme-v2-code-l-font-family": "\"Google Sans Mono\", sans-serif",
+    "--mio-theme-v2-display-xl-font-weight": "475",
+    "--mio-theme-v2-body-m-letter-spacing": "0",
+    "--mio-theme-v2-headline-s-font-variation-GRAD": "0",
+    "--mio-theme-v2-body-l-font-variation-GRAD": "0",
+    "--mio-theme-v2-display-s-font-weight": "475",
+    "--mio-theme-v2-body-s-font-weight": "400",
+    "--mio-theme-v2-headline-s-font-variation-opsz": "18",
+    "--mio-theme-v2-label-s-font-family": "\"Google Sans Text\", sans-serif",
+    "--mio-theme-v2-body-l-font-size": "16px",
+    "--mio-theme-v2-title-m-letter-spacing": "0",
+    "--mio-theme-v2-label-s-line-height": "16px",
+    "--mio-theme-v2-code-l-line-height": "24px",
+    "--mio-theme-v2-title-s-font-family": "\"Google Sans Text\", sans-serif",
+    "--mio-theme-v2-headline-s-font-weight": "475",
+    "--mio-theme-color-black": "#000",
+    "--mio-theme-v2-body-m-font-variation-GRAD": "0",
+    "--mio-theme-v2-hero-font-size": "96px",
+    "--mio-theme-v2-display-s-font-variation-GRAD": "0",
+    "--mio-theme-v2-display-xl-letter-spacing": "0",
+    "--mio-theme-v2-title-m-font-variation-GRAD": "0",
+    "--mio-theme-v2-label-l-font-weight": "500",
+    "--mio-theme-v2-body-s-font-family": "\"Google Sans Text\", sans-serif",
+    "--mio-theme-v2-display-xl-font-variation-opsz": "18",
+    "--mio-theme-color-primary": "#9f86ff",
+    "--mio-theme-v2-title-l-font-variation-GRAD": "0",
+    "--mio-theme-v2-hero-md-font-size": "72px",
+    "--mio-theme-v2-display-xl-font-family": "\"Google Sans\", sans-serif",
+    "--mio-theme-v2-headline-l-font-family": "\"Google Sans\", sans-serif",
+    "--mio-theme-v2-body-m-font-variation-opsz": "17",
+    "--mio-theme-v2-label-l-font-variation-opsz": "17",
+    "--mio-theme-v2-hero-font-variation-GRAD": "0",
+    "--mio-theme-v2-body-s-font-variation-opsz": "17",
+    "--mio-theme-v2-display-s-line-height": "44px",
+    "--mio-theme-mono-font-family": "\"Google Sans Mono\", sans-serif",
+    "--mio-theme-v2-label-s-letter-spacing": ".1px",
+    "--mio-theme-color-on-surface": "#1f1f1f",
+    "--mio-theme-v2-headline-m-letter-spacing": "0",
+    "--mio-theme-v2-body-m-font-weight": "400",
+    "--mio-theme-v2-code-l-font-size": "16px",
+    "--mio-theme-v2-body-s-letter-spacing": ".1px",
+    "--mio-theme-v2-headline-l-font-variation-GRAD": "0",
+    "--mio-theme-v2-hero-font-variation-opsz": "18",
+    "--mio-theme-v2-title-s-line-height": "20px",
+    "--mio-theme-v2-display-l-font-size": "57px",
+    "--mio-theme-v2-body-m-font-family": "\"Google Sans Text\", sans-serif",
+    "--mio-theme-v2-headline-m-font-variation-opsz": "18",
+    "--mio-theme-v2-display-l-font-family": "\"Google Sans\", sans-serif",
+    "--mio-theme-v2-hero-font-family": "\"Google Sans\", sans-serif",
+    "--mio-theme-v2-hero-sm-font-family": "\"Google Sans\", sans-serif",
+    "--mio-theme-v2-title-l-font-variation-opsz": "17",
+    "--mio-theme-v2-code-snippet-line-height": "32px",
+    "--mio-theme-v2-headline-l-font-weight": "475",
+    "--mio-theme-v2-hero-sm-font-variation-GRAD": "0",
+    "--mio-theme-v2-display-m-font-size": "45px",
+    "--mio-theme-v2-headline-l-line-height": "40px",
+    "--mio-theme-v2-code-m-line-height": "20px",
+    "--mio-theme-v2-headline-m-font-size": "28px",
+    "--mio-theme-v2-display-s-font-variation-opsz": "18",
+    "--mio-theme-v2-title-m-font-family": "\"Google Sans Text\", sans-serif",
+    "--mio-theme-v2-title-s-letter-spacing": "0",
+    "--mio-theme-v2-hero-line-height": "1",
+    "--mio-theme-v2-display-xl-font-size": "88px",
+    "--mio-theme-v2-label-l-letter-spacing": "0",
+    "--mio-theme-v2-body-m-font-size": "14px",
+    "--mio-theme-v2-headline-s-font-size": "24px",
+    "--mio-theme-v2-body-l-font-weight": "400",
+    "--mio-theme-v2-hero-md-font-weight": "475",
+    "--mio-theme-v2-display-s-font-family": "\"Google Sans\", sans-serif",
+    "--mio-theme-v2-hero-md-font-family": "\"Google Sans\", sans-serif",
+    "--mio-theme-v2-label-m-font-variation-opsz": "17",
+    "--mio-theme-v2-headline-m-line-height": "36px",
+    "--mio-theme-v2-code-m-font-family": "\"Google Sans Mono\", sans-serif",
+    "--mio-theme-v2-title-l-font-weight": "400",
+    "--mio-theme-v2-title-m-font-weight": "500",
+    "--mio-theme-v2-hero-md-font-variation-opsz": "18",
+    "--mio-theme-v2-body-l-font-variation-opsz": "17",
+    "--mio-theme-v2-hero-sm-font-variation-opsz": "18",
+    "--mio-theme-v2-display-l-font-weight": "475",
+    "--mio-theme-v2-label-m-font-variation-GRAD": "0",
+    "--mio-theme-v2-body-l-font-family": "\"Google Sans Text\", sans-serif",
+    "--mio-theme-v2-display-s-font-size": "36px",
+    "--mio-theme-v2-label-l-line-height": "20px",
+    "--mio-theme-v2-body-m-line-height": "20px",
+    "--mio-theme-v2-title-s-font-variation-opsz": "17",
+    "--mio-theme-v2-hero-md-font-variation-GRAD": "0",
+    "--mio-theme-v2-headline-m-font-variation-GRAD": "0",
+    "--mio-theme-v2-headline-l-letter-spacing": "0",
+    "--mio-theme-google-symbol-font-family": "\"Google Symbols\"",
+    "--mio-theme-v2-title-m-line-height": "24px",
+    "--mio-theme-v2-display-s-letter-spacing": "0",
+    "--mio-theme-color-scrim-video-container": "rgb(31 31 31 / 64%)",
+    "--mio-theme-v2-hero-md-line-height": "80px",
+    "--mio-theme-v2-display-l-font-variation-GRAD": "0",
+    "--mio-theme-v2-label-s-font-variation-opsz": "17",
+    "--mio-theme-v2-hero-letter-spacing": "0",
+    "--mio-theme-v2-display-m-line-height": "52px"
+  }
+}

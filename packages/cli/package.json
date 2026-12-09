@@ -1,0 +1,47 @@
+{
+  "name": "@speccraft/cli",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "SpecCraft CLI (`speccraft`): init, single-file HTML build, theme switching, audit gate, and React/Tailwind export (W4).",
+  "keywords": ["speccraft", "cli", "prototyping", "design-system", "tailwind"],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md"
+  ],
+  "main": "./src/index.mjs",
+  "homepage": "https://github.com/ket91396-boop/speccraft#readme",
+  "bugs": {
+    "url": "https://github.com/ket91396-boop/speccraft/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ket91396-boop/speccraft.git",
+    "directory": "packages/cli"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./mcp-server": "./src/mcp-server.mjs"
+  },
+  "bin": {
+    "speccraft": "./bin/speccraft.js",
+    "speccraft-mcp": "./bin/speccraft-mcp.js"
+  },
+  "dependencies": {
+    "@speccraft/auditor": "^0.1.0",
+    "@speccraft/devbar": "^0.1.0",
+    "@speccraft/registry": "^0.1.0",
+    "@speccraft/runtime": "^0.1.0"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node test/cli.test.mjs"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "block-editor",
+  "code": "56",
+  "title": "BlockEditor 块级文档与多视图数据库",
+  "subtitle": "参考 Notion Blocks：支持 `/` 插入块（标题/待办/Callout）、Property 属性行及 Table/Board/List 视图切换。",
+  "category": "数据展示",
+  "ruleId": "block-editor",
+  "highlights": [
+    "斜杠 / 插入块",
+    "Property 属性行",
+    "Table/Board/List"
+  ],
+  "rules": [
+    "文档区弱化边框阴影，鼠标悬停块级段落显示极轻背景与快捷插入菜单（`/` 命令）。",
+    "支持在同一个数据源上无缝切换 Table 表格、Board 看板、List 清单三种视图。"
+  ],
+  "dontText": "每段块内容都套一个厚边框带阴影的卡片，丧失文档流阅读流畅感。",
+  "createPrompt": "构建「BlockEditor 块级文档与多视图数据库」组件时请严格遵守：\n1. 文档区弱化边框阴影，鼠标悬停块级段落显示极轻背景与快捷插入菜单（`/` 命令）。\n2. 支持在同一个数据源上无缝切换 Table 表格、Board 看板、List 清单三种视图。",
+  "refactorPrompt": "请按「BlockEditor 块级文档与多视图数据库」规范重构现有实现：\n1. 文档区弱化边框阴影，鼠标悬停块级段落显示极轻背景与快捷插入菜单（`/` 命令）。\n2. 支持在同一个数据源上无缝切换 Table 表格、Board 看板、List 清单三种视图。\n禁止出现：每段块内容都套一个厚边框带阴影的卡片，丧失文档流阅读流畅感。",
+  "verifyChecks": [
+    "支持点击 + 或 / 追加待办、高亮块等块级元素",
+    "待办勾选即时更新完成状态",
+    "Table/Board/List 三视图切换共用同一数据"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/DataDisplayDemos.tsx",
+    "exportName": "UnifiedBlockEditorDemo"
+  }
+}

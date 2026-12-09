@@ -1,0 +1,36 @@
+/* ============================================================
+   风格：瑞士直角-工业蓝 · 设计变量 tokens.css
+   用法：先引入本文件，再引入同目录 components.css。
+   灵感参考：IBM Carbon Design System — 0px 纯锐利直角 + 3px 左侧激活条 +
+            底线输入框 + 高密度精密数据网格。
+   ============================================================ */
+:root{
+  /* 底色与面板（IBM Gray 10 + White） */
+  --bg:#F4F4F4;--panel:#FFFFFF;--surface:#fff;--surface-2:#F4F4F4;
+  --line:#E0E0E0;--line-2:#EAEAEA;--line-h:#8D8D8D;--line-soft:rgba(22,22,22,.10);
+  --fill:#E0E0E0;--hover:#E8E8E8;--tint:rgba(22,22,22,.05);--tint-2:rgba(22,22,22,.09);
+  --glass:#FFFFFF;--glass-2:#F4F4F4;--scrim:rgba(22,22,22,.50);--tip-bg:#161616;
+  /* 文字（IBM Gray 100 / 70 / 60） */
+  --ink:#161616;--ink-2:#525252;--ink-3:#6F6F6F;--ink-4:#A8A8A8;
+  /* 主色：IBM Blue 60 */
+  --brand:#0F62FE;--brand-d:#0043CE;--brand-2:#4589FF;--brand-bg:#EDF5FF;--brand-line:#A6C8FF;
+  --brand-ring:rgba(15,98,254,.24);--brand-sel:#D0E2FF;--brand-on-dark:#78A9FF;
+  --btn-primary-bg:#0F62FE;--btn-primary-bg-h:#0353E9;--btn-primary-line:#0F62FE;--btn-primary-sh:transparent;
+  /* 氛围 */
+  --bg-glow-1:transparent;--bg-glow-2:transparent;--ai-line:#A6C8FF;--ai-a:#EDF5FF;--ai-b:#F4F4F4;
+  /* 状态色（Carbon Support Tokens） */
+  --fatal:#8A3FFC;--error:#DA1E28;--warn:#F1C21B;--info:#0072C3;--debug:#6F6F6F;
+  --fatal-bg:#F6F2FF;--error-bg:#FFF1F1;--warn-bg:#FCF4D6;--info-bg:#E5F6FF;--debug-bg:#E0E0E0;
+  --ok:#198038;--ok-bg:#DEFBE6;
+  --error-ink:#A2191F;--error-line:#FFB3B8;--warn-ink:#8E6A00;--warn-line:#F1C21B;--ok-line:#6FDC8C;
+  --incident-a:#FFF1F1;--incident-b:#FFFFFF;--incident-line:#FFB3B8;--mark:#FCF4D6;
+  /* 数字大屏 */
+  --bs-bg:#161616;--bs-glow-1:#002D9C;--bs-glow-2:#262626;--bs-title-1:#78A9FF;--bs-title-2:#FFFFFF;
+  --bs-line:#393939;--bs-orb:#0F62FE44;--bs-glow-text:rgba(15,98,254,.45);--bs-h3:#F4F4F4;
+  /* 字体与无阴影直觉 */
+  --mono:"IBM Plex Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --sans:"IBM Plex Sans","PingFang SC","HarmonyOS Sans SC",-apple-system,sans-serif;
+  --sh-sm:none;
+  --sh-card:none;
+  --shadow-lg:0 4px 16px rgba(0,0,0,.18);
+}

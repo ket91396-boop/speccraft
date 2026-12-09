@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "bottom-sheet",
+  "code": "61",
+  "title": "BottomSheet 底部上滑面板",
+  "subtitle": "参考 Material 3 Bottom Sheets：顶部拖拽指示条、半屏/全屏两档高度与平滑上滑入场。",
+  "category": "反馈与可视化",
+  "ruleId": "bottom-sheet",
+  "highlights": [
+    "拖拽手柄条",
+    "半屏/全屏切换",
+    "Esc 关闭"
+  ],
+  "rules": [
+    "顶部居中放置 32×4px 拖拽指示手柄条，明示支持展开至全屏或下滑收起。",
+    "模态 BottomSheet 带半透遮罩，非模态则允许操作背景内容同时保留底部面板。"
+  ],
+  "dontText": "桌面端宽屏列表详情强行使用占满底部的超宽 BottomSheet，应改用右侧 Drawer 抽屉。",
+  "createPrompt": "构建「BottomSheet 底部上滑面板」组件时请严格遵守：\n1. 顶部居中放置 32×4px 拖拽指示手柄条，明示支持展开至全屏或下滑收起。\n2. 模态 BottomSheet 带半透遮罩，非模态则允许操作背景内容同时保留底部面板。",
+  "refactorPrompt": "请按「BottomSheet 底部上滑面板」规范重构现有实现：\n1. 顶部居中放置 32×4px 拖拽指示手柄条，明示支持展开至全屏或下滑收起。\n2. 模态 BottomSheet 带半透遮罩，非模态则允许操作背景内容同时保留底部面板。\n禁止出现：桌面端宽屏列表详情强行使用占满底部的超宽 BottomSheet，应改用右侧 Drawer 抽屉。",
+  "verifyChecks": [
+    "支持半高与展开高两档切换",
+    "点击遮罩或关闭按钮收起",
+    "入场与退场平滑无闪烁"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FeedbackVizDemos.tsx",
+    "exportName": "UnifiedBottomSheetDemo"
+  }
+}

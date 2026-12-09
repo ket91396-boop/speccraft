@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-conversations",
+  "code": "74",
+  "title": "Conversations 多会话历史管理",
+  "subtitle": "按今天/近 7 天时间分组的会话列表，支持置顶会话、关键词检索与新建/删除线程。",
+  "category": "AI 原生",
+  "ruleId": "ai-conversations",
+  "highlights": [
+    "时间分组",
+    "置顶会话",
+    "搜索过滤"
+  ],
+  "rules": [
+    "会话列表按“置顶 / 今天 / 近 7 天”分组展示，新建对话按钮固定在侧栏顶部触手可及的位置。",
+    "支持关键词即时过滤历史会话标题，悬停单条会话才显现置顶与删除操作，避免常规列表布满图标噪点。"
+  ],
+  "dontText": "几十条历史对话无分组平铺，每行挂满置顶/编辑/删除彩色图标造成视觉噪点，折叠侧栏时图标对齐错乱。",
+  "createPrompt": "构建 AI 多会话侧栏时按时间分组，支持搜索、置顶、新建与删除会话。",
+  "refactorPrompt": "请参考 Ant Design X Conversations 规范优化 AI 会话侧栏：加入时间分组、置顶能力与悬停显现的轻量操作图标。",
+  "verifyChecks": [
+    "点击置顶后会话移入置顶分组",
+    "输入搜索关键词即时过滤历史会话"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiConversationsDemo"
+  }
+}

@@ -1,0 +1,16 @@
+# AGENTS.md — SpecCraft UI Generation & Verification Contract
+
+For any task involving UI prototypes, dashboards, forms, components, or design tokens in this repository:
+
+1. **Progressive Discovery**:
+   - Query available catalogs dynamically instead of guessing IDs:
+     - `speccraft list styles --json`
+     - `speccraft list templates --json`
+     - `speccraft list components --query <keyword> --json`
+     - `speccraft list rules --query <ruleId> --json`
+2. **Track Selection**:
+   - **Track A (`html`)**: Use `speccraft init` (`speccraft-prototype` skill) to scaffold `tokens.css`, `components.css`, `sc-runtime.js`, and a base template (`list-detail-workbench`, `ops-monitoring-dashboard`, `ai-copilot-workspace`, `rule-config-form`, `settings-rbac-center`, `workflow-approval-kanban`). Build preview via `speccraft build` and handoff via `speccraft build --clean`.
+   - **Track B (`react-tailwind`)**: Use `speccraft export tokens --format all` and `speccraft add <componentIds...> --target react-tailwind` (`speccraft-engineering` skill).
+3. **Mandatory Audit Gate**:
+   - Run `speccraft audit <target> --runtime --json` (or `--static-only --json` for TSX/CSS modules) before declaring the task complete.
+   - Exit code `0` = pass; `1` = fix violations per `fixPrompt` and re-run; `2` = fix target/CLI execution error.

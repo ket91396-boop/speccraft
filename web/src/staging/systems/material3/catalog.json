@@ -1,0 +1,401 @@
+{
+  "systemId": "material3",
+  "scope": "Google Material 3",
+  "auditComplete": true,
+  "entries": [
+    {
+      "title": "Button Groups",
+      "officialUrl": "https://m3.material.io/components/button-groups/overview",
+      "componentKey": "button-groups",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "button",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Buttons",
+      "officialUrl": "https://m3.material.io/components/buttons/overview",
+      "componentKey": "button",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "button",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Extended Fab",
+      "officialUrl": "https://m3.material.io/components/extended-fab/overview",
+      "componentKey": "extended-fab",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "extended-fab",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Fab Menu",
+      "officialUrl": "https://m3.material.io/components/fab-menu/overview",
+      "componentKey": "fab-menu",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "fab-menu",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Floating Action Button",
+      "officialUrl": "https://m3.material.io/components/floating-action-button/overview",
+      "componentKey": "floating-action-button",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "float-button",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Icon Buttons",
+      "officialUrl": "https://m3.material.io/components/icon-buttons/overview",
+      "componentKey": "icon-buttons",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "button",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Segmented Buttons",
+      "officialUrl": "https://m3.material.io/components/segmented-buttons/overview",
+      "componentKey": "tabs-segmented",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tabs-segmented",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Split Button",
+      "officialUrl": "https://m3.material.io/components/split-button",
+      "componentKey": "split-button",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "button",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Date Pickers",
+      "officialUrl": "https://m3.material.io/components/date-pickers/overview",
+      "componentKey": "date-picker",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "date-picker",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Time Pickers",
+      "officialUrl": "https://m3.material.io/components/time-pickers/overview",
+      "componentKey": "time-picker",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "time-picker",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Loading Indicator",
+      "officialUrl": "https://m3.material.io/components/loading-indicator/overview",
+      "componentKey": "skeleton-spin",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "skeleton-spin",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Progress Indicators",
+      "officialUrl": "https://m3.material.io/components/progress-indicators/overview",
+      "componentKey": "progress",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "progress",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Navigation Bar",
+      "officialUrl": "https://m3.material.io/components/navigation-bar/overview",
+      "componentKey": "bottom-bar",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "bottom-bar",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Navigation Drawer",
+      "officialUrl": "https://m3.material.io/components/navigation-drawer/overview",
+      "componentKey": "sidebar-nav",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "sidebar-nav",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Navigation Rail",
+      "officialUrl": "https://m3.material.io/components/navigation-rail/overview",
+      "componentKey": "navigation-rail",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "navigation-rail",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Bottom Sheets",
+      "officialUrl": "https://m3.material.io/components/bottom-sheets/overview",
+      "componentKey": "bottom-sheets",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "bottom-sheet",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Side Sheets",
+      "officialUrl": "https://m3.material.io/components/side-sheets/overview",
+      "componentKey": "drawer",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "drawer",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "App Bars",
+      "officialUrl": "https://m3.material.io/components/app-bars/overview",
+      "componentKey": "app-bars",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "app-bars",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Badges",
+      "officialUrl": "https://m3.material.io/components/badges/overview",
+      "componentKey": "icon-badge",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "icon-badge",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Cards",
+      "officialUrl": "https://m3.material.io/components/cards/overview",
+      "componentKey": "card-list",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "card-list",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Carousel",
+      "officialUrl": "https://m3.material.io/components/carousel/overview",
+      "componentKey": "carousel",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "carousel",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Checkbox",
+      "officialUrl": "https://m3.material.io/components/checkbox/overview",
+      "componentKey": "choice-controls",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "choice-controls",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Chips",
+      "officialUrl": "https://m3.material.io/components/chips/overview",
+      "componentKey": "tag-chip",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tag-chip",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Dialogs",
+      "officialUrl": "https://m3.material.io/components/dialogs/overview",
+      "componentKey": "modal",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "modal",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Divider",
+      "officialUrl": "https://m3.material.io/components/divider/overview",
+      "componentKey": "divider-space",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "divider-space",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Lists",
+      "officialUrl": "https://m3.material.io/components/lists/overview",
+      "componentKey": "card-list",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "m3-lists",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Menus",
+      "officialUrl": "https://m3.material.io/components/menus/overview",
+      "componentKey": "dropdown-menu",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "dropdown-menu",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Radio Button",
+      "officialUrl": "https://m3.material.io/components/radio-button/overview",
+      "componentKey": "choice-controls",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "choice-controls",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Search",
+      "officialUrl": "https://m3.material.io/components/search/overview",
+      "componentKey": "search-bar",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "search-bar",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Sliders",
+      "officialUrl": "https://m3.material.io/components/sliders/overview",
+      "componentKey": "slider-rate",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "slider-rate",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Snackbar",
+      "officialUrl": "https://m3.material.io/components/snackbar/overview",
+      "componentKey": "toast-message",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "toast-message",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Switch",
+      "officialUrl": "https://m3.material.io/components/switch/overview",
+      "componentKey": "choice-controls",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "choice-controls",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Tabs",
+      "officialUrl": "https://m3.material.io/components/tabs/overview",
+      "componentKey": "tabs-segmented",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tabs-segmented",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Text Fields",
+      "officialUrl": "https://m3.material.io/components/text-fields/overview",
+      "componentKey": "form",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "form",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Toolbars",
+      "officialUrl": "https://m3.material.io/components/toolbars/overview",
+      "componentKey": "toolbars",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "toolbar",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Tooltips",
+      "officialUrl": "https://m3.material.io/components/tooltips/overview",
+      "componentKey": "tooltip-popover",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tooltip-popover",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    }
+  ],
+  "implementedRegistryKeys": [
+    "button",
+    "choice-controls",
+    "tabs-segmented",
+    "float-button",
+    "extended-fab",
+    "fab-menu",
+    "slider-rate",
+    "tag-chip",
+    "toolbar",
+    "icon-badge",
+    "card-list",
+    "m3-lists",
+    "carousel",
+    "divider-space",
+    "search-bar",
+    "dropdown-menu",
+    "bottom-bar",
+    "sidebar-nav",
+    "app-bars",
+    "tooltip-popover",
+    "modal",
+    "toast-message",
+    "progress",
+    "skeleton-spin",
+    "drawer",
+    "bottom-sheet",
+    "time-picker",
+    "form",
+    "date-picker",
+    "navigation-rail"
+  ],
+  "complete": false,
+  "registryCount": 30
+}

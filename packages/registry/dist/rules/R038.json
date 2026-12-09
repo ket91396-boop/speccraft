@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R038",
+  "slugId": "gr-layout-no-page-per-feature",
+  "severity": "must",
+  "category": "布局与页面减法",
+  "markdownSection": "布局与页面减法",
+  "title": "删除元素同步清理父容器间距、边框与空状态残壳",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "按减法原则删掉重复标题、废弃按钮、底栏或提示条时，必须同时检查并移除其父容器的 padding、margin、border 与 min-height，不得在页面上留下空行、空边框或虚线白框。",
+  "dontSummary": "把卡片里的说明文字删掉了，结果原本包着它的浅灰带边框盒子还留在页面上变成一个空框。",
+  "doSummary": "删除元素的同时连带清理包裹它的空容器与多余间隔，让下方主体平滑上移。",
+  "fixPrompt": "请排查页面中被删减区域遗留的空容器、多余边框、固定高度与大块空白间距，一并清理干净。",
+  "antiExample": "把卡片里的说明文字删掉了，结果原本包着它的浅灰带边框盒子还留在页面上变成一个空框。"
+}

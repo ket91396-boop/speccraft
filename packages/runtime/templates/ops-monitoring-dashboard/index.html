@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-sc-app data-sc-style="crafted-studio-blue" data-sc-accent="sky">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>稳定性监控大盘 · 运营数据看板</title>
+  <link rel="stylesheet" href="../../../registry/dist/styles/crafted-studio-blue/tokens.css" />
+  <link rel="stylesheet" href="../../../registry/dist/styles/crafted-studio-blue/components.css" />
+  <style>
+    .sc-dot { width: 7px; height: 7px; min-width: 7px; max-width: 7px; flex: 0 0 auto; border-radius: 999px; display: inline-block; }
+    .sc-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-bottom: 16px; }
+    .sc-g2 { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 16px; margin-bottom: 16px; }
+    .sc-chart-box { position: relative; }
+    .sc-ev-row { display: flex; align-items: center; gap: 10px; padding: 10px 8px; border-bottom: 1px solid var(--line-2); }
+    .sc-ev-row:last-child { border-bottom: 0; }
+    .sc-ev-msg { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--ink); }
+    .sc-ev-meta { color: var(--ink-3); font: 12px var(--mono); white-space: nowrap; }
+    @media (max-width: 1100px) { .sc-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .sc-g2 { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="side" data-sc-sidebar>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 34 34" fill="none"><rect width="34" height="34" rx="10" fill="var(--brand)"/><path d="M9 21l5-5 4 4 7-8" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="bn"><b>稳定云控台</b><small>稳定性与 SLA 观测</small></div>
+      </div>
+      <nav class="nav" aria-label="主导航">
+        <div class="grp">观测视图</div>
+        <a class="on" href="#overview"><span>稳定性大盘</span></a>
+        <a href="#workorders"><span>工单处置台</span></a>
+        <a href="#alerts"><span>告警收敛</span></a>
+        <a href="#sla"><span>容量水位</span></a>
+      </nav>
+      <div class="grow"></div>
+      <div class="side-foot">
+        <div class="me"><div class="avatar">周</div><div class="who"><b>周明哲</b><small>观测平台架构师</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main" data-sc-main>
+      <header class="top" data-sc-topbar>
+        <h1>稳定性监控大盘</h1>
+        <span class="sub" id="top-scope">全集群节点 · 最近 24 小时</span>
+        <div class="sp"></div>
+        <div data-sc-select data-value="all" id="scope-select">
+          <select aria-label="监控对象筛选">
+            <option value="all">全部系统</option>
+            <option value="核心交易系统">核心交易系统</option>
+            <option value="支付网关">支付网关</option>
+            <option value="订单履约中心">订单履约中心</option>
+          </select>
+        </div>
+      </header>
+
+      <div class="view on">
+        <div class="pad">
+          <div class="sc-kpis" id="kpi-grid">
+            <div class="card kpi">
+              <div class="h"><span>今日请求总量</span></div>
+              <div class="v" id="kpi-req">4,820,400</div>
+              <div class="d"><span class="dl good" id="kpi-req-delta">↑ +3.8% 较昨日同窗</span></div>
+              <svg class="spark" viewBox="0 0 180 34" preserveAspectRatio="none"><polyline fill="none" stroke="var(--brand)" stroke-width="2" points="0,28 30,22 60,24 90,15 120,18 150,9 180,6"/></svg>
+            </div>
+            <div class="card kpi">
+              <div class="h"><span>P99 响应耗时</span></div>
+              <div class="v" id="kpi-p99">142<small>ms</small></div>
+              <div class="d"><span class="dl flat" id="kpi-p99-delta">较上周期 -4ms</span></div>
+              <svg class="spark" viewBox="0 0 180 34" preserveAspectRatio="none"><polyline fill="none" stroke="var(--info)" stroke-width="2" points="0,14 30,18 60,12 90,22 120,16 150,15 180,14"/></svg>
+            </div>
+            <div class="card kpi">
+              <div class="h"><span>异常告警累计</span></div>
+              <div class="v bad" id="kpi-err">18<small>次</small></div>
+              <div class="d"><span class="dl bad">需重点关注峰值时段</span></div>
+              <svg class="spark" viewBox="0 0 180 34" preserveAspectRatio="none"><polyline fill="none" stroke="var(--error)" stroke-width="2" points="0,28 30,26 60,25 90,19 120,10 150,22 180,26"/></svg>
+            </div>
+            <div class="card kpi">
+              <div class="h"><span>集群健康节点</span></div>
+              <div class="v ok" id="kpi-nodes">44<small>/ 48</small></div>
+              <div class="d"><span class="dl good">实时在线率 91.7%</span></div>
+              <svg class="spark" viewBox="0 0 180 34" preserveAspectRatio="none"><polyline fill="none" stroke="var(--ok)" stroke-width="2" points="0,12 30,12 60,14 90,10 120,10 150,12 180,11"/></svg>
+            </div>
+          </div>
+
+          <div class="sc-g2">
+            <section class="card sc-chart-box" data-sc-chart data-chart-title="异常波动柱状趋势" id="trend-chart">
+              <div class="card-h">
+                <div>
+                  <h3>24 小时异常请求趋势</h3>
+                  <p class="hint" id="chart-sub">统计范围：全部系统 · 最近 24 小时（单位：次，空白时段显示 —）</p>
+                </div>
+              </div>
+              <div class="card-b">
+                <div class="dash-bars">
+                  <div class="bars" id="bars-host"></div>
+                  <div class="axis">
+                    <span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>23:00</span>
+                  </div>
+                </div>
+              </div>
+              <div class="tip" data-sc-chart-tooltip id="chart-tip"></div>
+            </section>
+
+            <section class="card">
+              <div class="card-h">
+                <div>
+                  <h3>节点健康状态分布</h3>
+                  <p class="hint" id="donut-sub">全集群 48 个计算实例实时健康态</p>
+                </div>
+              </div>
+              <div class="card-b" style="display:flex;align-items:center;justify-content:center;gap:24px;min-height:220px">
+                <div class="donut" style="width:148px;height:148px">
+                  <svg viewBox="0 0 36 36">
+                    <circle cx="18" cy="18" r="14" fill="none" stroke="var(--fill)" stroke-width="4" />
+                    <circle id="ring-ok" cx="18" cy="18" r="14" fill="none" stroke="var(--ok)" stroke-width="4" stroke-dasharray="80.6 88" transform="rotate(-90 18 18)" />
+                    <circle id="ring-warn" cx="18" cy="18" r="14" fill="none" stroke="var(--warn)" stroke-width="4" stroke-dasharray="5.5 88" stroke-dashoffset="-80.6" transform="rotate(-90 18 18)" />
+                    <circle id="ring-err" cx="18" cy="18" r="14" fill="none" stroke="var(--error)" stroke-width="4" stroke-dasharray="1.9 88" stroke-dashoffset="-86.1" transform="rotate(-90 18 18)" />
+                  </svg>
+                  <div class="dc">
+                    <span id="donut-total">48</span>
+                    <small>总节点</small>
+                  </div>
+                </div>
+                <div class="legend" id="donut-legend">
+                  <span><i style="background:var(--ok)"></i>健康在线<b id="leg-ok">44</b></span>
+                  <span><i style="background:var(--warn)"></i>亚健康<b id="leg-warn">3</b></span>
+                  <span><i style="background:var(--error)"></i>异常隔离<b id="leg-err">1</b></span>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <section class="card">
+            <div class="card-h">
+              <h3>最近关键事件</h3>
+            </div>
+            <div class="card-b" id="events-list"></div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="../../src/sc-runtime.js"></script>
+  <script>
+    (function () {
+      var datasets = {
+        all: {
+          req: '4,820,400', delta: '↑ +3.8% 较昨日同窗', p99: '142', p99d: '较上周期 -4ms',
+          nodes: [44, 3, 1],
+          hourly: [1, 0, null, 0, 1, 0, 1, 1, 2, 1, 0, 1, 1, 0, 2, 4, 1, 0, 1, 0, 1, 0, 0, 0],
+          events: [
+            { level: 'error', text: '支付网关 · 华东银联直连通道触发 P99 延迟阈值告警', time: '00:14:22' },
+            { level: 'warn', text: '订单履约中心 · 只读副本延迟升至 12.4 秒，已自动降流非核心读', time: '00:08:05' },
+            { level: 'ok', text: '核心交易系统 · 结算批处理分片主备平滑切换完成', time: '23:41:18' }
+          ]
+        },
+        '核心交易系统': {
+          req: '1,940,200', delta: '↑ +2.1% 较昨日同窗', p99: '118', p99d: '较上周期 -2ms',
+          nodes: [18, 1, 0],
+          hourly: [0, 0, null, 0, 1, 0, 0, 1, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0],
+          events: [
+            { level: 'ok', text: '核心交易系统 · 结算批处理分片主备平滑切换完成', time: '23:41:18' },
+            { level: 'ok', text: '风控规则引擎 · 规则集热加载全部节点校验一致', time: '21:10:04' }
+          ]
+        },
+        '支付网关': {
+          req: '1,620,800', delta: '↑ +6.4% 较昨日同窗', p99: '186', p99d: '较上周期 +12ms',
+          nodes: [13, 1, 1],
+          hourly: [1, 0, null, 0, 0, 0, 1, 0, 1, 1, 0, 1, 0, 0, 1, 3, 1, 0, 1, 0, 0, 0, 0, 0],
+          events: [
+            { level: 'error', text: '支付网关 · 华东银联直连通道触发 P99 延迟阈值告警', time: '00:14:22' },
+            { level: 'warn', text: '渠道回调验签证书将于 7 天后过期，请及时轮换', time: '22:15:40' }
+          ]
+        },
+        '订单履约中心': {
+          req: '1,259,400', delta: '↑ +1.5% 较昨日同窗', p99: '129', p99d: '较上周期 -6ms',
+          nodes: [13, 1, 0],
+          hourly: [0, 0, null, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+          events: [
+            { level: 'warn', text: '订单履约中心 · 只读副本延迟升至 12.4 秒，已自动降流非核心读', time: '00:08:05' },
+            { level: 'ok', text: '库存预占 Redis 分片内存使用率回落至 64%', time: '19:20:09' }
+          ]
+        }
+      };
+
+      function render(scope) {
+        var d = datasets[scope] || datasets.all;
+        var sumErr = d.hourly.reduce(function (acc, v) { return acc + (v || 0); }, 0);
+        var totalNodes = d.nodes[0] + d.nodes[1] + d.nodes[2];
+        var labelScope = scope === 'all' ? '全部系统' : scope;
+
+        document.getElementById('top-scope').textContent = labelScope + ' · 最近 24 小时';
+        document.getElementById('chart-sub').textContent = '统计范围：' + labelScope + ' · 最近 24 小时（单位：次，02:00 维护窗显示 —）';
+        document.getElementById('donut-sub').textContent = labelScope + ' 共 ' + totalNodes + ' 个计算实例实时健康态';
+
+        document.getElementById('kpi-req').textContent = d.req;
+        document.getElementById('kpi-req-delta').textContent = d.delta;
+        document.getElementById('kpi-p99').innerHTML = d.p99 + '<small>ms</small>';
+        document.getElementById('kpi-p99-delta').textContent = d.p99d;
+        document.getElementById('kpi-err').innerHTML = sumErr + '<small>次</small>';
+        document.getElementById('kpi-nodes').innerHTML = d.nodes[0] + '<small>/ ' + totalNodes + '</small>';
+
+        document.getElementById('donut-total').textContent = String(totalNodes);
+        document.getElementById('leg-ok').textContent = String(d.nodes[0]);
+        document.getElementById('leg-warn').textContent = String(d.nodes[1]);
+        document.getElementById('leg-err').textContent = String(d.nodes[2]);
+
+        var C = 88;
+        var lOk = (d.nodes[0] / totalNodes) * C;
+        var lWarn = (d.nodes[1] / totalNodes) * C;
+        var lErr = (d.nodes[2] / totalNodes) * C;
+        document.getElementById('ring-ok').setAttribute('stroke-dasharray', lOk.toFixed(1) + ' ' + C);
+        document.getElementById('ring-warn').setAttribute('stroke-dasharray', lWarn.toFixed(1) + ' ' + C);
+        document.getElementById('ring-warn').setAttribute('stroke-dashoffset', (-lOk).toFixed(1));
+        document.getElementById('ring-err').setAttribute('stroke-dasharray', lErr.toFixed(1) + ' ' + C);
+        document.getElementById('ring-err').setAttribute('stroke-dashoffset', (-(lOk + lWarn)).toFixed(1));
+
+        var maxVal = Math.max(1, Math.max.apply(null, d.hourly.map(function (v) { return v || 0; })));
+        var barsHost = document.getElementById('bars-host');
+        barsHost.innerHTML = '';
+
+        d.hourly.forEach(function (val, idx) {
+          var cell = document.createElement('div');
+          cell.className = 'bc-c';
+          cell.setAttribute('data-sc-chart-item', 'true');
+          cell.setAttribute('tabindex', '0');
+          cell.setAttribute('data-tip-title', labelScope + ' · 异常次数');
+          cell.setAttribute('data-tip-bucket', String(idx).padStart(2, '0') + ':00 – ' + String(idx).padStart(2, '0') + ':59');
+          cell.setAttribute('data-tip-value', val === null ? '—（暂无样本）' : val + ' 次');
+
+          var bar = document.createElement('i');
+          if (val === null) {
+            bar.style.height = '3px';
+            bar.style.background = 'var(--line)';
+          } else {
+            var pct = val === 0 ? 4 : Math.max(12, Math.round((val / maxVal) * 100));
+            bar.style.height = pct + '%';
+            bar.style.background = val === maxVal && val > 0 ? 'var(--error)' : 'var(--brand)';
+          }
+          cell.appendChild(bar);
+          barsHost.appendChild(cell);
+        });
+
+        var chartEl = document.getElementById('trend-chart');
+        chartEl.__scChartBound = false;
+        SC.bindCharts(chartEl.parentNode);
+
+        var evHost = document.getElementById('events-list');
+        evHost.innerHTML = '';
+        d.events.forEach(function (ev) {
+          var row = document.createElement('div');
+          row.className = 'sc-ev-row';
+          var color = ev.level === 'error' ? 'var(--error)' : ev.level === 'warn' ? 'var(--warn)' : 'var(--ok)';
+          row.innerHTML =
+            '<span class="sc-dot" data-sc-dot style="background:' + color + '"></span>' +
+            '<span class="sc-ev-msg" title="' + ev.text + '">' + ev.text + '</span>' +
+            '<span class="sc-ev-meta">' + ev.time + '</span>';
+          evHost.appendChild(row);
+        });
+      }
+
+      document.getElementById('scope-select').addEventListener('sc:change', function (e) {
+        render(e.detail.value);
+      });
+      render('all');
+    })();
+  </script>
+  <!-- SPECCRAFT:DEVBAR -->
+</body>
+</html>

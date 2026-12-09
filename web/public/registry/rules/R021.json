@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R021",
+  "slugId": "gr-table-three-tier-visual",
+  "severity": "must",
+  "category": "表格与操作列",
+  "markdownSection": "表格与操作列",
+  "title": "操作列三级视觉强制分层，严禁所有操作使用同一颜色",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "主操作使用主题强调色与中等字重（悬停配主题浅底），次操作使用中性次级文字色（悬停浅灰底），更多按钮为无边框中性图标钮，菜单内危险项用错误语义红；绝不允许一排操作全涂成同一个颜色。",
+  "dontSummary": "操作列 3 个文字按钮全用同一种主题蓝或全用黑灰，看不出最推荐点哪个。",
+  "doSummary": "主操作用 var(--brand) 突出，次操作用 var(--ink-2) 降噪，危险删除沉底用 var(--error)。",
+  "fixPrompt": "请调整表格操作列视觉权重：主操作采用主题强调色、次操作用中性次级灰、危险操作沉底用 var(--error)，消除同色平铺。",
+  "antiExample": "操作列 3 个文字按钮全用同一种主题蓝或全用黑灰，看不出最推荐点哪个。"
+}

@@ -1,0 +1,38 @@
+/* ============================================================
+   风格：精雕素白-晴蓝 · 设计变量 tokens.css
+   用法：先引入本文件，再引入同目录 components.css。
+   灵感参考：beautifului.dev — 素白中性层次 + 1px 细线环与 6 级漫反射柔和阴影 +
+            晴空蓝胶囊主钮 + 虚线结构分隔 + 精致高密度表单与列表。
+   ============================================================ */
+:root{
+  /* 底色与面板（对齐 beautifului.dev Light Mode） */
+  --bg:#F5F5F5;--panel:#FAFAFB;--canvas:#F1F2F3;--surface:#fff;--surface-2:#F7F8F9;
+  --line:#ECEDEF;--line-2:#F3F4F5;--line-h:#E0E2E5;--line-soft:rgba(31,33,36,.07);
+  --fill:#F2F2F3;--hover:#F4F5F6;--hover-2:#E7E9EB;--tint:rgba(31,33,36,.04);--tint-2:rgba(31,33,36,.065);
+  --stripe:rgba(74,74,74,.055);
+  --glass:rgba(250,250,251,.88);--glass-2:rgba(255,255,255,.76);--scrim:rgba(17,19,24,.22);--tip-bg:#25272B;
+  /* 文字 */
+  --ink:#1F2124;--ink-2:#62656B;--ink-3:#9A9DA3;--ink-4:#B8BCC2;
+  /* 主色：晴空蓝（beautifului.dev --accent oklch(62.6% .205 254.947)） */
+  --brand:#0285FF;--brand-d:#0070DD;--brand-2:#3BA0FF;--brand-bg:#E9F3FF;--brand-line:#BBD9FF;
+  --brand-ring:rgba(2,133,255,.16);--brand-sel:#CFE5FF;--brand-on-dark:#7CC0FF;
+  --btn-primary-bg:#0285FF;--btn-primary-bg-h:#0070DD;
+  --btn-primary-line:#0075E2;--btn-primary-sh:rgba(2,133,255,.22);
+  /* 氛围：无彩色光晕，保留素雅微蓝 AI 提示区 */
+  --bg-glow-1:transparent;--bg-glow-2:transparent;--ai-line:#DCEBFF;--ai-a:#F6FAFF;--ai-b:#FAFAFB;
+  /* 状态色（柔和粉彩浅底 + 清晰语义字；--info 切青色避免与主色撞色） */
+  --fatal:#7C3AED;--error:#E3474C;--warn:#EF720D;--info:#0891B2;--debug:#9A9DA3;
+  --fatal-bg:#F3EEFE;--error-bg:#FCECEC;--warn-bg:#FDF1E5;--info-bg:#E6F6FA;--debug-bg:#F2F2F3;
+  --ok:#199A4D;--ok-bg:#E8F5ED;
+  --error-ink:#B4232A;--error-line:#F6C5C7;--warn-ink:#B85200;--warn-line:#F8D3B0;--ok-line:#B7E4C9;
+  --incident-a:#FCECEC;--incident-b:#FFFFFF;--incident-line:#F6C5C7;--mark:#FEF0B3;
+  /* 数字大屏（呼应 beautifului.dev 深炭灰暗色模式） */
+  --bs-bg:#17181B;--bs-glow-1:#1C2738;--bs-glow-2:#1E2028;--bs-title-1:#7CC0FF;--bs-title-2:#D4E8FF;
+  --bs-line:rgba(255,255,255,.12);--bs-orb:#0285FF44;--bs-glow-text:rgba(2,133,255,.45);--bs-h3:#D4D7DD;
+  /* 字体与 6 级超漫反射微雕阴影 */
+  --mono:"JetBrains Mono","SF Mono",ui-monospace,Menlo,Consolas,monospace;
+  --sans:"Inter","PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",-apple-system,"Segoe UI",sans-serif;
+  --sh-sm:0 0 4px 0 rgba(0,0,0,.04);
+  --sh-card:0 18px 47px 0 rgba(0,0,0,.032),0 7.5px 19px 0 rgba(0,0,0,.02),0 4px 10.5px 0 rgba(0,0,0,.02),0 2.3px 5.8px 0 rgba(0,0,0,.012),0 1.2px 3.1px 0 rgba(0,0,0,.012),0 .5px 1.3px 0 rgba(0,0,0,.012);
+  --shadow-lg:0 0 0 1px var(--line),0 25px 50px 0 rgba(0,0,0,.05),0 12px 24px 0 rgba(0,0,0,.04),0 6px 12px 0 rgba(0,0,0,.032),0 3px 6px 0 rgba(0,0,0,.02),0 1.5px 3px 0 rgba(0,0,0,.02);
+}

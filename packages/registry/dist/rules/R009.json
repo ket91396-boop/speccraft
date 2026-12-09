@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R009",
+  "slugId": "gr-no-hardcoded-delta",
+  "severity": "must",
+  "category": "禁令与真实感",
+  "markdownSection": "禁令与真实感",
+  "title": "禁止写死无法追溯的涨跌幅百分比与虚假 SLA",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "卡片上的同比/环比百分比（如 +12.5%）与健康度（99.99%）必须基于真实对比期数据计算，严禁写死固定上涨数字；无历史基线时直接隐藏对比芯片或显示 —。",
+  "dontSummary": "每张 KPI 卡底部都硬编码写死“↑ +18.4% 较昨日”，不管怎么筛选都不变。",
+  "doSummary": "涨跌基于前后期真实数据计算并随筛选联动；无对比基准时不虚构涨幅。",
+  "fixPrompt": "请排查所有 KPI 涨跌角标与趋势指标：取消硬编码写死的虚假百分比，改为基于对比期计算或在无基线时隐藏。",
+  "antiExample": "每张 KPI 卡底部都硬编码写死“↑ +18.4% 较昨日”，不管怎么筛选都不变。"
+}

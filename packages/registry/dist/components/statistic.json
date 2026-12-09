@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "statistic",
+  "code": "46",
+  "title": "Statistic 关键指标卡 (KPI)",
+  "subtitle": "参考 AntD Statistic 与 B端概览卡：大号等宽数字 + 单位弱灰 + 涨跌趋势胶囊与迷你面积图。",
+  "category": "数据展示",
+  "ruleId": "statistic",
+  "highlights": [
+    "等宽大数字",
+    "涨跌趋势",
+    "单位弱化"
+  ],
+  "rules": [
+    "KPI 数值必须使用 28–32px 加粗等宽字体（tabular-nums），单位缩小弱化紧随其后。",
+    "同比/环比变化使用语义浅底胶囊展示方向箭头与百分比，避免大红大绿填满整张卡。",
+    "指标卡可点击跳转对应明细视图时，悬停显示轻边框高亮提示可交互。"
+  ],
+  "dontText": "同一行 4 张 KPI 卡片数字字号不一，或把所有装饰元素都涂成高亮饱和色块。",
+  "createPrompt": "构建「Statistic 关键指标卡 (KPI)」组件时请严格遵守：\n1. KPI 数值必须使用 28–32px 加粗等宽字体（tabular-nums），单位缩小弱化紧随其后。\n2. 同比/环比变化使用语义浅底胶囊展示方向箭头与百分比，避免大红大绿填满整张卡。\n3. 指标卡可点击跳转对应明细视图时，悬停显示轻边框高亮提示可交互。",
+  "refactorPrompt": "请按「Statistic 关键指标卡 (KPI)」规范重构现有实现：\n1. KPI 数值必须使用 28–32px 加粗等宽字体（tabular-nums），单位缩小弱化紧随其后。\n2. 同比/环比变化使用语义浅底胶囊展示方向箭头与百分比，避免大红大绿填满整张卡。\n3. 指标卡可点击跳转对应明细视图时，悬停显示轻边框高亮提示可交互。\n禁止出现：同一行 4 张 KPI 卡片数字字号不一，或把所有装饰元素都涂成高亮饱和色块。",
+  "verifyChecks": [
+    "数值开启 tabular-nums 对齐",
+    "同比变化胶囊语义准确",
+    "支持点击卡片触发下钻过滤"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/DataDisplayDemos.tsx",
+    "exportName": "UnifiedStatisticDemo"
+  },
+  "reactSnippetPath": "components/snippets/statistic.react.tsx"
+}

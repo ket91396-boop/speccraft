@@ -1,0 +1,38 @@
+/* ============================================================
+   风格：经典侧栏-深海蓝 · 设计变量 tokens.css
+   用法：先引入本文件，再引入同目录 components.css。
+   要点：深海蓝实色侧栏 + 白色平铺内容区；小圆角、高密度、稳重克制。
+        适合政企、金融、ERP 等"看起来要正式"的系统。侧栏专用变量以 --side- 开头。
+   ============================================================ */
+:root{
+  /* 底色与面板 */
+  --bg:#F0F2F5;--panel:#F0F2F5;--surface:#fff;--surface-2:#F7F8FA;
+  --line:#E1E4EA;--line-2:#ECEEF2;--line-h:#C2C8D2;--line-soft:#E1E4EA;
+  --fill:#EEF0F4;--hover:#F4F6F9;--tint:rgba(15,30,60,.05);--tint-2:rgba(15,30,60,.08);
+  --glass:#fff;--glass-2:rgba(255,255,255,.08);--scrim:rgba(10,20,40,.40);--tip-bg:#13233D;
+  /* 文字 */
+  --ink:#1A2433;--ink-2:#4E5969;--ink-3:#86909C;--ink-4:#A9AEB8;
+  /* 主色：稳重蓝 */
+  --brand:#1F5FBF;--brand-d:#174A99;--brand-2:#3D7FE0;--brand-bg:#E8F0FB;--brand-line:#B8CEF0;
+  --brand-ring:rgba(31,95,191,.16);--brand-sel:#C8DAF5;--brand-on-dark:#8FB6F0;
+  --btn-primary-bg:#1F5FBF;--btn-primary-bg-h:#174A99;--btn-primary-line:#1F5FBF;--btn-primary-sh:rgba(23,74,153,.25);
+  /* 侧栏（深海蓝实色） */
+  --side-bg:#0E2341;--side-bg-2:#0A1B33;--side-ink:#C3CDDB;--side-ink-2:#7E8DA3;--side-hover:rgba(255,255,255,.07);--side-on:#1F5FBF;
+  /* 氛围：不用光晕 */
+  --bg-glow-1:transparent;--bg-glow-2:transparent;--ai-line:#C9D9F2;--ai-a:#F2F7FE;--ai-b:#F6F5FE;
+  /* 状态色 */
+  --fatal:#722ED1;--error:#D9363E;--warn:#E08A00;--info:#1F5FBF;--debug:#86909C;
+  --fatal-bg:#F3EBFC;--error-bg:#FDECEC;--warn-bg:#FFF3E0;--info-bg:#E8F0FB;--debug-bg:#EEF0F4;
+  --ok:#1E9E55;--ok-bg:#E3F5EA;
+  --error-ink:#9E1F26;--error-line:#F2C2C4;--warn-ink:#9A5E00;--warn-line:#F2D3A0;--ok-line:#A9DCBD;
+  --incident-a:#FDECEC;--incident-b:#FFF8F8;--incident-line:#F2C2C4;--mark:#FFE58F;
+  /* 数字大屏 */
+  --bs-bg:#04101F;--bs-glow-1:#0B2A52;--bs-glow-2:#0F1E45;--bs-title-1:#8FB6F0;--bs-title-2:#C3D8FF;
+  --bs-line:rgba(143,182,240,.2);--bs-orb:#3D7FE055;--bs-glow-text:rgba(61,127,224,.5);--bs-h3:#BBD0F2;
+  /* 字体与阴影 */
+  --mono:"JetBrains Mono","SF Mono",ui-monospace,Menlo,Consolas,monospace;
+  --sans:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",-apple-system,"Segoe UI",sans-serif;
+  --sh-sm:none;
+  --sh-card:0 1px 2px rgba(15,30,60,.05);
+  --shadow-lg:0 12px 40px rgba(10,20,40,.22),0 2px 8px rgba(10,20,40,.10);
+}

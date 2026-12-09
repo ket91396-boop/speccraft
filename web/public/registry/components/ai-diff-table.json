@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-diff-table",
+  "code": "87",
+  "title": "Diff Table 表格式 AI 修改审批",
+  "subtitle": "红底删减行点击切换、绿底新增行复选控制、实时变更计数与“应用 N 项变更”主钮。",
+  "category": "AI 原生",
+  "ruleId": "ai-diff-table",
+  "highlights": [
+    "点击切换采纳",
+    "增删行高对比",
+    "动态计数应用"
+  ],
+  "rules": [
+    "当 Agent 对结构化表格提出批量增删建议时，使用表格式 Diff（Diff Table）直接在原表结构中标红删除候选行、标绿新增建议行。",
+    "所有红色移除行支持直接点击整行切换“是否移除”（附带取消删除线），绿色新增行配清晰复选框控制是否纳入。",
+    "底部汇总条实时统计已生效的移除与新增数（tabular-nums），主按钮动态显示“Apply N changes”，零选择时自动禁用。"
+  ],
+  "dontText": "AI 提议批量删减或新增几十条数据记录时直接覆盖原表，或只用一段文字列表让用户对照，没有表内红绿高对比逐行审批。",
+  "createPrompt": "实现表格式 AI 变更审校组件：红色移除行支持单击取消、绿色新增行支持复选，底部实时驱动应用变更主按钮计数。",
+  "refactorPrompt": "请参考 beautifului.dev #11 Diff Table 规范重构 AI 批量表格改动确认流：支持行内红绿高亮与逐行点击反选，实时汇总变更数。",
+  "verifyChecks": [
+    "点击任意红/绿变更行实时更新底部统计与主按钮数字",
+    "点击 Apply 后表格收敛为已应用结果且支持撤销重置"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiDiffTableDemo"
+  }
+}

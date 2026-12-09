@@ -1,0 +1,72 @@
+name: SpecCraft Release & Verification
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      publish_github_packages:
+        description: Publish @ket91396-boop/* packages to GitHub Packages
+        required: false
+        default: true
+        type: boolean
+      publish_npmjs:
+        description: Publish @ket91396-boop/* packages to npmjs.org (requires NPM_TOKEN)
+        required: false
+        default: false
+        type: boolean
+
+jobs:
+  verify-and-release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      packages: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          registry-url: 'https://npm.pkg.github.com'
+          scope: '@ket91396-boop'
+
+      - name: Verify contracts & skills
+        run: |
+          npm run verify:contracts
+          node skills/validate-skills.mjs
+
+      - name: Build & test @speccraft/* workspaces
+        run: |
+          npm run build
+          npm test
+
+      - name: Build standalone website & sync online registry
+        run: |
+          cd web
+          npm ci
+          npm run build
+
+      - name: Pack dry-run scoped packages (@ket91396-boop/*)
+        run: node scripts/release.mjs --dry-run --scope @ket91396-boop --skip-tests
+
+      - name: Publish @ket91396-boop/* to GitHub Packages
+        if: startsWith(github.ref, 'refs/tags/v') || inputs.publish_github_packages == true
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/release.mjs --publish --scope @ket91396-boop --registry https://npm.pkg.github.com --skip-tests
+
+      - name: Publish @ket91396-boop/* to npmjs.org (optional)
+        if: (startsWith(github.ref, 'refs/tags/v') || inputs.publish_npmjs == true) && secrets.NPM_TOKEN != ''
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: node scripts/release.mjs --publish --scope @ket91396-boop --registry https://registry.npmjs.org --skip-tests
+
+      - name: Create GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${GITHUB_REF#refs/tags/}"
+          gh release create "$TAG" --generate-notes --title "SpecCraft $TAG"

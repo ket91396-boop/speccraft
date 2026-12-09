@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "carousel",
+  "code": "48",
+  "title": "Carousel 轮播与画廊滑块",
+  "subtitle": "参考 AntD / TDesign / Material 3 Carousel：平滑轨道切换、左右箭头、底部分页指示点与自动播放开关。",
+  "category": "数据展示",
+  "ruleId": "carousel",
+  "highlights": [
+    "指示点同步",
+    "键盘切换",
+    "自动播放控制"
+  ],
+  "rules": [
+    "轮播容器提供清晰的当前帧指示点与左右切换按钮，支持鼠标悬停时暂停自动轮播。",
+    "支持左右方向键切换且在边界循环，避免把必须立即阅读的重要告警隐藏在自动翻页里。"
+  ],
+  "dontText": "自动切换速度过快（<2s）且没有任何暂停按钮或手动指示器。",
+  "createPrompt": "构建「Carousel 轮播与画廊滑块」组件时请严格遵守：\n1. 轮播容器提供清晰的当前帧指示点与左右切换按钮，支持鼠标悬停时暂停自动轮播。\n2. 支持左右方向键切换且在边界循环，避免把必须立即阅读的重要告警隐藏在自动翻页里。",
+  "refactorPrompt": "请按「Carousel 轮播与画廊滑块」规范重构现有实现：\n1. 轮播容器提供清晰的当前帧指示点与左右切换按钮，支持鼠标悬停时暂停自动轮播。\n2. 支持左右方向键切换且在边界循环，避免把必须立即阅读的重要告警隐藏在自动翻页里。\n禁止出现：自动切换速度过快（<2s）且没有任何暂停按钮或手动指示器。",
+  "verifyChecks": [
+    "支持点击指示点与左右箭头跳转",
+    "自动播放开关可即时启停",
+    "过渡动画平滑不抖动"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/DataDisplayDemos.tsx",
+    "exportName": "UnifiedCarouselDemo"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R081",
+  "slugId": "gr-overlay-popconfirm",
+  "severity": "recommended",
+  "category": "浮层与键盘交互",
+  "markdownSection": "浮层与键盘交互",
+  "title": "高频轻量删除或重置优先使用就地 Popconfirm 气泡确认",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "在自定义规则列表或卡片内部触发轻量删除/重置时，优先在触发按钮旁弹出紧凑 Popconfirm 轻确认气泡（含“取消”与红色“确认”），既防误触又避免频繁弹全屏遮罩打断视线。",
+  "dontSummary": "列表里连续清理 5 条过期草稿，每删一条都要闪一次全屏灰遮罩居中大弹窗。",
+  "doSummary": "高频轻量删改采用就地 Popconfirm 确认，仅高风险不可逆大动作走居中 Modal。",
+  "fixPrompt": "请将高频轻量行内删除或重置交互优化为就地 Popconfirm 气泡确认，降低全屏遮罩打断频率。",
+  "antiExample": "列表里连续清理 5 条过期草稿，每删一条都要闪一次全屏灰遮罩居中大弹窗。"
+}

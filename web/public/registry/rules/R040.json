@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R040",
+  "slugId": "gr-layout-tabs-restraint",
+  "severity": "must",
+  "category": "布局与页面减法",
+  "markdownSection": "布局与页面减法",
+  "title": "标签页控制在 2–6 项且严禁双层标签页套娃",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "页内二级切换标签页保持 2–6 项且文字单行不折行；严禁“顶部一组标签页、点开里面紧贴着再来一组标签页”的双层套娃结构，次级视图切换改用分段控制器或筛选胶囊。",
+  "dontSummary": "页面上方两排极其相似的横线标签页叠在一起，用户分不清点哪一层。",
+  "doSummary": "单一层标签页表达业务分类，内部子视图切换改用轻量分段控制器（Segmented）。",
+  "fixPrompt": "请消除双层嵌套标签页：合并冗余层级或将内部视图切换改造成紧凑分段控制器（Segmented），标签文字强制单行。",
+  "antiExample": "页面上方两排极其相似的横线标签页叠在一起，用户分不清点哪一层。"
+}

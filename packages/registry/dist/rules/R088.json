@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R088",
+  "slugId": "gr-chart-null-not-zero",
+  "severity": "must",
+  "category": "图表与数据口径",
+  "markdownSection": "图表与数据口径",
+  "title": "无样本与空时间桶显示 —，严禁自动补成 0",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "统计指标卡与图表遇到未采集时段、无样本分组或范围外数据时，必须显式显示 —、“暂无样本”或“范围外”，严禁自动回退填充成 0 误导均值与转化率判断。",
+  "dontSummary": "凌晨停机维护无上报时段被图表硬画成 0，导致“平均成功率”被拉低一半。",
+  "doSummary": "无样本位置明确留白或标注 —（暂无样本），不参与伪造压低均值。",
+  "fixPrompt": "请核查所有图表与指标卡的空值处理：将无样本、空时间桶和未覆盖范围展示为 — 或“暂无样本”，严禁补成 0。",
+  "antiExample": "凌晨停机维护无上报时段被图表硬画成 0，导致“平均成功率”被拉低一半。",
+  "visualId": "chart-tooltip-null"
+}

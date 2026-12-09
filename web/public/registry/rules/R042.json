@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R042",
+  "slugId": "gr-layout-no-page-x-scroll",
+  "severity": "must",
+  "category": "布局与页面减法",
+  "markdownSection": "布局与页面减法",
+  "title": "禁止页面主体出现意外的整页横向滚动条",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "在桌面与移动端常规断点下，页面根容器与主体区域不得出现整页横向溢出滚动条；宽表格、长代码与横向画廊必须收敛在自身局部滚动容器内。",
+  "dontSummary": "页面底部多出一条横贯全屏的滚动条，向右多出 40px 空白，左右一拖整个页头都在晃。",
+  "doSummary": "所有超宽元素严格限制在局部容器滚动，整页视口宽度 100% 稳定贴合。",
+  "fixPrompt": "请排查并消除导致整页出现横向滚动条的溢出元素（如未设 min-width: 0 的 Flex/Grid 子项或超宽固定宽度盒）。",
+  "antiExample": "页面底部多出一条横贯全屏的滚动条，向右多出 40px 空白，左右一拖整个页头都在晃。"
+}

@@ -1,0 +1,1054 @@
+[
+  {
+    "path": "systems/antd/CATALOG_AUDIT.md",
+    "bytes": 25091
+  },
+  {
+    "path": "systems/antd/catalog-evidence.json",
+    "bytes": 17363
+  },
+  {
+    "path": "systems/antd/catalog.json",
+    "bytes": 41777
+  },
+  {
+    "path": "systems/antd/components/AiNative.css",
+    "bytes": 21321
+  },
+  {
+    "path": "systems/antd/components/AiNative.tsx",
+    "bytes": 17966
+  },
+  {
+    "path": "systems/antd/components/AnchorWatermarkFloat.css",
+    "bytes": 2816
+  },
+  {
+    "path": "systems/antd/components/AnchorWatermarkFloat.tsx",
+    "bytes": 3074
+  },
+  {
+    "path": "systems/antd/components/AttachmentsBar.css",
+    "bytes": 1489
+  },
+  {
+    "path": "systems/antd/components/AttachmentsBar.tsx",
+    "bytes": 3475
+  },
+  {
+    "path": "systems/antd/components/ColorAndTime.css",
+    "bytes": 6396
+  },
+  {
+    "path": "systems/antd/components/ColorAndTime.tsx",
+    "bytes": 7154
+  },
+  {
+    "path": "systems/antd/components/DataDisplay.css",
+    "bytes": 19091
+  },
+  {
+    "path": "systems/antd/components/DataDisplay.tsx",
+    "bytes": 15242
+  },
+  {
+    "path": "systems/antd/components/DatePicker.css",
+    "bytes": 4435
+  },
+  {
+    "path": "systems/antd/components/DatePicker.tsx",
+    "bytes": 6333
+  },
+  {
+    "path": "systems/antd/components/EditableProTable.css",
+    "bytes": 2299
+  },
+  {
+    "path": "systems/antd/components/EditableProTable.tsx",
+    "bytes": 4522
+  },
+  {
+    "path": "systems/antd/components/Feedback.css",
+    "bytes": 17878
+  },
+  {
+    "path": "systems/antd/components/Feedback.tsx",
+    "bytes": 13909
+  },
+  {
+    "path": "systems/antd/components/Form.css",
+    "bytes": 4180
+  },
+  {
+    "path": "systems/antd/components/Form.tsx",
+    "bytes": 3932
+  },
+  {
+    "path": "systems/antd/components/General.css",
+    "bytes": 9257
+  },
+  {
+    "path": "systems/antd/components/General.tsx",
+    "bytes": 8476
+  },
+  {
+    "path": "systems/antd/components/Inputs.css",
+    "bytes": 15262
+  },
+  {
+    "path": "systems/antd/components/Inputs.tsx",
+    "bytes": 15771
+  },
+  {
+    "path": "systems/antd/components/MentionAutoComplete.css",
+    "bytes": 857
+  },
+  {
+    "path": "systems/antd/components/MentionAutoComplete.tsx",
+    "bytes": 3514
+  },
+  {
+    "path": "systems/antd/components/MissingCore.css",
+    "bytes": 12384
+  },
+  {
+    "path": "systems/antd/components/MissingCore.tsx",
+    "bytes": 10027
+  },
+  {
+    "path": "systems/antd/components/Navigation.css",
+    "bytes": 14199
+  },
+  {
+    "path": "systems/antd/components/Navigation.tsx",
+    "bytes": 10753
+  },
+  {
+    "path": "systems/antd/components/QRCode.css",
+    "bytes": 2167
+  },
+  {
+    "path": "systems/antd/components/QRCode.tsx",
+    "bytes": 2683
+  },
+  {
+    "path": "systems/antd/components/SenderAdvanced.css",
+    "bytes": 1730
+  },
+  {
+    "path": "systems/antd/components/SenderAdvanced.tsx",
+    "bytes": 3652
+  },
+  {
+    "path": "systems/antd/components/TourGuide.css",
+    "bytes": 1998
+  },
+  {
+    "path": "systems/antd/components/TourGuide.tsx",
+    "bytes": 3375
+  },
+  {
+    "path": "systems/antd/components/foundation.css",
+    "bytes": 5418
+  },
+  {
+    "path": "systems/antd/registry.ts",
+    "bytes": 25171
+  },
+  {
+    "path": "systems/antd/tokens.css",
+    "bytes": 1593
+  },
+  {
+    "path": "systems/antd/x-catalog-evidence.json",
+    "bytes": 4278
+  },
+  {
+    "path": "systems/apple-hig/CATALOG_AUDIT.md",
+    "bytes": 16339
+  },
+  {
+    "path": "systems/apple-hig/catalog-evidence.json",
+    "bytes": 186372
+  },
+  {
+    "path": "systems/apple-hig/catalog.json",
+    "bytes": 36597
+  },
+  {
+    "path": "systems/apple-hig/components/Additional.css",
+    "bytes": 9569
+  },
+  {
+    "path": "systems/apple-hig/components/Additional.tsx",
+    "bytes": 8999
+  },
+  {
+    "path": "systems/apple-hig/components/AppleHigSourceListInspector.css",
+    "bytes": 8558
+  },
+  {
+    "path": "systems/apple-hig/components/AppleHigSourceListInspector.tsx",
+    "bytes": 4169
+  },
+  {
+    "path": "systems/apple-hig/components/Controls.css",
+    "bytes": 18656
+  },
+  {
+    "path": "systems/apple-hig/components/Controls.tsx",
+    "bytes": 9918
+  },
+  {
+    "path": "systems/apple-hig/components/DataWorkspace.css",
+    "bytes": 15828
+  },
+  {
+    "path": "systems/apple-hig/components/DataWorkspace.tsx",
+    "bytes": 12079
+  },
+  {
+    "path": "systems/apple-hig/components/NativeStructures.css",
+    "bytes": 21893
+  },
+  {
+    "path": "systems/apple-hig/components/NativeStructures.tsx",
+    "bytes": 13923
+  },
+  {
+    "path": "systems/apple-hig/platform-audit.json",
+    "bytes": 12847
+  },
+  {
+    "path": "systems/apple-hig/registry.ts",
+    "bytes": 11209
+  },
+  {
+    "path": "systems/apple-hig/tokens.css",
+    "bytes": 1079
+  },
+  {
+    "path": "systems/beautifului/CATALOG_AUDIT.md",
+    "bytes": 10642
+  },
+  {
+    "path": "systems/beautifului/catalog.json",
+    "bytes": 9394
+  },
+  {
+    "path": "systems/beautifului/components/01_LoadingState.css",
+    "bytes": 195
+  },
+  {
+    "path": "systems/beautifului/components/01_LoadingState.tsx",
+    "bytes": 5683
+  },
+  {
+    "path": "systems/beautifului/components/02_Thinking.css",
+    "bytes": 191
+  },
+  {
+    "path": "systems/beautifului/components/02_Thinking.tsx",
+    "bytes": 11737
+  },
+  {
+    "path": "systems/beautifului/components/03_StreamingText.css",
+    "bytes": 196
+  },
+  {
+    "path": "systems/beautifului/components/03_StreamingText.tsx",
+    "bytes": 11452
+  },
+  {
+    "path": "systems/beautifului/components/04_ApprovalCard.css",
+    "bytes": 195
+  },
+  {
+    "path": "systems/beautifului/components/04_ApprovalCard.tsx",
+    "bytes": 16825
+  },
+  {
+    "path": "systems/beautifului/components/05_ToolChips.css",
+    "bytes": 192
+  },
+  {
+    "path": "systems/beautifului/components/05_ToolChips.tsx",
+    "bytes": 14384
+  },
+  {
+    "path": "systems/beautifului/components/06_TaskRows.css",
+    "bytes": 191
+  },
+  {
+    "path": "systems/beautifului/components/06_TaskRows.tsx",
+    "bytes": 11164
+  },
+  {
+    "path": "systems/beautifului/components/07_Chat.css",
+    "bytes": 187
+  },
+  {
+    "path": "systems/beautifului/components/07_Chat.tsx",
+    "bytes": 9974
+  },
+  {
+    "path": "systems/beautifului/components/08_PromptBar.css",
+    "bytes": 192
+  },
+  {
+    "path": "systems/beautifului/components/08_PromptBar.tsx",
+    "bytes": 31988
+  },
+  {
+    "path": "systems/beautifului/components/09_RecommendationCard.css",
+    "bytes": 201
+  },
+  {
+    "path": "systems/beautifului/components/09_RecommendationCard.tsx",
+    "bytes": 6487
+  },
+  {
+    "path": "systems/beautifului/components/10_ContextCards.css",
+    "bytes": 195
+  },
+  {
+    "path": "systems/beautifului/components/10_ContextCards.tsx",
+    "bytes": 6121
+  },
+  {
+    "path": "systems/beautifului/components/11_DiffTable.css",
+    "bytes": 192
+  },
+  {
+    "path": "systems/beautifului/components/11_DiffTable.tsx",
+    "bytes": 11658
+  },
+  {
+    "path": "systems/beautifului/components/12_RecordsTable.css",
+    "bytes": 1501
+  },
+  {
+    "path": "systems/beautifului/components/12_RecordsTable.tsx",
+    "bytes": 61883
+  },
+  {
+    "path": "systems/beautifului/components/13_FilterTable.css",
+    "bytes": 194
+  },
+  {
+    "path": "systems/beautifului/components/13_FilterTable.tsx",
+    "bytes": 6673
+  },
+  {
+    "path": "systems/beautifului/components/14_SidebarNav.css",
+    "bytes": 193
+  },
+  {
+    "path": "systems/beautifului/components/14_SidebarNav.tsx",
+    "bytes": 17701
+  },
+  {
+    "path": "systems/beautifului/components/15_Search.css",
+    "bytes": 189
+  },
+  {
+    "path": "systems/beautifului/components/15_Search.tsx",
+    "bytes": 5612
+  },
+  {
+    "path": "systems/beautifului/components/16_Flowchart.css",
+    "bytes": 1315
+  },
+  {
+    "path": "systems/beautifului/components/16_Flowchart.tsx",
+    "bytes": 19950
+  },
+  {
+    "path": "systems/beautifului/components/17_InsightCards.css",
+    "bytes": 195
+  },
+  {
+    "path": "systems/beautifului/components/17_InsightCards.tsx",
+    "bytes": 20384
+  },
+  {
+    "path": "systems/beautifului/components/18_CodeBlock.css",
+    "bytes": 192
+  },
+  {
+    "path": "systems/beautifului/components/18_CodeBlock.tsx",
+    "bytes": 11265
+  },
+  {
+    "path": "systems/beautifului/components/19_FineTuneCard.css",
+    "bytes": 1156
+  },
+  {
+    "path": "systems/beautifului/components/19_FineTuneCard.tsx",
+    "bytes": 13347
+  },
+  {
+    "path": "systems/beautifului/components/20_SelectionActions.css",
+    "bytes": 199
+  },
+  {
+    "path": "systems/beautifului/components/20_SelectionActions.tsx",
+    "bytes": 18863
+  },
+  {
+    "path": "systems/beautifului/components/21_AgentScreen.css",
+    "bytes": 1063
+  },
+  {
+    "path": "systems/beautifului/components/21_AgentScreen.tsx",
+    "bytes": 15679
+  },
+  {
+    "path": "systems/beautifului/components/Button.tsx",
+    "bytes": 1400
+  },
+  {
+    "path": "systems/beautifului/components/EntityChip.tsx",
+    "bytes": 1393
+  },
+  {
+    "path": "systems/beautifului/components/GlideMenu.tsx",
+    "bytes": 2086
+  },
+  {
+    "path": "systems/beautifului/components/Shimmer.tsx",
+    "bytes": 691
+  },
+  {
+    "path": "systems/beautifului/components/StreamText.tsx",
+    "bytes": 2698
+  },
+  {
+    "path": "systems/beautifului/components/ValuePill.tsx",
+    "bytes": 1419
+  },
+  {
+    "path": "systems/beautifului/components/asset-sources.json",
+    "bytes": 2267
+  },
+  {
+    "path": "systems/beautifului/components/assets/0aa834ed78bf6d07-s.woff2",
+    "bytes": 12064
+  },
+  {
+    "path": "systems/beautifului/components/assets/19cfc7226ec3afaa-s.woff2",
+    "bytes": 19044
+  },
+  {
+    "path": "systems/beautifului/components/assets/21350d82a1f187e9-s.woff2",
+    "bytes": 18744
+  },
+  {
+    "path": "systems/beautifului/components/assets/67957d42bae0796d-s.woff2",
+    "bytes": 9084
+  },
+  {
+    "path": "systems/beautifului/components/assets/886030b0b59bc5a7-s.woff2",
+    "bytes": 2020
+  },
+  {
+    "path": "systems/beautifului/components/assets/8e9860b6e62d6359-s.woff2",
+    "bytes": 85272
+  },
+  {
+    "path": "systems/beautifului/components/assets/939c4f875ee75fbb-s.woff2",
+    "bytes": 15204
+  },
+  {
+    "path": "systems/beautifului/components/assets/ba9851c3c22cd980-s.woff2",
+    "bytes": 25844
+  },
+  {
+    "path": "systems/beautifului/components/assets/bb3ef058b751a6ad-s.p.woff2",
+    "bytes": 40480
+  },
+  {
+    "path": "systems/beautifului/components/assets/c5fe6dc8356a8c31-s.woff2",
+    "bytes": 11272
+  },
+  {
+    "path": "systems/beautifului/components/assets/df0a9ae256c0569c-s.woff2",
+    "bytes": 10280
+  },
+  {
+    "path": "systems/beautifului/components/assets/e4af272ccee01ff0-s.p.woff2",
+    "bytes": 48432
+  },
+  {
+    "path": "systems/beautifului/components/assets/f911b923c6adde36-s.woff2",
+    "bytes": 7468
+  },
+  {
+    "path": "systems/beautifului/components/assets/subway-surfers-min.mp4",
+    "bytes": 264789
+  },
+  {
+    "path": "systems/beautifului/components/foundation.css",
+    "bytes": 233332
+  },
+  {
+    "path": "systems/beautifului/components/glimm.ts",
+    "bytes": 2181
+  },
+  {
+    "path": "systems/beautifului/components/index.ts",
+    "bytes": 1674
+  },
+  {
+    "path": "systems/beautifului/components/liveline.tsx",
+    "bytes": 2562
+  },
+  {
+    "path": "systems/beautifului/components/local-icons.tsx",
+    "bytes": 595
+  },
+  {
+    "path": "systems/beautifului/components/localized-records.ts",
+    "bytes": 1145
+  },
+  {
+    "path": "systems/beautifului/components/official-foundation.txt",
+    "bytes": 18417
+  },
+  {
+    "path": "systems/beautifului/components/official-source.json",
+    "bytes": 512936
+  },
+  {
+    "path": "systems/beautifului/components/runtime.tsx",
+    "bytes": 7177
+  },
+  {
+    "path": "systems/beautifului/registry.ts",
+    "bytes": 7145
+  },
+  {
+    "path": "systems/beautifului/tokens.css",
+    "bytes": 4557
+  },
+  {
+    "path": "systems/carbon/CATALOG_AUDIT.md",
+    "bytes": 12202
+  },
+  {
+    "path": "systems/carbon/catalog-evidence.json",
+    "bytes": 43190
+  },
+  {
+    "path": "systems/carbon/catalog.json",
+    "bytes": 19205
+  },
+  {
+    "path": "systems/carbon/components/CarbonDataTableBatch.css",
+    "bytes": 6307
+  },
+  {
+    "path": "systems/carbon/components/CarbonDataTableBatch.tsx",
+    "bytes": 4240
+  },
+  {
+    "path": "systems/carbon/components/Feedback.css",
+    "bytes": 16044
+  },
+  {
+    "path": "systems/carbon/components/Feedback.tsx",
+    "bytes": 11325
+  },
+  {
+    "path": "systems/carbon/components/Inputs.css",
+    "bytes": 16037
+  },
+  {
+    "path": "systems/carbon/components/Inputs.tsx",
+    "bytes": 11699
+  },
+  {
+    "path": "systems/carbon/components/NavigationAndContent.css",
+    "bytes": 18568
+  },
+  {
+    "path": "systems/carbon/components/NavigationAndContent.tsx",
+    "bytes": 11912
+  },
+  {
+    "path": "systems/carbon/registry.ts",
+    "bytes": 10129
+  },
+  {
+    "path": "systems/carbon/tokens.css",
+    "bytes": 29537
+  },
+  {
+    "path": "systems/index.ts",
+    "bytes": 1343
+  },
+  {
+    "path": "systems/linear/CATALOG_AUDIT.md",
+    "bytes": 3581
+  },
+  {
+    "path": "systems/linear/catalog.json",
+    "bytes": 411
+  },
+  {
+    "path": "systems/linear/components/LinearComponents.css",
+    "bytes": 11714
+  },
+  {
+    "path": "systems/linear/components/LinearComponents.tsx",
+    "bytes": 13479
+  },
+  {
+    "path": "systems/linear/components/NativeShowcase.css",
+    "bytes": 8644
+  },
+  {
+    "path": "systems/linear/components/NativeShowcase.tsx",
+    "bytes": 5875
+  },
+  {
+    "path": "systems/linear/registry.ts",
+    "bytes": 4485
+  },
+  {
+    "path": "systems/linear/tokens.css",
+    "bytes": 1357
+  },
+  {
+    "path": "systems/material3/CATALOG_AUDIT.md",
+    "bytes": 10664
+  },
+  {
+    "path": "systems/material3/catalog-evidence.json",
+    "bytes": 18855
+  },
+  {
+    "path": "systems/material3/catalog.json",
+    "bytes": 15893
+  },
+  {
+    "path": "systems/material3/components/ActionControls.css",
+    "bytes": 12354
+  },
+  {
+    "path": "systems/material3/components/ActionControls.tsx",
+    "bytes": 8821
+  },
+  {
+    "path": "systems/material3/components/ContentAndNavigation.css",
+    "bytes": 17537
+  },
+  {
+    "path": "systems/material3/components/ContentAndNavigation.tsx",
+    "bytes": 12813
+  },
+  {
+    "path": "systems/material3/components/DatePicker.css",
+    "bytes": 6802
+  },
+  {
+    "path": "systems/material3/components/DatePicker.tsx",
+    "bytes": 5526
+  },
+  {
+    "path": "systems/material3/components/FeedbackAndTime.css",
+    "bytes": 13855
+  },
+  {
+    "path": "systems/material3/components/FeedbackAndTime.tsx",
+    "bytes": 10963
+  },
+  {
+    "path": "systems/material3/components/Form.css",
+    "bytes": 6213
+  },
+  {
+    "path": "systems/material3/components/Form.tsx",
+    "bytes": 3053
+  },
+  {
+    "path": "systems/material3/components/GroupedDemos.tsx",
+    "bytes": 472
+  },
+  {
+    "path": "systems/material3/components/Material3NavigationAndSheet.css",
+    "bytes": 7785
+  },
+  {
+    "path": "systems/material3/components/Material3NavigationAndSheet.tsx",
+    "bytes": 4595
+  },
+  {
+    "path": "systems/material3/registry.ts",
+    "bytes": 11484
+  },
+  {
+    "path": "systems/material3/tokens.css",
+    "bytes": 1455
+  },
+  {
+    "path": "systems/neo-brutalism/CATALOG_AUDIT.md",
+    "bytes": 3448
+  },
+  {
+    "path": "systems/neo-brutalism/catalog.json",
+    "bytes": 420
+  },
+  {
+    "path": "systems/neo-brutalism/components/BrutalComponents.css",
+    "bytes": 11813
+  },
+  {
+    "path": "systems/neo-brutalism/components/BrutalComponents.tsx",
+    "bytes": 10498
+  },
+  {
+    "path": "systems/neo-brutalism/components/NativeShowcase.css",
+    "bytes": 6875
+  },
+  {
+    "path": "systems/neo-brutalism/components/NativeShowcase.tsx",
+    "bytes": 2604
+  },
+  {
+    "path": "systems/neo-brutalism/registry.ts",
+    "bytes": 4710
+  },
+  {
+    "path": "systems/neo-brutalism/tokens.css",
+    "bytes": 1141
+  },
+  {
+    "path": "systems/notion/CATALOG_AUDIT.md",
+    "bytes": 3579
+  },
+  {
+    "path": "systems/notion/catalog.json",
+    "bytes": 414
+  },
+  {
+    "path": "systems/notion/components/NativeShowcase.css",
+    "bytes": 9065
+  },
+  {
+    "path": "systems/notion/components/NativeShowcase.tsx",
+    "bytes": 7013
+  },
+  {
+    "path": "systems/notion/components/StandardComponents.css",
+    "bytes": 5917
+  },
+  {
+    "path": "systems/notion/components/StandardComponents.tsx",
+    "bytes": 10402
+  },
+  {
+    "path": "systems/notion/registry.ts",
+    "bytes": 4157
+  },
+  {
+    "path": "systems/notion/tokens.css",
+    "bytes": 1174
+  },
+  {
+    "path": "systems/polaris/CATALOG_AUDIT.md",
+    "bytes": 14500
+  },
+  {
+    "path": "systems/polaris/catalog-evidence.json",
+    "bytes": 113927
+  },
+  {
+    "path": "systems/polaris/catalog.json",
+    "bytes": 22926
+  },
+  {
+    "path": "systems/polaris/components/ActionsAndFeedback.css",
+    "bytes": 11584
+  },
+  {
+    "path": "systems/polaris/components/ActionsAndFeedback.tsx",
+    "bytes": 9733
+  },
+  {
+    "path": "systems/polaris/components/DateColorMedia.css",
+    "bytes": 7419
+  },
+  {
+    "path": "systems/polaris/components/DateColorMedia.tsx",
+    "bytes": 8513
+  },
+  {
+    "path": "systems/polaris/components/PolarisResourceTable.css",
+    "bytes": 7680
+  },
+  {
+    "path": "systems/polaris/components/PolarisResourceTable.tsx",
+    "bytes": 4486
+  },
+  {
+    "path": "systems/polaris/components/SemanticFields.css",
+    "bytes": 14822
+  },
+  {
+    "path": "systems/polaris/components/SemanticFields.tsx",
+    "bytes": 8710
+  },
+  {
+    "path": "systems/polaris/components/StandardSlots.css",
+    "bytes": 17249
+  },
+  {
+    "path": "systems/polaris/components/StandardSlots.tsx",
+    "bytes": 16181
+  },
+  {
+    "path": "systems/polaris/registry.ts",
+    "bytes": 11711
+  },
+  {
+    "path": "systems/polaris/tokens.css",
+    "bytes": 1168
+  },
+  {
+    "path": "systems/qr.ts",
+    "bytes": 3165
+  },
+  {
+    "path": "systems/stripe/CATALOG_AUDIT.md",
+    "bytes": 3677
+  },
+  {
+    "path": "systems/stripe/catalog.json",
+    "bytes": 422
+  },
+  {
+    "path": "systems/stripe/components/NativeShowcase.css",
+    "bytes": 10172
+  },
+  {
+    "path": "systems/stripe/components/NativeShowcase.tsx",
+    "bytes": 5619
+  },
+  {
+    "path": "systems/stripe/components/StripeComponents.css",
+    "bytes": 11194
+  },
+  {
+    "path": "systems/stripe/components/StripeComponents.tsx",
+    "bytes": 11498
+  },
+  {
+    "path": "systems/stripe/registry.ts",
+    "bytes": 4309
+  },
+  {
+    "path": "systems/stripe/tokens.css",
+    "bytes": 1361
+  },
+  {
+    "path": "systems/tdesign/CATALOG_AUDIT.md",
+    "bytes": 18361
+  },
+  {
+    "path": "systems/tdesign/catalog-evidence.json",
+    "bytes": 33344
+  },
+  {
+    "path": "systems/tdesign/catalog.json",
+    "bytes": 31197
+  },
+  {
+    "path": "systems/tdesign/components/ColorPickerPanel.css",
+    "bytes": 2368
+  },
+  {
+    "path": "systems/tdesign/components/ColorPickerPanel.tsx",
+    "bytes": 5252
+  },
+  {
+    "path": "systems/tdesign/components/ConditionBuilder.css",
+    "bytes": 2340
+  },
+  {
+    "path": "systems/tdesign/components/ConditionBuilder.tsx",
+    "bytes": 3802
+  },
+  {
+    "path": "systems/tdesign/components/DataDisplay.css",
+    "bytes": 21348
+  },
+  {
+    "path": "systems/tdesign/components/DataDisplay.tsx",
+    "bytes": 15873
+  },
+  {
+    "path": "systems/tdesign/components/DatePicker.css",
+    "bytes": 4610
+  },
+  {
+    "path": "systems/tdesign/components/DatePicker.tsx",
+    "bytes": 5150
+  },
+  {
+    "path": "systems/tdesign/components/Feedback.css",
+    "bytes": 15555
+  },
+  {
+    "path": "systems/tdesign/components/Feedback.tsx",
+    "bytes": 11152
+  },
+  {
+    "path": "systems/tdesign/components/Form.css",
+    "bytes": 3998
+  },
+  {
+    "path": "systems/tdesign/components/Form.tsx",
+    "bytes": 3893
+  },
+  {
+    "path": "systems/tdesign/components/GeneralNavigation.css",
+    "bytes": 20617
+  },
+  {
+    "path": "systems/tdesign/components/GeneralNavigation.tsx",
+    "bytes": 13923
+  },
+  {
+    "path": "systems/tdesign/components/ImageAndGuide.css",
+    "bytes": 7732
+  },
+  {
+    "path": "systems/tdesign/components/ImageAndGuide.tsx",
+    "bytes": 6407
+  },
+  {
+    "path": "systems/tdesign/components/Inputs.css",
+    "bytes": 18082
+  },
+  {
+    "path": "systems/tdesign/components/Inputs.tsx",
+    "bytes": 15474
+  },
+  {
+    "path": "systems/tdesign/components/NotificationCenter.css",
+    "bytes": 3467
+  },
+  {
+    "path": "systems/tdesign/components/NotificationCenter.tsx",
+    "bytes": 3567
+  },
+  {
+    "path": "systems/tdesign/components/QRCode.css",
+    "bytes": 2282
+  },
+  {
+    "path": "systems/tdesign/components/QRCode.tsx",
+    "bytes": 2614
+  },
+  {
+    "path": "systems/tdesign/components/ScheduleCalendar.css",
+    "bytes": 2444
+  },
+  {
+    "path": "systems/tdesign/components/ScheduleCalendar.tsx",
+    "bytes": 4244
+  },
+  {
+    "path": "systems/tdesign/components/TimePicker.css",
+    "bytes": 3196
+  },
+  {
+    "path": "systems/tdesign/components/TimePicker.tsx",
+    "bytes": 2757
+  },
+  {
+    "path": "systems/tdesign/components/TreeTransfer.css",
+    "bytes": 2415
+  },
+  {
+    "path": "systems/tdesign/components/TreeTransfer.tsx",
+    "bytes": 4287
+  },
+  {
+    "path": "systems/tdesign/components/foundation.css",
+    "bytes": 4669
+  },
+  {
+    "path": "systems/tdesign/registry.ts",
+    "bytes": 16347
+  },
+  {
+    "path": "systems/tdesign/tokens.css",
+    "bytes": 11746
+  },
+  {
+    "path": "systems/types.ts",
+    "bytes": 470
+  },
+  {
+    "path": "systems/vercel-geist/CATALOG_AUDIT.md",
+    "bytes": 15912
+  },
+  {
+    "path": "systems/vercel-geist/catalog-evidence.json",
+    "bytes": 29568
+  },
+  {
+    "path": "systems/vercel-geist/catalog.json",
+    "bytes": 30568
+  },
+  {
+    "path": "systems/vercel-geist/components/ContentAndOverlays.css",
+    "bytes": 21938
+  },
+  {
+    "path": "systems/vercel-geist/components/ContentAndOverlays.tsx",
+    "bytes": 14088
+  },
+  {
+    "path": "systems/vercel-geist/components/DeveloperPrimitives.css",
+    "bytes": 21895
+  },
+  {
+    "path": "systems/vercel-geist/components/DeveloperPrimitives.tsx",
+    "bytes": 11942
+  },
+  {
+    "path": "systems/vercel-geist/components/NativeShowcase.css",
+    "bytes": 8938
+  },
+  {
+    "path": "systems/vercel-geist/components/NativeShowcase.tsx",
+    "bytes": 4068
+  },
+  {
+    "path": "systems/vercel-geist/components/Specialized.css",
+    "bytes": 17674
+  },
+  {
+    "path": "systems/vercel-geist/components/Specialized.tsx",
+    "bytes": 11925
+  },
+  {
+    "path": "systems/vercel-geist/components/TimeVideo.css",
+    "bytes": 3767
+  },
+  {
+    "path": "systems/vercel-geist/components/TimeVideo.tsx",
+    "bytes": 4651
+  },
+  {
+    "path": "systems/vercel-geist/registry.ts",
+    "bytes": 9205
+  },
+  {
+    "path": "systems/vercel-geist/tokens.css",
+    "bytes": 15272
+  }
+]

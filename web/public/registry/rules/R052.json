@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R052",
+  "slugId": "gr-layout-card-foot-align",
+  "severity": "recommended",
+  "category": "布局与页面减法",
+  "markdownSection": "布局与页面减法",
+  "title": "多列并排卡片底部操作栏水平齐平，不因文案行数参差错位",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "Grid 中同行展示的多张业务卡片必须设为纵向 Flex（flex: 1 撑开中间描述区），让每张卡片底部的标签与操作按钮处于同一水平线上，不因某张卡标题多折了一行就导致按钮高低错落。",
+  "dontSummary": "一行 3 张卡片，中间那张标题多了一行字，底部按钮比左右两张矮下去一截。",
+  "doSummary": "卡片正文区自动弹性填满剩余高度，同一行所有卡片底栏严格水平对齐。",
+  "fixPrompt": "请将多列网格卡片设置为纵向 Flex 布局并将底部操作区推至底端（margin-top: auto），保证同行卡片底栏齐平。",
+  "antiExample": "一行 3 张卡片，中间那张标题多了一行字，底部按钮比左右两张矮下去一截。"
+}

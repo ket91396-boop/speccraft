@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-thought",
+  "code": "75",
+  "title": "ThoughtChain 思维链推理过程",
+  "subtitle": "可折叠多步推理节点、等宽耗时对齐与运行/暂停/失败重试执行链控制。",
+  "category": "AI 原生",
+  "ruleId": "ai-thought",
+  "highlights": [
+    "可折叠推理",
+    "耗时对齐",
+    "失败重试"
+  ],
+  "rules": [
+    "默认用单行紧凑折叠条概括推理状态（如“已思考 2.4s · 调用 3 个工具”），点击可展开完整思维链，避免推理长文挤占核心答案空间。",
+    "思维链（.ai-thought）每个节点明确标注状态（等待中、执行中脉冲、已完成对勾）与等宽耗时（tabular-nums），支持点击展开单步工具入参/出参。",
+    "文件读写或命令执行以紧凑工具芯片（.ai-tool-chip）呈现，含文件图标、文件名及绿/红变更行数（如 +18 -4）。"
+  ],
+  "dontText": "把几百行原始 JSON 工具日志与报错堆栈直接展开在正文气泡上方，用户划三屏才能看到最终答案。",
+  "createPrompt": "设计 AI Agent 思维链与工具执行面板时：\n1. 头部展示汇总状态与折叠切换，步骤列表支持 running / done 状态图标及等宽耗时。\n2. 工具和代码变更采用紧凑横排芯片，不把完整代码正文直接堆在聊天流里。",
+  "refactorPrompt": "请参考 Ant Design X ThoughtChain 与 beautifului.dev Tool Chips 规范重构 Agent 推理过程展示：\n1. 将冗长的过程日志收拢为可折叠思维链卡片（.ai-thought），头部展示总耗时与工具调用计数。\n2. 每个推理步骤支持点击展开工具详情，代码编辑与命令调用使用紧凑 .ai-tool-chip 芯片呈现，增删行数使用语义绿红着色。",
+  "verifyChecks": [
+    "思维链头部可平滑折叠与展开推理步骤列表",
+    "点击任意推理步骤可展开查看工具调用细节",
+    "重放推理流可观察从执行中到已完成的状态迁移"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiThoughtDemo"
+  },
+  "reactSnippetPath": "components/snippets/ai-thought.react.tsx"
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "skeleton-spin",
+  "code": "68",
+  "title": "Skeleton 骨架屏与 Spin 加载遮罩",
+  "subtitle": "贴合目标布局轮廓的 Shimmer 骨架占位与局部加载 Spin 遮罩，禁止互相混用。",
+  "category": "反馈与可视化",
+  "ruleId": "skeleton-spin",
+  "legacySpecId": "progress-skeleton",
+  "highlights": [
+    "Shimmer 骨架",
+    "局部 Spin",
+    "加载完成平滑替换"
+  ],
+  "rules": [
+    "资源配额与任务进度条超过 80% 切换警告橙、超过 95% 切换错误红，数值启用 tabular-nums。",
+    "异步加载区域优先使用与最终布局一致的 .skel 骨架屏占位，避免内容跳变。"
+  ],
+  "dontText": "异步加载时页面整块空白 2 秒后再瞬间撑开跳动，或只放单个静态文字导致布局高度闪烁。",
+  "createPrompt": "结合线性/环形进度条与 .skel 骨架屏打造顺滑的异步加载体验。",
+  "refactorPrompt": "请把全屏白屏等待替换为结构化 .skel 骨架屏，为进度条加上超阈值颜色分级。",
+  "verifyChecks": [
+    "进度超过 80% 时颜色自动切换为警告/错误态",
+    "骨架屏与真实卡片高度接近无剧烈跳动"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FeedbackVizDemos.tsx",
+    "exportName": "UnifiedSkeletonSpinDemo"
+  },
+  "reactSnippetPath": "components/snippets/skeleton-spin.react.tsx"
+}

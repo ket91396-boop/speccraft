@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-insight-cards",
+  "code": "90",
+  "title": "Insight Cards 翻页洞察与趋势擦洗",
+  "subtitle": "翻页式洞察卡、涨跌指标芯片、支持悬停/拖动擦洗读数的趋势图与追问按钮。",
+  "category": "AI 原生",
+  "ruleId": "ai-insight-cards",
+  "highlights": [
+    "翻页洞察",
+    "趋势图擦洗",
+    "涨跌对比芯片"
+  ],
+  "rules": [
+    "多条 AI 主动诊断洞察采用翻页卡片（如 1 / 3）收敛呈现，避免多个长分析卡片同屏铺开造成过载。",
+    "正文中被分析的实体对象用 @ 提及胶囊突出，关键指标变化用红绿语义百分比芯片（tabular-nums）紧随其后。",
+    "内置趋势图必须支持指针横向悬停/拖动擦洗（scrub），实时渲染竖向准线与对应时间点的精确数值，底部配一条一键追问动作。"
+  ],
+  "dontText": "把十几张大号分析图表全部铺在用户首页，数据涨跌缺少明确红绿对比芯片，鼠标移上去也无法精确擦洗读数。",
+  "createPrompt": "开发翻页式 AI 数据洞察卡时集成涨跌指标芯片、支持指针擦洗的 SVG 趋势图以及底部快捷追问按钮。",
+  "refactorPrompt": "请参考 beautifului.dev #17 Insight Cards 规范升级 AI 数据洞察卡：改为多页切换结构，并加入可擦洗读数的迷你趋势图与追问出口。",
+  "verifyChecks": [
+    "点击上一页/下一页箭头流畅切换多组洞察结论与趋势数据",
+    "鼠标在趋势图横向移动时准线与等宽数值实时跟随更新"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiInsightCardsDemo"
+  }
+}

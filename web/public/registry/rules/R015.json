@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R015",
+  "slugId": "gr-sensitive-masking",
+  "severity": "recommended",
+  "category": "禁令与真实感",
+  "markdownSection": "禁令与真实感",
+  "title": "手机号、证件号与密钥默认脱敏展示",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "列表与详情首屏中的手机号（138****4920）、身份证号、Webhook Secret 与 API Key 默认掩码脱敏，需要核对时通过独立“显示/复制”图标按需展开。",
+  "dontSummary": "列表直接明文平铺完整手机号和 64 位 sk-xxxx 密钥，既不安全又撑爆表格。",
+  "doSummary": "默认掩码紧凑展示（如 sk-live-••••8a3f），点击眼睛图标才切换明文或复制。",
+  "fixPrompt": "请对界面中的手机号、Token 与密钥字段实施默认掩码脱敏，并配按需显隐或安全复制入口。",
+  "antiExample": "列表直接明文平铺完整手机号和 64 位 sk-xxxx 密钥，既不安全又撑爆表格。"
+}

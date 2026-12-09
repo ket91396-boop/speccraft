@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R090",
+  "slugId": "gr-chart-agg-breakdown",
+  "severity": "must",
+  "category": "图表与数据口径",
+  "markdownSection": "图表与数据口径",
+  "title": "多对象/多系列汇总图表 Tooltip 必须列明分项明细",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "当柱状图或堆叠趋势图展示多对象、多状态汇总数据时，Tooltip 除展示总值外，必须顺序列出各分项数值与状态名称（如“成功 1,120 单 · 超时 14 单”），不能只报一个孤立总数字。",
+  "dontSummary": "堆叠柱状图分成红橙绿三截，鼠标放上去 Tooltip 只显示一个“合计：1134”。",
+  "doSummary": "Tooltip 清晰展示各分项色点、名称与数值，并汇总合计值，与图形颜色一一对应。",
+  "fixPrompt": "请完善多系列/汇总图表 Tooltip：在三段式结构中列明各分项名称、对应色标与精确数值。",
+  "antiExample": "堆叠柱状图分成红橙绿三截，鼠标放上去 Tooltip 只显示一个“合计：1134”。"
+}

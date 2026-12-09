@@ -1,0 +1,1 @@
+:is(.stg-bu:where([data-stg-system="beautifului"]),:where([data-stg-system="beautifului"]) .stg-bu)[data-component="Search"] { --stg-bu-component-radius: var(--stg-bu-radius-card, 10px); }

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R051",
+  "slugId": "gr-layout-search-clearable",
+  "severity": "recommended",
+  "category": "布局与页面减法",
+  "markdownSection": "布局与页面减法",
+  "title": "非空搜索框右侧带一键清空钮，同步支持无命中时快捷重置",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "任意搜索框只要输入了字符，右侧必须出现紧凑的 × 清空按钮，点击一键清空并立即恢复列表；输入后无匹配时在空态区同样提供重置出口。",
+  "dontSummary": "用户输了一串关键词没搜到结果，只能按着 Backspace 删半天或者刷新页面。",
+  "doSummary": "非空输入即现 × 清空按钮，一键恢复全量结果。",
+  "fixPrompt": "请为搜索输入框补齐非空状态的右侧一键清空（×）按钮及无结果重置出口。",
+  "antiExample": "用户输了一串关键词没搜到结果，只能按着 Backspace 删半天或者刷新页面。"
+}

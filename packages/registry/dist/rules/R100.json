@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R100",
+  "slugId": "gr-chart-empty-state",
+  "severity": "must",
+  "category": "图表与数据口径",
+  "markdownSection": "图表与数据口径",
+  "title": "图表区间全空时展示结构化空态，禁止渲染空白坐标系或畸形 SVG",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "当所选筛选条件或时间范围内没有任何有效数据时，图表区域应替换为清晰的结构化空态提示与“切换最近 7 天 / 重置筛选”建议，不得留下一张光秃秃只有坐标轴线的空框或除零报错 SVG。",
+  "dontSummary": "筛选某个冷门渠道没有数据时，环形图渲染成一个 NaN 报错黑圈或者空坐标系框。",
+  "doSummary": "数据全空时安全降级为图表占位空态，提示原因并提供一键放宽时间范围按钮。",
+  "fixPrompt": "请为所有图表补齐全量空数据分支：渲染清晰空态说明与快捷重置入口，拦截除以 0 导致的 NaN SVG。",
+  "antiExample": "筛选某个冷门渠道没有数据时，环形图渲染成一个 NaN 报错黑圈或者空坐标系框。"
+}

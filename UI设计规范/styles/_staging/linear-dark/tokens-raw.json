@@ -1,0 +1,37 @@
+{
+  "systemId": "linear",
+  "sourceUrl": "https://linear.app/docs/issues",
+  "collectedAt": "2026-12-03",
+  "verification": {
+    "status": "reference-derived; not pixel-measured",
+    "note": "这些值为本地风格实现默认值。未逐项通过官网计算样式/截图差分核验，不应作为官网全量精确 token。",
+    "officialEvidenceFile": "web/src/staging/systems/linear/catalog-evidence.json"
+  },
+  "colors": {
+    "brand": "#6b65d8",
+    "background": "#101012",
+    "surface": "#17171a",
+    "raised": "#202024",
+    "foreground": "#eeedf1",
+    "muted": "#8a8994",
+    "border": "#ffffff0f"
+  },
+  "typography": {
+    "fontFamily": "Inter, -apple-system, sans-serif",
+    "monoFamily": "SFMono-Regular, monospace",
+    "body": "13px",
+    "label": "12px",
+    "heading": "24px"
+  },
+  "radius": "6px",
+  "shadow": "inset 0 1px rgba(255,255,255,.04), 0 24px 80px rgba(0,0,0,.5)",
+  "spacing": [
+    "4px",
+    "8px",
+    "12px",
+    "16px",
+    "24px",
+    "32px"
+  ],
+  "borderStrategy": "1px solid semantic border"
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "time-picker",
+  "code": "30",
+  "title": "TimePicker 时分秒选择",
+  "subtitle": "参考 AntD / TDesign / Apple HIG TimePicker：时/分/秒三列联动滚动选择，带“此刻”与“确定”流。",
+  "category": "表单录入",
+  "ruleId": "time-picker",
+  "legacySpecId": "date-upload",
+  "highlights": [
+    "三列时分秒",
+    "此刻快捷填",
+    "起止校验"
+  ],
+  "rules": [
+    "日期区间筛选旁固定提供高频快捷胶囊（如近 15 分钟、近 24 小时、近 7 天），点击同步刷新起止时间。",
+    "上传组件（.upload-zone）写明格式与大小限制，文件队列支持实时进度条、成功态与失败单条重试。"
+  ],
+  "dontText": "让用户手敲带冒号的纯文本时间而没有任何格式校验或快捷填充。",
+  "createPrompt": "日期区间必配快捷预设，上传队列必须具备进度条与单文件失败重试交互。",
+  "refactorPrompt": "请升级时间选择器与文件上传区：补全快捷时间预设与带重试按钮的上传队列卡片。",
+  "verifyChecks": [
+    "切换预设时间胶囊可刷新起止日期",
+    "失败文件点击重试后成功进入就绪态"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FormEntryDemos.tsx",
+    "exportName": "UnifiedTimePickerDemo"
+  }
+}

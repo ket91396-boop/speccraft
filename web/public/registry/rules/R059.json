@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R059",
+  "slugId": "gr-form-mutex-accordion",
+  "severity": "recommended",
+  "category": "表单与渐进展开",
+  "markdownSection": "表单与渐进展开",
+  "title": "同一容器内同类折叠选择器互斥展开",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "同一抽屉或长表单内存在多个并列的折叠分组或下拉选择器时，展开新的一组应自动收起上一组，避免用户连续点开后抽屉被拉成几屏长。",
+  "dontSummary": "连续点开 4 个渠道配置折叠面板，抽屉内部滚动条缩成一小点来回迷路。",
+  "doSummary": "同类折叠选择器保持互斥展开，同一时间仅聚焦编辑当前一组配置。",
+  "fixPrompt": "请将表单内并列的同类配置折叠面板改为互斥展开模式：打开新面板时自动收起其他面板。",
+  "antiExample": "连续点开 4 个渠道配置折叠面板，抽屉内部滚动条缩成一小点来回迷路。"
+}

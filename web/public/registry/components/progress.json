@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "progress",
+  "code": "67",
+  "title": "Progress 线性与环形进度条",
+  "subtitle": "线性条与 SVG 环形进度指示，支持运行/暂停/超阈值预警变色/失败重试状态机。",
+  "category": "反馈与可视化",
+  "ruleId": "progress",
+  "legacySpecId": "progress-skeleton",
+  "highlights": [
+    "线性/环形",
+    "阈值变色",
+    "状态机可控"
+  ],
+  "rules": [
+    "资源配额与任务进度条超过 80% 切换警告橙、超过 95% 切换错误红，数值启用 tabular-nums。",
+    "异步加载区域优先使用与最终布局一致的 .skel 骨架屏占位，避免内容跳变。"
+  ],
+  "dontText": "配额进度达到 95% 仍显示安全绿色不预警，百分比数字未开启 tabular-nums 导致跳动。",
+  "createPrompt": "结合线性/环形进度条与 .skel 骨架屏打造顺滑的异步加载体验。",
+  "refactorPrompt": "请把全屏白屏等待替换为结构化 .skel 骨架屏，为进度条加上超阈值颜色分级。",
+  "verifyChecks": [
+    "进度超过 80% 时颜色自动切换为警告/错误态",
+    "骨架屏与真实卡片高度接近无剧烈跳动"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FeedbackVizDemos.tsx",
+    "exportName": "UnifiedProgressDemo"
+  }
+}

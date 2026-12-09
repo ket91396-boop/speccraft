@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "transfer",
+  "code": "33",
+  "title": "Transfer 左右双栏穿梭框",
+  "subtitle": "候选列表与已选列表双向迁移、各栏独立搜索过滤、勾选汇总与一键移动。",
+  "category": "表单录入",
+  "ruleId": "transfer",
+  "legacySpecId": "transfer-tags",
+  "highlights": [
+    "双栏搜索",
+    "数量统计",
+    "双向迁移"
+  ],
+  "rules": [
+    "左右穿梭框（Transfer）清晰展示待选池与已选池计数，支持单条勾选穿梭与一键全量移动。",
+    "TagInput 支持 Enter 生成胶囊、自动拦截重复标签、空串过滤及 Backspace 删除末项。",
+    "@提及输入检测到 @ 字符时弹出紧贴输入框的候选项列表，点击或回车插入高亮提及。"
+  ],
+  "dontText": "把数十项角色或服务权限平铺成一屏扁平复选框，既不支持两侧独立搜索过滤，也不显示已选数量。",
+  "createPrompt": "使用双栏穿梭框承接权限/成员分配，使用 .tag-input 与 @ 提及浮层提升输入效率。",
+  "refactorPrompt": "请把复杂的多选大列表升级为双栏 Transfer 穿梭框，并为多标签/AI 提示词输入补全 TagInput 去重与 @ 提及能力。",
+  "verifyChecks": [
+    "左右穿梭移动后两侧总数准确变化",
+    "输入重复标签不新增胶囊，输入 @ 弹出候选列表"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FormEntryDemos.tsx",
+    "exportName": "UnifiedTransferDemo"
+  }
+}

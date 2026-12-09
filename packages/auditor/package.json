@@ -1,0 +1,39 @@
+{
+  "name": "@speccraft/auditor",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "SpecCraft static + headless browser runtime UI auditor and fixPrompt generator (W3).",
+  "keywords": ["speccraft", "ui-audit", "cdp", "accessibility", "lint"],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md"
+  ],
+  "main": "./src/index.mjs",
+  "homepage": "https://github.com/ket91396-boop/speccraft#readme",
+  "bugs": {
+    "url": "https://github.com/ket91396-boop/speccraft/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ket91396-boop/speccraft.git",
+    "directory": "packages/auditor"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "speccraft-audit": "./bin/audit.js"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node test/auditor.test.mjs"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0.0",
+  "target": "dist/index.html",
+  "mode": "full",
+  "timestamp": "2026-12-08T15:45:00.000Z",
+  "durationMs": 1240,
+  "passed": false,
+  "exitCode": 1,
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "summary": {
+    "totalIssues": 2,
+    "errorCount": 1,
+    "warningCount": 1,
+    "infoCount": 0,
+    "staticCount": 1,
+    "runtimeCount": 1,
+    "checkedRulesCount": 63
+  },
+  "issues": [
+    {
+      "id": "R001:static:12:5",
+      "ruleId": "R001",
+      "engine": "static",
+      "severity": "error",
+      "category": "禁令与真实感",
+      "message": "发现禁用占位文案“模拟数据”",
+      "location": {
+        "file": "src/pages/orders.html",
+        "line": 12,
+        "column": 5
+      },
+      "snippet": "<span class=\"badge\">以下为模拟数据</span>",
+      "suggestion": "删除“模拟数据”声明，改为真实线上产品口径表达。"
+    },
+    {
+      "id": "R089:runtime:chart-1",
+      "ruleId": "R089",
+      "engine": "runtime",
+      "severity": "warning",
+      "category": "图表与数据口径",
+      "message": "悬停末柱时图表提示框右侧超出容器 14px",
+      "location": {
+        "file": "dist/index.html",
+        "selector": "[data-sc-chart=\"order-trend\"] [data-sc-chart-tooltip]"
+      },
+      "snippet": "<div data-sc-chart-tooltip style=\"left: 612px\">...</div>",
+      "suggestion": "将 tooltip left 坐标钳制在 [0, chartWidth - tooltipWidth] 范围内。",
+      "screenshotPath": ".speccraft/audit-shots/R089-chart-1.png"
+    }
+  ],
+  "fixPrompt": "请修复以下 2 项 SpecCraft 审计问题：\n1. [R001/error] src/pages/orders.html:12 — 删除禁用文案“模拟数据”。\n2. [R089/warning] [data-sc-chart=\"order-trend\"] — 钳制图表 Tooltip 坐标使其不越界。"
+}

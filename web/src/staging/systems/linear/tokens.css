@@ -1,0 +1,39 @@
+/* Values observed on the official documentation page; documentation shell values are not automatically component defaults. */
+[data-stg-system="linear"] {
+}
+/* Local showcase defaults; see tokens-raw.json verification boundary. */
+[data-stg-system="linear"] {
+  --stg-linear-brand: #6b65d8;
+  --stg-linear-background: #101012;
+  --stg-linear-surface: #17171a;
+  --stg-linear-raised: #202024;
+  --stg-linear-foreground: #eeedf1;
+  --stg-linear-muted: #8a8994;
+  --stg-linear-border: #ffffff0f;
+  --stg-linear-font: Inter, -apple-system, sans-serif;
+  --stg-linear-mono: SFMono-Regular, monospace;
+  --stg-linear-radius: 6px;
+  --stg-linear-shadow: inset 0 1px rgba(255,255,255,.04), 0 24px 80px rgba(0,0,0,.5);
+}
+
+/* TOKEN FORWARDING */
+[data-stg-system="linear"] {
+  --stg-linear-bg: #101012;
+  --stg-linear-surface: #17171a;
+  --stg-linear-raised: #202024;
+  --stg-linear-line: #ffffff0f;
+  --stg-linear-text: #eeedf1;
+  --stg-linear-muted: #8a8994;
+  --stg-linear-brand: #6b65d8;
+  --stg-linear-radius: 6px;
+}
+[data-stg-system="linear"] :is(.stg-linear, [class^="stg-linear-"], [class*=" stg-linear-"]) {
+  --stg-linear-bg: inherit;
+  --stg-linear-surface: inherit;
+  --stg-linear-raised: inherit;
+  --stg-linear-line: inherit;
+  --stg-linear-text: inherit;
+  --stg-linear-muted: inherit;
+  --stg-linear-brand: inherit;
+  --stg-linear-radius: inherit;
+}

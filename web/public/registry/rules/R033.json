@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R033",
+  "slugId": "gr-table-pagination-contract",
+  "severity": "recommended",
+  "category": "表格与操作列",
+  "markdownSection": "表格与操作列",
+  "title": "分页器展示总数、边界禁用且单页数据收起冗余翻页",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "分页器固定展示“共 N 条”，页码启用 tabular-nums，第 1 页禁用上一页、末页禁用下一页；当总数据只有 1 页且无切换必要时精简展示，不堆砌无效跳页输入框。",
+  "dontSummary": "一共只有 3 条数据，底部还摆着页码 1、2、上一页、下一页和跳转第几页输入框。",
+  "doSummary": "展示“共 3 条”即可；多页时清晰禁用首尾边界按钮并对齐页码。",
+  "fixPrompt": "请规范分页器边界状态：补齐总条数、首末页按钮禁用态及单页精简显示。",
+  "antiExample": "一共只有 3 条数据，底部还摆着页码 1、2、上一页、下一页和跳转第几页输入框。"
+}

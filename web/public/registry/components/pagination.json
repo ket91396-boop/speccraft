@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "pagination",
+  "code": "16",
+  "title": "Pagination 完整分页器",
+  "subtitle": "总条数统计、页码高亮、首尾页自动禁用以及联动重置第 1 页的每页条数自绘下拉。",
+  "category": "导航与布局",
+  "ruleId": "pagination",
+  "highlights": [
+    "边界禁用",
+    "条数重算",
+    "等宽页码"
+  ],
+  "rules": [
+    "分页器（.pager）必须展示“共 N 条”，页码启用 tabular-nums。",
+    "第 1 页禁用上一页、末页禁用下一页；切换每页条数自绘下拉后自动重置回第 1 页并重算总页数。"
+  ],
+  "dontText": "第 1 页还能点击上一页导致页码变 0；修改每页条数后停留在第 15 页超出新总页数。",
+  "createPrompt": "在列表底部使用 .pager + CustomSelect 组合实现标准化分页控制。",
+  "refactorPrompt": "请规范长列表底部分页器：补齐边界禁用逻辑、总数说明以及切换每页条数自动重置第 1 页。",
+  "verifyChecks": [
+    "第 1 页上一页按钮禁用，末页下一页禁用",
+    "修改每页条数后页码重置为 1"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/NavLayoutDemos.tsx",
+    "exportName": "UnifiedPaginationDemo"
+  },
+  "reactSnippetPath": "components/snippets/pagination.react.tsx"
+}

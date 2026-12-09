@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R071",
+  "slugId": "gr-form-upload-tags",
+  "severity": "recommended",
+  "category": "表单与渐进展开",
+  "markdownSection": "表单与渐进展开",
+  "title": "上传明示格式限制与失败重试；多标签输入支持去重与退格删除",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "文件上传区必须写明允许格式与体积上限，队列卡片带进度条与单文件失败重试；多标签输入（TagInput）支持 Enter 生成胶囊、自动拦截重复项与空串、Backspace 删除末项。",
+  "dontSummary": "传了 20MB 文件失败了只报错不给重试；标签框敲回车能插入 5 个一模一样的标签和空格标签。",
+  "doSummary": "上传区标注限制并支持失败单条重试；TagInput 自动去重、过滤空白并支持退格删末项。",
+  "fixPrompt": "请完善文件上传区限制说明与单条重试交互，或为多标签输入补全去重、空串过滤与 Backspace 快捷删除。",
+  "antiExample": "传了 20MB 文件失败了只报错不给重试；标签框敲回车能插入 5 个一模一样的标签和空格标签。"
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R008",
+  "slugId": "gr-cross-view-consistency",
+  "severity": "must",
+  "category": "禁令与真实感",
+  "markdownSection": "禁令与真实感",
+  "title": "同一指标一屏只出现一处，跨区块计数严格自洽",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "同一核心计数不得在顶栏、KPI 卡、标签角标与分页栏反复堆砌成 4 份重复小字；且筛选条总数、表格分页“共 N 条”与 KPI 汇总数必须由同一份数据实时算出。",
+  "dontSummary": "KPI 卡写“待审核 12”，下方列表只有 5 条、分页显示“共 8 条”，数字互相打架。",
+  "doSummary": "所有计数同源计算、一屏不重复堆叠，切换筛选后角标与分页总数同步变化。",
+  "fixPrompt": "请核对当前页面所有统计数字与计数角标：确保同一数据来源唯一计算、互相一致，并删掉重复堆叠的冗余计数标签。",
+  "antiExample": "KPI 卡写“待审核 12”，下方列表只有 5 条、分页显示“共 8 条”，数字互相打架。"
+}

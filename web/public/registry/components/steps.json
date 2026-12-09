@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "steps",
+  "code": "17",
+  "title": "Steps 多步流程指示器",
+  "subtitle": "明确区分已完成（✓）、当前进行中（主题实底光圈）与未开始三态，支持步进校验。",
+  "category": "导航与布局",
+  "ruleId": "steps",
+  "highlights": [
+    "三态清晰",
+    "光圈聚焦",
+    "步骤校验"
+  ],
+  "rules": [
+    "已完成步骤显示对勾图标，当前步骤使用主题实底加外光圈（--brand-ring），未开始步骤保持浅灰弱化。",
+    "分步表单底部明确提供“上一步 / 下一步”与终步提交按钮。"
+  ],
+  "dontText": "已完成、进行中与未开始步骤长得几乎一样，无法一眼看出流程当前走到哪一步。",
+  "createPrompt": "构建向导弹窗或发布流程时使用 .stepper 三态步骤指示器。",
+  "refactorPrompt": "请统一使用 .stepper 表达多步向导流程，确保三态对比明确且支持上一步回退校验。",
+  "verifyChecks": [
+    "已完成、当前、未开始三态清晰区分",
+    "步骤切换按钮边界禁用正常"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/NavLayoutDemos.tsx",
+    "exportName": "UnifiedStepsDemo"
+  }
+}

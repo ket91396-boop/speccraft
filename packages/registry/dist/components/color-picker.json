@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "color-picker",
+  "code": "31",
+  "title": "ColorPicker 取色器",
+  "subtitle": "参考 AntD / TDesign / Polaris ColorPicker：触发色块、HSV 色盘/色相滑块、HEX 输入与品牌预设块。",
+  "category": "表单录入",
+  "ruleId": "color-picker",
+  "highlights": [
+    "HEX/RGB 同步",
+    "品牌色预设",
+    "透明通道"
+  ],
+  "rules": [
+    "触发器展示当前颜色预览方块与等宽 HEX 色值，点击打开自绘取色面板。",
+    "面板内提供色相滑块、常用品牌预设色块及合法 HEX 输入校验。",
+    "更改颜色实时更新目标预览，支持一键恢复默认品牌色。"
+  ],
+  "dontText": "直接依赖系统原生 <input type=\"color\"> 弹窗，在不同操作系统与浏览器下体验完全失控。",
+  "createPrompt": "构建「ColorPicker 取色器」组件时请严格遵守：\n1. 触发器展示当前颜色预览方块与等宽 HEX 色值，点击打开自绘取色面板。\n2. 面板内提供色相滑块、常用品牌预设色块及合法 HEX 输入校验。\n3. 更改颜色实时更新目标预览，支持一键恢复默认品牌色。",
+  "refactorPrompt": "请按「ColorPicker 取色器」规范重构现有实现：\n1. 触发器展示当前颜色预览方块与等宽 HEX 色值，点击打开自绘取色面板。\n2. 面板内提供色相滑块、常用品牌预设色块及合法 HEX 输入校验。\n3. 更改颜色实时更新目标预览，支持一键恢复默认品牌色。\n禁止出现：直接依赖系统原生 <input type=\"color\"> 弹窗，在不同操作系统与浏览器下体验完全失控。",
+  "verifyChecks": [
+    "点击预设色块立即更新 HEX 值",
+    "输入非法 HEX 提示错误且不破坏预览",
+    "支持一键复制当前色值"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FormEntryDemos.tsx",
+    "exportName": "UnifiedColorPickerDemo"
+  }
+}

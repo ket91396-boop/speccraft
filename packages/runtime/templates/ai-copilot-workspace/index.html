@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-sc-app data-sc-style="crafted-studio-blue" data-sc-accent="sky">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>智能排障助手 · AI 工作台</title>
+  <link rel="stylesheet" href="../../../registry/dist/styles/crafted-studio-blue/tokens.css" />
+  <link rel="stylesheet" href="../../../registry/dist/styles/crafted-studio-blue/components.css" />
+  <style>
+    .sc-dot { width: 7px; height: 7px; min-width: 7px; max-width: 7px; flex: 0 0 auto; border-radius: 999px; display: inline-block; }
+    .sc-ai-shell { flex: 1; min-height: 0; display: grid; grid-template-columns: 236px minmax(0, 1fr) 288px; }
+    .sc-ai-col { display: flex; flex-direction: column; min-height: 0; min-width: 0; overflow: hidden; }
+    .sc-ai-left { border-right: 1px solid var(--line); background: var(--surface-2, var(--surface)); padding: 14px; gap: 10px; }
+    .sc-ai-center { background: var(--panel); }
+    .sc-ai-right { border-left: 1px solid var(--line); background: var(--surface); padding: 14px; gap: 12px; overflow-y: auto; }
+    .sc-conv-btn { width: 100%; text-align: left; padding: 9px 10px; border-radius: 9px; border: 1px solid transparent; transition: .12s; }
+    .sc-conv-btn:hover { background: var(--hover); }
+    .sc-conv-btn.on { background: var(--surface); border-color: var(--line); box-shadow: var(--sh-sm); }
+    .sc-conv-btn b { display: block; font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .sc-conv-btn small { color: var(--ink-3); font-size: 11px; }
+    .sc-stream { flex: 1; min-height: 0; overflow-y: auto; padding: 18px 22px; display: flex; flex-direction: column; gap: 14px; }
+    .sc-composer { padding: 12px 22px 16px; border-top: 1px solid var(--line); background: var(--surface); }
+    .sc-ev-card { padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface-2, var(--surface)); transition: border-color .16s, box-shadow .16s; cursor: pointer; }
+    .sc-ev-card.hl { border-color: var(--brand); box-shadow: 0 0 0 2px var(--brand-ring); }
+    .sc-ev-card b { display: block; font-size: 12.5px; margin-bottom: 4px; }
+    .sc-ev-card p { font-size: 12px; color: var(--ink-2); overflow-wrap: anywhere; }
+    .sc-msg-acts { display: flex; align-items: center; gap: 6px; margin-top: 6px; }
+    @media (max-width: 1120px) { .sc-ai-shell { grid-template-columns: 200px minmax(0, 1fr); } .sc-ai-right { display: none; } }
+    @media (max-width: 780px) { .sc-ai-shell { grid-template-columns: minmax(0, 1fr); } .sc-ai-left { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="side" data-sc-sidebar>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 34 34" fill="none"><rect width="34" height="34" rx="10" fill="var(--brand)"/><circle cx="17" cy="17" r="6" stroke="#fff" stroke-width="2.2"/></svg>
+        </div>
+        <div class="bn"><b>稳定云控台</b><small>AI 排障工作台</small></div>
+      </div>
+      <nav class="nav" aria-label="主导航">
+        <div class="grp">智能分析</div>
+        <a class="on" href="#copilot"><span>排障助手</span></a>
+        <a href="#workorders"><span>工单处置</span></a>
+        <a href="#dashboard"><span>监控大盘</span></a>
+      </nav>
+      <div class="grow"></div>
+      <div class="side-foot">
+        <div class="me"><div class="avatar">林</div><div class="who"><b>林嘉琪</b><small>值班工程师</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main" data-sc-main>
+      <header class="top" data-sc-topbar>
+        <h1>智能排障助手</h1>
+        <span class="sub" id="session-badge">会话：银联直连耗时定位</span>
+        <div class="sp"></div>
+        <div data-sc-select data-value="prod-diag" data-size="sm" id="model-select">
+          <select aria-label="分析模型选择">
+            <option value="prod-diag">排障深度推理版</option>
+            <option value="fast-summary">快速日志摘要版</option>
+          </select>
+        </div>
+      </header>
+
+      <div class="sc-ai-shell">
+        <section class="sc-ai-col sc-ai-left" aria-label="历史会话列表">
+          <button type="button" class="btn primary sm" id="btn-new-chat">新建排障会话</button>
+          <div id="conv-list" style="display:flex;flex-direction:column;gap:4px;overflow-y:auto"></div>
+        </section>
+
+        <section class="sc-ai-col sc-ai-center">
+          <div class="sc-stream" id="chat-stream"></div>
+          <div class="sc-composer">
+            <div class="chip-row" style="margin-bottom:8px">
+              <button type="button" class="chip" data-quick="对比近 3 次网关变更记录">对比近 3 次网关变更记录</button>
+              <button type="button" class="chip" data-quick="输出连接池参数调优建议">输出连接池参数调优建议</button>
+            </div>
+            <div class="ai-prompt-bar" style="display:flex;align-items:flex-end;gap:8px">
+              <textarea id="prompt-input" class="input" rows="2" style="border:0;box-shadow:none;background:transparent" placeholder="输入排障问题或粘贴 Trace ID（支持 Enter 发送）"></textarea>
+              <button type="button" class="btn primary sm" id="btn-send">发送分析</button>
+              <button type="button" class="btn danger sm" id="btn-stop" hidden>停止生成</button>
+            </div>
+          </div>
+        </section>
+
+        <aside class="sc-ai-col sc-ai-right" aria-label="上下文证据卡片">
+          <div style="font-weight:650;font-size:13px">关联上下文证据</div>
+          <div id="evidence-list" style="display:flex;flex-direction:column;gap:10px"></div>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+  <div class="scrim" data-sc-scrim></div>
+  <aside class="drawer" id="evidence-drawer" data-sc-layer="drawer" aria-label="完整证据切片">
+    <div class="dr-h">
+      <h2 id="ev-drawer-title">证据详情</h2>
+      <button type="button" class="iconbtn" id="ev-drawer-close" aria-label="关闭抽屉" title="关闭">×</button>
+    </div>
+    <div class="dr-b" id="ev-drawer-body"></div>
+  </aside>
+
+  <script src="../../src/sc-runtime.js"></script>
+  <script>
+    (function () {
+      var sessions = [
+        {
+          id: 's1',
+          title: '银联直连耗时定位',
+          time: '00:16',
+          messages: [
+            { role: 'user', text: '排查 00:10 后华东支付网关 P99 上升至 1800ms 的根因。' },
+            {
+              role: 'assistant',
+              thought: { duration: '2.4s', steps: ['检索支付网关错误日志（命中 128 条）', '比对 00:05 配置发布单', '聚合上游连接池等待指标'] },
+              tools: ['query_logs(unionpay-direct)', 'diff_release(rel-8841)'],
+              text: '根因定位为上游连接保活参数配置过短导致频繁 TLS 握手重建。建议将 keepalive 超时调整为 60s 并扩容最大空闲连接数。',
+              citeId: 'ev-1'
+            }
+          ],
+          evidences: [
+            { id: 'ev-1', title: '网关配置差异 · rel-8841', summary: 'upstream_keepalive_timeout 从 60s 被误改为 5s', detail: '- upstream_keepalive_timeout: 60s\n+ upstream_keepalive_timeout: 5s\n# 变更人：周明哲 · 00:05:11' },
+            { id: 'ev-2', title: '连接池等待日志切片', summary: 'unionpay-direct handshake_wait_ms=1420', detail: '2026-12-09 00:14:20 WARN pool=unionpay-direct handshake_wait_ms=1420 active=198/200' }
+          ]
+        },
+        {
+          id: 's2',
+          title: '订单副本延迟告警分析',
+          time: '00:09',
+          messages: [
+            { role: 'user', text: '订单只读副本延迟超过 12s 是哪条 SQL 引起的？' },
+            {
+              role: 'assistant',
+              thought: { duration: '1.8s', steps: ['采样主从 Binlog 写入速率', '扫描慢查询明细'] },
+              tools: ['inspect_repl_lag(order-ro-02)'],
+              text: '检测到对账批处理在 00:04 发起了大事务全表扫描，触发从库单线程回放阻塞。',
+              citeId: 'ev-3'
+            }
+          ],
+          evidences: [
+            { id: 'ev-3', title: '慢查询指纹 · #sq-904', summary: '扫描行数 4,210,000 · 锁等待 11.8s', detail: 'SELECT order_id, settle_amount FROM t_order_ledger WHERE created_at >= "2026-12-01";' }
+          ]
+        }
+      ];
+
+      var activeId = 's1';
+      var streamTimer = null;
+      var evDrawer = document.getElementById('evidence-drawer');
+
+      function currentSession() {
+        return sessions.find(function (s) { return s.id === activeId; }) || sessions[0];
+      }
+
+      function renderSessions() {
+        var host = document.getElementById('conv-list');
+        host.innerHTML = '';
+        sessions.forEach(function (s) {
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'sc-conv-btn' + (s.id === activeId ? ' on' : '');
+          btn.innerHTML = '<b>' + s.title + '</b><small>' + s.time + ' · ' + s.messages.length + ' 条对话</small>';
+          btn.addEventListener('click', function () {
+            stopStreaming();
+            activeId = s.id;
+            renderAll();
+          });
+          host.appendChild(btn);
+        });
+      }
+
+      function renderEvidences() {
+        var s = currentSession();
+        var host = document.getElementById('evidence-list');
+        host.innerHTML = '';
+        if (s.evidences.length === 0) {
+          host.innerHTML = '<div class="hint">发送排障问题后将自动关联日志与变更证据。</div>';
+          return;
+        }
+        s.evidences.forEach(function (ev) {
+          var card = document.createElement('div');
+          card.className = 'sc-ev-card';
+          card.id = ev.id;
+          card.innerHTML = '<b>' + ev.title + '</b><p>' + ev.summary + '</p>';
+          card.addEventListener('click', function () {
+            document.getElementById('ev-drawer-title').textContent = ev.title;
+            document.getElementById('ev-drawer-body').innerHTML = '<pre class="codebox">' + ev.detail + '</pre>';
+            SC.openDrawer(evDrawer);
+          });
+          host.appendChild(card);
+        });
+      }
+
+      function renderMessages() {
+        var s = currentSession();
+        document.getElementById('session-badge').textContent = '会话：' + s.title;
+        var host = document.getElementById('chat-stream');
+        host.innerHTML = '';
+
+        if (s.messages.length === 0) {
+          host.innerHTML = '<div class="empty"><b>开始新的排障研判</b><span>输入告警编号、链路 Trace ID 或选择下方推荐指令</span></div>';
+          return;
+        }
+
+        s.messages.forEach(function (m) {
+          var wrap = document.createElement('div');
+          wrap.className = 'ai-msg' + (m.role === 'user' ? ' user' : '');
+
+          if (m.role === 'user') {
+            wrap.innerHTML = '<div class="ai-bubble">' + m.text + '</div>';
+          } else {
+            var bubble = document.createElement('div');
+            bubble.className = 'ai-bubble';
+            if (m.thought) {
+              var acc = document.createElement('div');
+              acc.className = 'ai-thought';
+              acc.style.marginBottom = '10px';
+              var head = document.createElement('button');
+              head.type = 'button';
+              head.className = 'acc-head';
+              head.style.padding = '8px 12px';
+              head.style.fontSize = '12px';
+              head.innerHTML = '<span class="sc-dot" data-sc-dot style="background:var(--ok)"></span><span>思考过程（' + m.thought.steps.length + ' 步 · ' + m.thought.duration + '）</span><span class="acc-sub">展开</span>';
+              var body = document.createElement('div');
+              body.className = 'acc-body';
+              body.hidden = true;
+              body.innerHTML = m.thought.steps.map(function (st) { return '<div>• ' + st + '</div>'; }).join('');
+              head.addEventListener('click', function () {
+                body.hidden = !body.hidden;
+                head.querySelector('.acc-sub').textContent = body.hidden ? '展开' : '收起';
+              });
+              acc.appendChild(head);
+              acc.appendChild(body);
+              bubble.appendChild(acc);
+            }
+            if (m.tools && m.tools.length) {
+              var toolRow = document.createElement('div');
+              toolRow.className = 'chip-row';
+              toolRow.style.marginBottom = '8px';
+              m.tools.forEach(function (t) {
+                var chip = document.createElement('span');
+                chip.className = 'ai-tool-chip';
+                chip.textContent = t;
+                toolRow.appendChild(chip);
+              });
+              bubble.appendChild(toolRow);
+            }
+            var p = document.createElement('p');
+            p.textContent = m.text;
+            bubble.appendChild(p);
+
+            var acts = document.createElement('div');
+            acts.className = 'sc-msg-acts';
+            acts.innerHTML =
+              '<button type="button" class="iconbtn" data-sc-copy data-sc-copy-text="' + m.text.replace(/"/g, '&quot;') + '" aria-label="复制回答" title="复制回答">⧉</button>' +
+              (m.citeId ? '<button type="button" class="btn sm ghost" data-cite="' + m.citeId + '">定位证据</button>' : '');
+            var citeBtn = acts.querySelector('[data-cite]');
+            if (citeBtn) {
+              citeBtn.addEventListener('click', function () {
+                document.querySelectorAll('.sc-ev-card').forEach(function (c) { c.classList.remove('hl'); });
+                var target = document.getElementById(m.citeId);
+                if (target) {
+                  target.classList.add('hl');
+                  target.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                }
+              });
+            }
+            bubble.appendChild(acts);
+            wrap.appendChild(bubble);
+          }
+          host.appendChild(wrap);
+        });
+        SC.bindCopyButtons(host);
+        host.scrollTop = host.scrollHeight;
+      }
+
+      function stopStreaming() {
+        if (streamTimer) {
+          clearInterval(streamTimer);
+          streamTimer = null;
+        }
+        document.getElementById('btn-send').hidden = false;
+        document.getElementById('btn-stop').hidden = true;
+      }
+
+      function sendPrompt(rawText) {
+        var text = String(rawText || '').trim();
+        if (!text) return;
+        stopStreaming();
+        var s = currentSession();
+        s.messages.push({ role: 'user', text: text });
+        var reply = {
+          role: 'assistant',
+          thought: { duration: '1.6s', steps: ['关联近 15 分钟指标采样', '生成可执行排查建议'] },
+          tools: ['analyze_context(' + s.id + ')'],
+          text: '',
+          citeId: s.evidences[0] ? s.evidences[0].id : null
+        };
+        s.messages.push(reply);
+        document.getElementById('prompt-input').value = '';
+        renderMessages();
+
+        var fullReply = '已完成对「' + text + '」的上下文核查：当前瓶颈集中在连接池保活配置与锁等待窗口，建议先执行只读配置回滚并观察 5 分钟 P99 曲线收敛情况。';
+        var pos = 0;
+        document.getElementById('btn-send').hidden = true;
+        document.getElementById('btn-stop').hidden = false;
+
+        streamTimer = setInterval(function () {
+          pos += 6;
+          reply.text = fullReply.slice(0, pos);
+          renderMessages();
+          if (pos >= fullReply.length) stopStreaming();
+        }, 45);
+      }
+
+      function renderAll() {
+        renderSessions();
+        renderMessages();
+        renderEvidences();
+      }
+
+      document.getElementById('btn-new-chat').addEventListener('click', function () {
+        stopStreaming();
+        var id = 's' + (sessions.length + 1);
+        sessions.unshift({ id: id, title: '新建排障分析 ' + id.toUpperCase(), time: '00:42', messages: [], evidences: [] });
+        activeId = id;
+        renderAll();
+      });
+
+      document.getElementById('btn-send').addEventListener('click', function () {
+        sendPrompt(document.getElementById('prompt-input').value);
+      });
+      document.getElementById('btn-stop').addEventListener('click', stopStreaming);
+      document.querySelectorAll('[data-quick]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          sendPrompt(btn.getAttribute('data-quick'));
+        });
+      });
+      document.getElementById('ev-drawer-close').addEventListener('click', function () { SC.closeDrawer(evDrawer); });
+      document.querySelector('[data-sc-scrim]').addEventListener('click', function () { SC.closeDrawer(evDrawer); });
+
+      renderAll();
+    })();
+  </script>
+  <!-- SPECCRAFT:DEVBAR -->
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "bottom-bar",
+  "code": "12",
+  "title": "BottomBar 底部导航栏",
+  "subtitle": "参考 Material 3 Navigation Bar：移动端/窄屏 3–5 项核心一级目的地切换，带激活胶囊与角标。",
+  "category": "导航与布局",
+  "ruleId": "bottom-bar",
+  "highlights": [
+    "3-5 项核心入口",
+    "胶囊激活指示",
+    "未读角标"
+  ],
+  "rules": [
+    "底部导航栏严格限制在 3–5 个核心入口，每个入口均包含图标与简短 2–4 字标签。",
+    "激活项使用胶囊容器高亮图标与加粗标签，未读消息使用红点或数字徽标附着在图标右上角。",
+    "桌面宽屏下应切换为左侧导航栏或 Navigation Rail，不要在 1440px 宽屏横铺底部条。"
+  ],
+  "dontText": "在底部导航栏硬塞 7 个以上入口导致文字换行或截断，或省略文字只放难以理解的抽象图标。",
+  "createPrompt": "构建「BottomBar 底部导航栏」组件时请严格遵守：\n1. 底部导航栏严格限制在 3–5 个核心入口，每个入口均包含图标与简短 2–4 字标签。\n2. 激活项使用胶囊容器高亮图标与加粗标签，未读消息使用红点或数字徽标附着在图标右上角。\n3. 桌面宽屏下应切换为左侧导航栏或 Navigation Rail，不要在 1440px 宽屏横铺底部条。",
+  "refactorPrompt": "请按「BottomBar 底部导航栏」规范重构现有实现：\n1. 底部导航栏严格限制在 3–5 个核心入口，每个入口均包含图标与简短 2–4 字标签。\n2. 激活项使用胶囊容器高亮图标与加粗标签，未读消息使用红点或数字徽标附着在图标右上角。\n3. 桌面宽屏下应切换为左侧导航栏或 Navigation Rail，不要在 1440px 宽屏横铺底部条。\n禁止出现：在底部导航栏硬塞 7 个以上入口导致文字换行或截断，或省略文字只放难以理解的抽象图标。",
+  "verifyChecks": [
+    "切换目的地即时更新高亮胶囊与状态",
+    "徽标不因容器挤压变形",
+    "桌面端与移动端响应职责清晰"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/NavLayoutDemos.tsx",
+    "exportName": "UnifiedBottomBarDemo"
+  }
+}

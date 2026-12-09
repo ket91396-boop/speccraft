@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R050",
+  "slugId": "gr-layout-search-distinction",
+  "severity": "recommended",
+  "category": "布局与页面减法",
+  "markdownSection": "布局与页面减法",
+  "title": "全局命令搜索与页内表内筛选明确区分，不并排摆俩一样搜索框",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "顶栏全局搜索（⌘K）与列表内局部关键字筛选必须在视觉层级、占位符提示与作用范围上清晰区分（如“搜索全部规范” vs“按规则标题或编号筛选”），不在上下紧邻的位置摆两个毫无区别的放大镜框。",
+  "dontSummary": "顶栏有个搜索框，正下方 30px 处又紧贴着另一个一模一样的搜索框，两个都写着“请输入关键词”。",
+  "doSummary": "全局搜索收敛为顶栏 ⌘K 胶囊入口，页内筛选明确写清作用对象（如“按工单号或负责人筛选”）。",
+  "fixPrompt": "请区分全局搜索与页内列表筛选的视觉形态及 placeholder 文案，避免产生双搜索框歧义。",
+  "antiExample": "顶栏有个搜索框，正下方 30px 处又紧贴着另一个一模一样的搜索框，两个都写着“请输入关键词”。"
+}

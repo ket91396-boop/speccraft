@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R079",
+  "slugId": "gr-overlay-modal-scroll",
+  "severity": "must",
+  "category": "浮层与键盘交互",
+  "markdownSection": "浮层与键盘交互",
+  "title": "居中弹窗固定头尾仅中间滚动，弹窗内再确认只用小弹窗",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "居中弹窗必须限制最大高度（如 calc(100vh - 40px)），固定头部与底部操作栏、仅中间表单正文区独立滚动，防止内容一多把底部“保存/取消”按钮顶出屏幕；弹窗内危险再确认用小窗，不叠大弹窗。",
+  "dontSummary": "小屏笔记本打开弹窗，表单太长直接把底部“确定”按钮顶出视口底端，滚也滚不到。",
+  "doSummary": "弹窗头尾固定可见，仅正文区 overflow-y: auto，任何屏幕高度下操作按钮始终可点。",
+  "fixPrompt": "请改造弹窗布局为固定头尾 + 中间正文滚动（max-height: calc(100vh - 40px)），并禁止在大弹窗上继续叠加同尺寸大弹窗。",
+  "antiExample": "小屏笔记本打开弹窗，表单太长直接把底部“确定”按钮顶出视口底端，滚也滚不到。"
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>审计违规测试样本</title>
+  <style>
+    .bad-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .bad-box { color: #334155; background: #FFFFFF; border: 1px solid #E2E8F0; }
+    .drawer.top { height: 56px; }
+    @keyframes fadeOnlyFrom {
+      from { opacity: 0; }
+    }
+    .dot-squashed { display: inline-block; width: 2px; height: 14px; background: #16A34A; }
+  </style>
+</head>
+<body>
+  <header data-sc-topbar>
+    <h1>订单监控台</h1>
+  </header>
+
+  <main data-sc-main>
+    <!-- R036: 重复大标题 -->
+    <h1>订单监控台</h1>
+
+    <!-- R001 / R006 / R003 / R004 / R005 / R017 / R007 -->
+    <p>当前为模拟数据环境，为您提供一站式智能赋能体验 🚀 ✨ 🔥</p>
+    <p>负责人：张三，参考文案 Lorem ipsum，状态备注：null，**未解析加粗**</p>
+    <button type="button" onclick="window.alert('unsafe')">敬请期待</button>
+
+    <!-- R073: 未接管原生 select -->
+    <select aria-label="未接管下拉">
+      <option value="a">选项 A</option>
+    </select>
+
+    <!-- R037: 空筛选栏占用高度 -->
+    <div data-sc-active-filters style="height: 36px; border: 1px solid #CBD5E1;"></div>
+
+    <!-- R029: 被压扁的状态点 -->
+    <div><span class="dot-squashed" data-sc-dot></span>在线状态</div>
+
+    <!-- R043: 容器文本溢出 -->
+    <div class="card" style="width: 180px; padding: 8px; border: 1px solid #CBD5E1;">
+      <span style="white-space: nowrap; display: inline-block;">UPSTREAM_GATEWAY_CONNECTION_OVERFLOW_LONG_IDENTIFIER_STRING</span>
+    </div>
+
+    <!-- R018 / R019 / R023: 操作列违规 & 复选框误触抽屉 -->
+    <table data-sc-table id="bad-table">
+      <tbody>
+        <tr data-sc-row-trigger>
+          <td><input type="checkbox" id="bad-chk" /></td>
+          <td>核心网关节点</td>
+          <td data-sc-row-actions>
+            <button type="button">查看详情</button>
+            <button type="button">编辑</button>
+            <button type="button">停用</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- R078: 抽屉误用 .top -->
+    <aside class="drawer top" id="bad-drawer" data-sc-layer="drawer" style="display:none;">抽屉</aside>
+
+    <!-- R089: 未钳制边界的图表 Tooltip -->
+    <div data-sc-chart style="position: relative; width: 220px; height: 120px;">
+      <div data-sc-chart-item style="width: 24px; height: 80px; background: #0285FF;"></div>
+      <div data-sc-chart-tooltip style="position: absolute; left: 260px; top: -30px; width: 140px; height: 48px; display: none;">
+        越界提示
+      </div>
+    </div>
+
+    <!-- R042: 撑出全局横向滚动条 -->
+    <div style="width: 2400px; height: 8px;"></div>
+
+    <!-- 忽略区域：审计引擎不得报告此块内容 -->
+    <div data-sc-ignore-audit="true">
+      <p>此处为模拟数据，联系人张三，🚀 ✨ 🔥</p>
+      <select aria-label="已忽略区域下拉"><option>ignored</option></select>
+    </div>
+  </main>
+
+  <script>
+    document.getElementById('bad-table').addEventListener('click', function () {
+      var dr = document.getElementById('bad-drawer');
+      dr.classList.add('on');
+      dr.style.display = 'block';
+    });
+    var item = document.querySelector('[data-sc-chart-item]');
+    var tip = document.querySelector('[data-sc-chart-tooltip]');
+    item.addEventListener('mouseenter', function () {
+      tip.style.display = 'block';
+    });
+    item.addEventListener('mouseleave', function () {
+      tip.style.display = 'none';
+    });
+  </script>
+</body>
+</html>

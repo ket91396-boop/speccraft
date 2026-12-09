@@ -1,0 +1,37 @@
+/* ============================================================
+   风格：低保真线框-灰阶 · 设计变量 tokens.css
+   用法：先引入本文件，再引入同目录 components.css。
+   要点：全灰阶、无渐变、无阴影、小圆角。目的是让评审只讨论"结构与流程"，不讨论"颜色好不好看"。
+        仅保留一个蓝色作为"批注 / 说明"色，以及弱化的红色用于错误态（校验、删除等必须表达的语义）。
+   ============================================================ */
+:root{
+  /* 底色与面板 */
+  --bg:#F2F2F2;--panel:#FAFAFA;--surface:#fff;--surface-2:#F7F7F7;
+  --line:#CFCFCF;--line-2:#E2E2E2;--line-h:#9E9E9E;--line-soft:#D6D6D6;
+  --fill:#EBEBEB;--hover:#F2F2F2;--tint:rgba(0,0,0,.05);--tint-2:rgba(0,0,0,.08);
+  --glass:#fff;--glass-2:#fff;--scrim:rgba(0,0,0,.28);--tip-bg:#333;
+  /* 文字 */
+  --ink:#222;--ink-2:#555;--ink-3:#8C8C8C;--ink-4:#ADADAD;
+  /* 主色：深灰（主按钮、当前态都用它） */
+  --brand:#333;--brand-d:#222;--brand-2:#777;--brand-bg:#E8E8E8;--brand-line:#BDBDBD;
+  --brand-ring:rgba(0,0,0,.12);--brand-sel:#D9D9D9;--brand-on-dark:#fff;
+  --btn-primary-bg:#333;--btn-primary-bg-h:#1F1F1F;--btn-primary-line:#333;--btn-primary-sh:transparent;
+  /* 氛围：线框不需要，全部置为中性 */
+  --bg-glow-1:transparent;--bg-glow-2:transparent;--ai-line:#BDBDBD;--ai-a:#F7F7F7;--ai-b:#F7F7F7;
+  /* 状态色：灰阶为主；错误保留弱化红色 */
+  --fatal:#222;--error:#C0392B;--warn:#6B6B6B;--info:#555;--debug:#8C8C8C;
+  --fatal-bg:#DADADA;--error-bg:#F6E3E1;--warn-bg:#EBEBEB;--info-bg:#EBEBEB;--debug-bg:#F2F2F2;
+  --ok:#444;--ok-bg:#E6E6E6;
+  --error-ink:#9B2C20;--error-line:#E0B4AE;--warn-ink:#444;--warn-line:#BDBDBD;--ok-line:#BDBDBD;
+  --incident-a:#F6E3E1;--incident-b:#FAFAFA;--incident-line:#E0B4AE;--mark:#E6E6E6;
+  /* 批注色：线框里唯一的彩色，用于说明 / 编号 / 便签 */
+  --note:#2F6FEB;--note-bg:#EAF1FF;--sticky:#FFF6BF;--sticky-line:#E8D77A;
+  /* 数字大屏：线框里同样灰阶化 */
+  --bs-bg:#2B2B2B;--bs-glow-1:#3A3A3A;--bs-glow-2:#333;--bs-title-1:#F2F2F2;--bs-title-2:#BDBDBD;
+  --bs-line:rgba(255,255,255,.18);--bs-orb:transparent;--bs-glow-text:transparent;--bs-h3:#E0E0E0;
+  /* 字体与阴影：无阴影 */
+  --mono:"JetBrains Mono","SF Mono",ui-monospace,Menlo,Consolas,monospace;
+  --sans:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",-apple-system,"Segoe UI",sans-serif;
+  --sh-sm:none;--sh-card:none;
+  --shadow-lg:0 0 0 1px #9E9E9E,0 8px 24px rgba(0,0,0,.12);
+}

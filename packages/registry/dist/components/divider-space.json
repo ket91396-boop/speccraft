@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "divider-space",
+  "code": "07",
+  "title": "Divider 分割线与表面层级",
+  "subtitle": "实线/虚线架构分隔、带标题分割线、Tonal 明度台阶与风格专属卡片表面层级。",
+  "category": "通用基础",
+  "ruleId": "divider-space",
+  "highlights": [
+    "虚线分隔",
+    "台阶表面",
+    "无边框留白"
+  ],
+  "rules": [
+    "不同设计语言选择对应分隔策略：Beautiful UI 采用 1px dashed 虚线分区、Material 3 靠 Tonal 明度差、Carbon 靠 1px 网格线。",
+    "严禁在同一界面混用粗边框与重度大黑阴影；卡片内部分割使用更浅的 var(--line-2)。"
+  ],
+  "dontText": "每层嵌套都加 2px 实线边框和大黑投影，界面充满密密麻麻的方框格子。",
+  "createPrompt": "遵循 4px 基础间距栅格与风格化分隔线策略构建清晰的表面层次。",
+  "refactorPrompt": "请清理界面多余的粗边框与厚重投影，根据当前风格统一为 1px 细线、虚线分区或 Tonal 明度层级。",
+  "verifyChecks": [
+    "无多余粗黑边框与重叠双线"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/GeneralDemos.tsx",
+    "exportName": "UnifiedDividerSpaceDemo"
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "system": "antd",
+    "passed": true,
+    "before": "rgb(22, 119, 255)",
+    "after": "rgb(161, 0, 56)"
+  },
+  {
+    "system": "tdesign",
+    "passed": true,
+    "before": "rgb(0, 82, 217)",
+    "after": "rgb(161, 0, 56)"
+  },
+  {
+    "system": "carbon",
+    "passed": true,
+    "before": "rgb(15, 98, 254)",
+    "after": "rgb(161, 0, 56)"
+  },
+  {
+    "system": "material3",
+    "passed": true,
+    "before": "rgb(103, 80, 164)",
+    "after": "rgb(161, 0, 56)"
+  },
+  {
+    "system": "vercel-geist",
+    "passed": true,
+    "before": "rgb(23, 23, 23)",
+    "after": "rgb(161, 0, 56)"
+  }
+]

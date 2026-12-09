@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "float-button",
+  "code": "02",
+  "title": "FloatButton / FAB 悬浮动作按钮",
+  "subtitle": "右下角脱离文档流的悬浮动作按钮（含 AntD FloatButton 与 Material 3 Extended FAB / FAB Menu）。",
+  "category": "通用基础",
+  "ruleId": "float-button",
+  "highlights": [
+    "悬浮菜单展开",
+    "回到顶部",
+    "Extended FAB"
+  ],
+  "rules": [
+    "悬浮主操作按钮固定在视口或业务容器右下角，全页至多出现一组 FAB。",
+    "支持展开子动作菜单（FAB Menu），展开后按 Esc 或点击外部区域可收起。",
+    "Extended FAB 在图标旁展示短动词文案，列表大幅下滚时可平滑收缩为圆形图标按钮。"
+  ],
+  "dontText": "同一屏出现多个互相重叠的悬浮按钮，或悬浮按钮遮挡列表底部主保存操作栏。",
+  "createPrompt": "构建「FloatButton / FAB 悬浮动作按钮」组件时请严格遵守：\n1. 悬浮主操作按钮固定在视口或业务容器右下角，全页至多出现一组 FAB。\n2. 支持展开子动作菜单（FAB Menu），展开后按 Esc 或点击外部区域可收起。\n3. Extended FAB 在图标旁展示短动词文案，列表大幅下滚时可平滑收缩为圆形图标按钮。",
+  "refactorPrompt": "请按「FloatButton / FAB 悬浮动作按钮」规范重构现有实现：\n1. 悬浮主操作按钮固定在视口或业务容器右下角，全页至多出现一组 FAB。\n2. 支持展开子动作菜单（FAB Menu），展开后按 Esc 或点击外部区域可收起。\n3. Extended FAB 在图标旁展示短动词文案，列表大幅下滚时可平滑收缩为圆形图标按钮。\n禁止出现：同一屏出现多个互相重叠的悬浮按钮，或悬浮按钮遮挡列表底部主保存操作栏。",
+  "verifyChecks": [
+    "悬浮组支持展开与收起子动作",
+    "回到顶部按钮与当前容器滚动联动",
+    "不遮挡底部关键表单提交按钮"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/GeneralDemos.tsx",
+    "exportName": "UnifiedFloatButtonDemo"
+  }
+}

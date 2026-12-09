@@ -1,0 +1,16 @@
+/* SpecCraft Accent Override: frosted-glass-apple / apple-purple (System Purple) */
+:root,
+[data-sc-style="frosted-glass-apple"][data-sc-accent="apple-purple"] {
+  --brand: #AF52DE;
+  --brand-d: #8944AB;
+  --brand-2: #DA8FFF;
+  --brand-bg: rgba(175,82,222,.12);
+  --brand-line: rgba(175,82,222,.28);
+  --brand-ring: rgba(175,82,222,.22);
+  --brand-sel: rgba(175,82,222,.12);
+  --brand-on-dark: #DA8FFF;
+  --btn-primary-bg: linear-gradient(180deg,#C066EC,#A042CE);
+  --btn-primary-bg-h: linear-gradient(180deg,#B054DD,#8F36BC);
+  --btn-primary-line: #8F36BC;
+  --btn-primary-sh: rgba(175,82,222,.26);
+}

@@ -1,0 +1,16 @@
+/* SpecCraft Accent Override: light-float-teal / navy-blue (深海蓝（政企 / ERP）) */
+:root,
+[data-sc-style="light-float-teal"][data-sc-accent="navy-blue"] {
+  --brand: #1F5FBF;
+  --brand-d: #174A99;
+  --brand-2: #3B7DE0;
+  --brand-bg: #E8F0FB;
+  --brand-line: #BBD1F4;
+  --brand-ring: rgba(31,95,191,.16);
+  --brand-sel: #E8F0FB;
+  --brand-on-dark: #3B7DE0;
+  --btn-primary-bg: #1F5FBF;
+  --btn-primary-bg-h: #174A99;
+  --btn-primary-line: #174A99;
+  --btn-primary-sh: rgba(31,95,191,.28);
+}

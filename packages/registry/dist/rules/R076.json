@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R076",
+  "slugId": "gr-overlay-select-resize",
+  "severity": "must",
+  "category": "浮层与键盘交互",
+  "markdownSection": "浮层与键盘交互",
+  "title": "自绘下拉仅在窗口宽高真实变化或外部滚动时关闭",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "监听 resize 自动收起下拉菜单时，必须对比前后 window.innerWidth 与 innerHeight 是否真正变化；严禁对无尺寸变化的空 resize 事件直接关闭菜单（无头测试与部分容器会误触发）。",
+  "dontSummary": "在自动化测试或刚打开下拉菜单时因空 resize 事件触发，菜单刚弹出 10ms 就瞬间闪退关闭。",
+  "doSummary": "缓存上一次视口宽高，仅当尺寸真实改变或外部祖先容器滚动时才收起，菜单内部滚动不误关。",
+  "fixPrompt": "请修复自绘下拉的 resize 与 scroll 监听：仅在视口宽高真实改变或菜单外滚动时关闭，忽略无变化的 resize。",
+  "antiExample": "在自动化测试或刚打开下拉菜单时因空 resize 事件触发，菜单刚弹出 10ms 就瞬间闪退关闭。"
+}

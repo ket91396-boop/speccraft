@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R027",
+  "slugId": "gr-table-scroll-no-squash",
+  "severity": "must",
+  "category": "表格与操作列",
+  "markdownSection": "表格与操作列",
+  "title": "表格超宽局部水平滚动，严禁挤压复选框或把中文挤成竖排",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "列数较多或视口较窄时，表格必须在所属容器内触发水平滚动（overflow-x: auto），并为关键列设置最小宽度；绝不允许把中文表头挤成一字一行的竖排或压扁左侧复选框。",
+  "dontSummary": "窄屏下“创建时间”四个字竖着折成 4 行，复选框被挤到只剩一条线。",
+  "doSummary": "复选框列锁定独立固定宽度，表体容器平滑横向滚动，表头强制 nowrap。",
+  "fixPrompt": "请为宽表格外层补齐局部横向滚动容器，锁定复选框列宽并为表头加上 white-space: nowrap 防竖排折行。",
+  "antiExample": "窄屏下“创建时间”四个字竖着折成 4 行，复选框被挤到只剩一条线。"
+}

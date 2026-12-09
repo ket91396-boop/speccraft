@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-selection-actions",
+  "code": "93",
+  "title": "SelectionActions 划词改写浮条",
+  "subtitle": "划选正文即在选区上方浮现 AI 操作条（解释 / 润色 / 精简 / 翻译），一键原位替换生成结果。",
+  "category": "AI 原生",
+  "ruleId": "ai-selection-actions",
+  "legacySpecId": "ai-workspace",
+  "highlights": [
+    "划词悬浮条",
+    "原位替换",
+    "撤销还原"
+  ],
+  "rules": [
+    "Agent 修改界面或配置参数时，提供结构化属性检查器（Inspector）展示可微调数值（W / H / Radius / Opacity），数值启用 tabular-nums。",
+    "用户在文档或回复中划词选中段落时，就地浮现紧凑的 Selection Actions 条（输入改写要求 / 解释 / 润色），避免跳转独立对话框。"
+  ],
+  "dontText": "浮条位置写死在页面左上角，导致用户选中右下角文字时还要跨屏去点操作按钮。",
+  "createPrompt": "为 AI 设计/文档协同场景引入紧凑属性检查器（.inspector-grid）与划词改写浮条（.sel-float-bar）。",
+  "refactorPrompt": "请参考 beautifului.dev #19/#20 补齐 AI 工作台协同交互：属性检查器微调卡与文本划词悬浮改写条。",
+  "verifyChecks": [
+    "调整检查器参数后右侧预览图形实时同步变化",
+    "点击划词浮条快捷动作立即输出改写结果"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiSelectionActionsDemo"
+  }
+}

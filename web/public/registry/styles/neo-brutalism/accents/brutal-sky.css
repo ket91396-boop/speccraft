@@ -1,0 +1,16 @@
+/* SpecCraft Accent Override: neo-brutalism / brutal-sky (波普蓝 #A6D8FF) */
+:root,
+[data-sc-style="neo-brutalism"][data-sc-accent="brutal-sky"] {
+  --brand: #A6D8FF;
+  --brand-d: #000000;
+  --brand-2: #FFDC58;
+  --brand-bg: #DFF0FF;
+  --brand-line: #000000;
+  --brand-ring: rgba(0,0,0,.22);
+  --brand-sel: #DFF0FF;
+  --brand-on-dark: #FFDC58;
+  --btn-primary-bg: #A6D8FF;
+  --btn-primary-bg-h: #85C7FA;
+  --btn-primary-line: #000000;
+  --btn-primary-sh: #000000;
+}

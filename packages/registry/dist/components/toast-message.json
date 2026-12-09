@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "toast-message",
+  "code": "63",
+  "title": "Toast / Message 全局轻提示",
+  "subtitle": "不打断操作流的状态轻提示（成功/警告/报错/撤销操作），自动计时消失并支持多条排队。",
+  "category": "反馈与可视化",
+  "ruleId": "toast-message",
+  "legacySpecId": "alert-toast",
+  "highlights": [
+    "队列堆叠",
+    "自动关闭计时",
+    "含撤销操作"
+  ],
+  "rules": [
+    "页面内提示条（.alert）区分 info / ok / warn / err 四种语义，关闭后立即清除占位高度。",
+    "轻量结果反馈使用底部居中深色 .toast（2.2s 自动消失）；需要带标题与行动按钮的系统通知使用右上角 Notification 卡片。"
+  ],
+  "dontText": "连续触发 10 条异步操作提示时在顶部堆满屏幕，没有最大并发数量上限与自动合并。",
+  "createPrompt": "页内提示用 .alert，异步操作完成用 .toast，复杂系统提醒用 .notif-card。",
+  "refactorPrompt": "请理清 Alert（页面内）、Toast（轻量瞬时反馈）与 Notification（系统通知卡）的触发边界并统一样式。",
+  "verifyChecks": [
+    "关闭 Alert 后下方元素平滑上移无空白",
+    "Notification 卡片可独立关闭或触发动作"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FeedbackVizDemos.tsx",
+    "exportName": "UnifiedToastMessageDemo"
+  }
+}

@@ -1,0 +1,1954 @@
+[
+  {
+    "system": "antd",
+    "key": "upload",
+    "root": true,
+    "error": false,
+    "body": 2320,
+    "buttons": 1
+  },
+  {
+    "system": "antd",
+    "key": "watermark",
+    "root": true,
+    "error": false,
+    "body": 2706,
+    "buttons": 1
+  },
+  {
+    "system": "antd",
+    "key": "masonry",
+    "root": true,
+    "error": false,
+    "body": 2507,
+    "buttons": 5
+  },
+  {
+    "system": "antd",
+    "key": "virtual-list",
+    "root": true,
+    "error": false,
+    "body": 2603,
+    "buttons": 14
+  },
+  {
+    "system": "antd",
+    "key": "config-provider",
+    "root": true,
+    "error": false,
+    "body": 2429,
+    "buttons": 1
+  },
+  {
+    "system": "antd",
+    "key": "qrcode-statistic",
+    "root": true,
+    "error": false,
+    "body": 2450,
+    "buttons": 1
+  },
+  {
+    "system": "antd",
+    "key": "color-picker",
+    "root": true,
+    "error": false,
+    "body": 2356,
+    "buttons": 11
+  },
+  {
+    "system": "antd",
+    "key": "time-picker",
+    "root": true,
+    "error": false,
+    "body": 2320,
+    "buttons": 2
+  },
+  {
+    "system": "antd",
+    "key": "ai-chat",
+    "root": true,
+    "error": false,
+    "body": 2354,
+    "buttons": 4
+  },
+  {
+    "system": "antd",
+    "key": "ai-conversations",
+    "root": true,
+    "error": false,
+    "body": 2370,
+    "buttons": 7
+  },
+  {
+    "system": "antd",
+    "key": "ai-prompts",
+    "root": true,
+    "error": false,
+    "body": 2389,
+    "buttons": 5
+  },
+  {
+    "system": "antd",
+    "key": "ai-thought",
+    "root": true,
+    "error": false,
+    "body": 2377,
+    "buttons": 6
+  },
+  {
+    "system": "antd",
+    "key": "ai-command-search",
+    "root": true,
+    "error": false,
+    "body": 2286,
+    "buttons": 1
+  },
+  {
+    "system": "antd",
+    "key": "ai-actions",
+    "root": true,
+    "error": false,
+    "body": 2320,
+    "buttons": 5
+  },
+  {
+    "system": "antd",
+    "key": "ai-file-folder",
+    "root": true,
+    "error": false,
+    "body": 2359,
+    "buttons": 7
+  },
+  {
+    "system": "antd",
+    "key": "ai-context-cards",
+    "root": true,
+    "error": false,
+    "body": 2405,
+    "buttons": 7
+  },
+  {
+    "system": "antd",
+    "key": "ai-code-block",
+    "root": true,
+    "error": false,
+    "body": 2479,
+    "buttons": 2
+  },
+  {
+    "system": "antd",
+    "key": "ai-flowchart",
+    "root": true,
+    "error": false,
+    "body": 2428,
+    "buttons": 3
+  },
+  {
+    "system": "antd",
+    "key": "x-provider",
+    "root": true,
+    "error": false,
+    "body": 2338,
+    "buttons": 1
+  },
+  {
+    "system": "antd",
+    "key": "accordion",
+    "root": true,
+    "error": false,
+    "body": 2345,
+    "buttons": 3
+  },
+  {
+    "system": "antd",
+    "key": "card-list",
+    "root": true,
+    "error": false,
+    "body": 3049,
+    "buttons": 24
+  },
+  {
+    "system": "antd",
+    "key": "descriptions",
+    "root": true,
+    "error": false,
+    "body": 2383,
+    "buttons": 1
+  },
+  {
+    "system": "antd",
+    "key": "timeline",
+    "root": true,
+    "error": false,
+    "body": 2417,
+    "buttons": 2
+  },
+  {
+    "system": "antd",
+    "key": "carousel",
+    "root": true,
+    "error": false,
+    "body": 2447,
+    "buttons": 4
+  },
+  {
+    "system": "antd",
+    "key": "tree",
+    "root": true,
+    "error": false,
+    "body": 2319,
+    "buttons": 7
+  },
+  {
+    "system": "antd",
+    "key": "image-preview",
+    "root": true,
+    "error": false,
+    "body": 2275,
+    "buttons": 2
+  },
+  {
+    "system": "antd",
+    "key": "statistic",
+    "root": true,
+    "error": false,
+    "body": 2330,
+    "buttons": 2
+  },
+  {
+    "system": "antd",
+    "key": "calendar",
+    "root": true,
+    "error": false,
+    "body": 2527,
+    "buttons": 45
+  },
+  {
+    "system": "antd",
+    "key": "button",
+    "root": true,
+    "error": false,
+    "body": 2364,
+    "buttons": 9
+  },
+  {
+    "system": "antd",
+    "key": "typography",
+    "root": true,
+    "error": false,
+    "body": 2431,
+    "buttons": 3
+  },
+  {
+    "system": "antd",
+    "key": "icon-badge",
+    "root": true,
+    "error": false,
+    "body": 2322,
+    "buttons": 4
+  },
+  {
+    "system": "antd",
+    "key": "tag-chip",
+    "root": true,
+    "error": false,
+    "body": 2313,
+    "buttons": 7
+  },
+  {
+    "system": "antd",
+    "key": "divider-space",
+    "root": true,
+    "error": false,
+    "body": 2368,
+    "buttons": 0
+  },
+  {
+    "system": "antd",
+    "key": "float-button",
+    "root": true,
+    "error": false,
+    "body": 2314,
+    "buttons": 1
+  },
+  {
+    "system": "antd",
+    "key": "border-beam",
+    "root": true,
+    "error": false,
+    "body": 2317,
+    "buttons": 2
+  },
+  {
+    "system": "antd",
+    "key": "breadcrumb",
+    "root": true,
+    "error": false,
+    "body": 2295,
+    "buttons": 3
+  },
+  {
+    "system": "antd",
+    "key": "dropdown-menu",
+    "root": true,
+    "error": false,
+    "body": 2281,
+    "buttons": 1
+  },
+  {
+    "system": "antd",
+    "key": "sidebar-nav",
+    "root": true,
+    "error": false,
+    "body": 2332,
+    "buttons": 6
+  },
+  {
+    "system": "antd",
+    "key": "tabs-segmented",
+    "root": true,
+    "error": false,
+    "body": 2362,
+    "buttons": 7
+  },
+  {
+    "system": "antd",
+    "key": "pagination",
+    "root": true,
+    "error": false,
+    "body": 2528,
+    "buttons": 5
+  },
+  {
+    "system": "antd",
+    "key": "steps",
+    "root": true,
+    "error": false,
+    "body": 2373,
+    "buttons": 6
+  },
+  {
+    "system": "antd",
+    "key": "layout-savebar",
+    "root": true,
+    "error": false,
+    "body": 2409,
+    "buttons": 2
+  },
+  {
+    "system": "antd",
+    "key": "antd-input",
+    "root": true,
+    "error": false,
+    "body": 2296,
+    "buttons": 2
+  },
+  {
+    "system": "antd",
+    "key": "input-number",
+    "root": true,
+    "error": false,
+    "body": 2342,
+    "buttons": 2
+  },
+  {
+    "system": "antd",
+    "key": "select",
+    "root": true,
+    "error": false,
+    "body": 2308,
+    "buttons": 2
+  },
+  {
+    "system": "antd",
+    "key": "cascader",
+    "root": true,
+    "error": false,
+    "body": 2280,
+    "buttons": 1
+  },
+  {
+    "system": "antd",
+    "key": "choice-controls",
+    "root": true,
+    "error": false,
+    "body": 2347,
+    "buttons": 1
+  },
+  {
+    "system": "antd",
+    "key": "slider-rate",
+    "root": true,
+    "error": false,
+    "body": 2303,
+    "buttons": 5
+  },
+  {
+    "system": "antd",
+    "key": "transfer",
+    "root": true,
+    "error": false,
+    "body": 2330,
+    "buttons": 3
+  },
+  {
+    "system": "antd",
+    "key": "tree-select",
+    "root": true,
+    "error": false,
+    "body": 2278,
+    "buttons": 1
+  },
+  {
+    "system": "antd",
+    "key": "modal",
+    "root": true,
+    "error": false,
+    "body": 2296,
+    "buttons": 1
+  },
+  {
+    "system": "antd",
+    "key": "drawer",
+    "root": true,
+    "error": false,
+    "body": 2307,
+    "buttons": 1
+  },
+  {
+    "system": "antd",
+    "key": "alert",
+    "root": true,
+    "error": false,
+    "body": 2343,
+    "buttons": 2
+  },
+  {
+    "system": "antd",
+    "key": "toast-message",
+    "root": true,
+    "error": false,
+    "body": 2307,
+    "buttons": 5
+  },
+  {
+    "system": "antd",
+    "key": "notification",
+    "root": true,
+    "error": false,
+    "body": 2288,
+    "buttons": 1
+  },
+  {
+    "system": "antd",
+    "key": "tooltip-popover",
+    "root": true,
+    "error": false,
+    "body": 2324,
+    "buttons": 2
+  },
+  {
+    "system": "antd",
+    "key": "popconfirm",
+    "root": true,
+    "error": false,
+    "body": 2299,
+    "buttons": 1
+  },
+  {
+    "system": "antd",
+    "key": "progress",
+    "root": true,
+    "error": false,
+    "body": 2299,
+    "buttons": 3
+  },
+  {
+    "system": "antd",
+    "key": "skeleton-spin",
+    "root": true,
+    "error": false,
+    "body": 2310,
+    "buttons": 0
+  },
+  {
+    "system": "antd",
+    "key": "empty-result",
+    "root": true,
+    "error": false,
+    "body": 2349,
+    "buttons": 7
+  },
+  {
+    "system": "antd",
+    "key": "form",
+    "root": true,
+    "error": false,
+    "body": 2375,
+    "buttons": 6
+  },
+  {
+    "system": "antd",
+    "key": "date-picker",
+    "root": true,
+    "error": false,
+    "body": 2344,
+    "buttons": 2
+  },
+  {
+    "system": "antd",
+    "key": "table",
+    "root": true,
+    "error": false,
+    "body": 2446,
+    "buttons": 8
+  },
+  {
+    "system": "antd",
+    "key": "ai-attachments",
+    "root": true,
+    "error": false,
+    "body": 2367,
+    "buttons": 3
+  },
+  {
+    "system": "antd",
+    "key": "ai-prompt-bar",
+    "root": true,
+    "error": false,
+    "body": 2347,
+    "buttons": 3
+  },
+  {
+    "system": "antd",
+    "key": "tour",
+    "root": true,
+    "error": false,
+    "body": 2311,
+    "buttons": 3
+  },
+  {
+    "system": "antd",
+    "key": "mention-tags",
+    "root": true,
+    "error": false,
+    "body": 2314,
+    "buttons": 2
+  },
+  {
+    "system": "antd",
+    "key": "anchor",
+    "root": true,
+    "error": false,
+    "body": 2780,
+    "buttons": 5
+  },
+  {
+    "system": "apple-hig",
+    "key": "apple-window-toolbar",
+    "root": true,
+    "error": false,
+    "body": 1413,
+    "buttons": 12
+  },
+  {
+    "system": "apple-hig",
+    "key": "tooltip-popover",
+    "root": true,
+    "error": false,
+    "body": 1404,
+    "buttons": 3
+  },
+  {
+    "system": "apple-hig",
+    "key": "date-picker",
+    "root": true,
+    "error": false,
+    "body": 1495,
+    "buttons": 4
+  },
+  {
+    "system": "apple-hig",
+    "key": "chart",
+    "root": true,
+    "error": false,
+    "body": 1399,
+    "buttons": 1
+  },
+  {
+    "system": "apple-hig",
+    "key": "apple-system-experiences",
+    "root": true,
+    "error": false,
+    "body": 1637,
+    "buttons": 2
+  },
+  {
+    "system": "apple-hig",
+    "key": "table",
+    "root": true,
+    "error": false,
+    "body": 1509,
+    "buttons": 4
+  },
+  {
+    "system": "apple-hig",
+    "key": "tree",
+    "root": true,
+    "error": false,
+    "body": 1452,
+    "buttons": 8
+  },
+  {
+    "system": "apple-hig",
+    "key": "color-picker",
+    "root": true,
+    "error": false,
+    "body": 1423,
+    "buttons": 4
+  },
+  {
+    "system": "apple-hig",
+    "key": "progress",
+    "root": true,
+    "error": false,
+    "body": 1394,
+    "buttons": 7
+  },
+  {
+    "system": "apple-hig",
+    "key": "typography",
+    "root": true,
+    "error": false,
+    "body": 1378,
+    "buttons": 2
+  },
+  {
+    "system": "apple-hig",
+    "key": "button",
+    "root": true,
+    "error": false,
+    "body": 1388,
+    "buttons": 9
+  },
+  {
+    "system": "apple-hig",
+    "key": "choice-controls",
+    "root": true,
+    "error": false,
+    "body": 1369,
+    "buttons": 1
+  },
+  {
+    "system": "apple-hig",
+    "key": "form",
+    "root": true,
+    "error": false,
+    "body": 1392,
+    "buttons": 6
+  },
+  {
+    "system": "apple-hig",
+    "key": "dropdown-menu",
+    "root": true,
+    "error": false,
+    "body": 1380,
+    "buttons": 1
+  },
+  {
+    "system": "apple-hig",
+    "key": "accordion",
+    "root": true,
+    "error": false,
+    "body": 1387,
+    "buttons": 6
+  },
+  {
+    "system": "apple-hig",
+    "key": "modal",
+    "root": true,
+    "error": false,
+    "body": 1322,
+    "buttons": 2
+  },
+  {
+    "system": "apple-hig",
+    "key": "sidebar-nav",
+    "root": true,
+    "error": false,
+    "body": 1424,
+    "buttons": 9
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-loading",
+    "root": true,
+    "error": false,
+    "body": 1072,
+    "buttons": 8
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-thought",
+    "root": true,
+    "error": false,
+    "body": 1047,
+    "buttons": 9
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-chat",
+    "root": true,
+    "error": false,
+    "body": 1180,
+    "buttons": 11
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-approval",
+    "root": true,
+    "error": false,
+    "body": 1242,
+    "buttons": 18
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-tool-calls",
+    "root": true,
+    "error": false,
+    "body": 1013,
+    "buttons": 5
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-tasks",
+    "root": true,
+    "error": false,
+    "body": 1294,
+    "buttons": 9
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-conversations",
+    "root": true,
+    "error": false,
+    "body": 1205,
+    "buttons": 12
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-prompt-bar",
+    "root": true,
+    "error": false,
+    "body": 1023,
+    "buttons": 10
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-recommendation",
+    "root": true,
+    "error": false,
+    "body": 1234,
+    "buttons": 8
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-context-cards",
+    "root": true,
+    "error": false,
+    "body": 1339,
+    "buttons": 4
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-diff-table",
+    "root": true,
+    "error": false,
+    "body": 1170,
+    "buttons": 4
+  },
+  {
+    "system": "beautifului",
+    "key": "table",
+    "root": true,
+    "error": false,
+    "body": 6934,
+    "buttons": 11
+  },
+  {
+    "system": "beautifului",
+    "key": "filter",
+    "root": true,
+    "error": false,
+    "body": 1308,
+    "buttons": 8
+  },
+  {
+    "system": "beautifului",
+    "key": "sidebar-nav",
+    "root": true,
+    "error": false,
+    "body": 1202,
+    "buttons": 21
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-command-search",
+    "root": true,
+    "error": false,
+    "body": 1091,
+    "buttons": 9
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-flowchart",
+    "root": true,
+    "error": false,
+    "body": 1160,
+    "buttons": 10
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-insight-cards",
+    "root": true,
+    "error": false,
+    "body": 1194,
+    "buttons": 7
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-code-block",
+    "root": true,
+    "error": false,
+    "body": 1273,
+    "buttons": 7
+  },
+  {
+    "system": "beautifului",
+    "key": "layout-inspector",
+    "root": true,
+    "error": false,
+    "body": 1067,
+    "buttons": 8
+  },
+  {
+    "system": "beautifului",
+    "key": "selection-actions",
+    "root": true,
+    "error": false,
+    "body": 1174,
+    "buttons": 11
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-agent-screen",
+    "root": true,
+    "error": false,
+    "body": 1062,
+    "buttons": 8
+  },
+  {
+    "system": "carbon",
+    "key": "link",
+    "root": true,
+    "error": false,
+    "body": 1249,
+    "buttons": 0
+  },
+  {
+    "system": "carbon",
+    "key": "button",
+    "root": true,
+    "error": false,
+    "body": 1243,
+    "buttons": 6
+  },
+  {
+    "system": "carbon",
+    "key": "form",
+    "root": true,
+    "error": false,
+    "body": 1294,
+    "buttons": 3
+  },
+  {
+    "system": "carbon",
+    "key": "choice-controls",
+    "root": true,
+    "error": false,
+    "body": 1278,
+    "buttons": 1
+  },
+  {
+    "system": "carbon",
+    "key": "input-number",
+    "root": true,
+    "error": false,
+    "body": 1248,
+    "buttons": 2
+  },
+  {
+    "system": "carbon",
+    "key": "select",
+    "root": true,
+    "error": false,
+    "body": 1272,
+    "buttons": 1
+  },
+  {
+    "system": "carbon",
+    "key": "upload",
+    "root": true,
+    "error": false,
+    "body": 1242,
+    "buttons": 1
+  },
+  {
+    "system": "carbon",
+    "key": "search-bar",
+    "root": true,
+    "error": false,
+    "body": 1257,
+    "buttons": 4
+  },
+  {
+    "system": "carbon",
+    "key": "ai-code-block",
+    "root": true,
+    "error": false,
+    "body": 1392,
+    "buttons": 2
+  },
+  {
+    "system": "carbon",
+    "key": "accordion",
+    "root": true,
+    "error": false,
+    "body": 1241,
+    "buttons": 6
+  },
+  {
+    "system": "carbon",
+    "key": "breadcrumb",
+    "root": true,
+    "error": false,
+    "body": 1207,
+    "buttons": 3
+  },
+  {
+    "system": "carbon",
+    "key": "tabs-segmented",
+    "root": true,
+    "error": false,
+    "body": 1277,
+    "buttons": 6
+  },
+  {
+    "system": "carbon",
+    "key": "pagination",
+    "root": true,
+    "error": false,
+    "body": 1362,
+    "buttons": 2
+  },
+  {
+    "system": "carbon",
+    "key": "dropdown-menu",
+    "root": true,
+    "error": false,
+    "body": 1194,
+    "buttons": 2
+  },
+  {
+    "system": "carbon",
+    "key": "tag-chip",
+    "root": true,
+    "error": false,
+    "body": 1282,
+    "buttons": 8
+  },
+  {
+    "system": "carbon",
+    "key": "card-list",
+    "root": true,
+    "error": false,
+    "body": 1406,
+    "buttons": 3
+  },
+  {
+    "system": "carbon",
+    "key": "tree",
+    "root": true,
+    "error": false,
+    "body": 1211,
+    "buttons": 4
+  },
+  {
+    "system": "carbon",
+    "key": "sidebar-nav",
+    "root": true,
+    "error": false,
+    "body": 1297,
+    "buttons": 7
+  },
+  {
+    "system": "carbon",
+    "key": "modal",
+    "root": true,
+    "error": false,
+    "body": 1205,
+    "buttons": 2
+  },
+  {
+    "system": "carbon",
+    "key": "notification",
+    "root": true,
+    "error": false,
+    "body": 1271,
+    "buttons": 3
+  },
+  {
+    "system": "carbon",
+    "key": "progress",
+    "root": true,
+    "error": false,
+    "body": 1291,
+    "buttons": 6
+  },
+  {
+    "system": "carbon",
+    "key": "tooltip-popover",
+    "root": true,
+    "error": false,
+    "body": 1238,
+    "buttons": 3
+  },
+  {
+    "system": "carbon",
+    "key": "ai-label",
+    "root": true,
+    "error": false,
+    "body": 1230,
+    "buttons": 1
+  },
+  {
+    "system": "carbon",
+    "key": "date-picker",
+    "root": true,
+    "error": false,
+    "body": 1230,
+    "buttons": 0
+  },
+  {
+    "system": "carbon",
+    "key": "table",
+    "root": true,
+    "error": false,
+    "body": 1306,
+    "buttons": 10
+  },
+  {
+    "system": "linear",
+    "key": "issue-workspace",
+    "root": true,
+    "error": false,
+    "body": 657,
+    "buttons": 11
+  },
+  {
+    "system": "material3",
+    "key": "button",
+    "root": true,
+    "error": false,
+    "body": 1380,
+    "buttons": 13
+  },
+  {
+    "system": "material3",
+    "key": "choice-controls",
+    "root": true,
+    "error": false,
+    "body": 1366,
+    "buttons": 1
+  },
+  {
+    "system": "material3",
+    "key": "tabs-segmented",
+    "root": true,
+    "error": false,
+    "body": 1360,
+    "buttons": 6
+  },
+  {
+    "system": "material3",
+    "key": "float-button",
+    "root": true,
+    "error": false,
+    "body": 1299,
+    "buttons": 1
+  },
+  {
+    "system": "material3",
+    "key": "extended-fab",
+    "root": true,
+    "error": false,
+    "body": 1284,
+    "buttons": 1
+  },
+  {
+    "system": "material3",
+    "key": "fab-menu",
+    "root": true,
+    "error": false,
+    "body": 1269,
+    "buttons": 1
+  },
+  {
+    "system": "material3",
+    "key": "slider-rate",
+    "root": true,
+    "error": false,
+    "body": 1286,
+    "buttons": 0
+  },
+  {
+    "system": "material3",
+    "key": "tag-chip",
+    "root": true,
+    "error": false,
+    "body": 1296,
+    "buttons": 6
+  },
+  {
+    "system": "material3",
+    "key": "m3-toolbars",
+    "root": true,
+    "error": false,
+    "body": 1278,
+    "buttons": 4
+  },
+  {
+    "system": "material3",
+    "key": "icon-badge",
+    "root": true,
+    "error": false,
+    "body": 1289,
+    "buttons": 4
+  },
+  {
+    "system": "material3",
+    "key": "card-list",
+    "root": true,
+    "error": false,
+    "body": 1480,
+    "buttons": 6
+  },
+  {
+    "system": "material3",
+    "key": "m3-lists",
+    "root": true,
+    "error": false,
+    "body": 1370,
+    "buttons": 3
+  },
+  {
+    "system": "material3",
+    "key": "carousel",
+    "root": true,
+    "error": false,
+    "body": 1367,
+    "buttons": 6
+  },
+  {
+    "system": "material3",
+    "key": "divider-space",
+    "root": true,
+    "error": false,
+    "body": 1316,
+    "buttons": 0
+  },
+  {
+    "system": "material3",
+    "key": "search-bar",
+    "root": true,
+    "error": false,
+    "body": 1303,
+    "buttons": 1
+  },
+  {
+    "system": "material3",
+    "key": "dropdown-menu",
+    "root": true,
+    "error": false,
+    "body": 1289,
+    "buttons": 1
+  },
+  {
+    "system": "material3",
+    "key": "bottom-bar",
+    "root": true,
+    "error": false,
+    "body": 1301,
+    "buttons": 4
+  },
+  {
+    "system": "material3",
+    "key": "sidebar-nav",
+    "root": true,
+    "error": false,
+    "body": 1321,
+    "buttons": 1
+  },
+  {
+    "system": "material3",
+    "key": "app-bars",
+    "root": true,
+    "error": false,
+    "body": 1284,
+    "buttons": 4
+  },
+  {
+    "system": "material3",
+    "key": "tooltip-popover",
+    "root": true,
+    "error": false,
+    "body": 1312,
+    "buttons": 2
+  },
+  {
+    "system": "material3",
+    "key": "modal",
+    "root": true,
+    "error": false,
+    "body": 1276,
+    "buttons": 1
+  },
+  {
+    "system": "material3",
+    "key": "toast-message",
+    "root": true,
+    "error": false,
+    "body": 1285,
+    "buttons": 1
+  },
+  {
+    "system": "material3",
+    "key": "progress",
+    "root": true,
+    "error": false,
+    "body": 1324,
+    "buttons": 2
+  },
+  {
+    "system": "material3",
+    "key": "skeleton-spin",
+    "root": true,
+    "error": false,
+    "body": 1302,
+    "buttons": 1
+  },
+  {
+    "system": "material3",
+    "key": "drawer",
+    "root": true,
+    "error": false,
+    "body": 1293,
+    "buttons": 1
+  },
+  {
+    "system": "material3",
+    "key": "bottom-sheet",
+    "root": true,
+    "error": false,
+    "body": 1313,
+    "buttons": 1
+  },
+  {
+    "system": "material3",
+    "key": "time-picker",
+    "root": true,
+    "error": false,
+    "body": 1301,
+    "buttons": 1
+  },
+  {
+    "system": "material3",
+    "key": "form",
+    "root": true,
+    "error": false,
+    "body": 1390,
+    "buttons": 5
+  },
+  {
+    "system": "material3",
+    "key": "date-picker",
+    "root": true,
+    "error": false,
+    "body": 1341,
+    "buttons": 1
+  },
+  {
+    "system": "material3",
+    "key": "navigation-rail",
+    "root": true,
+    "error": false,
+    "body": 1437,
+    "buttons": 12
+  },
+  {
+    "system": "neo-brutalism",
+    "key": "action-workspace",
+    "root": true,
+    "error": false,
+    "body": 589,
+    "buttons": 8
+  },
+  {
+    "system": "notion",
+    "key": "block-editor",
+    "root": true,
+    "error": false,
+    "body": 616,
+    "buttons": 12
+  },
+  {
+    "system": "polaris",
+    "key": "date-picker",
+    "root": true,
+    "error": false,
+    "body": 1177,
+    "buttons": 47
+  },
+  {
+    "system": "polaris",
+    "key": "color-picker",
+    "root": true,
+    "error": false,
+    "body": 1029,
+    "buttons": 2
+  },
+  {
+    "system": "polaris",
+    "key": "icon-badge",
+    "root": true,
+    "error": false,
+    "body": 1205,
+    "buttons": 3
+  },
+  {
+    "system": "polaris",
+    "key": "form",
+    "root": true,
+    "error": false,
+    "body": 1168,
+    "buttons": 3
+  },
+  {
+    "system": "polaris",
+    "key": "choice-controls",
+    "root": true,
+    "error": false,
+    "body": 1111,
+    "buttons": 1
+  },
+  {
+    "system": "polaris",
+    "key": "select",
+    "root": true,
+    "error": false,
+    "body": 1040,
+    "buttons": 4
+  },
+  {
+    "system": "polaris",
+    "key": "upload",
+    "root": true,
+    "error": false,
+    "body": 1025,
+    "buttons": 1
+  },
+  {
+    "system": "polaris",
+    "key": "button",
+    "root": true,
+    "error": false,
+    "body": 1025,
+    "buttons": 11
+  },
+  {
+    "system": "polaris",
+    "key": "alert",
+    "root": true,
+    "error": false,
+    "body": 1120,
+    "buttons": 4
+  },
+  {
+    "system": "polaris",
+    "key": "empty-result",
+    "root": true,
+    "error": false,
+    "body": 1055,
+    "buttons": 2
+  },
+  {
+    "system": "polaris",
+    "key": "modal",
+    "root": true,
+    "error": false,
+    "body": 1028,
+    "buttons": 2
+  },
+  {
+    "system": "polaris",
+    "key": "typography",
+    "root": true,
+    "error": false,
+    "body": 1281,
+    "buttons": 2
+  },
+  {
+    "system": "polaris",
+    "key": "table",
+    "root": true,
+    "error": false,
+    "body": 1182,
+    "buttons": 5
+  },
+  {
+    "system": "stripe",
+    "key": "checkout-workspace",
+    "root": true,
+    "error": false,
+    "body": 813,
+    "buttons": 9
+  },
+  {
+    "system": "tdesign",
+    "key": "image-preview",
+    "root": true,
+    "error": false,
+    "body": 1687,
+    "buttons": 4
+  },
+  {
+    "system": "tdesign",
+    "key": "tour",
+    "root": true,
+    "error": false,
+    "body": 1667,
+    "buttons": 6
+  },
+  {
+    "system": "tdesign",
+    "key": "time-picker",
+    "root": true,
+    "error": false,
+    "body": 1646,
+    "buttons": 2
+  },
+  {
+    "system": "tdesign",
+    "key": "qrcode-statistic",
+    "root": true,
+    "error": false,
+    "body": 1747,
+    "buttons": 1
+  },
+  {
+    "system": "tdesign",
+    "key": "table",
+    "root": true,
+    "error": false,
+    "body": 1762,
+    "buttons": 9
+  },
+  {
+    "system": "tdesign",
+    "key": "card-list",
+    "root": true,
+    "error": false,
+    "body": 1790,
+    "buttons": 7
+  },
+  {
+    "system": "tdesign",
+    "key": "accordion",
+    "root": true,
+    "error": false,
+    "body": 1660,
+    "buttons": 3
+  },
+  {
+    "system": "tdesign",
+    "key": "descriptions",
+    "root": true,
+    "error": false,
+    "body": 1693,
+    "buttons": 1
+  },
+  {
+    "system": "tdesign",
+    "key": "comment",
+    "root": true,
+    "error": false,
+    "body": 1706,
+    "buttons": 5
+  },
+  {
+    "system": "tdesign",
+    "key": "timeline",
+    "root": true,
+    "error": false,
+    "body": 1736,
+    "buttons": 5
+  },
+  {
+    "system": "tdesign",
+    "key": "tree",
+    "root": true,
+    "error": false,
+    "body": 1649,
+    "buttons": 7
+  },
+  {
+    "system": "tdesign",
+    "key": "empty-result",
+    "root": true,
+    "error": false,
+    "body": 1642,
+    "buttons": 1
+  },
+  {
+    "system": "tdesign",
+    "key": "carousel",
+    "root": true,
+    "error": false,
+    "body": 1781,
+    "buttons": 3
+  },
+  {
+    "system": "tdesign",
+    "key": "modal",
+    "root": true,
+    "error": false,
+    "body": 1650,
+    "buttons": 1
+  },
+  {
+    "system": "tdesign",
+    "key": "drawer",
+    "root": true,
+    "error": false,
+    "body": 1631,
+    "buttons": 1
+  },
+  {
+    "system": "tdesign",
+    "key": "alert",
+    "root": true,
+    "error": false,
+    "body": 1756,
+    "buttons": 7
+  },
+  {
+    "system": "tdesign",
+    "key": "tooltip-popover",
+    "root": true,
+    "error": false,
+    "body": 1663,
+    "buttons": 2
+  },
+  {
+    "system": "tdesign",
+    "key": "progress",
+    "root": true,
+    "error": false,
+    "body": 1647,
+    "buttons": 3
+  },
+  {
+    "system": "tdesign",
+    "key": "watermark",
+    "root": true,
+    "error": false,
+    "body": 1903,
+    "buttons": 0
+  },
+  {
+    "system": "tdesign",
+    "key": "button",
+    "root": true,
+    "error": false,
+    "body": 1688,
+    "buttons": 6
+  },
+  {
+    "system": "tdesign",
+    "key": "typography",
+    "root": true,
+    "error": false,
+    "body": 1764,
+    "buttons": 4
+  },
+  {
+    "system": "tdesign",
+    "key": "icon-badge",
+    "root": true,
+    "error": false,
+    "body": 1670,
+    "buttons": 10
+  },
+  {
+    "system": "tdesign",
+    "key": "divider-space",
+    "root": true,
+    "error": false,
+    "body": 1730,
+    "buttons": 1
+  },
+  {
+    "system": "tdesign",
+    "key": "sidebar-nav",
+    "root": true,
+    "error": false,
+    "body": 1718,
+    "buttons": 8
+  },
+  {
+    "system": "tdesign",
+    "key": "tabs-segmented",
+    "root": true,
+    "error": false,
+    "body": 1666,
+    "buttons": 4
+  },
+  {
+    "system": "tdesign",
+    "key": "pagination",
+    "root": true,
+    "error": false,
+    "body": 1828,
+    "buttons": 9
+  },
+  {
+    "system": "tdesign",
+    "key": "steps",
+    "root": true,
+    "error": false,
+    "body": 1698,
+    "buttons": 6
+  },
+  {
+    "system": "tdesign",
+    "key": "anchor",
+    "root": true,
+    "error": false,
+    "body": 1740,
+    "buttons": 4
+  },
+  {
+    "system": "tdesign",
+    "key": "tdesign-input-family",
+    "root": true,
+    "error": false,
+    "body": 1699,
+    "buttons": 4
+  },
+  {
+    "system": "tdesign",
+    "key": "input-number",
+    "root": true,
+    "error": false,
+    "body": 1647,
+    "buttons": 2
+  },
+  {
+    "system": "tdesign",
+    "key": "select",
+    "root": true,
+    "error": false,
+    "body": 1627,
+    "buttons": 2
+  },
+  {
+    "system": "tdesign",
+    "key": "cascader",
+    "root": true,
+    "error": false,
+    "body": 1617,
+    "buttons": 1
+  },
+  {
+    "system": "tdesign",
+    "key": "choice-controls",
+    "root": true,
+    "error": false,
+    "body": 1674,
+    "buttons": 1
+  },
+  {
+    "system": "tdesign",
+    "key": "slider-rate",
+    "root": true,
+    "error": false,
+    "body": 1632,
+    "buttons": 5
+  },
+  {
+    "system": "tdesign",
+    "key": "upload",
+    "root": true,
+    "error": false,
+    "body": 1661,
+    "buttons": 1
+  },
+  {
+    "system": "tdesign",
+    "key": "tree-select",
+    "root": true,
+    "error": false,
+    "body": 1626,
+    "buttons": 1
+  },
+  {
+    "system": "tdesign",
+    "key": "form",
+    "root": true,
+    "error": false,
+    "body": 1727,
+    "buttons": 3
+  },
+  {
+    "system": "tdesign",
+    "key": "date-picker",
+    "root": true,
+    "error": false,
+    "body": 1660,
+    "buttons": 2
+  },
+  {
+    "system": "tdesign",
+    "key": "condition-builder",
+    "root": true,
+    "error": false,
+    "body": 1859,
+    "buttons": 10
+  },
+  {
+    "system": "tdesign",
+    "key": "transfer",
+    "root": true,
+    "error": false,
+    "body": 1712,
+    "buttons": 6
+  },
+  {
+    "system": "tdesign",
+    "key": "color-picker",
+    "root": true,
+    "error": false,
+    "body": 1656,
+    "buttons": 10
+  },
+  {
+    "system": "tdesign",
+    "key": "calendar",
+    "root": true,
+    "error": false,
+    "body": 1823,
+    "buttons": 52
+  },
+  {
+    "system": "tdesign",
+    "key": "notification",
+    "root": true,
+    "error": false,
+    "body": 1829,
+    "buttons": 13
+  },
+  {
+    "system": "vercel-geist",
+    "key": "relative-time-card",
+    "root": true,
+    "error": false,
+    "body": 1493,
+    "buttons": 4
+  },
+  {
+    "system": "vercel-geist",
+    "key": "video",
+    "root": true,
+    "error": false,
+    "body": 1467,
+    "buttons": 3
+  },
+  {
+    "system": "vercel-geist",
+    "key": "icon-badge",
+    "root": true,
+    "error": false,
+    "body": 1556,
+    "buttons": 6
+  },
+  {
+    "system": "vercel-geist",
+    "key": "address-phone",
+    "root": true,
+    "error": false,
+    "body": 1576,
+    "buttons": 1
+  },
+  {
+    "system": "vercel-geist",
+    "key": "calendar",
+    "root": true,
+    "error": false,
+    "body": 1589,
+    "buttons": 46
+  },
+  {
+    "system": "vercel-geist",
+    "key": "developer-media",
+    "root": true,
+    "error": false,
+    "body": 1663,
+    "buttons": 6
+  },
+  {
+    "system": "vercel-geist",
+    "key": "dropdown-menu",
+    "root": true,
+    "error": false,
+    "body": 1512,
+    "buttons": 1
+  },
+  {
+    "system": "vercel-geist",
+    "key": "divider-space",
+    "root": true,
+    "error": false,
+    "body": 1563,
+    "buttons": 3
+  },
+  {
+    "system": "vercel-geist",
+    "key": "table",
+    "root": true,
+    "error": false,
+    "body": 1821,
+    "buttons": 10
+  },
+  {
+    "system": "vercel-geist",
+    "key": "accordion",
+    "root": true,
+    "error": false,
+    "body": 1864,
+    "buttons": 5
+  },
+  {
+    "system": "vercel-geist",
+    "key": "modal",
+    "root": true,
+    "error": false,
+    "body": 1476,
+    "buttons": 2
+  },
+  {
+    "system": "vercel-geist",
+    "key": "drawer",
+    "root": true,
+    "error": false,
+    "body": 1430,
+    "buttons": 1
+  },
+  {
+    "system": "vercel-geist",
+    "key": "alert",
+    "root": true,
+    "error": false,
+    "body": 1645,
+    "buttons": 3
+  },
+  {
+    "system": "vercel-geist",
+    "key": "progress",
+    "root": true,
+    "error": false,
+    "body": 1508,
+    "buttons": 3
+  },
+  {
+    "system": "vercel-geist",
+    "key": "tooltip-popover",
+    "root": true,
+    "error": false,
+    "body": 1476,
+    "buttons": 2
+  },
+  {
+    "system": "vercel-geist",
+    "key": "button",
+    "root": true,
+    "error": false,
+    "body": 1488,
+    "buttons": 7
+  },
+  {
+    "system": "vercel-geist",
+    "key": "form",
+    "root": true,
+    "error": false,
+    "body": 1633,
+    "buttons": 3
+  },
+  {
+    "system": "vercel-geist",
+    "key": "choice-controls",
+    "root": true,
+    "error": false,
+    "body": 1631,
+    "buttons": 4
+  },
+  {
+    "system": "vercel-geist",
+    "key": "select",
+    "root": true,
+    "error": false,
+    "body": 1461,
+    "buttons": 1
+  },
+  {
+    "system": "vercel-geist",
+    "key": "kbd-action",
+    "root": true,
+    "error": false,
+    "body": 1592,
+    "buttons": 6
+  },
+  {
+    "system": "vercel-geist",
+    "key": "ai-code-block",
+    "root": true,
+    "error": false,
+    "body": 1528,
+    "buttons": 2
+  },
+  {
+    "system": "vercel-geist",
+    "key": "tree",
+    "root": true,
+    "error": false,
+    "body": 1622,
+    "buttons": 6
+  },
+  {
+    "system": "vercel-geist",
+    "key": "deployment-workspace",
+    "root": true,
+    "error": false,
+    "body": 1788,
+    "buttons": 9
+  }
+]

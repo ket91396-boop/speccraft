@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "layout-savebar",
+  "code": "19",
+  "title": "Split 主从分屏与 Save Bar",
+  "subtitle": "主从双栏拖拽分屏（Splitter）与修改表单自动浮现的未保存提示条（Save Bar）。",
+  "category": "导航与布局",
+  "ruleId": "layout-savebar",
+  "highlights": [
+    "脏数据检测",
+    "Save Bar",
+    "Splitter 拖拽"
+  ],
+  "rules": [
+    "参考 Shopify Polaris Dirty Save Bar：用户修改配置表单任意字段后自动浮现 .save-bar，提供“放弃”与“保存”两个明确出口。",
+    "主从分屏右侧内容随左侧索引切换即时刷新，无需整页跳转。"
+  ],
+  "dontText": "修改长表单内容后没有任何未保存提醒，点击切换左侧项直接静默丢弃修改。",
+  "createPrompt": "构建主从配置工作台时使用两栏分屏布局并集成未保存保护 Save Bar。",
+  "refactorPrompt": "请为长配置表单接入脏状态监听与 .save-bar 浮层保存栏，点击放弃可准确回滚初始值。",
+  "verifyChecks": [
+    "修改表单触发 Save Bar，放弃后值完全还原且提示条收起"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/NavLayoutDemos.tsx",
+    "exportName": "UnifiedLayoutSaveBarDemo"
+  },
+  "reactSnippetPath": "components/snippets/layout-savebar.react.tsx"
+}

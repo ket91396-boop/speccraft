@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "mention-tags",
+  "code": "34",
+  "title": "Mention @提及与 TagInput 标签输入",
+  "subtitle": "输入 `@` / `#` 在光标位置唤起候选面板，以及支持回车去重、退格删除的 TagInput。",
+  "category": "表单录入",
+  "ruleId": "mention-tags",
+  "legacySpecId": "transfer-tags",
+  "highlights": [
+    "@ 光标补全",
+    "回车去重",
+    "退格删除"
+  ],
+  "rules": [
+    "左右穿梭框（Transfer）清晰展示待选池与已选池计数，支持单条勾选穿梭与一键全量移动。",
+    "TagInput 支持 Enter 生成胶囊、自动拦截重复标签、空串过滤及 Backspace 删除末项。",
+    "@提及输入检测到 @ 字符时弹出紧贴输入框的候选项列表，点击或回车插入高亮提及。"
+  ],
+  "dontText": "TagInput 允许回车写入全空白或重复标签且超宽换行挤压控件；@提及输入后没有浮层候选列表，必须手打完整工号。",
+  "createPrompt": "使用双栏穿梭框承接权限/成员分配，使用 .tag-input 与 @ 提及浮层提升输入效率。",
+  "refactorPrompt": "请把复杂的多选大列表升级为双栏 Transfer 穿梭框，并为多标签/AI 提示词输入补全 TagInput 去重与 @ 提及能力。",
+  "verifyChecks": [
+    "左右穿梭移动后两侧总数准确变化",
+    "输入重复标签不新增胶囊，输入 @ 弹出候选列表"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FormEntryDemos.tsx",
+    "exportName": "UnifiedMentionTagsDemo"
+  }
+}

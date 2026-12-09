@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R077",
+  "slugId": "gr-overlay-keyboard-nav",
+  "severity": "must",
+  "category": "浮层与键盘交互",
+  "markdownSection": "浮层与键盘交互",
+  "title": "自绘下拉与命令面板支持完整键盘 ↑↓ / Enter / Space / Esc / Tab",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "全站自绘下拉菜单与全局搜索面板必须支持 ↑ / ↓ 方向键移动高亮项（鼠标悬停与键盘高亮共用同一高亮索引）、Enter / Space 确认选中、Esc / Tab 收起。",
+  "dontSummary": "换了自绘下拉之后键盘完全失灵，按上下键整个网页在滚动，按回车没反应。",
+  "doSummary": "完整接管方向键上下移动、选中高亮滚动入视口、回车空格确认与 Esc/Tab 收起。",
+  "fixPrompt": "请为自绘下拉与指令搜索面板补全键盘导航支持（↑ / ↓ / Enter / Space / Esc / Tab）。",
+  "antiExample": "换了自绘下拉之后键盘完全失灵，按上下键整个网页在滚动，按回车没反应。"
+}

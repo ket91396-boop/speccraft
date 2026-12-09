@@ -1,0 +1,113 @@
+/* SpecCraft Framework-Agnostic CSS Custom Properties: 色阶柔和 · Material 3 (material-tonal-violet) */
+:root, [data-sc-style="material-tonal-violet"] {
+  --bg: #F3EDF7;
+  --panel: #FEF7FF;
+  --surface: #fff;
+  --surface-2: #F7F2FA;
+  --line: #CAC4D0;
+  --line-2: #E7E0EC;
+  --line-h: #79747E;
+  --line-soft: rgba(29,27,32,.08);
+  --fill: #ECE6F0;
+  --hover: #E6E0E9;
+  --tint: rgba(103,80,164,.06);
+  --tint-2: rgba(103,80,164,.10);
+  --glass: rgba(254,247,255,.88);
+  --glass-2: rgba(247,242,250,.76);
+  --scrim: rgba(29,27,32,.32);
+  --tip-bg: #322F35;
+  --ink: #1D1B20;
+  --ink-2: #49454F;
+  --ink-3: #79747E;
+  --ink-4: #938F99;
+  --brand: #6750A4;
+  --brand-d: #4F378B;
+  --brand-2: #8C74C9;
+  --brand-bg: #EADDFF;
+  --brand-line: #D0BCFF;
+  --brand-ring: rgba(103,80,164,.18);
+  --brand-sel: #D0BCFF;
+  --brand-on-dark: #D0BCFF;
+  --btn-primary-bg: #6750A4;
+  --btn-primary-bg-h: #594396;
+  --btn-primary-line: #6750A4;
+  --btn-primary-sh: rgba(103,80,164,.22);
+  --bg-glow-1: transparent;
+  --bg-glow-2: transparent;
+  --ai-line: #D0BCFF;
+  --ai-a: #F7F2FA;
+  --ai-b: #F3EDF7;
+  --fatal: #7D5260;
+  --error: #B3261E;
+  --warn: #B56C00;
+  --info: #00639B;
+  --debug: #79747E;
+  --fatal-bg: #FFD8E4;
+  --error-bg: #F9DEDC;
+  --warn-bg: #FFEFD3;
+  --info-bg: #CEE5FF;
+  --debug-bg: #ECE6F0;
+  --ok: #146C2E;
+  --ok-bg: #C4EED0;
+  --error-ink: #8C1D18;
+  --error-line: #F2B8B5;
+  --warn-ink: #7A4700;
+  --warn-line: #F2D091;
+  --ok-line: #94D9A8;
+  --incident-a: #F9DEDC;
+  --incident-b: #FEF7FF;
+  --incident-line: #F2B8B5;
+  --mark: #FFE8A3;
+  --bs-bg: #141218;
+  --bs-glow-1: #2B1F47;
+  --bs-glow-2: #1F2438;
+  --bs-title-1: #D0BCFF;
+  --bs-title-2: #F2B8E4;
+  --bs-line: rgba(208,188,255,.18);
+  --bs-orb: #D0BCFF44;
+  --bs-glow-text: rgba(208,188,255,.45);
+  --bs-h3: #E6E0E9;
+  --mono: "JetBrains Mono","SF Mono",ui-monospace,Menlo,Consolas,monospace;
+  --sans: "Roboto","PingFang SC","HarmonyOS Sans SC",-apple-system,sans-serif;
+  --sh-sm: none;
+  --sh-card: 0 1px 2px rgba(29,27,32,.06),0 1px 3px 1px rgba(29,27,32,.04);
+  --shadow-lg: 0 12px 32px rgba(29,27,32,.16),0 2px 6px rgba(29,27,32,.08);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 9999px;
+}
+
+/* SpecCraft Accent Override: material-tonal-violet / sage-green (鼠尾草绿) */
+:root,
+[data-sc-style="material-tonal-violet"][data-sc-accent="sage-green"] {
+  --brand: #386A20;
+  --brand-d: #22510C;
+  --brand-2: #5A9140;
+  --brand-bg: #B8F397;
+  --brand-line: #9ED67F;
+  --brand-ring: rgba(56,106,32,.18);
+  --brand-sel: #B8F397;
+  --brand-on-dark: #5A9140;
+  --btn-primary-bg: #386A20;
+  --btn-primary-bg-h: #2B5317;
+  --btn-primary-line: #386A20;
+  --btn-primary-sh: rgba(56,106,32,.2);
+}
+
+/* SpecCraft Accent Override: material-tonal-violet / terracotta (陶土绯红) */
+:root,
+[data-sc-style="material-tonal-violet"][data-sc-accent="terracotta"] {
+  --brand: #9C4146;
+  --brand-d: #7D292F;
+  --brand-2: #BF6468;
+  --brand-bg: #FFDAD9;
+  --brand-line: #F5B8B6;
+  --brand-ring: rgba(156,65,70,.18);
+  --brand-sel: #FFDAD9;
+  --brand-on-dark: #BF6468;
+  --btn-primary-bg: #9C4146;
+  --btn-primary-bg-h: #803237;
+  --btn-primary-line: #9C4146;
+  --btn-primary-sh: rgba(156,65,70,.2);
+}

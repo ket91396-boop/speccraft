@@ -1,0 +1,19 @@
+/* ============================================================
+   风格：浅色悬浮-青绿 · 设计变量 tokens.css
+   用法：先引入本文件，再引入 components.css。
+   换色板/换阴影/换字体，只改这里；组件样式通过 var(--xxx) 引用，不要在组件里写死主色。
+   来源：核心系统日志管理平台二期原型 style.css 第 1–13 行（逐字一致）。
+   ============================================================ */
+:root{
+  --bg:#EDF1F5;--panel:#F7F9FB;--surface:#fff;--line:#E3E8EE;--line-2:#EEF1F5;
+  --ink:#101C28;--ink-2:#4A5A6B;--ink-3:#8896A5;
+  --brand:#0E9F8E;--brand-d:#0A7A6D;--brand-bg:#E6F6F3;--brand-line:#BCE4DD;
+  --fatal:#7C2D92;--error:#D92D20;--warn:#E09400;--info:#2563EB;--debug:#8896A5;
+  --fatal-bg:#F5E9F9;--error-bg:#FDECEA;--warn-bg:#FFF4DB;--info-bg:#E8EFFD;--debug-bg:#EEF1F4;
+  --ok:#12945A;--ok-bg:#E1F5EB;
+  --mono:"JetBrains Mono","SF Mono",ui-monospace,Menlo,Consolas,monospace;
+  --sans:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",-apple-system,"Segoe UI",sans-serif;
+  --sh-sm:0 1px 2px rgba(16,28,40,.05);
+  --sh-card:0 1px 2px rgba(16,28,40,.04),0 3px 10px rgba(16,28,40,.04);
+  --shadow-lg:0 24px 64px rgba(12,24,36,.24),0 4px 14px rgba(12,24,36,.10);
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "developer-media",
+  "code": "55",
+  "title": "DeveloperMedia 开发者窗口与容器",
+  "subtitle": "参考 Vercel Geist Browser/Book/MiddleTruncate：仿真浏览器框、日志滚动窗、与超长路径中间省略展示。",
+  "category": "数据展示",
+  "ruleId": "developer-media",
+  "highlights": [
+    "仿真浏览器框",
+    "路径中间省略",
+    "终端滚动窗"
+  ],
+  "rules": [
+    "超长文件名或哈希 ID 优先采用“中间省略”（如 `prod-gateway-…8f3a.yaml`），保留开头前缀和末尾后缀关键标识。",
+    "浏览器演示框提供三色窗口点与清晰地址栏，内嵌内容区保持独立滚动边界。"
+  ],
+  "dontText": "长路径全部末尾省略导致十几个 `production-east-cluster-...` 文件在列表里长得一模一样。",
+  "createPrompt": "构建「DeveloperMedia 开发者窗口与容器」组件时请严格遵守：\n1. 超长文件名或哈希 ID 优先采用“中间省略”（如 `prod-gateway-…8f3a.yaml`），保留开头前缀和末尾后缀关键标识。\n2. 浏览器演示框提供三色窗口点与清晰地址栏，内嵌内容区保持独立滚动边界。",
+  "refactorPrompt": "请按「DeveloperMedia 开发者窗口与容器」规范重构现有实现：\n1. 超长文件名或哈希 ID 优先采用“中间省略”（如 `prod-gateway-…8f3a.yaml`），保留开头前缀和末尾后缀关键标识。\n2. 浏览器演示框提供三色窗口点与清晰地址栏，内嵌内容区保持独立滚动边界。\n禁止出现：长路径全部末尾省略导致十几个 `production-east-cluster-...` 文件在列表里长得一模一样。",
+  "verifyChecks": [
+    "拖动容器宽度时文件名保持首尾可见中间省略",
+    "仿真窗口地址栏与内容区比例协调"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/DataDisplayDemos.tsx",
+    "exportName": "UnifiedDeveloperMediaDemo"
+  }
+}

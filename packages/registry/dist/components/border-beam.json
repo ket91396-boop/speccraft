@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "border-beam",
+  "code": "09",
+  "title": "BorderBeam 边框流光与高光卡片",
+  "subtitle": "参考 AntD BorderBeam：仅沿边界层流动的轻量高光效果，用于 AI 推荐或升级卡焦点引导。",
+  "category": "通用基础",
+  "ruleId": "border-beam",
+  "highlights": [
+    "边界层流光",
+    "内层稳态文本",
+    "可暂停降噪"
+  ],
+  "rules": [
+    "流光动画严格限制在卡片边框层，内部内容遮罩保持绝对稳定不晃动。",
+    "同一页面最多 1 张关键卡片启用流光效果，且尊重 prefers-reduced-motion 减弱动画偏好。",
+    "流光装饰不得拦截或阻止卡片内按钮、链接的正常点击交互。"
+  ],
+  "dontText": "整屏所有卡片同时闪烁炫彩跑马灯，导致阅读失焦与性能掉帧。",
+  "createPrompt": "构建「BorderBeam 边框流光与高光卡片」组件时请严格遵守：\n1. 流光动画严格限制在卡片边框层，内部内容遮罩保持绝对稳定不晃动。\n2. 同一页面最多 1 张关键卡片启用流光效果，且尊重 prefers-reduced-motion 减弱动画偏好。\n3. 流光装饰不得拦截或阻止卡片内按钮、链接的正常点击交互。",
+  "refactorPrompt": "请按「BorderBeam 边框流光与高光卡片」规范重构现有实现：\n1. 流光动画严格限制在卡片边框层，内部内容遮罩保持绝对稳定不晃动。\n2. 同一页面最多 1 张关键卡片启用流光效果，且尊重 prefers-reduced-motion 减弱动画偏好。\n3. 流光装饰不得拦截或阻止卡片内按钮、链接的正常点击交互。\n禁止出现：整屏所有卡片同时闪烁炫彩跑马灯，导致阅读失焦与性能掉帧。",
+  "verifyChecks": [
+    "支持暂停动画切换",
+    "内部文本背景稳定可读",
+    "按钮交互完全正常"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/GeneralDemos.tsx",
+    "exportName": "UnifiedBorderBeamDemo"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-label",
+  "code": "95",
+  "title": "AI Label 生成内容可解释性标识",
+  "subtitle": "参考 IBM Carbon AI Label：明确标记 AI 生成字段/建议的角标，点击弹出模型、置信度与数据依据说明。",
+  "category": "AI 原生",
+  "ruleId": "ai-label",
+  "highlights": [
+    "AI 透明标识",
+    "模型与来源浮层",
+    "接管切换"
+  ],
+  "rules": [
+    "所有由大模型自动填充或生成的结论字段旁应带轻量 AI 标识，避免用户误以为是人工审核定稿。",
+    "点击 AI Label 弹出解释性面板，展示模型版本、输入上下文依据与“人工接管编辑”开关。"
+  ],
+  "dontText": "让 AI 自动改写核心业务字段却不留任何来源标记，出问题后无法追溯。",
+  "createPrompt": "构建「AI Label 生成内容可解释性标识」组件时请严格遵守：\n1. 所有由大模型自动填充或生成的结论字段旁应带轻量 AI 标识，避免用户误以为是人工审核定稿。\n2. 点击 AI Label 弹出解释性面板，展示模型版本、输入上下文依据与“人工接管编辑”开关。",
+  "refactorPrompt": "请按「AI Label 生成内容可解释性标识」规范重构现有实现：\n1. 所有由大模型自动填充或生成的结论字段旁应带轻量 AI 标识，避免用户误以为是人工审核定稿。\n2. 点击 AI Label 弹出解释性面板，展示模型版本、输入上下文依据与“人工接管编辑”开关。\n禁止出现：让 AI 自动改写核心业务字段却不留任何来源标记，出问题后无法追溯。",
+  "verifyChecks": [
+    "点击 AI Label 弹出可解释浮层",
+    "支持一键接管为人工编辑态"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiLabelDemo"
+  }
+}

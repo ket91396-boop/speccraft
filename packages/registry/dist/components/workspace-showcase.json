@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "workspace-showcase",
+  "code": "57",
+  "title": "WorkspaceShowcase 风格化完整工作区",
+  "subtitle": "汇总展示当前风格（侧栏 + 顶栏 + KPI + 列表/看板 + 快捷键）的端到端高保真微型样板间。",
+  "category": "数据展示",
+  "ruleId": "workspace-showcase",
+  "highlights": [
+    "端到端样板间",
+    "侧栏+主面板",
+    "交互闭环"
+  ],
+  "rules": [
+    "完整呈现当前风格的外壳层次：侧栏样式、顶栏高度、卡片圆角阴影与列表/动作组合规则。",
+    "点击侧栏导航与过滤标签可真实切换视图状态，作为新项目启动的参考样板。"
+  ],
+  "dontText": "样板间内导航和按钮只是静态图片，无法真实点选切换视图。",
+  "createPrompt": "构建「WorkspaceShowcase 风格化完整工作区」组件时请严格遵守：\n1. 完整呈现当前风格的外壳层次：侧栏样式、顶栏高度、卡片圆角阴影与列表/动作组合规则。\n2. 点击侧栏导航与过滤标签可真实切换视图状态，作为新项目启动的参考样板。",
+  "refactorPrompt": "请按「WorkspaceShowcase 风格化完整工作区」规范重构现有实现：\n1. 完整呈现当前风格的外壳层次：侧栏样式、顶栏高度、卡片圆角阴影与列表/动作组合规则。\n2. 点击侧栏导航与过滤标签可真实切换视图状态，作为新项目启动的参考样板。\n禁止出现：样板间内导航和按钮只是静态图片，无法真实点选切换视图。",
+  "verifyChecks": [
+    "导航切换、筛选与新建动作均可真实交互",
+    "完全遵循当前风格壳层与圆角阴影特征"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/DataDisplayDemos.tsx",
+    "exportName": "UnifiedWorkspaceShowcaseDemo"
+  }
+}

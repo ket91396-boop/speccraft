@@ -1,0 +1,13 @@
+export { SYSTEM_META as antd_META, SYSTEM_REGISTRY as antd_REGISTRY } from './antd/registry';
+export { SYSTEM_META as tdesign_META, SYSTEM_REGISTRY as tdesign_REGISTRY } from './tdesign/registry';
+export { SYSTEM_META as carbon_META, SYSTEM_REGISTRY as carbon_REGISTRY } from './carbon/registry';
+export { SYSTEM_META as polaris_META, SYSTEM_REGISTRY as polaris_REGISTRY } from './polaris/registry';
+export { SYSTEM_META as material3_META, SYSTEM_REGISTRY as material3_REGISTRY } from './material3/registry';
+export { SYSTEM_META as apple_hig_META, SYSTEM_REGISTRY as apple_hig_REGISTRY } from './apple-hig/registry';
+export { SYSTEM_META as vercel_geist_META, SYSTEM_REGISTRY as vercel_geist_REGISTRY } from './vercel-geist/registry';
+export { SYSTEM_META as linear_META, SYSTEM_REGISTRY as linear_REGISTRY } from './linear/registry';
+export { SYSTEM_META as stripe_META, SYSTEM_REGISTRY as stripe_REGISTRY } from './stripe/registry';
+export { SYSTEM_META as notion_META, SYSTEM_REGISTRY as notion_REGISTRY } from './notion/registry';
+export { SYSTEM_META as neo_brutalism_META, SYSTEM_REGISTRY as neo_brutalism_REGISTRY } from './neo-brutalism/registry';
+export { SYSTEM_META as beautifului_META, SYSTEM_REGISTRY as beautifului_REGISTRY } from './beautifului/registry';
+export type { StagedComponentEntry, StagedSystemMeta } from './types';

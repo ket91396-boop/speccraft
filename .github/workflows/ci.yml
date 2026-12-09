@@ -1,0 +1,36 @@
+name: SpecCraft CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Verify W0 contracts & W6 agent skills
+        run: |
+          npm run verify:contracts
+          npm run verify:skills
+
+      - name: Build & test all @speccraft/* workspaces
+        run: |
+          npm run build
+          npm test
+
+      - name: Build standalone website & sync online registry
+        run: |
+          cd web
+          npm ci
+          npm run build
+
+      - name: Scoped package tarball dry-run (@ket91396-boop)
+        run: node scripts/release.mjs --dry-run --scope @ket91396-boop --skip-tests

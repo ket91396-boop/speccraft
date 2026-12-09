@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "kbd-action",
+  "code": "08",
+  "title": "Kbd 快捷键与图标操作按钮",
+  "subtitle": "命令面板 ⌘K 物理键帽质感、28×28 紧凑图标按钮与无障碍 focus-visible 焦点环。",
+  "category": "通用基础",
+  "ruleId": "kbd-action",
+  "highlights": [
+    "物理键帽",
+    "28×28 图标钮",
+    "键盘焦点"
+  ],
+  "rules": [
+    "快捷键徽标（kbd）采用等宽字体、微立体底边或细描边，提示全局命令面板（⌘K）等效率入口。",
+    "工具栏与卡片右上角纯图标按钮统一 28×28 尺寸（.iconbtn），必须提供 aria-label 与原生 title 提示。"
+  ],
+  "dontText": "纯图标按钮没有任何 aria-label 与 title 提示，快捷键文案只用普通灰色括号。",
+  "createPrompt": "使用 .iconbtn 与 kbd 构建紧凑高效的工具操作栏，保证键盘 Tab 焦点环清晰可见。",
+  "refactorPrompt": "请为工具栏纯图标按钮统一 28×28 触控区、补充 aria-label 与 title，并为效率入口加上 kbd 快捷键提示。",
+  "verifyChecks": [
+    "所有纯图标按钮均具备 aria-label 与 title",
+    "Tab 聚焦出现明确焦点环"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/GeneralDemos.tsx",
+    "exportName": "UnifiedKbdActionDemo"
+  }
+}

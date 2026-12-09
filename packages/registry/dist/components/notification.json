@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "notification",
+  "code": "64",
+  "title": "Notification 右上角富通知卡片",
+  "subtitle": "带标题、多行详细说明、时间戳与底部业务操作按钮的右上角堆叠通知卡片。",
+  "category": "反馈与可视化",
+  "ruleId": "notification",
+  "legacySpecId": "alert-toast",
+  "highlights": [
+    "富内容卡片",
+    "行动按钮",
+    "单条关闭"
+  ],
+  "rules": [
+    "页面内提示条（.alert）区分 info / ok / warn / err 四种语义，关闭后立即清除占位高度。",
+    "轻量结果反馈使用底部居中深色 .toast（2.2s 自动消失）；需要带标题与行动按钮的系统通知使用右上角 Notification 卡片。"
+  ],
+  "dontText": "右上角富通知卡片没有快捷动作出口，标题与详情文字挤成一团且缺少语义左边框或图标区分。",
+  "createPrompt": "页内提示用 .alert，异步操作完成用 .toast，复杂系统提醒用 .notif-card。",
+  "refactorPrompt": "请理清 Alert（页面内）、Toast（轻量瞬时反馈）与 Notification（系统通知卡）的触发边界并统一样式。",
+  "verifyChecks": [
+    "关闭 Alert 后下方元素平滑上移无空白",
+    "Notification 卡片可独立关闭或触发动作"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FeedbackVizDemos.tsx",
+    "exportName": "UnifiedNotificationDemo"
+  }
+}

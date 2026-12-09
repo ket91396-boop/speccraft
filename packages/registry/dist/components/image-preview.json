@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "image-preview",
+  "code": "49",
+  "title": "Image 图片预览与缩放器",
+  "subtitle": "参考 AntD / TDesign ImageViewer：缩略图画廊点击进入大图遮罩预览，支持放大/缩小/旋转与破图兜底。",
+  "category": "数据展示",
+  "ruleId": "image-preview",
+  "highlights": [
+    "缩放旋转工具条",
+    "破图重试兜底",
+    "Esc 退出预览"
+  ],
+  "rules": [
+    "缩略图固定比例裁切（object-fit: cover），加载失败时显示友好的重试占位而不是系统碎裂图标。",
+    "点击打开全屏半透预览层，底部悬浮操作栏提供放大、缩小、左右旋转与上下张切换。",
+    "预览层注册进全局 Esc 栈，按 Esc 或点击遮罩关闭预览。"
+  ],
+  "dontText": "点击小图直接跳转到新浏览器标签页打开裸图片 URL。",
+  "createPrompt": "构建「Image 图片预览与缩放器」组件时请严格遵守：\n1. 缩略图固定比例裁切（object-fit: cover），加载失败时显示友好的重试占位而不是系统碎裂图标。\n2. 点击打开全屏半透预览层，底部悬浮操作栏提供放大、缩小、左右旋转与上下张切换。\n3. 预览层注册进全局 Esc 栈，按 Esc 或点击遮罩关闭预览。",
+  "refactorPrompt": "请按「Image 图片预览与缩放器」规范重构现有实现：\n1. 缩略图固定比例裁切（object-fit: cover），加载失败时显示友好的重试占位而不是系统碎裂图标。\n2. 点击打开全屏半透预览层，底部悬浮操作栏提供放大、缩小、左右旋转与上下张切换。\n3. 预览层注册进全局 Esc 栈，按 Esc 或点击遮罩关闭预览。\n禁止出现：点击小图直接跳转到新浏览器标签页打开裸图片 URL。",
+  "verifyChecks": [
+    "预览工具条缩放与旋转即时生效",
+    "支持模拟加载失败态与点击重试",
+    "支持 Esc 退出"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/DataDisplayDemos.tsx",
+    "exportName": "UnifiedImagePreviewDemo"
+  }
+}

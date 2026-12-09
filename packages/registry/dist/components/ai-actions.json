@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-actions",
+  "code": "81",
+  "title": "Actions 回复尾部操作条",
+  "subtitle": "参考 AntD X Actions：AI 回复下方的复制、重新生成、赞/踩、朗读与溢出更多菜单反馈。",
+  "category": "AI 原生",
+  "ruleId": "ai-actions",
+  "highlights": [
+    "赞踩互斥",
+    "重新生成",
+    "反馈状态"
+  ],
+  "rules": [
+    "动作按钮默认低饱和弱灰，悬停加深；点赞与点踩互斥，选中后高亮并可收集反馈原因。",
+    "点击复制即时变更图标为“✓ 已复制”2 秒，点击重新生成触发回复刷新反馈。"
+  ],
+  "dontText": "在每条 AI 回复下方铺满一排高饱和彩色实心按钮，抢夺正文注意力。",
+  "createPrompt": "构建「Actions 回复尾部操作条」组件时请严格遵守：\n1. 动作按钮默认低饱和弱灰，悬停加深；点赞与点踩互斥，选中后高亮并可收集反馈原因。\n2. 点击复制即时变更图标为“✓ 已复制”2 秒，点击重新生成触发回复刷新反馈。",
+  "refactorPrompt": "请按「Actions 回复尾部操作条」规范重构现有实现：\n1. 动作按钮默认低饱和弱灰，悬停加深；点赞与点踩互斥，选中后高亮并可收集反馈原因。\n2. 点击复制即时变更图标为“✓ 已复制”2 秒，点击重新生成触发回复刷新反馈。\n禁止出现：在每条 AI 回复下方铺满一排高饱和彩色实心按钮，抢夺正文注意力。",
+  "verifyChecks": [
+    "赞踩状态互斥高亮",
+    "复制按钮给出清晰完成提示",
+    "溢出更多菜单可正常展开"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiActionsDemo"
+  }
+}

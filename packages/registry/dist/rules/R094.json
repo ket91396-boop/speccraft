@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R094",
+  "slugId": "gr-chart-zero-baseline",
+  "severity": "must",
+  "category": "图表与数据口径",
+  "markdownSection": "图表与数据口径",
+  "title": "柱状图与面积图纵轴从 0 起步，大数用千分位/缩写与等宽数字",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "柱状图与面积图纵轴默认从 0 开始，严禁通过截断 Y 轴（如从 95% 到 99%）刻意把微小波动放大成悬崖落差；纵轴刻度使用千分位或 K/M 合理缩写配 tabular-nums，防长数字挤占绘图区。",
+  "dontSummary": "98.1% 和 98.5% 两根柱子因为 Y 轴从 98% 起步，高度看起来差了 5 倍。",
+  "doSummary": "柱/面积图 Y 轴以 0 为基线真实反映比例，轴刻度简洁对齐。",
+  "fixPrompt": "请检查柱状图与面积图 Y 轴基线设置，确保默认从 0 起步并对纵轴大数做简洁缩写与 tabular-nums 对齐。",
+  "antiExample": "98.1% 和 98.5% 两根柱子因为 Y 轴从 98% 起步，高度看起来差了 5 倍。"
+}

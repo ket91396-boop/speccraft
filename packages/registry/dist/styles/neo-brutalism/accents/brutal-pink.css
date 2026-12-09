@@ -1,0 +1,16 @@
+/* SpecCraft Accent Override: neo-brutalism / brutal-pink (芭比粉 #FF90E8) */
+:root,
+[data-sc-style="neo-brutalism"][data-sc-accent="brutal-pink"] {
+  --brand: #FF90E8;
+  --brand-d: #000000;
+  --brand-2: #A6D8FF;
+  --brand-bg: #FFE3FA;
+  --brand-line: #000000;
+  --brand-ring: rgba(0,0,0,.22);
+  --brand-sel: #FFE3FA;
+  --brand-on-dark: #A6D8FF;
+  --btn-primary-bg: #FF90E8;
+  --btn-primary-bg-h: #F774DB;
+  --btn-primary-line: #000000;
+  --btn-primary-sh: #000000;
+}

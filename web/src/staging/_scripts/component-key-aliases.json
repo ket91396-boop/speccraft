@@ -1,0 +1,6 @@
+{
+  "note": "Migration metadata only; runtime registries expose canonical keys. Do not register aliases as extra components.",
+  "vercel-geist": { "kbd-action": "ai-command-search" },
+  "polaris": { "tooltip": "tooltip-popover" },
+  "material3": { "m3-toolbars": "toolbar" }
+}

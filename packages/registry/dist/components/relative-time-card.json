@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "relative-time-card",
+  "code": "54",
+  "title": "RelativeTimeCard 多时区相对时间卡",
+  "subtitle": "参考 Vercel Geist RelativeTimeCard：行内显示“2 小时前”，悬停或点击展开 UTC/本地/多节点精确时间对照卡。",
+  "category": "数据展示",
+  "ruleId": "relative-time-card",
+  "highlights": [
+    "多时区对照",
+    "等宽 ISO 时间",
+    "悬停即看"
+  ],
+  "rules": [
+    "列表正文中展示易读的相对时间（如“14 分钟前”），但必须允许用户查看精确到秒的绝对时间。",
+    "对照卡片内同时列出 UTC、北京时间（Asia/Shanghai）、美东（America/New_York）等关键时区，全部等宽对齐。"
+  ],
+  "dontText": "全站只写模糊的“几天前”而没有任何途径查到真实精确时间戳，导致故障排查无法对齐时间线。",
+  "createPrompt": "构建「RelativeTimeCard 多时区相对时间卡」组件时请严格遵守：\n1. 列表正文中展示易读的相对时间（如“14 分钟前”），但必须允许用户查看精确到秒的绝对时间。\n2. 对照卡片内同时列出 UTC、北京时间（Asia/Shanghai）、美东（America/New_York）等关键时区，全部等宽对齐。",
+  "refactorPrompt": "请按「RelativeTimeCard 多时区相对时间卡」规范重构现有实现：\n1. 列表正文中展示易读的相对时间（如“14 分钟前”），但必须允许用户查看精确到秒的绝对时间。\n2. 对照卡片内同时列出 UTC、北京时间（Asia/Shanghai）、美东（America/New_York）等关键时区，全部等宽对齐。\n禁止出现：全站只写模糊的“几天前”而没有任何途径查到真实精确时间戳，导致故障排查无法对齐时间线。",
+  "verifyChecks": [
+    "点击或悬停展开多时区对照面板",
+    "支持切换不同基准时间点",
+    "时间数字等宽对齐"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/DataDisplayDemos.tsx",
+    "exportName": "UnifiedRelativeTimeCardDemo"
+  }
+}

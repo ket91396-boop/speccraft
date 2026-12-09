@@ -1,0 +1,167 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://speccraft.dev/contracts/speccraft.config.schema.json",
+  "title": "SpecCraft Project & Team Configuration Schema",
+  "description": "Defines speccraft.config.json placed at a prototype or application workspace root. Consumed by W4 (@speccraft/cli), W3 (@speccraft/auditor), W5 (@speccraft/devbar), and W6 (Agent Skills).",
+  "type": "object",
+  "required": ["schemaVersion", "projectName", "style", "target"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0",
+      "description": "Configuration schema version."
+    },
+    "projectName": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Human-readable project name."
+    },
+    "style": {
+      "type": "string",
+      "enum": [
+        "crafted-studio-blue",
+        "material-tonal-violet",
+        "carbon-sharp-grid",
+        "frosted-glass-apple",
+        "polaris-merchant-green",
+        "minimal-bw",
+        "antd-enterprise",
+        "tdesign-tencent",
+        "linear-dark",
+        "stripe-fintech",
+        "notion-blocks",
+        "neo-brutalism",
+        "light-float-teal",
+        "dark-pro-indigo",
+        "wireframe-gray"
+      ],
+      "description": "Active SpecCraft style ID from contracts/catalog-alignment.json."
+    },
+    "accent": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Accent preset ID belonging to the chosen style. Defaults to the style's first accent preset."
+    },
+    "template": {
+      "type": "string",
+      "enum": [
+        "list-detail-workbench",
+        "ops-monitoring-dashboard",
+        "ai-copilot-workspace",
+        "rule-config-form",
+        "settings-rbac-center",
+        "workflow-approval-kanban"
+      ],
+      "description": "Starter template ID used when initializing the project."
+    },
+    "target": {
+      "type": "string",
+      "enum": ["html", "react-tailwind"],
+      "default": "html",
+      "description": "Primary delivery mode: Track A ('html' zero-dependency single-file prototype) or Track B ('react-tailwind' engineering handoff)."
+    },
+    "tokensOverride": {
+      "type": "object",
+      "description": "Team/brand CSS variable overrides preserved across upstream SpecCraft upgrades (keys must start with '--').",
+      "propertyNames": {
+        "pattern": "^--[a-z0-9-]+$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "rules": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "disabled": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^(R\\d{3}|custom-[a-z0-9-]+|[a-z][a-z0-9-]+)$"
+          },
+          "uniqueItems": true,
+          "description": "Rule IDs explicitly disabled for this project."
+        },
+        "severityOverrides": {
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^(R\\d{3}|custom-[a-z0-9-]+|[a-z][a-z0-9-]+)$"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "enum": ["error", "warning", "info", "off"]
+          },
+          "description": "Per-rule severity overrides."
+        },
+        "customDisallowedTerms": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "uniqueItems": true,
+          "description": "Additional project-specific disallowed copy terms checked alongside R001/R004."
+        },
+        "teamRulesFile": {
+          "type": "string",
+          "default": ".speccraft/team-rules.md",
+          "description": "Relative path to team-specific supplementary UI rules Markdown file."
+        }
+      }
+    },
+    "build": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "entryDir": {
+          "type": "string",
+          "default": "src",
+          "description": "Modular prototype source directory."
+        },
+        "outFile": {
+          "type": "string",
+          "default": "dist/index.html",
+          "description": "Compiled zero-dependency single-file HTML output path."
+        },
+        "injectDevBar": {
+          "type": "boolean",
+          "default": true,
+          "description": "Whether to inject DevBar into development/review builds. Stripped in clean delivery builds."
+        }
+      }
+    },
+    "audit": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enableStatic": {
+          "type": "boolean",
+          "default": true
+        },
+        "enableRuntime": {
+          "type": "boolean",
+          "default": true
+        },
+        "viewport": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["width", "height"],
+          "properties": {
+            "width": { "type": "integer", "minimum": 320, "default": 1440 },
+            "height": { "type": "integer", "minimum": 320, "default": 900 }
+          }
+        },
+        "ignorePaths": {
+          "type": "array",
+          "items": { "type": "string", "minLength": 1 },
+          "description": "Glob patterns or relative paths excluded from auditing."
+        },
+        "failOn": {
+          "type": "string",
+          "enum": ["error", "warning", "none"],
+          "default": "error",
+          "description": "Minimum severity level that causes exitCode=1."
+        }
+      }
+    }
+  }
+}

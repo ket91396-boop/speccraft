@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "tree",
+  "code": "42",
+  "title": "Tree 层级树与搜索过滤",
+  "subtitle": "20px 缩进配 1px 虚线引导线、父子级联勾选统计与关键词实时高亮过滤。",
+  "category": "数据展示",
+  "ruleId": "tree",
+  "highlights": [
+    "虚线引导",
+    "父子联动",
+    "搜索过滤"
+  ],
+  "rules": [
+    "树形结构（.tree）每级缩进 20px 并保留 1px 虚线引导（.tree-kids）。",
+    "支持关键词搜索实时过滤匹配节点并自动展开父路径；无匹配结果时显示友好空态。"
+  ],
+  "dontText": "树形缩进缺少虚线引导导致父子关系错乱，搜索不到节点时直接空白。",
+  "createPrompt": "使用 .tree 构建带搜索与复选框计数的层级目录组件。",
+  "refactorPrompt": "请规范层级树列表：补齐 .tree-kids 虚线引导线、搜索过滤框与已选节点计数器。",
+  "verifyChecks": [
+    "输入关键词可实时筛选叶子节点并展开父组",
+    "勾选节点实时更新总数标签"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/DataDisplayDemos.tsx",
+    "exportName": "UnifiedTreeDemo"
+  }
+}

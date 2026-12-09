@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "breadcrumb",
+  "code": "13",
+  "title": "Breadcrumb 面包屑路径",
+  "subtitle": "仅在二级以下详情/配置页展示，超长路径中间省略折叠，末级加粗不可点击。",
+  "category": "导航与布局",
+  "ruleId": "breadcrumb",
+  "highlights": [
+    "超长省略",
+    "末级锁定",
+    "返回直达"
+  ],
+  "rules": [
+    "顶层一级导航页面不冗余放单个面包屑；仅在进入子级详情或配置页时展示 .crumb。",
+    "路径超过 4 级时自动在中间节点展示 … 省略号，最后一级（.cur）加粗且不可点击。"
+  ],
+  "dontText": "在一级首页顶部也放单行孤立面包屑；最后一级文字做成蓝色链接导致点击无效。",
+  "createPrompt": "使用 .crumb 展示清晰的返回路径，支持中间层级折叠与点击返回。",
+  "refactorPrompt": "请清理一级页面的多余面包屑，为二级以上页面补齐 .crumb 路径并锁定末级不可点击。",
+  "verifyChecks": [
+    "最后一级不可点击且字重更高",
+    "前序层级点击可准确回退"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/NavLayoutDemos.tsx",
+    "exportName": "UnifiedBreadcrumbDemo"
+  }
+}

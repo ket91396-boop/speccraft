@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R069",
+  "slugId": "gr-form-readable-width",
+  "severity": "recommended",
+  "category": "表单与渐进展开",
+  "markdownSection": "表单与渐进展开",
+  "title": "单列表单控制舒适阅读最大宽度，严禁拉出千像素铁轨输入框",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "在大屏页面或宽弹窗内的单列表单，必须为表单容器设定舒适的最大宽度（如 560–680px），严禁 width: 100% 把一个“策略名称”输入框拉成 1200px 长的横向铁轨。",
+  "dontSummary": "1920px 宽屏设置页里，输入框从最左横跨到最右长达 1300px，标签和右侧开关隔着十万八千里。",
+  "doSummary": "单列表单限制 max-width（如 640px）或采用紧凑双列栅格，视线扫视轻松。",
+  "fixPrompt": "请为宽屏页面中的表单容器设置舒适最大宽度（560–680px）或合理双列分栏，消除超长铁轨输入框。",
+  "antiExample": "1920px 宽屏设置页里，输入框从最左横跨到最右长达 1300px，标签和右侧开关隔着十万八千里。"
+}

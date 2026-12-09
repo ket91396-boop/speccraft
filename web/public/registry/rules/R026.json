@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R026",
+  "slugId": "gr-table-numeric-align",
+  "severity": "must",
+  "category": "表格与操作列",
+  "markdownSection": "表格与操作列",
+  "title": "数字列启用 tabular-nums 且表头与单元格同步右对齐",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "数量、金额、耗时、百分比与编号列必须开启 font-variant-numeric: tabular-nums，并且表头（th）与数据单元格（td）同步右对齐，文本/状态列左对齐，确保纵列数字小数点对齐。",
+  "dontSummary": "数字居中或左对齐且非等宽，“1111”和“8888”错位，表头右对齐内容却左对齐。",
+  "doSummary": "数字列统一切换 tabular-nums 等宽数字，表头与内容严格同侧右对齐。",
+  "fixPrompt": "请规范表格列对齐与数字排版：数值列全部启用 tabular-nums 并确保 th 与 td 同步右对齐。",
+  "antiExample": "数字居中或左对齐且非等宽，“1111”和“8888”错位，表头右对齐内容却左对齐。"
+}

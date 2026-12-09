@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R057",
+  "slugId": "gr-form-conditional-mount",
+  "severity": "must",
+  "category": "表单与渐进展开",
+  "markdownSection": "表单与渐进展开",
+  "title": "前置开关未开启时不渲染无效灰置子输入框",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "依赖前置开关或单选分支的条件字段，仅在对应前提生效后动态渲染出现；前置未选中时直接隐藏不渲染，严禁铺一排 disabled 灰框占满表单。",
+  "dontSummary": "“开启自动升级”开关关着，下面依然占着 4 个灰置的升级延迟、升级对象输入框。",
+  "doSummary": "未开启时不渲染子字段保持表单极简；开启后平滑展开对应必填配置项。",
+  "fixPrompt": "请将依赖前置开关或分支选择的表单项改为条件渲染：未启用时彻底隐藏，不渲染灰置占位框。",
+  "antiExample": "“开启自动升级”开关关着，下面依然占着 4 个灰置的升级延迟、升级对象输入框。"
+}

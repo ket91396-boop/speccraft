@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-file-folder",
+  "code": "80",
+  "title": "FileCard / Folder 智能体文件目录卡",
+  "subtitle": "参考 AntD X FileCard/Folder：Agent 生成的产物文件夹汇总与可折叠文件清单，点击即预览内容。",
+  "category": "AI 原生",
+  "ruleId": "ai-file-folder",
+  "highlights": [
+    "产物文件夹",
+    "类型图标",
+    "一键预览"
+  ],
+  "rules": [
+    "文件夹头部汇聚文件总数与总大小，点击可折叠或展开子文件列表。",
+    "点击单个文件卡片可在右侧或下方预览片段与执行下载。"
+  ],
+  "dontText": "Agent 输出 8 个源码/报告文件时只丢出一串无格式纯文本路径。",
+  "createPrompt": "构建「FileCard / Folder 智能体文件目录卡」组件时请严格遵守：\n1. 文件夹头部汇聚文件总数与总大小，点击可折叠或展开子文件列表。\n2. 点击单个文件卡片可在右侧或下方预览片段与执行下载。",
+  "refactorPrompt": "请按「FileCard / Folder 智能体文件目录卡」规范重构现有实现：\n1. 文件夹头部汇聚文件总数与总大小，点击可折叠或展开子文件列表。\n2. 点击单个文件卡片可在右侧或下方预览片段与执行下载。\n禁止出现：Agent 输出 8 个源码/报告文件时只丢出一串无格式纯文本路径。",
+  "verifyChecks": [
+    "文件夹支持展开收起",
+    "点击文件条目高亮选中并切换预览内容"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiFileFolderDemo"
+  }
+}

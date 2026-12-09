@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R103",
+  "slugId": "gr-chart-diff-ai-safety",
+  "severity": "recommended",
+  "category": "图表与数据口径",
+  "markdownSection": "图表与数据口径",
+  "title": "Diff 绿红行号、审计时间轴语义色，AI 流式输出必配停止与人机确认",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "版本对比用绿（+）/红（-）等宽行号 Diff，审计日志用语义色圆点时间轴；AI 流式对话生成期间发送钮必须切换为“停止生成”，推理步骤默认单行折叠思维链，涉及写操作前必弹人机确认卡（含自定义补充输入）。",
+  "dontSummary": "AI 对话一长串推理日志直接铺满屏幕，想打断生成找不到停止按钮，Agent 未经确认直接改库。",
+  "doSummary": "流式过程可随时停止、思维链默认折叠带耗时、高风险变更走绿红 Diff 人机确认卡。",
+  "fixPrompt": "请对照规范检查 Diff 对比、时间轴与 AI 交互模块：补齐“停止生成”、折叠思维链及写操作前的人机确认卡。",
+  "antiExample": "AI 对话一长串推理日志直接铺满屏幕，想打断生成找不到停止按钮，Agent 未经确认直接改库。"
+}

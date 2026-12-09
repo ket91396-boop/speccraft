@@ -1,0 +1,114 @@
+/* SpecCraft Framework-Agnostic CSS Custom Properties: 浅色悬浮 · B端标准 (light-float-teal) */
+:root, [data-sc-style="light-float-teal"] {
+  --bg: #EDF1F5;
+  --panel: #F7F9FB;
+  --surface: #fff;
+  --line: #E3E8EE;
+  --line-2: #EEF1F5;
+  --ink: #101C28;
+  --ink-2: #4A5A6B;
+  --ink-3: #8896A5;
+  --brand: #0E9F8E;
+  --brand-d: #0A7A6D;
+  --brand-bg: #E6F6F3;
+  --brand-line: #BCE4DD;
+  --fatal: #7C2D92;
+  --error: #D92D20;
+  --warn: #E09400;
+  --info: #2563EB;
+  --debug: #8896A5;
+  --fatal-bg: #F5E9F9;
+  --error-bg: #FDECEA;
+  --warn-bg: #FFF4DB;
+  --info-bg: #E8EFFD;
+  --debug-bg: #EEF1F4;
+  --ok: #12945A;
+  --ok-bg: #E1F5EB;
+  --mono: "JetBrains Mono","SF Mono",ui-monospace,Menlo,Consolas,monospace;
+  --sans: "PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",-apple-system,"Segoe UI",sans-serif;
+  --sh-sm: 0 1px 2px rgba(16,28,40,.05);
+  --sh-card: 0 1px 2px rgba(16,28,40,.04),0 3px 10px rgba(16,28,40,.04);
+  --shadow-lg: 0 24px 64px rgba(12,24,36,.24),0 4px 14px rgba(12,24,36,.10);
+  --canvas: #EDF1F5;
+  --surface-2: #FAFBFC;
+  --line-h: #C9D2DB;
+  --line-soft: rgba(16,28,40,.06);
+  --fill: #EEF1F5;
+  --hover: #F0F4F7;
+  --hover-2: #E3E8EE;
+  --tint: rgba(16,28,40,.05);
+  --tint-2: rgba(16,28,40,.07);
+  --glass: rgba(255,255,255,.86);
+  --glass-2: rgba(255,255,255,.66);
+  --scrim: rgba(14,26,38,.30);
+  --tip-bg: #101C28;
+  --ink-4: #9AA6B3;
+  --brand-2: #22D3B6;
+  --brand-ring: rgba(14,159,142,.15);
+  --brand-sel: #BFE8E1;
+  --brand-on-dark: #7FE3C5;
+  --btn-primary-bg: linear-gradient(180deg,#17AE9C,#0C8E7F);
+  --btn-primary-bg-h: linear-gradient(180deg,#14A594,#0A8173);
+  --btn-primary-line: #0B8577;
+  --btn-primary-sh: rgba(10,120,105,.35);
+  --error-ink: #8C1D14;
+  --error-line: #F2C6C1;
+  --warn-ink: #A66B00;
+  --warn-line: #F2D58A;
+  --ok-line: #A9DEC4;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+}
+
+/* SpecCraft Accent Override: light-float-teal / tech-blue (科技蓝（SaaS / CRM）) */
+:root,
+[data-sc-style="light-float-teal"][data-sc-accent="tech-blue"] {
+  --brand: #2B63F0;
+  --brand-d: #1D4ED8;
+  --brand-2: #4F8BFF;
+  --brand-bg: #EBF1FF;
+  --brand-line: #C3D5FD;
+  --brand-ring: rgba(43,99,240,.16);
+  --brand-sel: #EBF1FF;
+  --brand-on-dark: #4F8BFF;
+  --btn-primary-bg: linear-gradient(180deg,#3B73F7,#2457E0);
+  --btn-primary-bg-h: linear-gradient(180deg,#336AF0,#1F4FD3);
+  --btn-primary-line: #2152D6;
+  --btn-primary-sh: rgba(33,82,214,.35);
+}
+
+/* SpecCraft Accent Override: light-float-teal / warm-orange (活力橙（电商 / 运营）) */
+:root,
+[data-sc-style="light-float-teal"][data-sc-accent="warm-orange"] {
+  --brand: #F2600C;
+  --brand-d: #C94A04;
+  --brand-2: #FF843D;
+  --brand-bg: #FFF0E6;
+  --brand-line: #FFD1B5;
+  --brand-ring: rgba(242,96,12,.16);
+  --brand-sel: #FFF0E6;
+  --brand-on-dark: #FF843D;
+  --btn-primary-bg: linear-gradient(180deg,#FF711F,#E05306);
+  --btn-primary-bg-h: linear-gradient(180deg,#F2600C,#C94A04);
+  --btn-primary-line: #C94A04;
+  --btn-primary-sh: rgba(224,83,6,.32);
+}
+
+/* SpecCraft Accent Override: light-float-teal / navy-blue (深海蓝（政企 / ERP）) */
+:root,
+[data-sc-style="light-float-teal"][data-sc-accent="navy-blue"] {
+  --brand: #1F5FBF;
+  --brand-d: #174A99;
+  --brand-2: #3B7DE0;
+  --brand-bg: #E8F0FB;
+  --brand-line: #BBD1F4;
+  --brand-ring: rgba(31,95,191,.16);
+  --brand-sel: #E8F0FB;
+  --brand-on-dark: #3B7DE0;
+  --btn-primary-bg: #1F5FBF;
+  --btn-primary-bg-h: #174A99;
+  --btn-primary-line: #174A99;
+  --btn-primary-sh: rgba(31,95,191,.28);
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "calendar",
+  "code": "45",
+  "title": "Calendar 日历排期网格",
+  "subtitle": "带事件圆点与日程摘要的月历网格，支持月份翻页、选中日期新增排期事件。",
+  "category": "数据展示",
+  "ruleId": "calendar",
+  "legacySpecId": "calendar-diff",
+  "highlights": [
+    "事件圆点",
+    "月历导航",
+    "新增日程"
+  ],
+  "rules": [
+    "月历组件标明当日、选中日与有排期事件的圆点标记，点击日期即时展示当日待办/发布清单。",
+    "配置或代码对比（Diff）严格使用语义绿底（新增）与红底（删减），保留等宽字体与行勾选应用能力。"
+  ],
+  "dontText": "月历单元格看不出哪天有排期事件；多日事件缺少颜色区分与今天高亮标记。",
+  "createPrompt": "使用 7 列日历网格展示排期，使用语义绿红着色构建配置文件 Diff 对比卡片。",
+  "refactorPrompt": "请为发布排期补全带事件标记的月历网格，为版本变更对比接入绿/红高对比行级 Diff 视图。",
+  "verifyChecks": [
+    "点击带标记日期可查看当日排期事件",
+    "Diff 新增与删减行颜色区分清晰"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/DataDisplayDemos.tsx",
+    "exportName": "UnifiedCalendarDemo"
+  }
+}

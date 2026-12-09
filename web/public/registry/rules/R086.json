@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R086",
+  "slugId": "gr-overlay-async-toast",
+  "severity": "must",
+  "category": "浮层与键盘交互",
+  "markdownSection": "浮层与键盘交互",
+  "title": "异步操作反馈 Toast，可关闭 Alert 关闭后零高度释放",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "导出、复制、保存、发布等异步动作完成后必须给出明确结果的 Toast（底部居中轻量自动消失）；页内可关闭 Alert 提示条点 × 关闭后必须立即移除 DOM 占位，不得留下空白间隙。",
+  "dontSummary": "点完“导出 CSV”或者“复制 Prompt”屏幕毫无动静，用户不知道到底成功了没有。",
+  "doSummary": "所有复制与异步提交给出清晰 Toast 结果提示；Alert 关闭后零高度平滑收起。",
+  "fixPrompt": "请为复制、导出与保存操作补齐 Toast 反馈，并确保可关闭 Alert 在关闭后不残留空白占位高度。",
+  "antiExample": "点完“导出 CSV”或者“复制 Prompt”屏幕毫无动静，用户不知道到底成功了没有。"
+}

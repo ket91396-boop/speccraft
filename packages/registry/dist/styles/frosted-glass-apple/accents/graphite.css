@@ -1,0 +1,16 @@
+/* SpecCraft Accent Override: frosted-glass-apple / graphite (macOS 石墨灰) */
+:root,
+[data-sc-style="frosted-glass-apple"][data-sc-accent="graphite"] {
+  --brand: #515154;
+  --brand-d: #1D1D1F;
+  --brand-2: #86868B;
+  --brand-bg: rgba(81,81,84,.10);
+  --brand-line: rgba(81,81,84,.24);
+  --brand-ring: rgba(81,81,84,.18);
+  --brand-sel: rgba(81,81,84,.10);
+  --brand-on-dark: #86868B;
+  --btn-primary-bg: linear-gradient(180deg,#68686C,#4A4A4E);
+  --btn-primary-bg-h: linear-gradient(180deg,#58585C,#3A3A3E);
+  --btn-primary-line: #3A3A3E;
+  --btn-primary-sh: rgba(29,29,31,.22);
+}

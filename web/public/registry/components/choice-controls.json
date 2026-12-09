@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "choice-controls",
+  "code": "27",
+  "title": "Radio / Checkbox / Switch 选择控件",
+  "subtitle": "带副标题的 .opt 单选说明卡、全选/半选复选组与即时生效型 Switch 开关。",
+  "category": "表单录入",
+  "ruleId": "choice-controls",
+  "highlights": [
+    "单选说明卡",
+    "半选三态",
+    "即时 Switch"
+  ],
+  "rules": [
+    "互斥且需要解释差异的选项优先用 .opt 大单选卡，选中态带主题边框与浅底。",
+    "Switch 仅用于无需点击保存即可生效的开关；需提交保存的选项使用 Checkbox 或 Radio。",
+    "五星评分（Rate）支持点击打分与文字语义反馈（如“非常满意”）。"
+  ],
+  "dontText": "把需要点击保存才生效的表单选项误做成 Switch；多个复杂方案全用干瘪小圆点单选。",
+  "createPrompt": "根据即时生效 vs 表单提交区分 Switch 与 Checkbox，结合 Slider 与 Rate 丰富配置交互。",
+  "refactorPrompt": "请清理误用 Switch 替代 Checkbox 提交的场景，把平铺长单选重构为 .opt 说明卡片。",
+  "verifyChecks": [
+    "单选卡选中态高亮明显",
+    "滑动 Slider 与点击 Rate 实时反馈数值"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FormEntryDemos.tsx",
+    "exportName": "UnifiedChoiceControlsDemo"
+  }
+}

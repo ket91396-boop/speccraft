@@ -1,0 +1,36 @@
+/* ============================================================
+   风格：浅色悬浮-科技蓝 · 设计变量 tokens.css
+   用法：先引入本文件，再引入同目录 components.css。
+   与青绿母版：布局、圆角、阴影、组件完全一致，只换色板（主色 → 科技蓝，信息色 → 青色避免撞色）。
+   ============================================================ */
+:root{
+  /* 底色与面板 */
+  --bg:#EDF1F7;--panel:#F7F9FC;--surface:#fff;--surface-2:#FAFBFD;
+  --line:#E2E7EF;--line-2:#EDF1F6;--line-h:#C7D0DC;--line-soft:rgba(16,28,48,.07);
+  --fill:#EDF1F6;--hover:#F2F5FA;--tint:rgba(16,28,48,.05);--tint-2:rgba(16,28,48,.08);
+  --glass:rgba(255,255,255,.86);--glass-2:rgba(255,255,255,.66);--scrim:rgba(12,22,40,.32);--tip-bg:#0F1A2E;
+  /* 文字 */
+  --ink:#0F1A2E;--ink-2:#475569;--ink-3:#8492A6;--ink-4:#A3AEBD;
+  /* 主色：科技蓝 */
+  --brand:#2B63F0;--brand-d:#1D4ED8;--brand-2:#4F8BFF;--brand-bg:#EBF1FF;--brand-line:#C3D5FD;
+  --brand-ring:rgba(43,99,240,.16);--brand-sel:#C9DAFF;--brand-on-dark:#8DB4FF;
+  --btn-primary-bg:linear-gradient(180deg,#3B73F7,#2457E0);--btn-primary-bg-h:linear-gradient(180deg,#336AF0,#1F4FD3);
+  --btn-primary-line:#2152D6;--btn-primary-sh:rgba(33,82,214,.35);
+  /* 氛围：页面渐变光晕、AI 区块 */
+  --bg-glow-1:#DCE6FD;--bg-glow-2:#E7E2F8;--ai-line:#CCDAF8;--ai-a:#F1F5FF;--ai-b:#F7F3FF;
+  /* 状态色（浅底 + 同色深字） */
+  --fatal:#7C2D92;--error:#D92D20;--warn:#E09400;--info:#0891B2;--debug:#8492A6;
+  --fatal-bg:#F5E9F9;--error-bg:#FDECEA;--warn-bg:#FFF4DB;--info-bg:#E0F4F8;--debug-bg:#EEF1F5;
+  --ok:#12945A;--ok-bg:#E1F5EB;
+  --error-ink:#8C1D14;--error-line:#F2C6C1;--warn-ink:#A66B00;--warn-line:#F2D58A;--ok-line:#A9DEC4;
+  --incident-a:#FFEFEC;--incident-b:#FFF8F6;--incident-line:#F7D2CC;--mark:#FFE58F;
+  /* 数字大屏 */
+  --bs-bg:#060E1F;--bs-glow-1:#0B2D5C;--bs-glow-2:#2A1B5C;--bs-title-1:#8DB4FF;--bs-title-2:#C6A8FF;
+  --bs-line:rgba(141,180,255,.18);--bs-orb:#4F8BFF55;--bs-glow-text:rgba(79,139,255,.5);--bs-h3:#BFD3FF;
+  /* 字体与阴影 */
+  --mono:"JetBrains Mono","SF Mono",ui-monospace,Menlo,Consolas,monospace;
+  --sans:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",-apple-system,"Segoe UI",sans-serif;
+  --sh-sm:0 1px 2px rgba(16,28,48,.05);
+  --sh-card:0 1px 2px rgba(16,28,48,.04),0 3px 10px rgba(16,28,48,.04);
+  --shadow-lg:0 24px 64px rgba(12,22,40,.24),0 4px 14px rgba(12,22,40,.10);
+}

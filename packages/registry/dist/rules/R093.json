@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R093",
+  "slugId": "gr-chart-axis-five-ticks",
+  "severity": "must",
+  "category": "图表与数据口径",
+  "markdownSection": "图表与数据口径",
+  "title": "柱状图与趋势图横轴精简至约 5 个均匀刻度，防重叠糊成黑条",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "无论是 24 小时还是 30 天维度，横轴只均匀标注约 5 个关键刻度（头、1/4、中、3/4、尾），严禁把 24 个或 30 个标签全挤在 X 轴上斜着叠成一团黑字。",
+  "dontSummary": "30 天的趋势图 X 轴塞满 30 个“2026-12-01”斜体日期，互相踩踏根本看不清。",
+  "doSummary": "横轴精简展示 5 个均匀关键节点，其余具体日期通过悬停高亮 Tooltip 查看。",
+  "fixPrompt": "请精简图表横轴刻度数量至约 5 个均匀关键节点（首、1/4、中、3/4、尾），消除轴标签重叠。",
+  "antiExample": "30 天的趋势图 X 轴塞满 30 个“2026-12-01”斜体日期，互相踩踏根本看不清。"
+}

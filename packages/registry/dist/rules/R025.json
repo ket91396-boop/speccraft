@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R025",
+  "slugId": "gr-table-single-line-ellipsis",
+  "severity": "must",
+  "category": "表格与操作列",
+  "markdownSection": "表格与操作列",
+  "title": "行内长文本单行省略配原生 title，Flex 文本容器必加 min-width: 0",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "紧凑列表与表格单元格默认单行固定行高，超长文本必须使用 text-overflow: ellipsis 截断并配原生 title 显示全称；置于 Flex 容器中的文本必须加 min-width: 0 防止截断失效撑高行高。",
+  "dontSummary": "某行标题较长直接折成 4 行，把整张表各行高撑得参差不齐。",
+  "doSummary": "锁定单行省略号并补全原生 title 悬停全称，所有行保持整齐一致的行高。",
+  "fixPrompt": "请检查表格与紧凑列表中的长文本列：强制单行省略配原生 title，并为 Flex 子项补充 min-width: 0。",
+  "antiExample": "某行标题较长直接折成 4 行，把整张表各行高撑得参差不齐。"
+}

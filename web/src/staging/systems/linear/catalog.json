@@ -1,0 +1,23 @@
+{
+  "systemId": "linear",
+  "scope": "Linear 产品界面",
+  "auditComplete": false,
+  "entries": [],
+  "implementedRegistryKeys": [
+    "issue-workspace",
+    "button",
+    "form",
+    "input-number",
+    "select",
+    "date-picker",
+    "table",
+    "filter",
+    "tabs-segmented",
+    "modal",
+    "sidebar-nav",
+    "toast-message",
+    "ai-command-search"
+  ],
+  "complete": false,
+  "registryCount": 13
+}

@@ -1,0 +1,31 @@
+/* Values observed on the official documentation page; documentation shell values are not automatically component defaults. */
+[data-stg-system="apple-hig"] {
+}
+
+/* Local exposed defaults. AntD picker values are documented on ant.design/components/date-picker-cn; platform emulation values are reference defaults, not a claim of exhaustive measurement. */
+[data-stg-system="apple-hig"] {
+  --stg-apple-bg: #f6f6f6;
+  --stg-apple-text: #1d1d1f;
+  --stg-apple-secondary: #86868b;
+  --stg-apple-brand: #007aff;
+  --stg-apple-line: #d8d8dc;
+  --stg-apple-radius: 12px;
+}
+
+/* TOKEN FORWARDING */
+[data-stg-system="apple-hig"] {
+  --stg-apple-bg: #f6f6f6;
+  --stg-apple-text: #1d1d1f;
+  --stg-apple-secondary: #86868b;
+  --stg-apple-brand: #007aff;
+  --stg-apple-line: #d8d8dc;
+  --stg-apple-radius: 12px;
+}
+[data-stg-system="apple-hig"] :is(.stg-apple, [class^="stg-apple-"], [class*=" stg-apple-"]) {
+  --stg-apple-bg: inherit;
+  --stg-apple-text: inherit;
+  --stg-apple-secondary: inherit;
+  --stg-apple-brand: inherit;
+  --stg-apple-line: inherit;
+  --stg-apple-radius: inherit;
+}

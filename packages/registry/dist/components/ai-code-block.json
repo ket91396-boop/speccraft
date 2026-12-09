@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-code-block",
+  "code": "91",
+  "title": "Code Block 行号源码与 Diff 切换",
+  "subtitle": "带行号槽与一键复制的等宽代码块，底部支持 Code 与统一 Diff 视图平滑切换。",
+  "category": "AI 原生",
+  "ruleId": "ai-code-block",
+  "highlights": [
+    "等宽行号",
+    "Code / Diff 切换",
+    "一键复制"
+  ],
+  "rules": [
+    "AI 输出的代码修改建议统一装入带文件名顶栏与一键复制钮的 .ai-code-box 容器，每行严格保持等宽行号对齐。",
+    "底部提供低噪“Code / Diff”分段切换器：Code 模式展示完整上下文，Diff 模式直观突出新增绿行（+）与删除红行（-）。",
+    "长行支持优雅横向滚动且不挤压左侧行号槽，暗色主题与浅色主题均保证充足字符对比度。"
+  ],
+  "dontText": "AI 生成代码块没有固定行号槽和复制出口；展示代码修改时把新旧两份完整文件上下贴在一起，无法快速看清改了哪几行。",
+  "createPrompt": "实现 .ai-code-box 组件时需同时提供规范行号、剪贴板复制按钮以及 Code / Diff 统一差异对比视图。",
+  "refactorPrompt": "请参考 beautifului.dev #18 Code Block 规范改造 AI 代码块：增加稳定等宽行号槽、一键复制与底部 Code / Diff 原地切换器。",
+  "verifyChecks": [
+    "底部切换至 Diff 视图时清晰标示 +/- 行号与红绿背景",
+    "点击 Copy 按钮成功复制当前源码或补丁"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiCodeBlockDemo"
+  },
+  "reactSnippetPath": "components/snippets/ai-code-block.react.tsx"
+}

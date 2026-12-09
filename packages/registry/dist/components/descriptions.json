@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "descriptions",
+  "code": "43",
+  "title": "Descriptions 详情描述列表",
+  "subtitle": "详情两列/三列 KV 网格，支持关键 ID 一键复制、边框表格切换与指定字段行内编辑。",
+  "category": "数据展示",
+  "ruleId": "descriptions",
+  "legacySpecId": "descriptions-timeline",
+  "highlights": [
+    "KV 一键复制",
+    "边框/简洁切换",
+    "行内编辑"
+  ],
+  "rules": [
+    "对象详情首屏信息使用 .desc 网格描述表，固定标签列宽与浅灰底，关键 ID 旁配一键复制图标。",
+    "时间轴（.tl）圆点颜色与事件语义绑定（ok/info/warn/error），时间统一等宽字体左对齐。"
+  ],
+  "dontText": "详情关键字段靠零散 span 堆砌，长值不换行撑破布局，TraceId 无法点击一键复制。",
+  "createPrompt": "详情摘要用 .desc 描述列表，操作审计轨迹用 .tl 时间轴组件。",
+  "refactorPrompt": "请将详情页零散的文本键值对改为 .desc 网格描述表并补全复制图标，历史记录改为语义彩色 .tl 时间轴。",
+  "verifyChecks": [
+    "关键编号点击复制触发 Toast 成功反馈",
+    "时间轴圆点与时间列对齐整齐"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/DataDisplayDemos.tsx",
+    "exportName": "UnifiedDescriptionsDemo"
+  },
+  "reactSnippetPath": "components/snippets/descriptions.react.tsx"
+}

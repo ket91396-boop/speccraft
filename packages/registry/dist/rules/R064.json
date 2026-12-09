@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R064",
+  "slugId": "gr-form-readonly-desc",
+  "severity": "must",
+  "category": "表单与渐进展开",
+  "markdownSection": "表单与渐进展开",
+  "title": "只读详情用结构化 KV 描述表，严禁用一排灰置禁用框凑数",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "展示不可编辑的对象详情时，必须使用清晰的 Key-Value 描述网格（Descriptions），让标签弱化、内容高对比可读；严禁直接把编辑表单所有 input 加上 disabled 变成一屏发灰的只读框。",
+  "dontSummary": "点开详情抽屉看到 10 个发灰的 <input disabled>，文字对比度极低且看起来像无权限编辑。",
+  "doSummary": "采用两列 KV 描述表呈现只读属性，重要编号附快捷复制图标，阅读清晰省空间。",
+  "fixPrompt": "请将只读详情页中的成排 disabled 输入框重构为结构化 KV 描述网格，提升阅读对比度与密度。",
+  "antiExample": "点开详情抽屉看到 10 个发灰的 <input disabled>，文字对比度极低且看起来像无权限编辑。"
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "tabs-segmented",
+  "code": "15",
+  "title": "Tabs 标签页与 Segmented 分段",
+  "subtitle": "2–6 个二级标签页切换、带计数角标与 2px 底部指示线；2–4 项视图切换用 Segmented。",
+  "category": "导航与布局",
+  "ruleId": "tabs-segmented",
+  "highlights": [
+    "拒绝多层嵌套",
+    "计数徽标",
+    "Segmented"
+  ],
+  "rules": [
+    "标签页（.tabs / .tabbar）控制在 2–6 项，禁止双层标签页套娃嵌套。",
+    "按日/按周/按月、列表/卡片等 2–4 项视图切换优先使用分段控制器（.seg），切换保留已选筛选上下文。"
+  ],
+  "dontText": "Tabs 里面再套两层 Tabs，或者同时放 8 个标签导致折行碰撞。",
+  "createPrompt": "二级业务分类用 .tabs/.tabbar，视图切换用 .seg，M3 风格选中项带对勾。",
+  "refactorPrompt": "请合并嵌套过深的标签页，将模式切换按钮组统一重构为 .seg 分段控制器。",
+  "verifyChecks": [
+    "同页无双层嵌套标签页",
+    "切换分段视图不丢失筛选输入"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/NavLayoutDemos.tsx",
+    "exportName": "UnifiedTabsSegmentedDemo"
+  },
+  "reactSnippetPath": "components/snippets/tabs-segmented.react.tsx"
+}

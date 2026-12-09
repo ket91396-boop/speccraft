@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R085",
+  "slugId": "gr-overlay-focus-scroll",
+  "severity": "recommended",
+  "category": "浮层与键盘交互",
+  "markdownSection": "浮层与键盘交互",
+  "title": "清晰 :focus-visible 焦点环，弹窗锁定背景滚动并归还焦点",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "全站按钮、链接、输入框与开关禁用暴力的 outline: none 抹除焦点，必须保留符合品牌色环的 :focus-visible 轮廓；模态弹窗开启时阻止背后页面穿透滚动，关闭后将焦点归还原触发按钮。",
+  "dontSummary": "在弹窗里滚轮滑到底后背后主页面跟着乱滚；键盘 Tab 切到哪里完全看不见光标焦点。",
+  "doSummary": "键盘操作显现清晰焦点环，模态遮罩锁住背景滚动并在关闭时恢复焦点。",
+  "fixPrompt": "请为交互控件补全 :focus-visible 焦点环样式，并为模态弹窗增加背景滚动锁定与关闭焦点归还。",
+  "antiExample": "在弹窗里滚轮滑到底后背后主页面跟着乱滚；键盘 Tab 切到哪里完全看不见光标焦点。"
+}

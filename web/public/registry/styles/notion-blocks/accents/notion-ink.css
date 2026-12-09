@@ -1,0 +1,16 @@
+/* SpecCraft Accent Override: notion-blocks / notion-ink (素墨炭黑 #37352F) */
+:root,
+[data-sc-style="notion-blocks"][data-sc-accent="notion-ink"] {
+  --brand: #37352F;
+  --brand-d: #191917;
+  --brand-2: #6B6860;
+  --brand-bg: #F1F1EF;
+  --brand-line: #DFDFDC;
+  --brand-ring: rgba(55,53,47,.12);
+  --brand-sel: #F1F1EF;
+  --brand-on-dark: #6B6860;
+  --btn-primary-bg: #37352F;
+  --btn-primary-bg-h: #191917;
+  --btn-primary-line: #37352F;
+  --btn-primary-sh: rgba(55,53,47,.12);
+}

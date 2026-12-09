@@ -1,0 +1,4 @@
+import fs from 'node:fs/promises';const file='/Users/kt/Desktop/UIWEB/web/src/staging/systems/vercel-geist/registry.ts';let text=await fs.readFile(file,'utf8');text="import { RelativeTimeDemo, VideoDemo } from './components/TimeVideo';\n"+text;text=text.replace('export const SYSTEM_REGISTRY: StagedComponentEntry[] = [',`export const SYSTEM_REGISTRY: StagedComponentEntry[] = [
+{componentKey:'relative-time-card',exclusive:true,title:'Relative Time Card',category:'数据展示',officialUrl:'https://vercel.com/geist/relative-time-card',anatomyDiff:['相对时间保持紧凑文本，悬停/焦点展开完整日期、UTC 与 elapsed。','计时可暂停/重置、可复制 ISO 时间，卸载清理计时器。'],Component:RelativeTimeDemo},
+{componentKey:'video',exclusive:true,title:'Video',category:'数据展示',officialUrl:'https://vercel.com/geist/video',anatomyDiff:['视频表面、居中播放控件与底部精简状态条分层。','本地 Canvas captureStream 生成真实媒体流，支持播放/暂停/静音并回收 tracks；未复现官网所有视频变体。'],Component:VideoDemo},
+`);await fs.writeFile(file,text);

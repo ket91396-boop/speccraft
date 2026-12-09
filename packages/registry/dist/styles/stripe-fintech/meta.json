@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "stripe-fintech",
+  "name": "金融精雕 · Stripe",
+  "badge": "Stripe Fintech",
+  "sourceType": "derived-preset",
+  "baseFolder": "精雕素白-晴蓝",
+  "componentsCssKey": "crafted-studio",
+  "stagingSystemId": "stripe",
+  "isDark": false,
+  "hasWireframeExtras": false,
+  "tagline": "Stripe 金融精雕体系：#F6F9FC 冰冷画布、#635BFF 标志靛紫、#0A2540 深海墨字、Checkout 拼合输入组与多维弥散投影。",
+  "defaultAccentId": "stripe-indigo",
+  "accents": [
+    {
+      "id": "stripe-indigo",
+      "name": "Stripe 靛紫 #635BFF",
+      "isDefault": true,
+      "brand": "#635BFF",
+      "brandD": "#4B45C6",
+      "brand2": "#807BFF",
+      "brandBg": "#F0EFFF",
+      "brandLine": "#C5C2FF",
+      "brandRing": "rgba(99,91,255,.18)"
+    },
+    {
+      "id": "stripe-mint",
+      "name": "金融青 #00D4B6",
+      "isDefault": false,
+      "brand": "#00A68C",
+      "brandD": "#00826D",
+      "brand2": "#00D4B6",
+      "brandBg": "#E6FAF6",
+      "brandLine": "#9FE6D8",
+      "brandRing": "rgba(0,166,140,.18)"
+    }
+  ],
+  "accentOverrideFiles": {
+    "stripe-mint": "styles/stripe-fintech/accents/stripe-mint.css"
+  },
+  "previewPalette": {
+    "bg": "#F6F9FC",
+    "sideBg": "#FFFFFF",
+    "panelBg": "#FFFFFF",
+    "surface": "#FFFFFF",
+    "brand": "#635BFF",
+    "ink": "#0A2540",
+    "line": "#E6EBF1",
+    "radius": "8px"
+  },
+  "nativeSignature": {
+    "tableLabel": "Stripe Transactions · 右对齐等宽金额 + 实时退款状态胶囊",
+    "formLabel": "Stripe Checkout Grouped Inputs · 拼合边框 + Luhn 实时校验",
+    "interactionNote": "高信任度金融视觉：深墨蓝 #0A2540 文字配冷蓝灰画布，表格金额严格 tabular-nums 右对齐，报表支持上一周期对比"
+  },
+  "fonts": {
+    "sans": "Inter",
+    "fallback": "PingFang SC",
+    "mono": "JetBrains Mono"
+  },
+  "spacingSpec": {
+    "baseUnit": "4px",
+    "borderRadius": "8px · 12px",
+    "controlHeight": "38px",
+    "shadowStrategy": "招牌两层 rgba(50,50,93) 蓝调弥散阴影"
+  },
+  "personality": {
+    "tone": "精致 · 金融级 · 高信任",
+    "energy": "现代优雅 · 数据清晰",
+    "target": "支付收银 / 财务报表 / 开发者 API"
+  },
+  "suitableFor": [
+    "支付结算后台、账单与发票系统、SaaS 营收分析面板与金融产品"
+  ],
+  "notSuitableFor": [
+    "零阴影原始线框原型或粗野风界面"
+  ],
+  "forbidden": [
+    "金额与汇率禁止使用非等宽字体",
+    "表单错误反馈禁止遮挡相邻拼接输入框"
+  ],
+  "coreTokens": [
+    {
+      "label": "Stripe Indigo",
+      "variable": "--brand",
+      "hex": "#635BFF"
+    },
+    {
+      "label": "Abyss Ink",
+      "variable": "--ink",
+      "hex": "#0A2540"
+    },
+    {
+      "label": "Ice Canvas",
+      "variable": "--bg",
+      "hex": "#F6F9FC"
+    },
+    {
+      "label": "Soft Border",
+      "variable": "--line",
+      "hex": "#E6EBF1"
+    }
+  ],
+  "swatches": [
+    {
+      "name": "Stripe 靛紫",
+      "variable": "--brand",
+      "hex": "#635BFF",
+      "usage": "CTA 按钮与聚焦描边",
+      "group": "品牌与主题"
+    },
+    {
+      "name": "深墨蓝主字",
+      "variable": "--ink",
+      "hex": "#0A2540",
+      "usage": "标题与金额主力字色",
+      "group": "文字层级"
+    },
+    {
+      "name": "金融冷灰底",
+      "variable": "--bg",
+      "hex": "#F6F9FC",
+      "usage": "全局冷调白底",
+      "group": "表面与线条"
+    },
+    {
+      "name": "石板灰次字",
+      "variable": "--ink-2",
+      "hex": "#425466",
+      "usage": "表单标签",
+      "group": "文字层级"
+    },
+    {
+      "name": "结算绿",
+      "variable": "--ok",
+      "hex": "#15803D",
+      "usage": "已结算状态",
+      "group": "语义状态"
+    }
+  ],
+  "initPrompt": "请遵循 Stripe 金融精雕规范：#635BFF 靛紫、#0A2540 深墨蓝文字、#F6F9FC 冷白画布、多维蓝调阴影及分组拼合字段校验。",
+  "paths": {
+    "metaJson": "styles/stripe-fintech/meta.json",
+    "tokensCss": "styles/stripe-fintech/tokens.css",
+    "componentsCss": "styles/stripe-fintech/components.css",
+    "tailwindV4Css": "exports/stripe-fintech/tailwind-v4.css",
+    "tokensJson": "exports/stripe-fintech/tokens.json",
+    "cssVarsCss": "exports/stripe-fintech/css-vars.css"
+  }
+}

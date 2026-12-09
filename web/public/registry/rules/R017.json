@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R017",
+  "slugId": "gr-realism-no-raw-markdown",
+  "severity": "must",
+  "category": "禁令与真实感",
+  "markdownSection": "禁令与真实感",
+  "title": "富文本与 AI 回复严禁裸露 ** 或 ` 等原始 Markdown 符号",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "AI 结论、证据说明、帮助文档与提示文案必须通过递归解析渲染为真实的加粗标签、行内代码徽标与列表；严禁把 **加粗**、**`code`** 或 ### 等未解析的 Markdown 源码字符直接吐到界面上。",
+  "dontSummary": "正文中赫然印着 `**`upstream_keepalive_timeout`**` 或裸露的双星号。",
+  "doSummary": "嵌套结构递归解析为真正的粗体与等宽代码胶囊，界面零原始语法残留。",
+  "fixPrompt": "请检查所有展示 AI 输出、日志摘要和规则描述的文本渲染器：将简单正则升级为递归行内富文本解析，确保加粗与行内代码嵌套时不残留 ** 或反引号字符。",
+  "antiExample": "正文中赫然印着 `**`upstream_keepalive_timeout`**` 或裸露的双星号。"
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-sc-app data-sc-style="crafted-studio-blue" data-sc-accent="sky">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>合规基准样本 · 告警处置台</title>
+  <link rel="stylesheet" href="../../../registry/dist/styles/crafted-studio-blue/tokens.css" />
+  <link rel="stylesheet" href="../../../registry/dist/styles/crafted-studio-blue/components.css" />
+  <style>
+    .sc-dot { width: 7px; height: 7px; min-width: 7px; max-width: 7px; flex: 0 0 auto; border-radius: 999px; display: inline-block; background: var(--ok); }
+    .sc-grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="side" data-sc-sidebar>
+      <div class="brand">
+        <div class="bn"><b>稳定云控台</b><small>核心交易运维域</small></div>
+      </div>
+      <nav class="nav" aria-label="主导航">
+        <a class="on" href="#orders"><span>工单处置台</span></a>
+      </nav>
+    </aside>
+
+    <main class="main" data-sc-main>
+      <header class="top" data-sc-topbar>
+        <h1>工单处置台</h1>
+        <span class="sub">共 1 条</span>
+        <div class="sp"></div>
+        <div data-sc-select data-value="all">
+          <select aria-label="系统筛选">
+            <option value="all">全部系统</option>
+            <option value="支付网关">支付网关</option>
+          </select>
+        </div>
+      </header>
+
+      <div class="view on">
+        <div class="pad">
+          <section data-sc-filter-bar style="margin-bottom:14px">
+            <div data-sc-active-filters hidden></div>
+          </section>
+
+          <div class="sc-grid-2">
+            <section class="card" style="padding:16px">
+              <table class="tbl" data-sc-table id="clean-table">
+                <thead>
+                  <tr>
+                    <th style="width:42px"><input type="checkbox" aria-label="全选" /></th>
+                    <th>工单</th>
+                    <th>状态</th>
+                    <th class="table-actions-head">操作</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr data-sc-row-trigger data-sc-drawer-target="#clean-drawer">
+                    <td data-sc-no-row-click><input type="checkbox" aria-label="选择工单" /></td>
+                    <td><button type="button" class="table-main-name" data-sc-row-trigger>银联网关延迟波动</button></td>
+                    <td><span class="tag ok"><span class="sc-dot" data-sc-dot></span>在线</span></td>
+                    <td class="table-actions-cell" data-sc-row-actions data-sc-no-row-click>
+                      <div class="table-row-actions">
+                        <button type="button" class="tra-action tra-primary">确认</button>
+                        <button type="button" class="tra-action tra-secondary">复制</button>
+                        <button type="button" class="tra-more" aria-label="更多操作" title="更多操作">···</button>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </section>
+
+            <section class="card" data-sc-chart data-chart-title="24 小时告警趋势" style="position:relative;padding:16px">
+              <div class="dash-bars" style="height:120px">
+                <div class="bars" style="height:100px">
+                  <div class="bc-c" data-sc-chart-item data-tip-title="支付网关" data-tip-bucket="00:00" data-tip-value="2 次"><i style="height:40%;background:var(--brand)"></i></div>
+                  <div class="bc-c" data-sc-chart-item data-tip-title="支付网关" data-tip-bucket="12:00" data-tip-value="4 次"><i style="height:80%;background:var(--brand)"></i></div>
+                  <div class="bc-c" data-sc-chart-item data-tip-title="支付网关" data-tip-bucket="23:00" data-tip-value="1 次"><i style="height:20%;background:var(--brand)"></i></div>
+                </div>
+              </div>
+              <div class="tip" data-sc-chart-tooltip style="position:absolute"></div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div class="scrim" data-sc-scrim></div>
+  <aside class="drawer" id="clean-drawer" data-sc-layer="drawer" aria-label="工单详情">
+    <div class="dr-h"><h2>工单详情</h2></div>
+    <div class="dr-b">正常业务上下文</div>
+  </aside>
+
+  <!-- SPECCRAFT:DEVBAR:START -->
+  <div id="speccraft-devbar" data-sc-devbar data-sc-ignore-audit="true">模拟数据 DevBar 占位</div>
+  <!-- SPECCRAFT:DEVBAR:END -->
+
+  <script src="../../../runtime/src/sc-runtime.js"></script>
+</body>
+</html>

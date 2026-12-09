@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "virtual-list",
+  "code": "53",
+  "title": "VirtualList 虚拟滚动长列表",
+  "subtitle": "参考 AntD Listy：2,000+ 条记录仅挂载可见视口与缓冲行，实时展示挂载节点数与快速定位。",
+  "category": "数据展示",
+  "ruleId": "virtual-list",
+  "highlights": [
+    "2000 条秒级流畅",
+    "仅挂载可视行",
+    "实时统计"
+  ],
+  "rules": [
+    "当列表记录超过 500 条时必须采用虚拟滚动，固定行高定位，只挂载可视区 + 上下 overscan 行。",
+    "顶部提供关键词筛选与“跳至第 N 行”定位能力，筛选后同步重算总高度与滚动偏移。"
+  ],
+  "dontText": "一次性把 5,000 条带复杂按钮的 DOM 节点全量渲染进弹窗，导致页面卡死。",
+  "createPrompt": "构建「VirtualList 虚拟滚动长列表」组件时请严格遵守：\n1. 当列表记录超过 500 条时必须采用虚拟滚动，固定行高定位，只挂载可视区 + 上下 overscan 行。\n2. 顶部提供关键词筛选与“跳至第 N 行”定位能力，筛选后同步重算总高度与滚动偏移。",
+  "refactorPrompt": "请按「VirtualList 虚拟滚动长列表」规范重构现有实现：\n1. 当列表记录超过 500 条时必须采用虚拟滚动，固定行高定位，只挂载可视区 + 上下 overscan 行。\n2. 顶部提供关键词筛选与“跳至第 N 行”定位能力，筛选后同步重算总高度与滚动偏移。\n禁止出现：一次性把 5,000 条带复杂按钮的 DOM 节点全量渲染进弹窗，导致页面卡死。",
+  "verifyChecks": [
+    "实际挂载 DOM 行数远小于总记录数（约 10-20 行）",
+    "滚动与搜索过滤响应流畅",
+    "支持点击选中行高亮"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/DataDisplayDemos.tsx",
+    "exportName": "UnifiedVirtualListDemo"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R084",
+  "slugId": "gr-overlay-iconbtn-a11y",
+  "severity": "must",
+  "category": "浮层与键盘交互",
+  "markdownSection": "浮层与键盘交互",
+  "title": "纯图标按钮触控热区 ≥ 28×28px，必带 aria-label 与原生 title",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "关闭、复制、刷新、··· 更多、编辑等纯图标按钮，实际可点击热区不得小于 28×28px 且具备清晰的悬停背景反馈；必须同时提供 aria-label（无障碍读屏）与原生 title（悬停功能说明）。",
+  "dontSummary": "直接给一个 14×14 的 SVG <svg onClick> 绑事件，既难瞄准点击又没有任何提示。",
+  "doSummary": "统一包裹为 ≥ 28×28px 的语义 <button class=\"iconbtn\">，配悬停浅底、aria-label 与 title。",
+  "fixPrompt": "请扫描所有纯图标点击入口：改为 ≥ 28×28px 的语义 button，补齐 aria-label、原生 title 与悬停背景反馈。",
+  "antiExample": "直接给一个 14×14 的 SVG <svg onClick> 绑事件，既难瞄准点击又没有任何提示。"
+}

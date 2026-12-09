@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "timeline",
+  "code": "44",
+  "title": "Timeline 审计与事件时间轴",
+  "subtitle": "左等宽时间戳 + 语义状态圆点 + 垂直连接线，支持正序/倒序切换与高亮异常节点。",
+  "category": "数据展示",
+  "ruleId": "timeline",
+  "legacySpecId": "descriptions-timeline",
+  "highlights": [
+    "语义圆点",
+    "等宽时间列",
+    "正倒序切换"
+  ],
+  "rules": [
+    "对象详情首屏信息使用 .desc 网格描述表，固定标签列宽与浅灰底，关键 ID 旁配一键复制图标。",
+    "时间轴（.tl）圆点颜色与事件语义绑定（ok/info/warn/error），时间统一等宽字体左对齐。"
+  ],
+  "dontText": "审计事件时间轴圆点不区分成功/告警/失败颜色语义，节点时间缺失等宽对齐导致高低错位。",
+  "createPrompt": "详情摘要用 .desc 描述列表，操作审计轨迹用 .tl 时间轴组件。",
+  "refactorPrompt": "请将详情页零散的文本键值对改为 .desc 网格描述表并补全复制图标，历史记录改为语义彩色 .tl 时间轴。",
+  "verifyChecks": [
+    "关键编号点击复制触发 Toast 成功反馈",
+    "时间轴圆点与时间列对齐整齐"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/DataDisplayDemos.tsx",
+    "exportName": "UnifiedTimelineDemo"
+  }
+}

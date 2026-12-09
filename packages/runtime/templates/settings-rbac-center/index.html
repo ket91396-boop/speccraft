@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-sc-app data-sc-style="crafted-studio-blue" data-sc-accent="sky">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>系统设置与权限角色中心</title>
+  <link rel="stylesheet" href="../../../registry/dist/styles/crafted-studio-blue/tokens.css" />
+  <link rel="stylesheet" href="../../../registry/dist/styles/crafted-studio-blue/components.css" />
+  <style>
+    .sc-dot { width: 7px; height: 7px; min-width: 7px; max-width: 7px; flex: 0 0 auto; border-radius: 999px; display: inline-block; }
+    .sc-rbac-shell { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 18px; align-items: start; }
+    .sc-subnav { display: flex; flex-direction: column; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 8px; }
+    .sc-subnav button { text-align: left; padding: 8px 12px; border-radius: 8px; font-weight: 500; color: var(--ink-2); }
+    .sc-subnav button.on { background: var(--brand-bg); color: var(--brand-d); font-weight: 600; }
+    .sc-save-dock { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); z-index: 250; min-width: min(560px, calc(100vw - 32px)); }
+    .sc-save-dock[hidden] { display: none; }
+    @media (max-width: 860px) { .sc-rbac-shell { grid-template-columns: minmax(0, 1fr); } .sc-subnav { flex-direction: row; overflow-x: auto; } }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="side" data-sc-sidebar>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 34 34" fill="none"><rect width="34" height="34" rx="10" fill="var(--brand)"/><path d="M12 17l3 3 7-7" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="bn"><b>稳定云控台</b><small>权限与安全中心</small></div>
+      </div>
+      <nav class="nav" aria-label="主导航">
+        <div class="grp">系统治理</div>
+        <a class="on" href="#rbac"><span>角色与密钥</span></a>
+        <a href="#workorders"><span>工单处置台</span></a>
+        <a href="#rules"><span>路由策略</span></a>
+      </nav>
+      <div class="grow"></div>
+      <div class="side-foot">
+        <div class="me"><div class="avatar">陈</div><div class="who"><b>陈思远</b><small>工作区超级管理员</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main" data-sc-main>
+      <header class="top" data-sc-topbar>
+        <h1>系统设置与权限中心</h1>
+        <span class="sub">核心交易工作区</span>
+        <div class="sp"></div>
+        <button type="button" class="btn primary" id="btn-new-key">创建 API 密钥</button>
+      </header>
+
+      <div class="view on">
+        <div class="pad" style="padding-bottom:84px">
+          <div class="sc-rbac-shell">
+            <div class="sc-subnav" role="tablist" aria-label="设置分组">
+              <button type="button" class="on" data-sec="general">基础与安全设置</button>
+              <button type="button" data-sec="matrix">角色权限矩阵</button>
+              <button type="button" data-sec="keys">API 密钥管理</button>
+            </div>
+
+            <div>
+              <section class="card" id="sec-general">
+                <div class="card-h"><h3>基础与会话安全配置</h3></div>
+                <div class="card-b">
+                  <div class="field">
+                    <label for="ws-name">工作区显示名称</label>
+                    <input id="ws-name" class="input" value="核心交易运维域" style="max-width:480px" />
+                  </div>
+                  <div class="field">
+                    <label>默认会话过期时间</label>
+                    <div data-sc-select data-value="8h" id="sel-session-ttl" style="max-width:260px">
+                      <select aria-label="会话过期时间">
+                        <option value="2h">2 小时</option>
+                        <option value="8h">8 小时（标准值班班次）</option>
+                        <option value="24h">24 小时</option>
+                      </select>
+                    </div>
+                  </div>
+                  <label class="chk-line"><input type="checkbox" id="chk-mfa" checked /> 高危操作强制二次认证（MFA）</label>
+                </div>
+              </section>
+
+              <section class="card" id="sec-matrix" hidden>
+                <div class="card-h"><h3>角色权限勾选矩阵</h3></div>
+                <div class="card-b" style="overflow-x:auto">
+                  <table class="matrix">
+                    <thead>
+                      <tr><th>权限能力</th><th>超级管理员</th><th>SRE 值班</th><th>只读审计</th></tr>
+                    </thead>
+                    <tbody>
+                      <tr><td>工单确认与状态流转</td><td><input type="checkbox" checked disabled /></td><td><input type="checkbox" class="perm-chk" checked /></td><td><input type="checkbox" class="perm-chk" /></td></tr>
+                      <tr><td>修改告警路由策略</td><td><input type="checkbox" checked disabled /></td><td><input type="checkbox" class="perm-chk" checked /></td><td><input type="checkbox" class="perm-chk" /></td></tr>
+                      <tr><td>创建与撤销 API 密钥</td><td><input type="checkbox" checked disabled /></td><td><input type="checkbox" class="perm-chk" /></td><td><input type="checkbox" class="perm-chk" /></td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+
+              <section class="card" id="sec-keys" hidden>
+                <div class="card-h"><h3>已签发 API 密钥（默认脱敏展示）</h3></div>
+                <div class="card-b" style="overflow-x:auto">
+                  <table class="tbl" data-sc-table id="keys-table">
+                    <thead>
+                      <tr><th>密钥名称</th><th>密钥掩码</th><th>最近使用</th><th class="table-actions-head">操作</th></tr>
+                    </thead>
+                    <tbody id="keys-tbody"></tbody>
+                  </table>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- 脏状态浮动保存条：未修改时彻底隐藏不占位 -->
+  <div class="save-bar sc-save-dock" id="dirty-save-bar" hidden>
+    <span>检测到未保存的系统配置变更</span>
+    <span class="sp"></span>
+    <button type="button" class="btn sm" id="btn-discard-changes">放弃修改</button>
+    <button type="button" class="btn sm primary" id="btn-save-changes">保存全部设置</button>
+  </div>
+
+  <!-- 新建 API 密钥弹窗 -->
+  <div class="modal-wrap" id="key-modal" data-sc-layer="modal" role="dialog" aria-modal="true" aria-label="创建 API 密钥">
+    <div class="modal">
+      <div class="mh">
+        <div><h2>创建 API 密钥</h2><p>创建后仅展示脱敏标识与快捷复制入口</p></div>
+        <button type="button" class="iconbtn" id="key-modal-close" aria-label="关闭弹窗" title="关闭">×</button>
+      </div>
+      <div class="mb">
+        <div class="field" style="margin-bottom:0">
+          <label for="key-name-input">密钥用途名称</label>
+          <input id="key-name-input" class="input" placeholder="例如：Prometheus 指标采集同步" />
+        </div>
+      </div>
+      <div class="mf">
+        <button type="button" class="btn" id="key-modal-cancel">取消</button>
+        <button type="button" class="btn primary" id="key-modal-submit">确认签发</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../src/sc-runtime.js"></script>
+  <script>
+    (function () {
+      var keys = [
+        { id: 'k1', name: 'CI 发布门禁同步', masked: 'sc_live_••••9a3f', lastUsed: '12-09 00:11' },
+        { id: 'k2', name: '告警机器人回写通道', masked: 'sc_live_••••4c82', lastUsed: '12-08 21:40' }
+      ];
+      var snapshot = { wsName: '核心交易运维域', mfa: true };
+      var saveBar = document.getElementById('dirty-save-bar');
+      var keyModal = document.getElementById('key-modal');
+
+      function setDirty(flag) {
+        saveBar.hidden = !flag;
+      }
+
+      function renderKeys() {
+        var tbody = document.getElementById('keys-tbody');
+        tbody.innerHTML = '';
+        keys.forEach(function (k) {
+          var tr = document.createElement('tr');
+          tr.innerHTML =
+            '<td class="name">' + k.name + '</td>' +
+            '<td class="mono">' + k.masked + '</td>' +
+            '<td class="mono muted">' + k.lastUsed + '</td>' +
+            '<td class="table-actions-cell" data-sc-row-actions data-sc-no-row-click>' +
+              '<div class="table-row-actions">' +
+                '<button type="button" class="tra-action tra-secondary" data-sc-copy data-sc-copy-text="' + k.masked + '">复制</button>' +
+                '<button type="button" class="tra-action" style="color:var(--error)" data-act="revoke">撤销</button>' +
+              '</div>' +
+            '</td>';
+          tr.querySelector('[data-act="revoke"]').addEventListener('click', function () {
+            SC.confirmDanger({
+              targetName: k.name,
+              consequence: '撤销密钥「' + k.name + '」后使用该凭证的集成任务将立即鉴权失败。',
+              confirmLabel: '确认撤销',
+              onConfirm: function () {
+                keys = keys.filter(function (item) { return item.id !== k.id; });
+                SC.showToast('已撤销密钥 ' + k.name, 'ok');
+                renderKeys();
+              }
+            });
+          });
+          tbody.appendChild(tr);
+        });
+        SC.bindCopyButtons(tbody);
+      }
+
+      document.querySelectorAll('[data-sec]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('[data-sec]').forEach(function (b) { b.classList.remove('on'); });
+          btn.classList.add('on');
+          var sec = btn.getAttribute('data-sec');
+          ['general', 'matrix', 'keys'].forEach(function (id) {
+            document.getElementById('sec-' + id).hidden = id !== sec;
+          });
+        });
+      });
+
+      document.getElementById('ws-name').addEventListener('input', function () { setDirty(true); });
+      document.getElementById('chk-mfa').addEventListener('change', function () { setDirty(true); });
+      document.getElementById('sel-session-ttl').addEventListener('sc:change', function () { setDirty(true); });
+      document.querySelectorAll('.perm-chk').forEach(function (chk) {
+        chk.addEventListener('change', function () { setDirty(true); });
+      });
+
+      document.getElementById('btn-discard-changes').addEventListener('click', function () {
+        document.getElementById('ws-name').value = snapshot.wsName;
+        document.getElementById('chk-mfa').checked = snapshot.mfa;
+        setDirty(false);
+        SC.showToast('已放弃未保存更改', 'ok');
+      });
+
+      document.getElementById('btn-save-changes').addEventListener('click', function () {
+        snapshot.wsName = document.getElementById('ws-name').value.trim() || snapshot.wsName;
+        snapshot.mfa = document.getElementById('chk-mfa').checked;
+        setDirty(false);
+        SC.showToast('全部系统设置已保存', 'ok');
+      });
+
+      document.getElementById('btn-new-key').addEventListener('click', function () {
+        document.getElementById('key-name-input').value = '';
+        SC.openModal(keyModal);
+      });
+      document.getElementById('key-modal-close').addEventListener('click', function () { SC.closeModal(keyModal); });
+      document.getElementById('key-modal-cancel').addEventListener('click', function () { SC.closeModal(keyModal); });
+      document.getElementById('key-modal-submit').addEventListener('click', function () {
+        var name = document.getElementById('key-name-input').value.trim();
+        if (!name) {
+          SC.showToast('请输入密钥用途名称', 'warn');
+          return;
+        }
+        keys.unshift({
+          id: 'k' + Date.now(),
+          name: name,
+          masked: 'sc_live_••••7e1b',
+          lastUsed: '12-09 00:42'
+        });
+        SC.closeModal(keyModal);
+        document.querySelector('[data-sec="keys"]').click();
+        renderKeys();
+        SC.showToast('已签发新密钥：' + name, 'ok');
+      });
+
+      renderKeys();
+    })();
+  </script>
+  <!-- SPECCRAFT:DEVBAR -->
+</body>
+</html>

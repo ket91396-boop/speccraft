@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R024",
+  "slugId": "gr-table-main-name-a11y",
+  "severity": "must",
+  "category": "表格与操作列",
+  "markdownSection": "表格与操作列",
+  "title": "主名称加粗悬停变主题色，支持键盘聚焦与回车进详情",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "表格主名称默认使用加粗正文色（var(--ink)），悬停切换主题色并显示 pointer，整行悬停配极浅底（var(--hover)）；且主名称须为语义按钮或链接，支持 Tab 聚焦与 Enter 触发详情。",
+  "dontSummary": "主名称用普通 <span> 写了 onClick，既无 hover 反馈又无法用键盘 Tab 聚焦。",
+  "doSummary": "主名称使用原生 <button> 渲染，默认加粗、hover 切 var(--brand)、支持键盘触发。",
+  "fixPrompt": "请把表格主名称改造为支持键盘聚焦的语义按钮，补全默认加粗、悬停主题色和整行 hover 浅底效果。",
+  "antiExample": "主名称用普通 <span> 写了 onClick，既无 hover 反馈又无法用键盘 Tab 聚焦。"
+}

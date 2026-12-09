@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "linear-dark",
+  "name": "暗夜丝绒 · Linear",
+  "badge": "Linear",
+  "sourceType": "derived-preset",
+  "baseFolder": "深色专业-靛紫",
+  "componentsCssKey": "dark-pro-indigo",
+  "stagingSystemId": "linear",
+  "isDark": true,
+  "hasWireframeExtras": false,
+  "tagline": "Linear 暗夜丝绒键盘流：微紫炭灰多阶表面（#101012 → #17171A → #202024）、顶部 1px 内高光与行内快捷键 C/L/S 弹层。",
+  "defaultAccentId": "linear-indigo",
+  "accents": [
+    {
+      "id": "linear-indigo",
+      "name": "Linear 暮紫 #6B65D8",
+      "isDefault": true,
+      "brand": "#6B65D8",
+      "brandD": "#8D88EB",
+      "brand2": "#A39FF5",
+      "brandBg": "rgba(107,101,216,.18)",
+      "brandLine": "rgba(107,101,216,.42)",
+      "brandRing": "rgba(107,101,216,.28)"
+    },
+    {
+      "id": "linear-sky",
+      "name": "电光天蓝 #38BDF8",
+      "isDefault": false,
+      "brand": "#38BDF8",
+      "brandD": "#7DD3FC",
+      "brand2": "#BAE6FD",
+      "brandBg": "rgba(56,189,248,.16)",
+      "brandLine": "rgba(56,189,248,.38)",
+      "brandRing": "rgba(56,189,248,.25)"
+    }
+  ],
+  "accentOverrideFiles": {
+    "linear-sky": "styles/linear-dark/accents/linear-sky.css"
+  },
+  "previewPalette": {
+    "bg": "#101012",
+    "sideBg": "#131316",
+    "panelBg": "#17171A",
+    "surface": "#202024",
+    "brand": "#6B65D8",
+    "ink": "#EEEDF1",
+    "line": "#2B2B32",
+    "radius": "6px"
+  },
+  "nativeSignature": {
+    "tableLabel": "Linear Issue Rows · 极紧凑单行 + 优先级图标 + 悬停 C/L/S 弹层",
+    "formLabel": "Linear Command Form · 自然语言日期快捷词 + 顶部 1px 高光框",
+    "interactionNote": "全暗夜微紫调（绝非纯黑）、极度克制的高密键盘流交互，支持单行快捷键快速流转状态"
+  },
+  "fonts": {
+    "sans": "Inter",
+    "fallback": "PingFang SC",
+    "mono": "JetBrains Mono"
+  },
+  "spacingSpec": {
+    "baseUnit": "4px",
+    "borderRadius": "6px",
+    "controlHeight": "30px",
+    "shadowStrategy": "inset 0 1px rgba(255,255,255,.04) + 微紫阶深邃阴影"
+  },
+  "personality": {
+    "tone": "锐利 · 丝绒 · 键盘优先",
+    "energy": "极速专注 · 毫厘必争",
+    "target": "研发协同 / Issue / 开发者桌面"
+  },
+  "suitableFor": [
+    "研发协同工具、Issue 追踪系统、AI Coding IDE 与极客效率产品"
+  ],
+  "notSuitableFor": [
+    "长文档打印或阳光直射下使用的现场大字报表"
+  ],
+  "forbidden": [
+    "严禁出现刺眼的纯白大色块",
+    "严禁使用模糊毛玻璃糊掉精细文字"
+  ],
+  "coreTokens": [
+    {
+      "label": "Obsidian Base",
+      "variable": "--bg",
+      "hex": "#101012"
+    },
+    {
+      "label": "Velvet Surface",
+      "variable": "--surface",
+      "hex": "#1D1D21"
+    },
+    {
+      "label": "Linear Indigo",
+      "variable": "--brand",
+      "hex": "#6B65D8"
+    },
+    {
+      "label": "Silk Text",
+      "variable": "--ink",
+      "hex": "#EEEDF1"
+    }
+  ],
+  "swatches": [
+    {
+      "name": "暮夜紫蓝",
+      "variable": "--brand",
+      "hex": "#6B65D8",
+      "usage": "主交互强调",
+      "group": "品牌与主题"
+    },
+    {
+      "name": "深炭底层",
+      "variable": "--bg",
+      "hex": "#101012",
+      "usage": "主画布",
+      "group": "表面与线条"
+    },
+    {
+      "name": "丝绒面板",
+      "variable": "--panel",
+      "hex": "#17171A",
+      "usage": "侧栏与列表底",
+      "group": "表面与线条"
+    },
+    {
+      "name": "丝绸白字",
+      "variable": "--ink",
+      "hex": "#EEEDF1",
+      "usage": "主文案",
+      "group": "文字层级"
+    },
+    {
+      "name": "翡翠绿",
+      "variable": "--ok",
+      "hex": "#34D399",
+      "usage": "已完成环",
+      "group": "语义状态"
+    }
+  ],
+  "initPrompt": "请遵循 Linear 暗夜丝绒风格：#101012 微紫深炭底、#6B65D8 暮紫、顶部 1px 内高光，列表行极紧凑且配键盘快捷入口。",
+  "paths": {
+    "metaJson": "styles/linear-dark/meta.json",
+    "tokensCss": "styles/linear-dark/tokens.css",
+    "componentsCss": "styles/linear-dark/components.css",
+    "tailwindV4Css": "exports/linear-dark/tailwind-v4.css",
+    "tokensJson": "exports/linear-dark/tokens.json",
+    "cssVarsCss": "exports/linear-dark/css-vars.css"
+  }
+}

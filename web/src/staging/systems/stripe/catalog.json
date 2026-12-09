@@ -1,0 +1,23 @@
+{
+  "systemId": "stripe",
+  "scope": "Stripe Elements / Dashboard",
+  "auditComplete": false,
+  "entries": [],
+  "implementedRegistryKeys": [
+    "checkout-workspace",
+    "button",
+    "form",
+    "input-number",
+    "select",
+    "date-picker",
+    "table",
+    "filter",
+    "tabs-segmented",
+    "modal",
+    "sidebar-nav",
+    "toast-message",
+    "ai-command-search"
+  ],
+  "complete": false,
+  "registryCount": 13
+}

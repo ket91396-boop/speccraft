@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R011",
+  "slugId": "gr-readable-timestamp",
+  "severity": "must",
+  "category": "禁令与真实感",
+  "markdownSection": "禁令与真实感",
+  "title": "时间字段统一可读格式并对齐，悬停查看精确秒",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "严禁在界面直接输出 ISO 原始串（2026-12-06T11:46:51Z）；统一采用本地可读短格式（如 12/06 14:30 或 2026-12-06 14:30），启用 tabular-nums 并在原生 title 保留完整秒级时间。",
+  "dontSummary": "表格时间列塞着“2026-12-06T03:45:12.839Z”把列宽撑爆。",
+  "doSummary": "展示等宽格式“12-06 14:30”，鼠标悬停通过 title 显示“2026-12-06 14:30:12”。",
+  "fixPrompt": "请规范所有时间展示列：将原始 ISO 串格式化为紧凑可读时间，启用 tabular-nums 并在 title 中保留完整时间戳。",
+  "antiExample": "表格时间列塞着“2026-12-06T03:45:12.839Z”把列宽撑爆。"
+}

@@ -1,0 +1,16 @@
+/* SpecCraft Accent Override: material-tonal-violet / sage-green (鼠尾草绿) */
+:root,
+[data-sc-style="material-tonal-violet"][data-sc-accent="sage-green"] {
+  --brand: #386A20;
+  --brand-d: #22510C;
+  --brand-2: #5A9140;
+  --brand-bg: #B8F397;
+  --brand-line: #9ED67F;
+  --brand-ring: rgba(56,106,32,.18);
+  --brand-sel: #B8F397;
+  --brand-on-dark: #5A9140;
+  --btn-primary-bg: #386A20;
+  --btn-primary-bg-h: #2B5317;
+  --btn-primary-line: #386A20;
+  --btn-primary-sh: rgba(56,106,32,.2);
+}

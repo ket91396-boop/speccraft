@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R034",
+  "slugId": "gr-table-sort-indicator",
+  "severity": "recommended",
+  "category": "表格与操作列",
+  "markdownSection": "表格与操作列",
+  "title": "排序列表头清晰高亮当前排序列与方向，支持三态或明确切换",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "可排序的表头必须通过主题色或高亮箭头明确标识当前生效的排序字段与升/降序方向，禁止所有可排序列都亮着灰箭头让人分不清到底按哪列排。",
+  "dontSummary": "5 个表头都挂着一模一样的灰色上下箭头，点击后分不清当前按哪列升序还是降序。",
+  "doSummary": "仅当前激活排序列的箭头高亮主题色并单向指明升/降序，其余列弱化提示。",
+  "fixPrompt": "请完善表格排序表头状态：高亮当前激活排序列与对应方向箭头，确保点击切换顺序直观明确。",
+  "antiExample": "5 个表头都挂着一模一样的灰色上下箭头，点击后分不清当前按哪列升序还是降序。"
+}

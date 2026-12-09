@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "input",
+  "code": "21",
+  "title": "Input 输入框家族与语义字段",
+  "subtitle": "单行文本、前后缀组合输入、密码显隐、字数统计 Textarea 与实时错误原因提示。",
+  "category": "表单录入",
+  "ruleId": "input",
+  "legacySpecId": "input-number",
+  "highlights": [
+    "前后缀槽位",
+    "密码/清除钮",
+    "实时校验"
+  ],
+  "rules": [
+    "校验失败必须在边框标红的同时，紧贴字段下方展示具体可操作的错误原因文案。",
+    "数字步进器（InputNumber）显式配置 min/max 边界，到达极限值时禁用对应的 - / + 按钮。",
+    "遵循风格原生外观：Carbon 为底线灰底输入，M3 为填充上浮标签，Beautiful UI 为浅灰内嵌输入。"
+  ],
+  "dontText": "使用无标签的纯 placeholder 代替 field label，导致输入后忘记当前填写的是什么字段。",
+  "createPrompt": "规范输入框六态视觉与 InputNumber 步进防越界控制。",
+  "refactorPrompt": "请补全输入框错误提示文案与数字步进器边界禁用状态，消除只变红不给提示的校验体验。",
+  "verifyChecks": [
+    "触发校验失败时字段下方显示明确错误文案",
+    "到达 min/max 后步进按钮自动禁用"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FormEntryDemos.tsx",
+    "exportName": "UnifiedInputDemo"
+  },
+  "reactSnippetPath": "components/snippets/input.react.tsx"
+}

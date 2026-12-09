@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "1.0.0",
+  "registryVersion": "0.1.0",
+  "generatedAt": "2026-12-08T15:45:00.000Z",
+  "counts": {
+    "styles": 15,
+    "rules": 106,
+    "components": 95,
+    "templates": 6
+  },
+  "legacyStyleAliases": {
+    "light-float-blue": {
+      "styleId": "light-float-teal",
+      "accentId": "tech-blue"
+    }
+  },
+  "styles": [
+    {
+      "id": "crafted-studio-blue",
+      "name": "精雕素白 · Beautiful UI",
+      "sourceType": "dedicated-folder",
+      "baseFolder": "精雕素白-晴蓝",
+      "componentsCssKey": "crafted-studio",
+      "stagingSystemId": "beautifului",
+      "isDark": false,
+      "defaultAccentId": "sky",
+      "accents": [
+        {
+          "id": "sky",
+          "name": "晴空蓝（原版）",
+          "isDefault": true,
+          "brand": "#0285FF",
+          "brandD": "#0070DD",
+          "brand2": "#3BA0FF",
+          "brandBg": "#E9F3FF",
+          "brandLine": "#BBD9FF",
+          "brandRing": "rgba(2,133,255,.16)"
+        }
+      ],
+      "paths": {
+        "metaJson": "styles/crafted-studio-blue/meta.json",
+        "tokensCss": "styles/crafted-studio-blue/tokens.css",
+        "componentsCss": "styles/crafted-studio-blue/components.css",
+        "tailwindV4Css": "exports/crafted-studio-blue/tailwind-v4.css",
+        "tokensJson": "exports/crafted-studio-blue/tokens.json",
+        "cssVarsCss": "exports/crafted-studio-blue/css-vars.css"
+      }
+    }
+  ],
+  "rules": [
+    {
+      "id": "R001",
+      "slugId": "gr-no-demo-copy",
+      "severity": "must",
+      "category": "禁令与真实感",
+      "title": "严禁出现原型演示或模拟数据声明文案",
+      "automation": "static",
+      "defaultEnabled": true,
+      "shardPath": "rules/R001.json"
+    }
+  ],
+  "components": [
+    {
+      "id": "table",
+      "code": "38",
+      "title": "Table 风格原生表格与操作列",
+      "ruleId": "table",
+      "category": "数据展示",
+      "shardPath": "components/table.json",
+      "reactSnippetPath": "components/table.react.tsx"
+    }
+  ],
+  "templates": [
+    {
+      "id": "list-detail-workbench",
+      "code": "01",
+      "title": "经典列表与详情工作台",
+      "englishTitle": "List & Detail Workbench",
+      "category": "列表与工作台",
+      "shardPath": "templates/list-detail-workbench.json",
+      "htmlEntryPath": "templates/list-detail-workbench/index.html"
+    }
+  ],
+  "tokenExports": {
+    "formats": [
+      "html-tokens-css",
+      "html-components-css",
+      "tailwind-v4-css",
+      "w3c-tokens-json",
+      "css-vars-css"
+    ],
+    "byStyle": {
+      "crafted-studio-blue": {
+        "tokensCss": "styles/crafted-studio-blue/tokens.css",
+        "componentsCss": "styles/crafted-studio-blue/components.css",
+        "tailwindV4Css": "exports/crafted-studio-blue/tailwind-v4.css",
+        "tokensJson": "exports/crafted-studio-blue/tokens.json",
+        "cssVarsCss": "exports/crafted-studio-blue/css-vars.css"
+      }
+    }
+  }
+}

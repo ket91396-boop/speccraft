@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "link",
+  "code": "04",
+  "title": "Link 语义链接与外链指示",
+  "subtitle": "参考 IBM Carbon Link：标准内联跳转、弱化链接、外链新窗图标指示与禁用态规范。",
+  "category": "通用基础",
+  "ruleId": "link",
+  "highlights": [
+    "外链图标",
+    "Visited 对比",
+    "键盘聚焦环"
+  ],
+  "rules": [
+    "链接必须具备清晰可识别的下划线或品牌色对比，不能与普通正文无法区分。",
+    "外链跳转在尾部附带 ↗ 外链小图标并声明 target=\"_blank\" rel=\"noreferrer\"。",
+    "禁用态链接置灰并移除点击跳转响应，保留键盘可访问语义说明。"
+  ],
+  "dontText": "用裸文本充当点击链接且没有任何悬停反馈，或将破坏性删除动作伪装成普通蓝色文字链接。",
+  "createPrompt": "构建「Link 语义链接与外链指示」组件时请严格遵守：\n1. 链接必须具备清晰可识别的下划线或品牌色对比，不能与普通正文无法区分。\n2. 外链跳转在尾部附带 ↗ 外链小图标并声明 target=\"_blank\" rel=\"noreferrer\"。\n3. 禁用态链接置灰并移除点击跳转响应，保留键盘可访问语义说明。",
+  "refactorPrompt": "请按「Link 语义链接与外链指示」规范重构现有实现：\n1. 链接必须具备清晰可识别的下划线或品牌色对比，不能与普通正文无法区分。\n2. 外链跳转在尾部附带 ↗ 外链小图标并声明 target=\"_blank\" rel=\"noreferrer\"。\n3. 禁用态链接置灰并移除点击跳转响应，保留键盘可访问语义说明。\n禁止出现：用裸文本充当点击链接且没有任何悬停反馈，或将破坏性删除动作伪装成普通蓝色文字链接。",
+  "verifyChecks": [
+    "外链均带外部图标标识",
+    "键盘 Tab 聚焦时出现清晰 focus-visible 环",
+    "禁用链接不触发导航"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/GeneralDemos.tsx",
+    "exportName": "UnifiedLinkDemo"
+  }
+}

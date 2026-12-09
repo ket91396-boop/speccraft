@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R067",
+  "slugId": "gr-form-post-submit-sync",
+  "severity": "must",
+  "category": "表单与渐进展开",
+  "markdownSection": "表单与渐进展开",
+  "title": "提交成功后自动闭环：关浮层 + 刷列表 + 给 Toast 反馈",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "创建、编辑、删除或状态流转成功后，必须同步完成关闭当前弹窗/抽屉、刷新底层列表与统计数字、并弹出明确的 Toast 成功反馈；禁止提交后弹个成功提示但弹窗不关或列表不刷新。",
+  "dontSummary": "新建保存成功了，底下的列表还是旧的，必须手动按 F5 刷新浏览器才看得到新记录。",
+  "doSummary": "保存成功立即关闭浮层、同步刷新列表与计数并弹出“已保存策略配置”Toast。",
+  "fixPrompt": "请核对增删改提交后的状态同步闭环：确保操作成功后自动关闭浮层、即时更新列表与汇总数据并给出 Toast 反馈。",
+  "antiExample": "新建保存成功了，底下的列表还是旧的，必须手动按 F5 刷新浏览器才看得到新记录。"
+}

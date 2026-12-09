@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R029",
+  "slugId": "gr-table-status-dot-fixed",
+  "severity": "must",
+  "category": "表格与操作列",
+  "markdownSection": "表格与操作列",
+  "title": "状态圆点与小图标锁定宽高 + flex: 0 0 auto 防压扁",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "所有状态小圆点、在线指示点与行首微图标必须同时锁定 width/height、min/max-width/height 及 flex: 0 0 auto，严禁长标题在 Flex 行内把正圆点挤压成竖椭圆。",
+  "dontSummary": "列表标题一长，前面的绿色小圆点被 Flex 挤压成 2px 宽的细竖条。",
+  "doSummary": "全部状态圆点强制锁定正圆尺寸与 flex-shrink: 0，任何宽度下保持完美正圆。",
+  "fixPrompt": "请扫描页面内所有状态小圆点与微图标，补充固定宽高、min/max 约束及 flex: 0 0 auto 防止被 Flex 拉伸变形。",
+  "antiExample": "列表标题一长，前面的绿色小圆点被 Flex 挤压成 2px 宽的细竖条。"
+}

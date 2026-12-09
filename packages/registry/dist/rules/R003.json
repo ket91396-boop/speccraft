@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R003",
+  "slugId": "gr-no-emoji-spam",
+  "severity": "must",
+  "category": "禁令与真实感",
+  "markdownSection": "禁令与真实感",
+  "title": "禁止滥用装饰性 Emoji，统一单色线性 SVG 图标",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "标题、按钮、菜单、卡片标签与提示条中禁止堆砌火箭、火花、灯笼等装饰性 Emoji；界面图标统一使用单色线性 SVG 图标库，状态依靠结构与语义色表达。",
+  "dontSummary": "卡片标题和按钮里塞满“🚀 立即发布”“✨ 智能推荐”“🔥 热门”。",
+  "doSummary": "使用克制的单色线性 SVG 图标搭配简洁文本，状态依靠浅底语义标签呈现。",
+  "fixPrompt": "请替换界面中所有装饰性 Emoji，统一改用系统单色线性 SVG 图标库（如 Lucide）和标准语义标签。",
+  "antiExample": "卡片标题和按钮里塞满“🚀 立即发布”“✨ 智能推荐”“🔥 热门”。"
+}

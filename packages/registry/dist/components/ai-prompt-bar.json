@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-prompt-bar",
+  "code": "78",
+  "title": "Prompt Bar 全能指令输入栏",
+  "subtitle": "@ 数据源连接浮层、/ 快捷指令、模型切换、语音听写及 Rounded / Pill 双形态。",
+  "category": "AI 原生",
+  "ruleId": "ai-prompt-bar",
+  "highlights": [
+    "@ 数据源浮层",
+    "模型切换",
+    "Rounded / Pill"
+  ],
+  "rules": [
+    "复合 Prompt Bar（.ai-prompt-bar）底部工具行左放上下文入口（+ 附件、@ 数据源浮层、/ 指令），右放模型选择器、语音听写与发送主钮。",
+    "@ 数据源浮层内支持关键词筛选，并可直接切换集成源的 Connect / Connected 状态，将已绑定源以小胶囊回显在输入区上方。",
+    "提供 Rounded（标准多行工作区圆角）与 Pill（单行浮岛大胶囊）双形态，按交互场景灵活切换。"
+  ],
+  "dontText": "输入框只有一个干瘪的 input 和发送按钮；用户要切换数据源集成或模型必须离开页面跳去系统设置。",
+  "createPrompt": "构建 AI 指令输入容器（.ai-prompt-bar）时集成 @ 数据源连接浮层、模型选择与听写状态切换。",
+  "refactorPrompt": "请参考 beautifului.dev #08 Prompt Bar 规范升级 AI 指令输入框：补全 @ 数据源可连接浮层、/ 命令菜单、模型切换及 Rounded / Pill 双形态。",
+  "verifyChecks": [
+    "输入 @ 或点击 @ 按钮弹出数据源列表，可实时 Connect/Disconnect 数据源",
+    "Rounded 与 Pill 形态切换实时改变外框圆角与留白"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiPromptBarDemo"
+  }
+}

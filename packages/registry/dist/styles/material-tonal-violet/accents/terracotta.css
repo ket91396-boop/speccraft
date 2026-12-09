@@ -1,0 +1,16 @@
+/* SpecCraft Accent Override: material-tonal-violet / terracotta (陶土绯红) */
+:root,
+[data-sc-style="material-tonal-violet"][data-sc-accent="terracotta"] {
+  --brand: #9C4146;
+  --brand-d: #7D292F;
+  --brand-2: #BF6468;
+  --brand-bg: #FFDAD9;
+  --brand-line: #F5B8B6;
+  --brand-ring: rgba(156,65,70,.18);
+  --brand-sel: #FFDAD9;
+  --brand-on-dark: #BF6468;
+  --btn-primary-bg: #9C4146;
+  --btn-primary-bg-h: #803237;
+  --btn-primary-line: #9C4146;
+  --btn-primary-sh: rgba(156,65,70,.2);
+}

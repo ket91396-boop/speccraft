@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-chat",
+  "code": "73",
+  "title": "Bubble 流式对话与角色气泡",
+  "subtitle": "角色气泡分层对齐、逐字流式生成与随时中止、引用溯源与点赞/复制操作条。",
+  "category": "AI 原生",
+  "ruleId": "ai-chat",
+  "highlights": [
+    "流式打字",
+    "随时停止",
+    "引用来源"
+  ],
+  "rules": [
+    "对话消息严格区分用户气泡（右对齐、主题浅底）与 AI 回复气泡（左对齐、中性表面底），流式输出期间末尾保留克制光标（.typing）。",
+    "生成进行中，底部 Sender 发送区按钮必须切换为明确的“停止生成”动作，允许用户随时中断并保留已输出内容。",
+    "AI 回复底部提供低噪功能操作条（复制、重新生成、点赞/点踩）以及紧凑的引用来源胶囊（如“3 条引用来源”），不抢占正文阅读视线。",
+    "支持在 Sender 中展示上下文附件标签，按 Enter 发送、Shift+Enter 换行。"
+  ],
+  "dontText": "用户和 AI 消息全部左对齐同色导致阅读混淆；模型输出跑偏时底部没有流式停止或可折叠追溯入口。",
+  "createPrompt": "构建 AI 对话助手面板时请遵守：\n1. 使用 .ai-chat-shell / .ai-msg / .ai-bubble 结构组织多轮对话，支持流式逐字输出与随时停止。\n2. 底部输入框（Sender）内置发送/停止状态切换与快捷上下文提示。",
+  "refactorPrompt": "请参考 Ant Design X (Bubble / Sender) 与 TDesign Chat 规范优化 AI 对话界面：\n1. 明确区分用户右对齐气泡与 AI 左对齐气泡，流式输出时展示末尾光标并将发送按钮切换为“停止生成”。\n2. 为每条 AI 回复补充引用来源胶囊与复制/重新生成/评价操作条，支持一键复制回复正文。",
+  "verifyChecks": [
+    "流式生成过程中点击“停止生成”能立即中止并保留已生成文本",
+    "支持发送新问题并触发新的流式回复过程",
+    "AI 回复底部的复制按钮点击后触发 Toast 反馈"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiChatDemo"
+  },
+  "reactSnippetPath": "components/snippets/ai-chat.react.tsx"
+}

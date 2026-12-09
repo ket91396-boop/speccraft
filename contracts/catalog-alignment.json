@@ -1,0 +1,1817 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedFrom": {
+    "stylesSource": "web/src/data/styles.ts",
+    "rulesSource": "web/src/data/globalRules.ts",
+    "markdownRulesSource": "UI设计规范/00-全局规则.md",
+    "componentsSource": "web/src/data/componentsCatalog.ts",
+    "templatesSource": "web/src/data/templates.ts"
+  },
+  "summary": {
+    "stylesCount": 15,
+    "dedicatedStyleFoldersCount": 9,
+    "derivedPresetStylesCount": 6,
+    "diskStyleFoldersCount": 12,
+    "diskFoldersNotMappedAsDedicated": [
+      "暖色活力-橙",
+      "浅色悬浮-科技蓝",
+      "经典侧栏-深海蓝"
+    ],
+    "rulesCount": 106,
+    "componentsCount": 95,
+    "templatesCount": 6
+  },
+  "legacyStyleAliases": {
+    "light-float-blue": {
+      "styleId": "light-float-teal",
+      "accentId": "tech-blue"
+    },
+    "warm-orange": {
+      "styleId": "light-float-teal",
+      "accentId": "warm-orange"
+    },
+    "classic-navy": {
+      "styleId": "light-float-teal",
+      "accentId": "navy-blue"
+    }
+  },
+  "diskStyleFolders": [
+    "低保真线框-灰阶",
+    "商家务实-墨绿",
+    "暖色活力-橙",
+    "极简黑白",
+    "浅色悬浮-科技蓝",
+    "浅色悬浮-青绿",
+    "深色专业-靛紫",
+    "瑞士直角-工业蓝",
+    "精雕素白-晴蓝",
+    "经典侧栏-深海蓝",
+    "色阶柔和-莫兰迪",
+    "通透磨砂-极光蓝"
+  ],
+  "styles": [
+    {
+      "id": "crafted-studio-blue",
+      "name": "精雕素白 · Beautiful UI",
+      "sourceType": "dedicated-folder",
+      "baseFolder": "精雕素白-晴蓝",
+      "componentsCssKey": "crafted-studio",
+      "isDark": false,
+      "accentIds": [
+        "sky",
+        "ink",
+        "emerald"
+      ],
+      "stagingSystemId": "beautifului"
+    },
+    {
+      "id": "material-tonal-violet",
+      "name": "色阶柔和 · Material 3",
+      "sourceType": "dedicated-folder",
+      "baseFolder": "色阶柔和-莫兰迪",
+      "componentsCssKey": "material-morandi",
+      "isDark": false,
+      "accentIds": [
+        "morandi-violet",
+        "sage-green",
+        "terracotta"
+      ],
+      "stagingSystemId": "material3"
+    },
+    {
+      "id": "carbon-sharp-grid",
+      "name": "瑞士直角 · IBM Carbon",
+      "sourceType": "dedicated-folder",
+      "baseFolder": "瑞士直角-工业蓝",
+      "componentsCssKey": "carbon-sharp",
+      "isDark": false,
+      "accentIds": [
+        "ibm-blue",
+        "carbon-teal",
+        "carbon-magenta"
+      ],
+      "stagingSystemId": "carbon"
+    },
+    {
+      "id": "frosted-glass-apple",
+      "name": "通透磨砂 · Apple HIG",
+      "sourceType": "dedicated-folder",
+      "baseFolder": "通透磨砂-极光蓝",
+      "componentsCssKey": "frosted-apple",
+      "isDark": false,
+      "accentIds": [
+        "system-blue",
+        "apple-purple",
+        "graphite"
+      ],
+      "stagingSystemId": "apple-hig"
+    },
+    {
+      "id": "polaris-merchant-green",
+      "name": "商家务实 · Shopify Polaris",
+      "sourceType": "dedicated-folder",
+      "baseFolder": "商家务实-墨绿",
+      "componentsCssKey": "polaris-merchant",
+      "isDark": false,
+      "accentIds": [
+        "merchant-green",
+        "polaris-charcoal",
+        "polaris-blue"
+      ],
+      "stagingSystemId": "polaris"
+    },
+    {
+      "id": "minimal-bw",
+      "name": "极简黑白 · Vercel Geist",
+      "sourceType": "dedicated-folder",
+      "baseFolder": "极简黑白",
+      "componentsCssKey": "minimal-bw",
+      "isDark": false,
+      "accentIds": [
+        "pure-black",
+        "vercel-blue",
+        "linear-indigo"
+      ],
+      "stagingSystemId": "vercel-geist"
+    },
+    {
+      "id": "antd-enterprise",
+      "name": "蚂蚁企业 · Ant Design + X",
+      "sourceType": "derived-preset",
+      "baseFolder": "浅色悬浮-青绿",
+      "componentsCssKey": "crafted-studio",
+      "isDark": false,
+      "accentIds": [
+        "antd-blue",
+        "antd-cyan"
+      ],
+      "stagingSystemId": "antd"
+    },
+    {
+      "id": "tdesign-tencent",
+      "name": "腾讯企业 · TDesign",
+      "sourceType": "derived-preset",
+      "baseFolder": "浅色悬浮-青绿",
+      "componentsCssKey": "crafted-studio",
+      "isDark": false,
+      "accentIds": [
+        "td-blue",
+        "td-emerald"
+      ],
+      "stagingSystemId": "tdesign"
+    },
+    {
+      "id": "linear-dark",
+      "name": "暗夜丝绒 · Linear",
+      "sourceType": "derived-preset",
+      "baseFolder": "深色专业-靛紫",
+      "componentsCssKey": "dark-pro-indigo",
+      "isDark": true,
+      "accentIds": [
+        "linear-indigo",
+        "linear-sky"
+      ],
+      "stagingSystemId": "linear"
+    },
+    {
+      "id": "stripe-fintech",
+      "name": "金融精雕 · Stripe",
+      "sourceType": "derived-preset",
+      "baseFolder": "精雕素白-晴蓝",
+      "componentsCssKey": "crafted-studio",
+      "isDark": false,
+      "accentIds": [
+        "stripe-indigo",
+        "stripe-mint"
+      ],
+      "stagingSystemId": "stripe"
+    },
+    {
+      "id": "notion-blocks",
+      "name": "无框文档 · Notion",
+      "sourceType": "derived-preset",
+      "baseFolder": "极简黑白",
+      "componentsCssKey": "crafted-studio",
+      "isDark": false,
+      "accentIds": [
+        "notion-blue",
+        "notion-ink"
+      ],
+      "stagingSystemId": "notion"
+    },
+    {
+      "id": "neo-brutalism",
+      "name": "新粗野主义 · Neo-Brutalism",
+      "sourceType": "derived-preset",
+      "baseFolder": "极简黑白",
+      "componentsCssKey": "crafted-studio",
+      "isDark": false,
+      "accentIds": [
+        "brutal-yellow",
+        "brutal-pink",
+        "brutal-sky"
+      ],
+      "stagingSystemId": "neo-brutalism"
+    },
+    {
+      "id": "light-float-teal",
+      "name": "浅色悬浮 · B端标准",
+      "sourceType": "dedicated-folder",
+      "baseFolder": "浅色悬浮-青绿",
+      "componentsCssKey": "light-float-teal",
+      "isDark": false,
+      "accentIds": [
+        "teal",
+        "tech-blue",
+        "warm-orange",
+        "navy-blue"
+      ]
+    },
+    {
+      "id": "dark-pro-indigo",
+      "name": "深色专业 · 暗夜控制台",
+      "sourceType": "dedicated-folder",
+      "baseFolder": "深色专业-靛紫",
+      "componentsCssKey": "dark-pro-indigo",
+      "isDark": true,
+      "accentIds": [
+        "indigo",
+        "cyber-cyan",
+        "matrix-green"
+      ]
+    },
+    {
+      "id": "wireframe-gray",
+      "name": "低保真线框 · 需求评审",
+      "sourceType": "dedicated-folder",
+      "baseFolder": "低保真线框-灰阶",
+      "componentsCssKey": "wireframe-gray",
+      "isDark": false,
+      "accentIds": [
+        "charcoal",
+        "blueprint-blue"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "R001",
+      "slugId": "gr-no-demo-copy",
+      "severity": "must",
+      "category": "禁令与真实感",
+      "title": "严禁出现原型演示或模拟数据声明文案",
+      "automation": "static"
+    },
+    {
+      "id": "R002",
+      "slugId": "gr-no-filler-emoji",
+      "severity": "must",
+      "category": "禁令与真实感",
+      "title": "删掉复读机式重复小字与补白废话",
+      "automation": "manual"
+    },
+    {
+      "id": "R003",
+      "slugId": "gr-no-emoji-spam",
+      "severity": "must",
+      "category": "禁令与真实感",
+      "title": "禁止滥用装饰性 Emoji，统一单色线性 SVG 图标",
+      "automation": "static"
+    },
+    {
+      "id": "R004",
+      "slugId": "gr-real-domain-data",
+      "severity": "must",
+      "category": "禁令与真实感",
+      "title": "禁用敷衍假数据，保持确定性真实业务命名",
+      "automation": "static"
+    },
+    {
+      "id": "R005",
+      "slugId": "gr-no-dev-jargon",
+      "severity": "must",
+      "category": "禁令与真实感",
+      "title": "界面严禁暴露 null / undefined / 接口错码或表字段名",
+      "automation": "static"
+    },
+    {
+      "id": "R006",
+      "slugId": "gr-no-ai-slop-copy",
+      "severity": "must",
+      "category": "禁令与真实感",
+      "title": "禁止空洞营销水词充当业务页面副标题",
+      "automation": "manual"
+    },
+    {
+      "id": "R007",
+      "slugId": "gr-no-dead-buttons",
+      "severity": "must",
+      "category": "禁令与真实感",
+      "title": "禁止保留“敬请期待 / TODO”死按钮或空壳入口",
+      "automation": "static"
+    },
+    {
+      "id": "R008",
+      "slugId": "gr-cross-view-consistency",
+      "severity": "must",
+      "category": "禁令与真实感",
+      "title": "同一指标一屏只出现一处，跨区块计数严格自洽",
+      "automation": "runtime"
+    },
+    {
+      "id": "R009",
+      "slugId": "gr-no-hardcoded-delta",
+      "severity": "must",
+      "category": "禁令与真实感",
+      "title": "禁止写死无法追溯的涨跌幅百分比与虚假 SLA",
+      "automation": "manual"
+    },
+    {
+      "id": "R010",
+      "slugId": "gr-no-broken-media",
+      "severity": "must",
+      "category": "禁令与真实感",
+      "title": "禁止依赖易失效外链头像图床，缺失时回退字母头像",
+      "automation": "runtime"
+    },
+    {
+      "id": "R011",
+      "slugId": "gr-readable-timestamp",
+      "severity": "must",
+      "category": "禁令与真实感",
+      "title": "时间字段统一可读格式并对齐，悬停查看精确秒",
+      "automation": "manual"
+    },
+    {
+      "id": "R012",
+      "slugId": "gr-consistent-terminology",
+      "severity": "must",
+      "category": "禁令与真实感",
+      "title": "同一实体、动作与状态全站锁定唯一枚举词",
+      "automation": "manual"
+    },
+    {
+      "id": "R013",
+      "slugId": "gr-disabled-reason",
+      "severity": "recommended",
+      "category": "禁令与真实感",
+      "title": "禁用态按钮必须提供可解释的悬停原因",
+      "automation": "manual"
+    },
+    {
+      "id": "R014",
+      "slugId": "gr-no-fake-affordance",
+      "severity": "must",
+      "category": "禁令与真实感",
+      "title": "纯展示块与无交互元素严禁添加假手型与悬停位移",
+      "automation": "runtime"
+    },
+    {
+      "id": "R015",
+      "slugId": "gr-sensitive-masking",
+      "severity": "recommended",
+      "category": "禁令与真实感",
+      "title": "手机号、证件号与密钥默认脱敏展示",
+      "automation": "manual"
+    },
+    {
+      "id": "R016",
+      "slugId": "gr-empty-error-actionable",
+      "severity": "must",
+      "category": "禁令与真实感",
+      "title": "空状态与无权限/404 页必给原因说明与下一步按钮",
+      "automation": "runtime"
+    },
+    {
+      "id": "R017",
+      "slugId": "gr-realism-no-raw-markdown",
+      "severity": "must",
+      "category": "禁令与真实感",
+      "title": "富文本与 AI 回复严禁裸露 ** 或 ` 等原始 Markdown 符号",
+      "automation": "static"
+    },
+    {
+      "id": "R018",
+      "slugId": "gr-table-no-detail",
+      "severity": "must",
+      "category": "表格与操作列",
+      "title": "操作列与更多菜单严禁「详情 / 查看」按钮及纯箭头列",
+      "automation": "static"
+    },
+    {
+      "id": "R019",
+      "slugId": "gr-table-action-budget",
+      "severity": "must",
+      "category": "表格与操作列",
+      "title": "操作列强制组合式收敛：至多 1 主色 + 1 次操作 + ···",
+      "automation": "static"
+    },
+    {
+      "id": "R020",
+      "slugId": "gr-table-unified-component",
+      "severity": "must",
+      "category": "表格与操作列",
+      "title": "全站复用唯一公共 RowActions 组件，禁止各页手写平行按钮",
+      "automation": "manual"
+    },
+    {
+      "id": "R021",
+      "slugId": "gr-table-three-tier-visual",
+      "severity": "must",
+      "category": "表格与操作列",
+      "title": "操作列三级视觉强制分层，严禁所有操作使用同一颜色",
+      "automation": "manual"
+    },
+    {
+      "id": "R022",
+      "slugId": "gr-table-no-dup-switch",
+      "severity": "must",
+      "category": "表格与操作列",
+      "title": "状态列已有独立 Switch 开关时，操作列严禁重复放置启停按钮",
+      "automation": "static"
+    },
+    {
+      "id": "R023",
+      "slugId": "gr-table-row-compact",
+      "severity": "must",
+      "category": "表格与操作列",
+      "title": "整行点击防误触排除复选框、Switch 与操作区",
+      "automation": "runtime"
+    },
+    {
+      "id": "R024",
+      "slugId": "gr-table-main-name-a11y",
+      "severity": "must",
+      "category": "表格与操作列",
+      "title": "主名称加粗悬停变主题色，支持键盘聚焦与回车进详情",
+      "automation": "runtime"
+    },
+    {
+      "id": "R025",
+      "slugId": "gr-table-single-line-ellipsis",
+      "severity": "must",
+      "category": "表格与操作列",
+      "title": "行内长文本单行省略配原生 title，Flex 文本容器必加 min-width: 0",
+      "automation": "runtime"
+    },
+    {
+      "id": "R026",
+      "slugId": "gr-table-numeric-align",
+      "severity": "must",
+      "category": "表格与操作列",
+      "title": "数字列启用 tabular-nums 且表头与单元格同步右对齐",
+      "automation": "static"
+    },
+    {
+      "id": "R027",
+      "slugId": "gr-table-scroll-no-squash",
+      "severity": "must",
+      "category": "表格与操作列",
+      "title": "表格超宽局部水平滚动，严禁挤压复选框或把中文挤成竖排",
+      "automation": "runtime"
+    },
+    {
+      "id": "R028",
+      "slugId": "gr-table-tag-nowrap",
+      "severity": "must",
+      "category": "表格与操作列",
+      "title": "表格内状态胶囊浅底深字且强制 white-space: nowrap",
+      "automation": "static"
+    },
+    {
+      "id": "R029",
+      "slugId": "gr-table-status-dot-fixed",
+      "severity": "must",
+      "category": "表格与操作列",
+      "title": "状态圆点与小图标锁定宽高 + flex: 0 0 auto 防压扁",
+      "automation": "static"
+    },
+    {
+      "id": "R030",
+      "slugId": "gr-table-batch-selection",
+      "severity": "must",
+      "category": "表格与操作列",
+      "title": "批量选择支持三态全选、0 选中隐藏且操作后自动清空",
+      "automation": "runtime"
+    },
+    {
+      "id": "R031",
+      "slugId": "gr-table-empty-distinction",
+      "severity": "must",
+      "category": "表格与操作列",
+      "title": "表格空态保留表头骨架，区分首次无数据 vs 筛选无命中",
+      "automation": "runtime"
+    },
+    {
+      "id": "R032",
+      "slugId": "gr-table-filter-reset-page",
+      "severity": "must",
+      "category": "表格与操作列",
+      "title": "筛选条件、搜索词或每页条数变化时自动重置回第 1 页",
+      "automation": "runtime"
+    },
+    {
+      "id": "R033",
+      "slugId": "gr-table-pagination-contract",
+      "severity": "recommended",
+      "category": "表格与操作列",
+      "title": "分页器展示总数、边界禁用且单页数据收起冗余翻页",
+      "automation": "manual"
+    },
+    {
+      "id": "R034",
+      "slugId": "gr-table-sort-indicator",
+      "severity": "recommended",
+      "category": "表格与操作列",
+      "title": "排序列表头清晰高亮当前排序列与方向，支持三态或明确切换",
+      "automation": "manual"
+    },
+    {
+      "id": "R035",
+      "slugId": "gr-table-copyable-id",
+      "severity": "recommended",
+      "category": "表格与操作列",
+      "title": "关键单号/Trace ID 截断时配原生 title 与快捷复制",
+      "automation": "manual"
+    },
+    {
+      "id": "R036",
+      "slugId": "gr-layout-single-title",
+      "severity": "must",
+      "category": "布局与页面减法",
+      "title": "页面标题只保留一处，左侧空白右侧孤立按钮归位工具栏",
+      "automation": "runtime"
+    },
+    {
+      "id": "R037",
+      "slugId": "gr-layout-zero-empty-filter",
+      "severity": "must",
+      "category": "布局与页面减法",
+      "title": "无筛选条件时已选条件条与重置按钮必须零高度隐藏",
+      "automation": "runtime"
+    },
+    {
+      "id": "R038",
+      "slugId": "gr-layout-no-page-per-feature",
+      "severity": "must",
+      "category": "布局与页面减法",
+      "title": "删除元素同步清理父容器间距、边框与空状态残壳",
+      "automation": "runtime"
+    },
+    {
+      "id": "R039",
+      "slugId": "gr-layout-nav-restraint",
+      "severity": "must",
+      "category": "布局与页面减法",
+      "title": "拒绝“一个功能一个页面”，一级导航控制在 5–8 项以内",
+      "automation": "manual"
+    },
+    {
+      "id": "R040",
+      "slugId": "gr-layout-tabs-restraint",
+      "severity": "must",
+      "category": "布局与页面减法",
+      "title": "标签页控制在 2–6 项且严禁双层标签页套娃",
+      "automation": "manual"
+    },
+    {
+      "id": "R041",
+      "slugId": "gr-layout-grid-minmax",
+      "severity": "must",
+      "category": "布局与页面减法",
+      "title": "多列等宽网格统一使用 minmax(0, 1fr) 防子元素撑破",
+      "automation": "static"
+    },
+    {
+      "id": "R042",
+      "slugId": "gr-layout-no-page-x-scroll",
+      "severity": "must",
+      "category": "布局与页面减法",
+      "title": "禁止页面主体出现意外的整页横向滚动条",
+      "automation": "runtime"
+    },
+    {
+      "id": "R043",
+      "slugId": "gr-layout-no-text-overflow",
+      "severity": "must",
+      "category": "布局与页面减法",
+      "title": "严禁文字、代码块或长英文穿出卡片与容器边框",
+      "automation": "runtime"
+    },
+    {
+      "id": "R044",
+      "slugId": "gr-layout-inline-meta-gap",
+      "severity": "must",
+      "category": "布局与页面减法",
+      "title": "相邻行内元信息必须设 gap 或分隔符，严禁文字贴死粘连",
+      "automation": "runtime"
+    },
+    {
+      "id": "R045",
+      "slugId": "gr-layout-no-card-nesting",
+      "severity": "must",
+      "category": "布局与页面减法",
+      "title": "禁止“卡片套卡片再套卡片”的多重边框堆叠",
+      "automation": "manual"
+    },
+    {
+      "id": "R046",
+      "slugId": "gr-layout-semantic-tokens",
+      "severity": "must",
+      "category": "布局与页面减法",
+      "title": "全量引用语义 CSS 变量，严禁写死亮色背景或深色文字值",
+      "automation": "static"
+    },
+    {
+      "id": "R047",
+      "slugId": "gr-layout-toolbar-budget",
+      "severity": "must",
+      "category": "布局与页面减法",
+      "title": "工具栏按钮收敛：主操作固定首屏，低频工具收入更多菜单",
+      "automation": "manual"
+    },
+    {
+      "id": "R048",
+      "slugId": "gr-layout-filter-fold",
+      "severity": "recommended",
+      "category": "布局与页面减法",
+      "title": "筛选区顶层保留 2–4 个高频项，长筛选默认折叠“更多条件”",
+      "automation": "manual"
+    },
+    {
+      "id": "R049",
+      "slugId": "gr-layout-filter-self-explain",
+      "severity": "must",
+      "category": "布局与页面减法",
+      "title": "筛选选即生效不加中间确认卡，单项清除不影响其他条件",
+      "automation": "runtime"
+    },
+    {
+      "id": "R050",
+      "slugId": "gr-layout-search-distinction",
+      "severity": "recommended",
+      "category": "布局与页面减法",
+      "title": "全局命令搜索与页内表内筛选明确区分，不并排摆俩一样搜索框",
+      "automation": "manual"
+    },
+    {
+      "id": "R051",
+      "slugId": "gr-layout-search-clearable",
+      "severity": "recommended",
+      "category": "布局与页面减法",
+      "title": "非空搜索框右侧带一键清空钮，同步支持无命中时快捷重置",
+      "automation": "runtime"
+    },
+    {
+      "id": "R052",
+      "slugId": "gr-layout-card-foot-align",
+      "severity": "recommended",
+      "category": "布局与页面减法",
+      "title": "多列并排卡片底部操作栏水平齐平，不因文案行数参差错位",
+      "automation": "manual"
+    },
+    {
+      "id": "R053",
+      "slugId": "gr-layout-sidebar-collapse",
+      "severity": "recommended",
+      "category": "布局与页面减法",
+      "title": "侧栏收起为图标轨时彻底隐藏文字并居中对齐，悬停给 Tooltip",
+      "automation": "runtime"
+    },
+    {
+      "id": "R054",
+      "slugId": "gr-layout-breadcrumb-scope",
+      "severity": "recommended",
+      "category": "布局与页面减法",
+      "title": "一级页面不放多余单级面包屑，二级子视图展示路径且末级不可点",
+      "automation": "manual"
+    },
+    {
+      "id": "R055",
+      "slugId": "gr-layout-sticky-safe-pad",
+      "severity": "recommended",
+      "category": "布局与页面减法",
+      "title": "吸底栏不遮挡末行内容，异步加载使用贴合结构的骨架屏防跳动",
+      "automation": "runtime"
+    },
+    {
+      "id": "R056",
+      "slugId": "gr-form-if-then",
+      "severity": "must",
+      "category": "表单与渐进展开",
+      "title": "规则/策略表单按「如果 / 则」分组，严禁字段平铺到底",
+      "automation": "manual"
+    },
+    {
+      "id": "R057",
+      "slugId": "gr-form-conditional-mount",
+      "severity": "must",
+      "category": "表单与渐进展开",
+      "title": "前置开关未开启时不渲染无效灰置子输入框",
+      "automation": "runtime"
+    },
+    {
+      "id": "R058",
+      "slugId": "gr-form-progressive",
+      "severity": "recommended",
+      "category": "表单与渐进展开",
+      "title": "已有配置摘要优先、高级项默认折叠且收起后保留已选摘要",
+      "automation": "manual"
+    },
+    {
+      "id": "R059",
+      "slugId": "gr-form-mutex-accordion",
+      "severity": "recommended",
+      "category": "表单与渐进展开",
+      "title": "同一容器内同类折叠选择器互斥展开",
+      "automation": "manual"
+    },
+    {
+      "id": "R060",
+      "slugId": "gr-form-single-primary",
+      "severity": "must",
+      "category": "表单与渐进展开",
+      "title": "同层级主按钮唯一，破坏性重置按钮降级并远离保存钮",
+      "automation": "manual"
+    },
+    {
+      "id": "R061",
+      "slugId": "gr-form-inline-validation",
+      "severity": "must",
+      "category": "表单与渐进展开",
+      "title": "校验失败红框 + 字段正下方写明具体原因并滚动定位",
+      "automation": "runtime"
+    },
+    {
+      "id": "R062",
+      "slugId": "gr-form-reset-on-open",
+      "severity": "must",
+      "category": "表单与渐进展开",
+      "title": "新建弹窗/抽屉打开前彻底清空残留值与报错，默认展开核心项",
+      "automation": "runtime"
+    },
+    {
+      "id": "R063",
+      "slugId": "gr-form-switch-vs-checkbox",
+      "severity": "must",
+      "category": "表单与渐进展开",
+      "title": "即时生效用 Switch，需点保存才提交的表单项用 Checkbox",
+      "automation": "manual"
+    },
+    {
+      "id": "R064",
+      "slugId": "gr-form-readonly-desc",
+      "severity": "must",
+      "category": "表单与渐进展开",
+      "title": "只读详情用结构化 KV 描述表，严禁用一排灰置禁用框凑数",
+      "automation": "manual"
+    },
+    {
+      "id": "R065",
+      "slugId": "gr-form-dirty-guard",
+      "severity": "recommended",
+      "category": "表单与渐进展开",
+      "title": "长表单脏修改浮现 Save Bar，关闭前提示防误丢输入",
+      "automation": "manual"
+    },
+    {
+      "id": "R066",
+      "slugId": "gr-form-submit-lock",
+      "severity": "must",
+      "category": "表单与渐进展开",
+      "title": "提交瞬间锁定防连点且维持按钮宽度，失败时保留用户输入",
+      "automation": "runtime"
+    },
+    {
+      "id": "R067",
+      "slugId": "gr-form-post-submit-sync",
+      "severity": "must",
+      "category": "表单与渐进展开",
+      "title": "提交成功后自动闭环：关浮层 + 刷列表 + 给 Toast 反馈",
+      "automation": "runtime"
+    },
+    {
+      "id": "R068",
+      "slugId": "gr-form-number-bounds",
+      "severity": "must",
+      "category": "表单与渐进展开",
+      "title": "数字步进器显式限 min/max，防越界并拦截非法字符",
+      "automation": "runtime"
+    },
+    {
+      "id": "R069",
+      "slugId": "gr-form-readable-width",
+      "severity": "recommended",
+      "category": "表单与渐进展开",
+      "title": "单列表单控制舒适阅读最大宽度，严禁拉出千像素铁轨输入框",
+      "automation": "manual"
+    },
+    {
+      "id": "R070",
+      "slugId": "gr-form-date-presets",
+      "severity": "recommended",
+      "category": "表单与渐进展开",
+      "title": "日期区间筛选旁提供高频快捷预设胶囊，一键联动起止时间",
+      "automation": "manual"
+    },
+    {
+      "id": "R071",
+      "slugId": "gr-form-upload-tags",
+      "severity": "recommended",
+      "category": "表单与渐进展开",
+      "title": "上传明示格式限制与失败重试；多标签输入支持去重与退格删除",
+      "automation": "manual"
+    },
+    {
+      "id": "R072",
+      "slugId": "gr-overlay-esc-confirm",
+      "severity": "must",
+      "category": "浮层与键盘交互",
+      "title": "Esc 按优先级一次只关最上层 1 个浮层，绝不连带误关",
+      "automation": "runtime"
+    },
+    {
+      "id": "R073",
+      "slugId": "gr-overlay-custom-select",
+      "severity": "must",
+      "category": "浮层与键盘交互",
+      "title": "禁用原生 alert/confirm/prompt 与原生下拉弹框",
+      "automation": "static"
+    },
+    {
+      "id": "R074",
+      "slugId": "gr-overlay-select-portal",
+      "severity": "must",
+      "category": "浮层与键盘交互",
+      "title": "自绘下拉通过 Portal 挂载顶层，严禁在弹窗或表格内被裁切",
+      "automation": "runtime"
+    },
+    {
+      "id": "R075",
+      "slugId": "gr-overlay-select-flip",
+      "severity": "must",
+      "category": "浮层与键盘交互",
+      "title": "自绘下拉近视口底部自动向上翻转，宽度不小于触发器且超长滚动",
+      "automation": "runtime"
+    },
+    {
+      "id": "R076",
+      "slugId": "gr-overlay-select-resize",
+      "severity": "must",
+      "category": "浮层与键盘交互",
+      "title": "自绘下拉仅在窗口宽高真实变化或外部滚动时关闭",
+      "automation": "runtime"
+    },
+    {
+      "id": "R077",
+      "slugId": "gr-overlay-keyboard-nav",
+      "severity": "must",
+      "category": "浮层与键盘交互",
+      "title": "自绘下拉与命令面板支持完整键盘 ↑↓ / Enter / Space / Esc / Tab",
+      "automation": "runtime"
+    },
+    {
+      "id": "R078",
+      "slugId": "gr-overlay-drawer-istop",
+      "severity": "must",
+      "category": "浮层与键盘交互",
+      "title": "抽屉四周留缝悬浮可层叠，顶层状态类名严禁命名为 .top",
+      "automation": "static"
+    },
+    {
+      "id": "R079",
+      "slugId": "gr-overlay-modal-scroll",
+      "severity": "must",
+      "category": "浮层与键盘交互",
+      "title": "居中弹窗固定头尾仅中间滚动，弹窗内再确认只用小弹窗",
+      "automation": "runtime"
+    },
+    {
+      "id": "R080",
+      "slugId": "gr-overlay-danger-confirm",
+      "severity": "must",
+      "category": "浮层与键盘交互",
+      "title": "危险操作走居中二次确认：指名对象与后果，确认钮实心红",
+      "automation": "runtime"
+    },
+    {
+      "id": "R081",
+      "slugId": "gr-overlay-popconfirm",
+      "severity": "recommended",
+      "category": "浮层与键盘交互",
+      "title": "高频轻量删除或重置优先使用就地 Popconfirm 气泡确认",
+      "automation": "manual"
+    },
+    {
+      "id": "R082",
+      "slugId": "gr-overlay-menu-mutex",
+      "severity": "must",
+      "category": "浮层与键盘交互",
+      "title": "行内 ··· 菜单与气泡严格互斥，点外部或再点触发钮立即收起",
+      "automation": "runtime"
+    },
+    {
+      "id": "R083",
+      "slugId": "gr-overlay-tooltip-pure",
+      "severity": "must",
+      "category": "浮层与键盘交互",
+      "title": "Tooltip 仅放纯文本且 pointer-events: none，交互元素一律用 Popover",
+      "automation": "runtime"
+    },
+    {
+      "id": "R084",
+      "slugId": "gr-overlay-iconbtn-a11y",
+      "severity": "must",
+      "category": "浮层与键盘交互",
+      "title": "纯图标按钮触控热区 ≥ 28×28px，必带 aria-label 与原生 title",
+      "automation": "static"
+    },
+    {
+      "id": "R085",
+      "slugId": "gr-overlay-focus-scroll",
+      "severity": "recommended",
+      "category": "浮层与键盘交互",
+      "title": "清晰 :focus-visible 焦点环，弹窗锁定背景滚动并归还焦点",
+      "automation": "static"
+    },
+    {
+      "id": "R086",
+      "slugId": "gr-overlay-async-toast",
+      "severity": "must",
+      "category": "浮层与键盘交互",
+      "title": "异步操作反馈 Toast，可关闭 Alert 关闭后零高度释放",
+      "automation": "runtime"
+    },
+    {
+      "id": "R087",
+      "slugId": "gr-overlay-motion-safe",
+      "severity": "must",
+      "category": "浮层与键盘交互",
+      "title": "动画必写齐 from 与 to（both）、禁 rAF 入场，存储读写包 try/catch",
+      "automation": "static"
+    },
+    {
+      "id": "R088",
+      "slugId": "gr-chart-null-not-zero",
+      "severity": "must",
+      "category": "图表与数据口径",
+      "title": "无样本与空时间桶显示 —，严禁自动补成 0",
+      "automation": "runtime"
+    },
+    {
+      "id": "R089",
+      "slugId": "gr-chart-tooltip-clamped",
+      "severity": "must",
+      "category": "图表与数据口径",
+      "title": "三段式 Tooltip 严格钳制在图表容器内，首尾柱悬停不越界",
+      "automation": "runtime"
+    },
+    {
+      "id": "R090",
+      "slugId": "gr-chart-agg-breakdown",
+      "severity": "must",
+      "category": "图表与数据口径",
+      "title": "多对象/多系列汇总图表 Tooltip 必须列明分项明细",
+      "automation": "manual"
+    },
+    {
+      "id": "R091",
+      "slugId": "gr-chart-title-unit",
+      "severity": "must",
+      "category": "图表与数据口径",
+      "title": "每张图表必带清晰标题与时间范围，单位明晰不三处复读",
+      "automation": "manual"
+    },
+    {
+      "id": "R092",
+      "slugId": "gr-chart-object-filter",
+      "severity": "recommended",
+      "category": "图表与数据口径",
+      "title": "跨对象汇总图表标题行右侧提供筛选，切换联动副标题",
+      "automation": "manual"
+    },
+    {
+      "id": "R093",
+      "slugId": "gr-chart-axis-five-ticks",
+      "severity": "must",
+      "category": "图表与数据口径",
+      "title": "柱状图与趋势图横轴精简至约 5 个均匀刻度，防重叠糊成黑条",
+      "automation": "runtime"
+    },
+    {
+      "id": "R094",
+      "slugId": "gr-chart-zero-baseline",
+      "severity": "must",
+      "category": "图表与数据口径",
+      "title": "柱状图与面积图纵轴从 0 起步，大数用千分位/缩写与等宽数字",
+      "automation": "runtime"
+    },
+    {
+      "id": "R095",
+      "slugId": "gr-chart-hover-crosshair",
+      "severity": "recommended",
+      "category": "图表与数据口径",
+      "title": "柱状图悬停高亮柱体，折线图展示垂直准线与聚焦圆点",
+      "automation": "manual"
+    },
+    {
+      "id": "R096",
+      "slugId": "gr-chart-semantic-axes",
+      "severity": "must",
+      "category": "图表与数据口径",
+      "title": "环形图中心数字与说明紧挨居中，扇区悬浮完整且图例居中对齐",
+      "automation": "runtime"
+    },
+    {
+      "id": "R097",
+      "slugId": "gr-chart-topn-rollup",
+      "severity": "recommended",
+      "category": "图表与数据口径",
+      "title": "饼图与环形图超过 6–8 类自动归并 Top N +“其他”",
+      "automation": "manual"
+    },
+    {
+      "id": "R098",
+      "slugId": "gr-chart-semantic-colors",
+      "severity": "must",
+      "category": "图表与数据口径",
+      "title": "图表仅使用体系语义色，严禁高饱和彩虹色或语义颠倒",
+      "automation": "manual"
+    },
+    {
+      "id": "R099",
+      "slugId": "gr-chart-delta-precision",
+      "severity": "must",
+      "category": "图表与数据口径",
+      "title": "KPI 涨跌芯片带对比基准，同看板同类指标小数位与单位统一",
+      "automation": "manual"
+    },
+    {
+      "id": "R100",
+      "slugId": "gr-chart-empty-state",
+      "severity": "must",
+      "category": "图表与数据口径",
+      "title": "图表区间全空时展示结构化空态，禁止渲染空白坐标系或畸形 SVG",
+      "automation": "runtime"
+    },
+    {
+      "id": "R101",
+      "slugId": "gr-chart-quota-thresholds",
+      "severity": "recommended",
+      "category": "图表与数据口径",
+      "title": "资源配额与任务进度条按阈值分色（≥80% 橙 / ≥95% 红）",
+      "automation": "manual"
+    },
+    {
+      "id": "R102",
+      "slugId": "gr-chart-metric-definition",
+      "severity": "recommended",
+      "category": "图表与数据口径",
+      "title": "专业缩写指标标题旁附口径定义提示，明确统计与去重规则",
+      "automation": "manual"
+    },
+    {
+      "id": "R103",
+      "slugId": "gr-chart-diff-ai-safety",
+      "severity": "recommended",
+      "category": "图表与数据口径",
+      "title": "Diff 绿红行号、审计时间轴语义色，AI 流式输出必配停止与人机确认",
+      "automation": "manual"
+    },
+    {
+      "id": "R104",
+      "slugId": "gr-form-control-choice-fit",
+      "severity": "recommended",
+      "category": "表单与渐进展开",
+      "title": "控件选型服从任务语义与实际效率，禁止按选项数量机械替换",
+      "automation": "manual"
+    },
+    {
+      "id": "R105",
+      "slugId": "gr-layout-filter-wrap",
+      "severity": "must",
+      "category": "布局与页面减法",
+      "title": "筛选工具栏严禁折行后“左空右悬”，维度标签与搜筛须分层对齐",
+      "automation": "static"
+    },
+    {
+      "id": "R106",
+      "slugId": "gr-layout-cross-page-consistency",
+      "severity": "must",
+      "category": "布局与页面减法",
+      "title": "同构筛选栏与高频控件全站复用唯一契约，禁止各页各画一套",
+      "automation": "manual"
+    }
+  ],
+  "components": [
+    {
+      "id": "button",
+      "code": "01",
+      "title": "Button 按钮矩阵与加载态",
+      "ruleId": "button",
+      "category": "通用基础"
+    },
+    {
+      "id": "float-button",
+      "code": "02",
+      "title": "FloatButton / FAB 悬浮动作按钮",
+      "ruleId": "float-button",
+      "category": "通用基础"
+    },
+    {
+      "id": "typography",
+      "code": "03",
+      "title": "Typography 排版与等宽数字",
+      "ruleId": "typography",
+      "category": "通用基础"
+    },
+    {
+      "id": "link",
+      "code": "04",
+      "title": "Link 语义链接与外链指示",
+      "ruleId": "link",
+      "category": "通用基础"
+    },
+    {
+      "id": "icon-badge",
+      "code": "05",
+      "title": "Avatar 头像叠层与 Badge 徽标",
+      "ruleId": "icon-badge",
+      "category": "通用基础"
+    },
+    {
+      "id": "tag-chip",
+      "code": "06",
+      "title": "Tag 状态标签与多色胶囊",
+      "ruleId": "tag-chip",
+      "category": "通用基础"
+    },
+    {
+      "id": "divider-space",
+      "code": "07",
+      "title": "Divider 分割线与表面层级",
+      "ruleId": "divider-space",
+      "category": "通用基础"
+    },
+    {
+      "id": "kbd-action",
+      "code": "08",
+      "title": "Kbd 快捷键与图标操作按钮",
+      "ruleId": "kbd-action",
+      "category": "通用基础"
+    },
+    {
+      "id": "border-beam",
+      "code": "09",
+      "title": "BorderBeam 边框流光与高光卡片",
+      "ruleId": "border-beam",
+      "category": "通用基础"
+    },
+    {
+      "id": "sidebar-nav",
+      "code": "10",
+      "title": "Sidebar 折叠侧栏与分组导航",
+      "ruleId": "sidebar-nav",
+      "category": "导航与布局"
+    },
+    {
+      "id": "toolbar",
+      "code": "11",
+      "title": "Toolbar 窗口工具栏与 App Bar",
+      "ruleId": "toolbar",
+      "category": "导航与布局"
+    },
+    {
+      "id": "bottom-bar",
+      "code": "12",
+      "title": "BottomBar 底部导航栏",
+      "ruleId": "bottom-bar",
+      "category": "导航与布局"
+    },
+    {
+      "id": "breadcrumb",
+      "code": "13",
+      "title": "Breadcrumb 面包屑路径",
+      "ruleId": "breadcrumb",
+      "category": "导航与布局"
+    },
+    {
+      "id": "dropdown-menu",
+      "code": "14",
+      "title": "Dropdown 下拉动作菜单",
+      "ruleId": "dropdown-menu",
+      "category": "导航与布局"
+    },
+    {
+      "id": "tabs-segmented",
+      "code": "15",
+      "title": "Tabs 标签页与 Segmented 分段",
+      "ruleId": "tabs-segmented",
+      "category": "导航与布局"
+    },
+    {
+      "id": "pagination",
+      "code": "16",
+      "title": "Pagination 完整分页器",
+      "ruleId": "pagination",
+      "category": "导航与布局"
+    },
+    {
+      "id": "steps",
+      "code": "17",
+      "title": "Steps 多步流程指示器",
+      "ruleId": "steps",
+      "category": "导航与布局"
+    },
+    {
+      "id": "anchor",
+      "code": "18",
+      "title": "Anchor 章节锚点导航",
+      "ruleId": "anchor",
+      "category": "导航与布局"
+    },
+    {
+      "id": "layout-savebar",
+      "code": "19",
+      "title": "Split 主从分屏与 Save Bar",
+      "ruleId": "layout-savebar",
+      "category": "导航与布局"
+    },
+    {
+      "id": "form",
+      "code": "20",
+      "title": "Form 风格原生表单与渐进展开",
+      "ruleId": "form",
+      "category": "表单录入"
+    },
+    {
+      "id": "input",
+      "code": "21",
+      "title": "Input 输入框家族与语义字段",
+      "ruleId": "input",
+      "category": "表单录入"
+    },
+    {
+      "id": "input-number",
+      "code": "22",
+      "title": "InputNumber 数字步进与单位输入",
+      "ruleId": "input-number",
+      "category": "表单录入"
+    },
+    {
+      "id": "search-bar",
+      "code": "23",
+      "title": "SearchBar 全局与列表检索框",
+      "ruleId": "search-bar",
+      "category": "表单录入"
+    },
+    {
+      "id": "select",
+      "code": "24",
+      "title": "Select 自绘下拉与多选搜索",
+      "ruleId": "select",
+      "category": "表单录入"
+    },
+    {
+      "id": "cascader",
+      "code": "25",
+      "title": "Cascader 多级级联选择",
+      "ruleId": "cascader",
+      "category": "表单录入"
+    },
+    {
+      "id": "tree-select",
+      "code": "26",
+      "title": "TreeSelect 组织与目录树选择",
+      "ruleId": "tree-select",
+      "category": "表单录入"
+    },
+    {
+      "id": "choice-controls",
+      "code": "27",
+      "title": "Radio / Checkbox / Switch 选择控件",
+      "ruleId": "choice-controls",
+      "category": "表单录入"
+    },
+    {
+      "id": "slider-rate",
+      "code": "28",
+      "title": "Slider 滑块与 Rate 星级评分",
+      "ruleId": "slider-rate",
+      "category": "表单录入"
+    },
+    {
+      "id": "date-picker",
+      "code": "29",
+      "title": "DatePicker 日期与范围选择",
+      "ruleId": "date-picker",
+      "category": "表单录入"
+    },
+    {
+      "id": "time-picker",
+      "code": "30",
+      "title": "TimePicker 时分秒选择",
+      "ruleId": "time-picker",
+      "category": "表单录入"
+    },
+    {
+      "id": "color-picker",
+      "code": "31",
+      "title": "ColorPicker 取色器",
+      "ruleId": "color-picker",
+      "category": "表单录入"
+    },
+    {
+      "id": "upload",
+      "code": "32",
+      "title": "Upload 拖拽上传与重试队列",
+      "ruleId": "upload",
+      "category": "表单录入"
+    },
+    {
+      "id": "transfer",
+      "code": "33",
+      "title": "Transfer 左右双栏穿梭框",
+      "ruleId": "transfer",
+      "category": "表单录入"
+    },
+    {
+      "id": "mention-tags",
+      "code": "34",
+      "title": "Mention @提及与 TagInput 标签输入",
+      "ruleId": "mention-tags",
+      "category": "表单录入"
+    },
+    {
+      "id": "condition-builder",
+      "code": "35",
+      "title": "ConditionBuilder 嵌套条件构建器",
+      "ruleId": "condition-builder",
+      "category": "表单录入"
+    },
+    {
+      "id": "address-phone",
+      "code": "36",
+      "title": "Address / Phone 国际区号与地址录入",
+      "ruleId": "address-phone",
+      "category": "表单录入"
+    },
+    {
+      "id": "checkout-form",
+      "code": "37",
+      "title": "Checkout 支付与拼合字段表单",
+      "ruleId": "checkout-form",
+      "category": "表单录入"
+    },
+    {
+      "id": "table",
+      "code": "38",
+      "title": "Table 风格原生表格与操作列",
+      "ruleId": "table",
+      "category": "数据展示"
+    },
+    {
+      "id": "filter",
+      "code": "39",
+      "title": "Filter 筛选栏与紧凑列表",
+      "ruleId": "filter",
+      "category": "数据展示"
+    },
+    {
+      "id": "card-list",
+      "code": "40",
+      "title": "Card / List 业务卡片与结构化列表",
+      "ruleId": "card-list",
+      "category": "数据展示"
+    },
+    {
+      "id": "accordion",
+      "code": "41",
+      "title": "Accordion 手风琴与折叠面板",
+      "ruleId": "accordion",
+      "category": "数据展示"
+    },
+    {
+      "id": "tree",
+      "code": "42",
+      "title": "Tree 层级树与搜索过滤",
+      "ruleId": "tree",
+      "category": "数据展示"
+    },
+    {
+      "id": "descriptions",
+      "code": "43",
+      "title": "Descriptions 详情描述列表",
+      "ruleId": "descriptions",
+      "category": "数据展示"
+    },
+    {
+      "id": "timeline",
+      "code": "44",
+      "title": "Timeline 审计与事件时间轴",
+      "ruleId": "timeline",
+      "category": "数据展示"
+    },
+    {
+      "id": "calendar",
+      "code": "45",
+      "title": "Calendar 日历排期网格",
+      "ruleId": "calendar",
+      "category": "数据展示"
+    },
+    {
+      "id": "statistic",
+      "code": "46",
+      "title": "Statistic 关键指标卡 (KPI)",
+      "ruleId": "statistic",
+      "category": "数据展示"
+    },
+    {
+      "id": "qrcode",
+      "code": "47",
+      "title": "QRCode 实时生成二维码",
+      "ruleId": "qrcode",
+      "category": "数据展示"
+    },
+    {
+      "id": "carousel",
+      "code": "48",
+      "title": "Carousel 轮播与画廊滑块",
+      "ruleId": "carousel",
+      "category": "数据展示"
+    },
+    {
+      "id": "image-preview",
+      "code": "49",
+      "title": "Image 图片预览与缩放器",
+      "ruleId": "image-preview",
+      "category": "数据展示"
+    },
+    {
+      "id": "video",
+      "code": "50",
+      "title": "Video 媒体播放器控件",
+      "ruleId": "video",
+      "category": "数据展示"
+    },
+    {
+      "id": "comment",
+      "code": "51",
+      "title": "Comment 嵌套评论与协同讨论",
+      "ruleId": "comment",
+      "category": "数据展示"
+    },
+    {
+      "id": "masonry",
+      "code": "52",
+      "title": "Masonry 瀑布流网格",
+      "ruleId": "masonry",
+      "category": "数据展示"
+    },
+    {
+      "id": "virtual-list",
+      "code": "53",
+      "title": "VirtualList 虚拟滚动长列表",
+      "ruleId": "virtual-list",
+      "category": "数据展示"
+    },
+    {
+      "id": "relative-time-card",
+      "code": "54",
+      "title": "RelativeTimeCard 多时区相对时间卡",
+      "ruleId": "relative-time-card",
+      "category": "数据展示"
+    },
+    {
+      "id": "developer-media",
+      "code": "55",
+      "title": "DeveloperMedia 开发者窗口与容器",
+      "ruleId": "developer-media",
+      "category": "数据展示"
+    },
+    {
+      "id": "block-editor",
+      "code": "56",
+      "title": "BlockEditor 块级文档与多视图数据库",
+      "ruleId": "block-editor",
+      "category": "数据展示"
+    },
+    {
+      "id": "workspace-showcase",
+      "code": "57",
+      "title": "WorkspaceShowcase 风格化完整工作区",
+      "ruleId": "workspace-showcase",
+      "category": "数据展示"
+    },
+    {
+      "id": "config-provider",
+      "code": "58",
+      "title": "ConfigProvider / XProvider 局部上下文配置",
+      "ruleId": "config-provider",
+      "category": "数据展示"
+    },
+    {
+      "id": "modal",
+      "code": "59",
+      "title": "Modal 居中弹窗与二次确认",
+      "ruleId": "modal",
+      "category": "反馈与可视化"
+    },
+    {
+      "id": "drawer",
+      "code": "60",
+      "title": "Drawer 右侧悬浮详情抽屉",
+      "ruleId": "drawer",
+      "category": "反馈与可视化"
+    },
+    {
+      "id": "bottom-sheet",
+      "code": "61",
+      "title": "BottomSheet 底部上滑面板",
+      "ruleId": "bottom-sheet",
+      "category": "反馈与可视化"
+    },
+    {
+      "id": "alert",
+      "code": "62",
+      "title": "Alert 语义警告横幅",
+      "ruleId": "alert",
+      "category": "反馈与可视化"
+    },
+    {
+      "id": "toast-message",
+      "code": "63",
+      "title": "Toast / Message 全局轻提示",
+      "ruleId": "toast-message",
+      "category": "反馈与可视化"
+    },
+    {
+      "id": "notification",
+      "code": "64",
+      "title": "Notification 右上角富通知卡片",
+      "ruleId": "notification",
+      "category": "反馈与可视化"
+    },
+    {
+      "id": "tooltip-popover",
+      "code": "65",
+      "title": "Tooltip 提示与 Popover 气泡卡片",
+      "ruleId": "tooltip-popover",
+      "category": "反馈与可视化"
+    },
+    {
+      "id": "popconfirm",
+      "code": "66",
+      "title": "Popconfirm 就地气泡确认",
+      "ruleId": "popconfirm",
+      "category": "反馈与可视化"
+    },
+    {
+      "id": "progress",
+      "code": "67",
+      "title": "Progress 线性与环形进度条",
+      "ruleId": "progress",
+      "category": "反馈与可视化"
+    },
+    {
+      "id": "skeleton-spin",
+      "code": "68",
+      "title": "Skeleton 骨架屏与 Spin 加载遮罩",
+      "ruleId": "skeleton-spin",
+      "category": "反馈与可视化"
+    },
+    {
+      "id": "empty-result",
+      "code": "69",
+      "title": "Empty 空态与 Result 结果页",
+      "ruleId": "empty-result",
+      "category": "反馈与可视化"
+    },
+    {
+      "id": "tour",
+      "code": "70",
+      "title": "Tour 新手漫游引导",
+      "ruleId": "tour",
+      "category": "反馈与可视化"
+    },
+    {
+      "id": "watermark",
+      "code": "71",
+      "title": "Watermark 防泄密水印与 Affix 固钉",
+      "ruleId": "watermark",
+      "category": "反馈与可视化"
+    },
+    {
+      "id": "chart",
+      "code": "72",
+      "title": "Charts 图表与不越界 Tooltip",
+      "ruleId": "chart",
+      "category": "反馈与可视化"
+    },
+    {
+      "id": "ai-chat",
+      "code": "73",
+      "title": "Bubble 流式对话与角色气泡",
+      "ruleId": "ai-chat",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-conversations",
+      "code": "74",
+      "title": "Conversations 多会话历史管理",
+      "ruleId": "ai-conversations",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-thought",
+      "code": "75",
+      "title": "ThoughtChain 思维链推理过程",
+      "ruleId": "ai-thought",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-tool-calls",
+      "code": "76",
+      "title": "ToolChips 智能体工具调用芯片",
+      "ruleId": "ai-tool-calls",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-prompts",
+      "code": "77",
+      "title": "Welcome 引导与 Prompts 建议卡",
+      "ruleId": "ai-prompts",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-prompt-bar",
+      "code": "78",
+      "title": "Prompt Bar 全能指令输入栏",
+      "ruleId": "ai-prompt-bar",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-attachments",
+      "code": "79",
+      "title": "Attachments 对话附件横轨",
+      "ruleId": "ai-attachments",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-file-folder",
+      "code": "80",
+      "title": "FileCard / Folder 智能体文件目录卡",
+      "ruleId": "ai-file-folder",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-actions",
+      "code": "81",
+      "title": "Actions 回复尾部操作条",
+      "ruleId": "ai-actions",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-approval",
+      "code": "82",
+      "title": "Approval Card 人机协同审批卡",
+      "ruleId": "ai-approval",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-loading",
+      "code": "83",
+      "title": "Loading State 像素点阵与流光计时",
+      "ruleId": "ai-loading",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-tasks",
+      "code": "84",
+      "title": "Task Rows 实时 Agent 任务行",
+      "ruleId": "ai-tasks",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-recommendation",
+      "code": "85",
+      "title": "Recommendation Card 置信度建议卡",
+      "ruleId": "ai-recommendation",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-context-cards",
+      "code": "86",
+      "title": "Context Cards RAG 知识切片卡",
+      "ruleId": "ai-context-cards",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-diff-table",
+      "code": "87",
+      "title": "Diff Table 表格式 AI 修改审批",
+      "ruleId": "ai-diff-table",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-command-search",
+      "code": "88",
+      "title": "Search 紧凑指令搜索面板",
+      "ruleId": "ai-command-search",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-flowchart",
+      "code": "89",
+      "title": "Flowchart Agent 条件工作流画布",
+      "ruleId": "ai-flowchart",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-insight-cards",
+      "code": "90",
+      "title": "Insight Cards 翻页洞察与趋势擦洗",
+      "ruleId": "ai-insight-cards",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-code-block",
+      "code": "91",
+      "title": "Code Block 行号源码与 Diff 切换",
+      "ruleId": "ai-code-block",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-fine-tune",
+      "code": "92",
+      "title": "FineTuneCard 属性微调检查器",
+      "ruleId": "ai-fine-tune",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-selection-actions",
+      "code": "93",
+      "title": "SelectionActions 划词改写浮条",
+      "ruleId": "ai-selection-actions",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-agent-screen",
+      "code": "94",
+      "title": "Agent Screen 智能体实时视口",
+      "ruleId": "ai-agent-screen",
+      "category": "AI 原生"
+    },
+    {
+      "id": "ai-label",
+      "code": "95",
+      "title": "AI Label 生成内容可解释性标识",
+      "ruleId": "ai-label",
+      "category": "AI 原生"
+    }
+  ],
+  "templates": [
+    {
+      "id": "list-detail-workbench",
+      "code": "01",
+      "title": "经典列表与详情工作台",
+      "englishTitle": "List & Detail Workbench",
+      "category": "列表与工作台"
+    },
+    {
+      "id": "ops-monitoring-dashboard",
+      "code": "02",
+      "title": "运营与监控数据看板",
+      "englishTitle": "Operations & Metrics Dashboard",
+      "category": "运营数据看板"
+    },
+    {
+      "id": "ai-copilot-workspace",
+      "code": "03",
+      "title": "AI 智能助手工作台",
+      "englishTitle": "AI Copilot Workspace",
+      "category": "AI 原生工作台"
+    },
+    {
+      "id": "rule-config-form",
+      "code": "04",
+      "title": "规则配置与渐进展开表单页",
+      "englishTitle": "Rule & Progressive Form Page",
+      "category": "策略与规则表单"
+    },
+    {
+      "id": "settings-rbac-center",
+      "code": "05",
+      "title": "系统设置与权限角色中心",
+      "englishTitle": "Settings & RBAC Center",
+      "category": "系统与权限"
+    },
+    {
+      "id": "workflow-approval-kanban",
+      "code": "06",
+      "title": "流程审批与任务看板",
+      "englishTitle": "Workflow Approval Kanban",
+      "category": "流程审批"
+    }
+  ]
+}

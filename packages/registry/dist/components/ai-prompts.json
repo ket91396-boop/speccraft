@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-prompts",
+  "code": "77",
+  "title": "Welcome 引导与 Prompts 建议卡",
+  "subtitle": "空态破冰欢迎区、意图分类提示卡网格与对话结束后的低噪追问建议条。",
+  "category": "AI 原生",
+  "ruleId": "ai-prompts",
+  "highlights": [
+    "空态破冰",
+    "意图分类",
+    "追问建议"
+  ],
+  "rules": [
+    "空白对话首屏使用 Welcome 引导区明确说明 AI 的能力边界，避免只有一个孤零零的输入框让用户无从下手。",
+    "空态快捷 Prompt 卡片（.ai-prompt-card）按核心任务意图分组（最多 3 组），每张卡包含简短标题与一句话意图描述，点击立即填入输入框。",
+    "AI 回答结束后的追问建议（Follow-ups / Suggestion）采用极轻量单行条或小胶囊呈现，视觉层级明显弱于正文答案。"
+  ],
+  "dontText": "刚打开 AI 助手只有干瘪的空白输入框导致不知能干什么；或者每条回复下面堆砌五六张花哨大图卡片抢走正文视线。",
+  "createPrompt": "设计 AI 首屏引导与快捷指令时：\n1. 空态展示清晰的 Welcome 标题与 3 组结构化 Prompt 卡片（点击即填入或发送）。\n2. 对话进行中切换为低干扰的单行追问建议条（↳ 建议提问）。",
+  "refactorPrompt": "请参考 Ant Design X Welcome / Prompts 规范优化 AI 空态引导与追问：\n1. 为新会话首屏补齐 Welcome 介绍与按场景分类的快捷 Prompt 卡片网格，点击任意卡片自动填入下方输入框。\n2. 在 AI 回复末尾增加 2–3 条紧凑追问建议条，帮助用户连续推进任务而不增加视觉噪音。",
+  "verifyChecks": [
+    "点击任意快捷 Prompt 卡片可准确将指令文本填入输入框并给出提示",
+    "可在“空态破冰网格”与“对话后追问建议条”两种模式间流畅切换"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiPromptsDemo"
+  }
+}

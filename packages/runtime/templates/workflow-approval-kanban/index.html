@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-sc-app data-sc-style="crafted-studio-blue" data-sc-accent="sky">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>发布变更审批台 · 流程审批与任务看板</title>
+  <link rel="stylesheet" href="../../../registry/dist/styles/crafted-studio-blue/tokens.css" />
+  <link rel="stylesheet" href="../../../registry/dist/styles/crafted-studio-blue/components.css" />
+  <style>
+    .sc-dot { width: 7px; height: 7px; min-width: 7px; max-width: 7px; flex: 0 0 auto; border-radius: 999px; display: inline-block; }
+    .sc-kanban { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+    .sc-col { background: var(--surface-2, var(--fill)); border: 1px solid var(--line); border-radius: 12px; padding: 12px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+    .sc-col-head { display: flex; align-items: center; justify-content: space-between; font-weight: 650; font-size: 13px; }
+    .sc-task-card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px; cursor: pointer; transition: border-color .14s, box-shadow .14s; }
+    .sc-task-card:hover { border-color: var(--brand-line); box-shadow: var(--sh-sm); }
+    .sc-task-card b { display: block; margin-bottom: 6px; font-size: 13px; }
+    .sc-task-meta { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 11.5px; color: var(--ink-3); }
+    .sc-tbl-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+    @media (max-width: 1120px) { .sc-kanban { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 680px) { .sc-kanban { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="side" data-sc-sidebar>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 34 34" fill="none"><rect width="34" height="34" rx="10" fill="var(--brand)"/><path d="M9 12h16v10H9z" stroke="#fff" stroke-width="2.2"/></svg>
+        </div>
+        <div class="bn"><b>稳定云控台</b><small>发布与变更审批</small></div>
+      </div>
+      <nav class="nav" aria-label="主导航">
+        <div class="grp">变更协同</div>
+        <a class="on" href="#approval"><span>发布变更审批</span></a>
+        <a href="#workorders"><span>工单处置台</span></a>
+        <a href="#dashboard"><span>稳定性大盘</span></a>
+      </nav>
+      <div class="grow"></div>
+      <div class="side-foot">
+        <div class="me"><div class="avatar">周</div><div class="who"><b>周明哲</b><small>变更审批人</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main" data-sc-main>
+      <header class="top" data-sc-topbar>
+        <h1>发布变更审批</h1>
+        <span class="sub" id="top-total">共 5 项变更申请</span>
+        <div class="sp"></div>
+        <div class="seg" role="group" aria-label="视图切换">
+          <button type="button" class="on" data-view="board">看板视图</button>
+          <button type="button" data-view="list">列表视图</button>
+        </div>
+      </header>
+
+      <div class="view on">
+        <div class="pad">
+          <section data-sc-filter-bar style="display:flex;flex-direction:column;gap:10px;margin-bottom:14px">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+              <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+                <div class="search-in" style="width:236px">
+                  <svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                  <input id="search-input" class="input" type="search" placeholder="按变更单号或标题筛选" aria-label="按变更单号或标题筛选" />
+                </div>
+                <div data-sc-select data-value="all" id="priority-select">
+                  <select aria-label="优先级筛选">
+                    <option value="all">全部优先级</option>
+                    <option value="P0">P0 紧急</option>
+                    <option value="P1">P1 高优</option>
+                    <option value="P2">P2 常规</option>
+                  </select>
+                </div>
+              </div>
+              <button type="button" class="btn sm ghost" data-sc-clear-filters id="btn-clear-all" hidden>清除全部</button>
+            </div>
+            <div class="chip-row" data-sc-active-filters id="active-filters" hidden></div>
+          </section>
+
+          <section class="sc-kanban" id="board-view"></section>
+
+          <section class="sc-tbl-wrap" id="list-view" hidden>
+            <table class="tbl" data-sc-table id="approval-table">
+              <thead>
+                <tr>
+                  <th>变更单号</th>
+                  <th>变更内容</th>
+                  <th>优先级</th>
+                  <th>当前阶段</th>
+                  <th>申请人</th>
+                  <th class="table-actions-head">操作</th>
+                </tr>
+              </thead>
+              <tbody id="list-tbody"></tbody>
+            </table>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div class="scrim" data-sc-scrim></div>
+  <aside class="drawer" id="approval-drawer" data-sc-layer="drawer" aria-label="变更审批详情">
+    <div class="dr-h">
+      <h2 id="ap-title">变更审批</h2>
+      <button type="button" class="iconbtn" id="ap-close" aria-label="关闭抽屉" title="关闭">×</button>
+    </div>
+    <div class="dr-b">
+      <div class="stepper" id="ap-stepper"></div>
+      <dl class="kv" id="ap-kv"></dl>
+    </div>
+    <div class="dr-f">
+      <button type="button" class="btn danger" id="ap-reject">驳回申请</button>
+      <button type="button" class="btn primary" id="ap-approve">流转至下一阶段</button>
+    </div>
+  </aside>
+
+  <script src="../../src/sc-runtime.js"></script>
+  <script>
+    (function () {
+      var stages = [
+        { key: 'draft', title: '待提交预检' },
+        { key: 'review', title: '技术复核中' },
+        { key: 'security', title: '安全终审' },
+        { key: 'released', title: '已批准发布' }
+      ];
+
+      var items = [
+        { id: 'CHG-401', title: '银联直连连接池参数热更新', priority: 'P0', stage: 'review', owner: '陈思远' },
+        { id: 'CHG-402', title: '订单从库读权重平滑下调至 20%', priority: 'P1', stage: 'draft', owner: '林嘉琪' },
+        { id: 'CHG-403', title: '网关 TLS 证书自动轮换脚本上线', priority: 'P1', stage: 'security', owner: '周明哲' },
+        { id: 'CHG-404', title: 'Redis 分片内存阈值告警降噪调整', priority: 'P2', stage: 'released', owner: '林嘉琪' },
+        { id: 'CHG-405', title: '风控规则沙箱回放开关灰度放量', priority: 'P0', stage: 'review', owner: '陈思远' }
+      ];
+
+      var state = { view: 'board', keyword: '', priority: 'all', activeId: null };
+      var drawer = document.getElementById('approval-drawer');
+      var filterBar = document.querySelector('[data-sc-filter-bar]');
+      var activeFilters = document.getElementById('active-filters');
+
+      function filteredItems() {
+        return items.filter(function (it) {
+          if (state.priority !== 'all' && it.priority !== state.priority) return false;
+          if (state.keyword) {
+            var q = state.keyword.toLowerCase();
+            if (it.id.toLowerCase().indexOf(q) === -1 && it.title.toLowerCase().indexOf(q) === -1) return false;
+          }
+          return true;
+        });
+      }
+
+      function stageIndex(key) {
+        return stages.findIndex(function (s) { return s.key === key; });
+      }
+
+      function advanceStage(item) {
+        var idx = stageIndex(item.stage);
+        if (idx < stages.length - 1) {
+          item.stage = stages[idx + 1].key;
+          SC.showToast(item.id + ' 已流转至「' + stages[idx + 1].title + '」', 'ok');
+          renderAll();
+        }
+      }
+
+      function openApprovalDrawer(item) {
+        state.activeId = item.id;
+        document.getElementById('ap-title').textContent = item.id + ' · ' + item.title;
+        var curIdx = stageIndex(item.stage);
+        document.getElementById('ap-stepper').innerHTML = stages
+          .slice(0, 3)
+          .map(function (st, idx) {
+            var cls = idx < curIdx ? 'done' : idx === curIdx ? 'on' : '';
+            return '<div class="s ' + cls + '"><i>' + (idx < curIdx ? '✓' : idx + 1) + '</i><span>' + st.title + '</span></div>' + (idx < 2 ? '<div class="ln"></div>' : '');
+          })
+          .join('');
+        document.getElementById('ap-kv').innerHTML =
+          '<dt>变更单号</dt><dd class="mono">' + item.id + '</dd>' +
+          '<dt>优先级</dt><dd><span class="tag ' + (item.priority === 'P0' ? 'err' : 'brand') + '">' + item.priority + '</span></dd>' +
+          '<dt>当前阶段</dt><dd>' + stages[curIdx].title + '</dd>' +
+          '<dt>申请人</dt><dd>' + item.owner + '</dd>';
+        document.getElementById('ap-approve').disabled = curIdx >= stages.length - 1;
+        SC.openDrawer(drawer);
+      }
+
+      function renderChips() {
+        activeFilters.innerHTML = '';
+        var chips = [];
+        if (state.priority !== 'all') chips.push({ key: 'priority', label: '优先级：' + state.priority });
+        if (state.keyword) chips.push({ key: 'keyword', label: '关键词：' + state.keyword });
+
+        chips.forEach(function (ch) {
+          var span = document.createElement('span');
+          span.className = 'chip q';
+          span.setAttribute('data-sc-filter-chip', ch.key);
+          span.appendChild(document.createTextNode(ch.label));
+          var x = document.createElement('button');
+          x.type = 'button';
+          x.textContent = '×';
+          x.setAttribute('aria-label', '移除 ' + ch.label);
+          x.addEventListener('click', function () {
+            if (ch.key === 'priority') {
+              state.priority = 'all';
+              var sel = document.querySelector('#priority-select select');
+              if (sel) sel.value = 'all';
+              var sp = document.querySelector('#priority-select button span');
+              if (sp) sp.textContent = '全部优先级';
+            }
+            if (ch.key === 'keyword') {
+              state.keyword = '';
+              document.getElementById('search-input').value = '';
+            }
+            renderAll();
+          });
+          span.appendChild(x);
+          activeFilters.appendChild(span);
+        });
+        SC.syncFilterBar(filterBar);
+      }
+
+      function renderBoard(list) {
+        var board = document.getElementById('board-view');
+        board.innerHTML = '';
+        stages.forEach(function (st) {
+          var colItems = list.filter(function (i) { return i.stage === st.key; });
+          var col = document.createElement('div');
+          col.className = 'sc-col';
+          col.innerHTML = '<div class="sc-col-head"><span>' + st.title + '</span><span class="tag">' + colItems.length + '</span></div>';
+          colItems.forEach(function (it) {
+            var card = document.createElement('div');
+            card.className = 'sc-task-card';
+            card.innerHTML =
+              '<b>' + it.title + '</b>' +
+              '<div class="sc-task-meta"><span class="mono">' + it.id + '</span><span class="tag ' + (it.priority === 'P0' ? 'err' : 'brand') + '">' + it.priority + '</span></div>';
+            card.addEventListener('click', function () { openApprovalDrawer(it); });
+            col.appendChild(card);
+          });
+          board.appendChild(col);
+        });
+      }
+
+      function renderList(list) {
+        var tbody = document.getElementById('list-tbody');
+        tbody.innerHTML = '';
+        list.forEach(function (it) {
+          var st = stages[stageIndex(it.stage)];
+          var canAdvance = stageIndex(it.stage) < stages.length - 1;
+          var tr = document.createElement('tr');
+          tr.setAttribute('data-sc-row-trigger', 'true');
+          tr.setAttribute('data-sc-row-id', it.id);
+          tr.innerHTML =
+            '<td class="mono">' + it.id + '</td>' +
+            '<td><button type="button" class="table-main-name" data-sc-row-trigger>' + it.title + '</button></td>' +
+            '<td><span class="tag ' + (it.priority === 'P0' ? 'err' : 'brand') + '">' + it.priority + '</span></td>' +
+            '<td>' + st.title + '</td>' +
+            '<td>' + it.owner + '</td>' +
+            '<td class="table-actions-cell" data-sc-row-actions data-sc-no-row-click>' +
+              '<div class="table-row-actions">' +
+                '<button type="button" class="tra-action tra-primary" ' + (canAdvance ? '' : 'disabled') + ' data-act="next">' + (canAdvance ? '流转' : '已发布') + '</button>' +
+                '<button type="button" class="tra-action tra-secondary" data-sc-copy data-sc-copy-text="' + it.id + '">复制</button>' +
+              '</div>' +
+            '</td>';
+          var nextBtn = tr.querySelector('[data-act="next"]');
+          if (nextBtn) nextBtn.addEventListener('click', function () { advanceStage(it); });
+          tbody.appendChild(tr);
+        });
+        SC.bindCopyButtons(tbody);
+      }
+
+      function renderAll() {
+        var list = filteredItems();
+        document.getElementById('top-total').textContent = '共 ' + list.length + ' 项变更申请';
+        renderChips();
+        renderBoard(list);
+        renderList(list);
+      }
+
+      document.getElementById('approval-table').addEventListener('sc:row-open', function (e) {
+        var found = items.find(function (i) { return i.id === e.detail.rowId; });
+        if (found) openApprovalDrawer(found);
+      });
+
+      document.querySelectorAll('[data-view]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('[data-view]').forEach(function (b) { b.classList.remove('on'); });
+          btn.classList.add('on');
+          state.view = btn.getAttribute('data-view');
+          document.getElementById('board-view').hidden = state.view !== 'board';
+          document.getElementById('list-view').hidden = state.view !== 'list';
+        });
+      });
+
+      document.getElementById('search-input').addEventListener('input', function (e) {
+        state.keyword = e.target.value.trim();
+        renderAll();
+      });
+      document.getElementById('priority-select').addEventListener('sc:change', function (e) {
+        state.priority = e.detail.value;
+        renderAll();
+      });
+      document.getElementById('btn-clear-all').addEventListener('click', function () {
+        state.keyword = '';
+        state.priority = 'all';
+        document.getElementById('search-input').value = '';
+        var sel = document.querySelector('#priority-select select');
+        if (sel) sel.value = 'all';
+        var sp = document.querySelector('#priority-select button span');
+        if (sp) sp.textContent = '全部优先级';
+        renderAll();
+      });
+
+      document.getElementById('ap-close').addEventListener('click', function () { SC.closeDrawer(drawer); });
+      document.querySelector('[data-sc-scrim]').addEventListener('click', function () { SC.closeDrawer(drawer); });
+      document.getElementById('ap-approve').addEventListener('click', function () {
+        var found = items.find(function (i) { return i.id === state.activeId; });
+        if (found) {
+          advanceStage(found);
+          openApprovalDrawer(found);
+        }
+      });
+      document.getElementById('ap-reject').addEventListener('click', function () {
+        var found = items.find(function (i) { return i.id === state.activeId; });
+        if (!found) return;
+        found.stage = 'draft';
+        SC.closeDrawer(drawer);
+        SC.showToast('已驳回变更 ' + found.id + ' 至待提交阶段', 'warn');
+        renderAll();
+      });
+
+      renderAll();
+    })();
+  </script>
+  <!-- SPECCRAFT:DEVBAR -->
+</body>
+</html>

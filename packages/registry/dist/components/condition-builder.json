@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "condition-builder",
+  "code": "35",
+  "title": "ConditionBuilder 嵌套条件构建器",
+  "subtitle": "参考 TDesign 嵌套条件构建器：支持 AND / OR 逻辑分组、字段-运算符-值三元组联动增删。",
+  "category": "表单录入",
+  "ruleId": "condition-builder",
+  "highlights": [
+    "AND / OR 分组",
+    "三元组联动",
+    "实时规则预览"
+  ],
+  "rules": [
+    "每条条件由“字段 + 运算符 + 对比值”组成，切换字段类型自动更新合法运算符（如数值提供 >/<，枚举提供 属于）。",
+    "支持在组内新增条件或嵌套 AND/OR 子组，左边框线直观连接同组逻辑。",
+    "底部实时生成可读的自然语言或表达式摘要，便于评审与核对。"
+  ],
+  "dontText": "让运营人员在普通文本框里手写复杂的 SQL WHERE 语句而不提供任何可视化拼接。",
+  "createPrompt": "构建「ConditionBuilder 嵌套条件构建器」组件时请严格遵守：\n1. 每条条件由“字段 + 运算符 + 对比值”组成，切换字段类型自动更新合法运算符（如数值提供 >/<，枚举提供 属于）。\n2. 支持在组内新增条件或嵌套 AND/OR 子组，左边框线直观连接同组逻辑。\n3. 底部实时生成可读的自然语言或表达式摘要，便于评审与核对。",
+  "refactorPrompt": "请按「ConditionBuilder 嵌套条件构建器」规范重构现有实现：\n1. 每条条件由“字段 + 运算符 + 对比值”组成，切换字段类型自动更新合法运算符（如数值提供 >/<，枚举提供 属于）。\n2. 支持在组内新增条件或嵌套 AND/OR 子组，左边框线直观连接同组逻辑。\n3. 底部实时生成可读的自然语言或表达式摘要，便于评审与核对。\n禁止出现：让运营人员在普通文本框里手写复杂的 SQL WHERE 语句而不提供任何可视化拼接。",
+  "verifyChecks": [
+    "支持 AND/OR 一键切换",
+    "新增与删除条件行实时更新表达式摘要",
+    "切换字段联动调整可用运算符"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FormEntryDemos.tsx",
+    "exportName": "UnifiedConditionBuilderDemo"
+  }
+}

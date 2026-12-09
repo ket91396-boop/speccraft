@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R045",
+  "slugId": "gr-layout-no-card-nesting",
+  "severity": "must",
+  "category": "布局与页面减法",
+  "markdownSection": "布局与页面减法",
+  "title": "禁止“卡片套卡片再套卡片”的多重边框堆叠",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "同屏卡片内部划分区块时优先使用 1px 细分割线、留白或极浅底色（var(--surface-2)），严禁大卡片里套中卡片、中卡片里再套带阴影的小边框卡片，制造视觉牢笼感。",
+  "dontSummary": "页面上三层带圆角、边框和阴影的白色盒子一层套一层，真正的内容区域被框得越来越窄。",
+  "doSummary": "顶层卡片确立容器边界，内部分区靠留白、细分割线或浅底区分，层级清爽透亮。",
+  "fixPrompt": "请简化卡片嵌套层级：移除内层多余的边框与投影，改用细分割线或语义浅底区分内部分区。",
+  "antiExample": "页面上三层带圆角、边框和阴影的白色盒子一层套一层，真正的内容区域被框得越来越窄。"
+}

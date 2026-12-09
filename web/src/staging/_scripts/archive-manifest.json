@@ -1,0 +1,10 @@
+{
+  "archivedAt": "2026-12-04",
+  "movedRootFiles": 70,
+  "movedDirectory": "preview-build",
+  "retainedRootAssets": ["systems/", "PROGRESS_MANIFEST.md", "coverage-summary.json", "DELIVERY_FILES.json", "preview.html", "preview.tsx", "preview-build.config.ts", "check-staging.tsconfig.json", "beautifului/", "ant-design-x/", "tdesign-arco/", "enterprise-majors/"],
+  "warning": "Historical build/migrate/register/normalize/generation scripts are archived evidence, not a safe production rebuild pipeline. They may overwrite later manual refinements. Do not run them in bulk.",
+  "supportedChecks": ["validate-registries.mjs", "final-audit.mjs", "final-validation.mjs", "verify-qr.mjs", "verify-qr.swift"],
+  "safeReportRefresh": ["component-coverage.mjs", "write-handoff.mjs"],
+  "historicalBrowserTests": "test-*.mjs use the previous browser CLI. Their prior results are historical evidence only; use the current browser capability or final regression harness for new verification."
+}

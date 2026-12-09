@@ -1,0 +1,46 @@
+{
+  "systemId": "stripe",
+  "sourceUrl": "https://docs.stripe.com/elements/appearance-api",
+  "collectedAt": "2026-12-03",
+  "verification": {
+    "status": "reference-derived; not pixel-measured",
+    "note": "这些值为本地风格实现默认值。未逐项通过官网计算样式/截图差分核验，不应作为官网全量精确 token。",
+    "officialEvidenceFile": "web/src/staging/systems/stripe/catalog-evidence.json"
+  },
+  "colors": {
+    "brand": "#635bff",
+    "background": "#f6f9fc",
+    "surface": "#ffffff",
+    "foreground": "#0a2540",
+    "muted": "#6b7c93",
+    "border": "#e6ebf1"
+  },
+  "typography": {
+    "fontFamily": "-apple-system, BlinkMacSystemFont, sans-serif",
+    "monoFamily": "SFMono-Regular, monospace",
+    "body": "13px",
+    "label": "12px",
+    "heading": "24px"
+  },
+  "radius": "8px",
+  "shadow": "0 15px 35px rgba(50,50,93,.1),0 5px 15px rgba(0,0,0,.07)",
+  "spacing": [
+    "4px",
+    "8px",
+    "12px",
+    "16px",
+    "24px",
+    "32px"
+  ],
+  "borderStrategy": "1px solid semantic border",
+  "officialDocumentedExample": {
+    "source": "https://docs.stripe.com/elements/appearance-api",
+    "colorPrimary": "#0570de",
+    "colorBackground": "#ffffff",
+    "colorText": "#30313d",
+    "colorDanger": "#df1b41",
+    "spacingUnit": "2px",
+    "borderRadius": "4px",
+    "note": "官方文档示例，不等于 Stripe Dashboard 默认 token"
+  }
+}

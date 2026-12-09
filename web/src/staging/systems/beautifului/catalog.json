@@ -1,0 +1,241 @@
+{
+  "systemId": "beautifului",
+  "auditComplete": true,
+  "entries": [
+    {
+      "title": "LoadingState",
+      "componentKey": "ai-loading",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/loading-state.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-loading",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Thinking",
+      "componentKey": "ai-thought",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/thinking-state.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-thought",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "StreamingText",
+      "componentKey": "ai-chat",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/streaming-text.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-chat",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "ApprovalCard",
+      "componentKey": "ai-approval",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/approval-card.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-approval",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "ToolChips",
+      "componentKey": "ai-tool-calls",
+      "exclusive": true,
+      "officialUrl": "https://www.beautifului.dev/r/tool-chips.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-tool-calls",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "TaskRows",
+      "componentKey": "ai-tasks",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/task-rows.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-tasks",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Chat",
+      "componentKey": "ai-conversations",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/chat-composer.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-conversations",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "PromptBar",
+      "componentKey": "ai-prompt-bar",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/prompt-bar.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-prompt-bar",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "RecommendationCard",
+      "componentKey": "ai-recommendation",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/recommendation-card.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-recommendation",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "ContextCards",
+      "componentKey": "ai-context-cards",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/context-cards.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-context-cards",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "DiffTable",
+      "componentKey": "ai-diff-table",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/diff-table.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-diff-table",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "RecordsTable",
+      "componentKey": "table",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/records-table.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "table",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "FilterTable",
+      "componentKey": "filter",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/filter-table.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "filter",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "SidebarNav",
+      "componentKey": "sidebar-nav",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/sidebar-nav.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "sidebar-nav",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Search",
+      "componentKey": "ai-command-search",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/search.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-command-search",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Flowchart",
+      "componentKey": "ai-flowchart",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/flowchart.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-flowchart",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "InsightCards",
+      "componentKey": "ai-insight-cards",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/insight-cards.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-insight-cards",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "CodeBlock",
+      "componentKey": "ai-code-block",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/code-block.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-code-block",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "FineTuneCard",
+      "componentKey": "layout-inspector",
+      "exclusive": true,
+      "officialUrl": "https://www.beautifului.dev/r/fine-tune-card.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "layout-inspector",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "SelectionActions",
+      "componentKey": "selection-actions",
+      "exclusive": true,
+      "officialUrl": "https://www.beautifului.dev/r/selection-actions.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "selection-actions",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "AgentScreen",
+      "componentKey": "ai-agent-screen",
+      "exclusive": false,
+      "officialUrl": "https://www.beautifului.dev/r/agent-screen.json",
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-agent-screen",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    }
+  ],
+  "implementedRegistryKeys": [
+    "ai-loading",
+    "ai-thought",
+    "ai-chat",
+    "ai-approval",
+    "ai-tool-calls",
+    "ai-tasks",
+    "ai-conversations",
+    "ai-prompt-bar",
+    "ai-recommendation",
+    "ai-context-cards",
+    "ai-diff-table",
+    "table",
+    "filter",
+    "sidebar-nav",
+    "ai-command-search",
+    "ai-flowchart",
+    "ai-insight-cards",
+    "ai-code-block",
+    "layout-inspector",
+    "selection-actions",
+    "ai-agent-screen"
+  ],
+  "complete": false,
+  "registryCount": 21
+}

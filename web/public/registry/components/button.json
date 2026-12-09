@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "button",
+  "code": "01",
+  "title": "Button 按钮矩阵与加载态",
+  "subtitle": "主/次/幽灵/激活/危险五级视觉、同区主钮唯一、异步防连点 Loading 与按压反馈。",
+  "category": "通用基础",
+  "ruleId": "button",
+  "highlights": [
+    "主按钮唯一",
+    "异步防连点",
+    "风格原生形态"
+  ],
+  "rules": [
+    "同一层级或操作区域最多只允许出现 1 个实底主按钮（.btn.primary），其余并列操作降级为白底次按钮或文字按钮。",
+    "危险确认（删除/覆盖/停用）仅在二次确认弹窗内部使用实心红按钮（.btn.danger.solid），列表或工具栏外露仅用红色描边。",
+    "触发接口或生成任务的按钮点击后立即进入 disabled + Loading 态，防止重复点击。",
+    "随风格呈现自适应形态：Beautiful UI / M3 为 999px 胶囊、Polaris 为 3D 倒角、Carbon 为 0px 直角。"
+  ],
+  "dontText": "同一个弹窗底部同时出现三个主题色实心主按钮，危险删除直接点击静默执行不提示。",
+  "createPrompt": "构建按钮交互区时遵守主按钮唯一、危险动作二次确认及异步加载防重原则。",
+  "refactorPrompt": "请统一排查并标准化页面中的所有按钮：确保同级主操作唯一，危险按钮区分描边与弹窗内实心确认，异步按钮补齐 Loading 防连点态。",
+  "verifyChecks": [
+    "同级操作栏主按钮不超过 1 个",
+    "异步提交期间按钮禁用防连点"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/GeneralDemos.tsx",
+    "exportName": "UnifiedButtonDemo"
+  },
+  "reactSnippetPath": "components/snippets/button.react.tsx"
+}

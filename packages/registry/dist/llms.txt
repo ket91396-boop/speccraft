@@ -1,0 +1,44 @@
+# SpecCraft Registry Index (`llms.txt`)
+
+> SSOT Registry v0.1.0 (Schema 1.0.0) · Generated 2026-12-09T02:24:00.725Z
+> Counts: 15 styles, 106 global rules, 95 components, 6 page templates.
+
+## Core Entry Paths (relative to `packages/registry/dist/`)
+- Manifest: `manifest.json`
+- Styles: `styles/<styleId>/meta.json`, `styles/<styleId>/tokens.css`, `styles/<styleId>/components.css`
+- Token Exports: `exports/<styleId>/css-vars.css`, `exports/<styleId>/tailwind-v4.css`, `exports/<styleId>/tokens.json`
+- Global Rules: `rules/<R001-R106>.json`
+- Components: `components/<componentId>.json` (core React/Tailwind snippets under `components/snippets/<componentId>.react.tsx`)
+- Page Templates: `templates/<templateId>.json`
+
+## CLI Commands (`@speccraft/cli` / `speccraft`)
+- `speccraft init` — Scaffold a Track A (HTML) or Track B (React/Tailwind) project
+- `speccraft build` / `speccraft build --clean` — Bundle single-file HTML (with or without DevBar)
+- `speccraft audit` — Run static + headless browser verification
+- `speccraft export` — Export Tailwind v4 / CSS Variables / W3C Design Tokens
+- `speccraft theme` — Switch style or accent preset
+
+## 15 Style Themes
+- `crafted-studio-blue` (精雕素白 · Beautiful UI) [dedicated-folder, light] — accents: sky, ink, emerald — `styles/crafted-studio-blue/tokens.css`
+- `material-tonal-violet` (色阶柔和 · Material 3) [dedicated-folder, light] — accents: morandi-violet, sage-green, terracotta — `styles/material-tonal-violet/tokens.css`
+- `carbon-sharp-grid` (瑞士直角 · IBM Carbon) [dedicated-folder, light] — accents: ibm-blue, carbon-teal, carbon-magenta — `styles/carbon-sharp-grid/tokens.css`
+- `frosted-glass-apple` (通透磨砂 · Apple HIG) [dedicated-folder, light] — accents: system-blue, apple-purple, graphite — `styles/frosted-glass-apple/tokens.css`
+- `polaris-merchant-green` (商家务实 · Shopify Polaris) [dedicated-folder, light] — accents: merchant-green, polaris-charcoal, polaris-blue — `styles/polaris-merchant-green/tokens.css`
+- `minimal-bw` (极简黑白 · Vercel Geist) [dedicated-folder, light] — accents: pure-black, vercel-blue, linear-indigo — `styles/minimal-bw/tokens.css`
+- `antd-enterprise` (蚂蚁企业 · Ant Design + X) [derived-preset, light] — accents: antd-blue, antd-cyan — `styles/antd-enterprise/tokens.css`
+- `tdesign-tencent` (腾讯企业 · TDesign) [derived-preset, light] — accents: td-blue, td-emerald — `styles/tdesign-tencent/tokens.css`
+- `linear-dark` (暗夜丝绒 · Linear) [derived-preset, dark] — accents: linear-indigo, linear-sky — `styles/linear-dark/tokens.css`
+- `stripe-fintech` (金融精雕 · Stripe) [derived-preset, light] — accents: stripe-indigo, stripe-mint — `styles/stripe-fintech/tokens.css`
+- `notion-blocks` (无框文档 · Notion) [derived-preset, light] — accents: notion-blue, notion-ink — `styles/notion-blocks/tokens.css`
+- `neo-brutalism` (新粗野主义 · Neo-Brutalism) [derived-preset, light] — accents: brutal-yellow, brutal-pink, brutal-sky — `styles/neo-brutalism/tokens.css`
+- `light-float-teal` (浅色悬浮 · B端标准) [dedicated-folder, light] — accents: teal, tech-blue, warm-orange, navy-blue — `styles/light-float-teal/tokens.css`
+- `dark-pro-indigo` (深色专业 · 暗夜控制台) [dedicated-folder, dark] — accents: indigo, cyber-cyan, matrix-green — `styles/dark-pro-indigo/tokens.css`
+- `wireframe-gray` (低保真线框 · 需求评审) [dedicated-folder, light] — accents: charcoal, blueprint-blue — `styles/wireframe-gray/tokens.css`
+
+## 6 Page Templates
+- `01 list-detail-workbench` (经典列表与详情工作台) — `templates/list-detail-workbench.json`
+- `02 ops-monitoring-dashboard` (运营与监控数据看板) — `templates/ops-monitoring-dashboard.json`
+- `03 ai-copilot-workspace` (AI 智能助手工作台) — `templates/ai-copilot-workspace.json`
+- `04 rule-config-form` (规则配置与渐进展开表单页) — `templates/rule-config-form.json`
+- `05 settings-rbac-center` (系统设置与权限角色中心) — `templates/settings-rbac-center.json`
+- `06 workflow-approval-kanban` (流程审批与任务看板) — `templates/workflow-approval-kanban.json`

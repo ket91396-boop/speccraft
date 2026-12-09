@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-approval",
+  "code": "82",
+  "title": "Approval Card 人机协同审批卡",
+  "subtitle": "写操作与高风险动作执行前的人机介入确认卡，支持方案单选、条款勾选与拒绝/补充说明。",
+  "category": "AI 原生",
+  "ruleId": "ai-approval",
+  "highlights": [
+    "人机介入",
+    "风险提示",
+    "决策回传"
+  ],
+  "rules": [
+    "当 Agent 即将执行修改配置、发布变更或批处理等有副作用动作前，必须在对话内嵌或居中浮出人机确认卡（Approval Card），禁止静默执行。",
+    "提供高频推荐选项（单选卡片 .opt）外，必须附带“自定义补充说明”输入口，允许用户微调意图。",
+    "涉及多条变更时展示清晰 Diff 勾选列表（绿底新增 / 红底移除），主确认按钮文案动态显示已选变更数（如“确认执行 2 项变更”），旁配中性“跳过”出口。"
+  ],
+  "dontText": "Agent 直接修改线上配置并只回一句「已改好」，用户既看不到改了哪几个字段，也没有机会微调或跳过。",
+  "createPrompt": "实现 AI 人机协同确认界面时：\n1. 卡片内置问题选项（支持单选与自定义输入）及可勾选的变更预览（新增绿/删减红）。\n2. 提交确认后过渡为清晰的已执行摘要态，并记录执行结果 Toast。",
+  "refactorPrompt": "请为 AI Agent 涉及写操作与决策分歧的节点补齐人机确认卡（Approval Card）：\n1. 卡片头部明确展示待决策问题与步骤编号（如 1 / 2），选项使用 .opt 卡片组并保留自定义输入补充栏。\n2. 展示受影响的变更清单与复选框，底部“确认执行”主按钮实时反映已勾选条数，并始终保留中性“跳过”按钮。",
+  "verifyChecks": [
+    "取消勾选变更清单某一项时，主按钮中的执行计数实时同步变化",
+    "点击“确认执行”或“跳过”后卡片切换为对应结果态且支持重置状态"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiApprovalDemo"
+  },
+  "reactSnippetPath": "components/snippets/ai-approval.react.tsx"
+}

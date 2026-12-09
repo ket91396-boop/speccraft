@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R041",
+  "slugId": "gr-layout-grid-minmax",
+  "severity": "must",
+  "category": "布局与页面减法",
+  "markdownSection": "布局与页面减法",
+  "title": "多列等宽网格统一使用 minmax(0, 1fr) 防子元素撑破",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "所有 CSS Grid 多列布局（如 2/3/4 列卡片或表单网格）必须使用 repeat(N, minmax(0, 1fr))，严禁只写 repeat(N, 1fr) 导致内部长文本、代码块或表格把网格硬生生撑出视口。",
+  "dontSummary": "卡片里放了一段长 URL 或代码块，用 1fr 的 3 列网格直接向右撑破页面宽度。",
+  "doSummary": "统一采用 minmax(0, 1fr) 并配合内部滚动或截断，任何内容长度下网格列宽严格均等。",
+  "fixPrompt": "请把所有多列 Grid 轨道定义从 1fr 替换为 minmax(0, 1fr)，防止长内容撑破布局边界。",
+  "antiExample": "卡片里放了一段长 URL 或代码块，用 1fr 的 3 列网格直接向右撑破页面宽度。"
+}

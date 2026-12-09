@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "search-bar",
+  "code": "23",
+  "title": "SearchBar 全局与列表检索框",
+  "subtitle": "参考 IBM Carbon / M3 Search：带放大镜前缀、快捷词建议下拉、历史标签与一键重置。",
+  "category": "表单录入",
+  "ruleId": "search-bar",
+  "highlights": [
+    "即时建议",
+    "历史词条",
+    "一键清空"
+  ],
+  "rules": [
+    "搜索框有输入内容时在右侧显示“×”清除按钮，点击后清空内容并保持输入焦点。",
+    "聚焦时可展开最近搜索词或热门维度建议（点击即填充并执行过滤）。",
+    "表格上方搜索框宽度建议控制在 220–280px，实时防抖过滤不强制要求点两次按钮。"
+  ],
+  "dontText": "搜索框清空按钮与加载图标重叠，或必须按回车后弹出全屏跳转页面。",
+  "createPrompt": "构建「SearchBar 全局与列表检索框」组件时请严格遵守：\n1. 搜索框有输入内容时在右侧显示“×”清除按钮，点击后清空内容并保持输入焦点。\n2. 聚焦时可展开最近搜索词或热门维度建议（点击即填充并执行过滤）。\n3. 表格上方搜索框宽度建议控制在 220–280px，实时防抖过滤不强制要求点两次按钮。",
+  "refactorPrompt": "请按「SearchBar 全局与列表检索框」规范重构现有实现：\n1. 搜索框有输入内容时在右侧显示“×”清除按钮，点击后清空内容并保持输入焦点。\n2. 聚焦时可展开最近搜索词或热门维度建议（点击即填充并执行过滤）。\n3. 表格上方搜索框宽度建议控制在 220–280px，实时防抖过滤不强制要求点两次按钮。\n禁止出现：搜索框清空按钮与加载图标重叠，或必须按回车后弹出全屏跳转页面。",
+  "verifyChecks": [
+    "支持输入即时过滤与回车触发",
+    "点击清空后列表即时恢复全量",
+    "无匹配结果时提供重置入口"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FormEntryDemos.tsx",
+    "exportName": "UnifiedSearchBarDemo"
+  },
+  "reactSnippetPath": "components/snippets/search-bar.react.tsx"
+}

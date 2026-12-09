@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R046",
+  "slugId": "gr-layout-semantic-tokens",
+  "severity": "must",
+  "category": "布局与页面减法",
+  "markdownSection": "布局与页面减法",
+  "title": "全量引用语义 CSS 变量，严禁写死亮色背景或深色文字值",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "组件与页面样式的底色、表面、边框、文字和语义状态色必须全部引用语义变量（--bg / --surface / --surface-2 / --ink / --line / --brand / --error / --ok），严禁写死 #FFFFFF / #F8FAFC / #334155，确保一键切深色、直角 Carbon 与线框风不翻车。",
+  "dontSummary": "深色模式下卡片突然亮出一块刺眼的 #FFFFFF 白底，或者深灰字印在黑底上根本看不清。",
+  "doSummary": "全站样式 100% 语义变量驱动，切到任意浅色、深色、高对比线框或直角风都自然融洽。",
+  "fixPrompt": "请扫描样式表与内联样式中的写死色值（#fff / #000 / slate hex），全部替换为系统语义 CSS 变量。",
+  "antiExample": "深色模式下卡片突然亮出一块刺眼的 #FFFFFF 白底，或者深灰字印在黑底上根本看不清。"
+}

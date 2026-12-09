@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "tag-chip",
+  "code": "06",
+  "title": "Tag 状态标签与多色胶囊",
+  "subtitle": "四语义浅底深字状态标、8 色粉彩分类胶囊、可选中 CheckableTag 与可清除筛选 Chip。",
+  "category": "通用基础",
+  "ruleId": "tag-chip",
+  "highlights": [
+    "8 色粉彩胶囊",
+    "状态脉动点",
+    "可清除 Chip"
+  ],
+  "rules": [
+    "状态标签强制“浅底 + 同色深字”并设置 white-space: nowrap; flex: none 防止窄列换行。",
+    "CRM/数据记录多分类并列展示使用低饱和 8 色粉彩胶囊（.ptag-*），避免单调灰或刺眼高饱和纯色。",
+    "可删除筛选 Chip 右侧 × 按钮点击仅清除当前条件，不影响其他已选筛选。"
+  ],
+  "dontText": "窄表格里标签文字折成两行；多分类标签全用灰色导致一眼扫视无法分辨类别。",
+  "createPrompt": "标签使用 .tag（状态）与 .ptag-*（多分类粉彩），所有胶囊强制单行不折行。",
+  "refactorPrompt": "请检查所有 .tag 与 .chip：加上禁止折行保护，多分类场景启用 8 色低饱和粉彩胶囊，状态语义保持浅底深字。",
+  "verifyChecks": [
+    "窄容器下状态标签文字不折行",
+    "点击筛选 Chip 关闭钮只移除对应单项"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/GeneralDemos.tsx",
+    "exportName": "UnifiedTagChipDemo"
+  },
+  "reactSnippetPath": "components/snippets/tag-chip.react.tsx"
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R063",
+  "slugId": "gr-form-switch-vs-checkbox",
+  "severity": "must",
+  "category": "表单与渐进展开",
+  "markdownSection": "表单与渐进展开",
+  "title": "即时生效用 Switch，需点保存才提交的表单项用 Checkbox",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "无需点击保存立即触发后台生效的开关使用 Switch；必须随底部“保存/确认”按钮一起提交才生效的配置项统一使用 Checkbox 或 Radio，严禁在弹窗表单里把 Switch 和 Checkbox 混用。",
+  "dontSummary": "弹窗表单里摆着几个 Switch，拨动后其实并不生效，必须再点最下面“保存”才提交。",
+  "doSummary": "表单内待提交选项统一使用 Checkbox / 带说明单选卡，列表页即时启停才用 Switch。",
+  "fixPrompt": "请梳理表单控件选型：把依赖表单提交才生效的选项从 Switch 改为 Checkbox/Radio，保持心智模型一致。",
+  "antiExample": "弹窗表单里摆着几个 Switch，拨动后其实并不生效，必须再点最下面“保存”才提交。"
+}

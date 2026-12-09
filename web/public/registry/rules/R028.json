@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R028",
+  "slugId": "gr-table-tag-nowrap",
+  "severity": "must",
+  "category": "表格与操作列",
+  "markdownSection": "表格与操作列",
+  "title": "表格内状态胶囊浅底深字且强制 white-space: nowrap",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "状态标签统一采用“低饱和语义浅底 + 同色深字”提高可读性，并强制设置 white-space: nowrap; flex: none，防止窄列把“待审核”挤折成两行。",
+  "dontSummary": "深色高饱和实底小方框配白字刺眼，窄列里“处理中”被折成两行变形。",
+  "doSummary": "使用语义浅底深字胶囊（如 --ok-bg / --ok），强制单行永不折行。",
+  "fixPrompt": "请检查所有状态标签胶囊：统一为“浅底 + 同色深字”，加上 white-space: nowrap 和 flex: none 防折行。",
+  "antiExample": "深色高饱和实底小方框配白字刺眼，窄列里“处理中”被折成两行变形。"
+}

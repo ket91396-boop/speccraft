@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R014",
+  "slugId": "gr-no-fake-affordance",
+  "severity": "must",
+  "category": "禁令与真实感",
+  "markdownSection": "禁令与真实感",
+  "title": "纯展示块与无交互元素严禁添加假手型与悬停位移",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "没有点击详情或跳转行为的纯展示卡片、统计角标与表格行，禁止添加 cursor: pointer、悬停上浮位移或变色反馈，避免误导用户点击后毫无反应。",
+  "dontSummary": "不可点击的说明卡片加了 pointer 光标和 hover 抬起阴影，点下去没任何动作。",
+  "doSummary": "仅可点击导航或打开详情的交互载体提供 hover 与 pointer，静态卡片保持稳定。",
+  "fixPrompt": "请检查所有卡片与列表行样式：移除无点击事件元素的 cursor: pointer 和悬停抬起效果。",
+  "antiExample": "不可点击的说明卡片加了 pointer 光标和 hover 抬起阴影，点下去没任何动作。"
+}

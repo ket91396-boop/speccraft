@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-agent-screen",
+  "code": "94",
+  "title": "Agent Screen 智能体实时视口",
+  "subtitle": "16:10 模拟桌面工作区，包含动态光标、悬停接管遮罩及 Working / Loading 状态切换。",
+  "category": "AI 原生",
+  "ruleId": "ai-agent-screen",
+  "highlights": [
+    "16:10 视口",
+    "光标示教",
+    "Working / Loading"
+  ],
+  "rules": [
+    "自主执行浏览器或桌面任务的 Agent 嵌入 16:10 固定比例视口（.ai-screen-frame），模拟独立工作沙盒窗口避免撑破布局。",
+    "Working 状态展示带标签的平滑移动 Agent 光标与当前步微指示；Loading 状态使用轻骨架屏流光占位。",
+    "悬停桌面卡片浮现半透明交互遮罩提供“接管屏幕 / 示教录制”出口，底部状态切换胶囊可直观控制视口运行态。"
+  ],
+  "dontText": "Browser/Computer-Use 类 Agent 在后台默默运行几分钟没有任何可视化视口；或强行把桌面流塞进不定高卡片撑破页面排版。",
+  "createPrompt": "设计 Agent 实时操作桌面视口（.ai-screen-frame）时固定 16:10 比例，支持 Working / Loading 状态切换与悬停接管操作栏。",
+  "refactorPrompt": "请参考 beautifului.dev #21 Agent Screen 规范为 Browser/Computer-Use Agent 补充实时视口容器：固定 16:10 比例、动态光标与接管遮罩。",
+  "verifyChecks": [
+    "切换 Working 与 Loading 状态时视口内动态光标与骨架屏正确切换",
+    "点击或悬停控制条可触发接管/示教状态提示"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiAgentScreenDemo"
+  }
+}

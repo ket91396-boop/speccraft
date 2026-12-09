@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "config-provider",
+  "code": "58",
+  "title": "ConfigProvider / XProvider 局部上下文配置",
+  "subtitle": "参考 AntD ConfigProvider & XProvider：实时切换局部预览区的尺寸密度、禁用态、语言与主题变量。",
+  "category": "数据展示",
+  "ruleId": "config-provider",
+  "highlights": [
+    "紧凑/标准/宽松",
+    "局部语言/RTL",
+    "一键禁用态"
+  ],
+  "rules": [
+    "全局上下文变更仅作用于被包裹的子容器，不得污染宿主网站全局排版与主题。",
+    "支持独立开关紧凑密度（Compact）、全表单禁用（Disabled）与中英/RTL 方向预览。"
+  ],
+  "dontText": "切换局部预览密度时直接修改 document.body 样式，导致整个外框工具栏变形。",
+  "createPrompt": "构建「ConfigProvider / XProvider 局部上下文配置」组件时请严格遵守：\n1. 全局上下文变更仅作用于被包裹的子容器，不得污染宿主网站全局排版与主题。\n2. 支持独立开关紧凑密度（Compact）、全表单禁用（Disabled）与中英/RTL 方向预览。",
+  "refactorPrompt": "请按「ConfigProvider / XProvider 局部上下文配置」规范重构现有实现：\n1. 全局上下文变更仅作用于被包裹的子容器，不得污染宿主网站全局排版与主题。\n2. 支持独立开关紧凑密度（Compact）、全表单禁用（Disabled）与中英/RTL 方向预览。\n禁止出现：切换局部预览密度时直接修改 document.body 样式，导致整个外框工具栏变形。",
+  "verifyChecks": [
+    "密度/禁用/语言切换仅影响右侧受控预览区",
+    "所有内部控件同步响应上下文状态"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/DataDisplayDemos.tsx",
+    "exportName": "UnifiedConfigProviderDemo"
+  }
+}

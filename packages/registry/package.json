@@ -1,0 +1,39 @@
+{
+  "name": "@speccraft/registry",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "SpecCraft SSOT registry compiler: styles, rules, components, templates, and multi-target token exports (W1).",
+  "keywords": ["speccraft", "design-tokens", "ui-spec", "tailwind", "w3c-tokens"],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src",
+    "dist",
+    "README.md"
+  ],
+  "main": "./src/index.mjs",
+  "homepage": "https://github.com/ket91396-boop/speccraft#readme",
+  "bugs": {
+    "url": "https://github.com/ket91396-boop/speccraft/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ket91396-boop/speccraft.git",
+    "directory": "packages/registry"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./build": "./src/build.mjs",
+    "./manifest.json": "./dist/manifest.json",
+    "./llms.txt": "./dist/llms.txt"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node test/registry.test.mjs"
+  }
+}

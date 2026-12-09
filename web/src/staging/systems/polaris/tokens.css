@@ -1,0 +1,33 @@
+/* Values observed on the official documentation page; documentation shell values are not automatically component defaults. */
+[data-stg-system="polaris"] {
+}
+
+/* Local exposed defaults. AntD picker values are documented on ant.design/components/date-picker-cn; platform emulation values are reference defaults, not a claim of exhaustive measurement. */
+[data-stg-system="polaris"] {
+  --stg-polaris-bg: #f1f1f1;
+  --stg-polaris-surface: #ffffff;
+  --stg-polaris-text: #303030;
+  --stg-polaris-line: #e3e3e3;
+  --stg-polaris-brand: #303030;
+  --stg-polaris-radius: 12px;
+}
+
+/* TOKEN FORWARDING */
+[data-stg-system="polaris"] {
+  --stg-polaris-bg: #f1f1f1;
+  --stg-polaris-surface: #fff;
+  --stg-polaris-text: #303030;
+  --stg-polaris-line: #e3e3e3;
+  --stg-polaris-brand: #303030;
+  --stg-polaris-radius: 12px;
+  --stg-polaris-muted: #616161;
+}
+[data-stg-system="polaris"] :is(.stg-polaris, [class^="stg-polaris-"], [class*=" stg-polaris-"]) {
+  --stg-polaris-bg: inherit;
+  --stg-polaris-surface: inherit;
+  --stg-polaris-text: inherit;
+  --stg-polaris-line: inherit;
+  --stg-polaris-brand: inherit;
+  --stg-polaris-radius: inherit;
+  --stg-polaris-muted: inherit;
+}

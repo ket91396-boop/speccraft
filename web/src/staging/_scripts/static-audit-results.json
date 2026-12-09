@@ -1,0 +1,20 @@
+{
+  "css": 100,
+  "tsx": 95,
+  "tokenFiles": 12,
+  "keyframes": 39,
+  "selectors": 4819,
+  "parseErrors": [],
+  "unscopedSelectors": [],
+  "tokenScopeErrors": [],
+  "keyframeErrors": [],
+  "fontFaceErrors": [],
+  "externalDependencies": [],
+  "forbiddenMarkers": [],
+  "legacyPrefixes": {
+    "neo-brutalism": [
+      "stg-neo"
+    ]
+  },
+  "passed": true
+}

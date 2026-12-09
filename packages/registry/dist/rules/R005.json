@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R005",
+  "slugId": "gr-no-dev-jargon",
+  "severity": "must",
+  "category": "禁令与真实感",
+  "markdownSection": "禁令与真实感",
+  "title": "界面严禁暴露 null / undefined / 接口错码或表字段名",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "任何页面、弹窗与提示中不得直接渲染 null、undefined、NaN、500 Internal Server Error 或 is_enabled / created_at 等后端字段键名，必须映射为人类可读文案或 —。",
+  "dontSummary": "详情字段显示“备注：null”“状态：ACTIVE_PENDING”“错误：500 ECONNREFUSED”。",
+  "doSummary": "缺省值显示 —，状态映射为可读中文枚举，报错翻译为可操作的人话提示。",
+  "fixPrompt": "请排查并拦截界面中的 null / undefined / NaN、原始错误堆栈与下划线字段名，统一映射为可读业务文案或缺省符号 —。",
+  "antiExample": "详情字段显示“备注：null”“状态：ACTIVE_PENDING”“错误：500 ECONNREFUSED”。"
+}

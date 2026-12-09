@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R099",
+  "slugId": "gr-chart-delta-precision",
+  "severity": "must",
+  "category": "图表与数据口径",
+  "markdownSection": "图表与数据口径",
+  "title": "KPI 涨跌芯片带对比基准，同看板同类指标小数位与单位统一",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "KPI 卡片涨跌幅旁必须注明对比基准（如“较上周期”）；同一看板内同类指标小数精度与单位格式必须统一（不能一张显示 98.4% 另一张显示 98.4123%）；长词、URL 详情做好换行防撑破。",
+  "dontSummary": "四张并列 KPI 卡一个保留 0 位小数、一个保留 4 位小数，涨跌箭头只写 +5% 不知跟谁比。",
+  "doSummary": "全看板统一精度（如百分比统一 1 位小数）、明确对比周期且启用 tabular-nums。",
+  "fixPrompt": "请统一看板指标精度、单位与涨跌对比周期说明，并检查详情长词折行保护（overflow-wrap: anywhere）。",
+  "antiExample": "四张并列 KPI 卡一个保留 0 位小数、一个保留 4 位小数，涨跌箭头只写 +5% 不知跟谁比。"
+}

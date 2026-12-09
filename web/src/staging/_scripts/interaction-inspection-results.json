@@ -1,0 +1,1895 @@
+[
+  {
+    "system": "antd",
+    "key": "upload",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "watermark",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "masonry",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "virtual-list",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "config-provider",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "qrcode-statistic",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "color-picker",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "time-picker",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "ai-chat",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "ai-conversations",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "ai-prompts",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "ai-thought",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "ai-command-search",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "ai-actions",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "ai-file-folder",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "ai-context-cards",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "ai-code-block",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "ai-flowchart",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "x-provider",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "accordion",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "card-list",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "descriptions",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "timeline",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "carousel",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "tree",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "image-preview",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "statistic",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "calendar",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "button",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "typography",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "icon-badge",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "tag-chip",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "divider-space",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "float-button",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "border-beam",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "breadcrumb",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "dropdown-menu",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "sidebar-nav",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "tabs-segmented",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "pagination",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "steps",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "layout-savebar",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "antd-input",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "input-number",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "select",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "cascader",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "choice-controls",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "slider-rate",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "transfer",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "tree-select",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "modal",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "drawer",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "alert",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "toast-message",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "notification",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "tooltip-popover",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [
+      {
+        "label": "悬停查看",
+        "cls": ""
+      }
+    ],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "popconfirm",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "progress",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "skeleton-spin",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "empty-result",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "form",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "date-picker",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "table",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "ai-attachments",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "ai-prompt-bar",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "tour",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "mention-tags",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "antd",
+    "key": "anchor",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "apple-hig",
+    "key": "button",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "apple-hig",
+    "key": "choice-controls",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "apple-hig",
+    "key": "form",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "apple-hig",
+    "key": "dropdown-menu",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "apple-hig",
+    "key": "accordion",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "apple-hig",
+    "key": "modal",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "apple-hig",
+    "key": "sidebar-nav",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-loading",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-thought",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-chat",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-approval",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-tool-calls",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-tasks",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-conversations",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-prompt-bar",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-recommendation",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-context-cards",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-diff-table",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "table",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "filter",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "sidebar-nav",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-command-search",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-flowchart",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-insight-cards",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-code-block",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "layout-inspector",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "selection-actions",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "beautifului",
+    "key": "ai-agent-screen",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "link",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "button",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "form",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "choice-controls",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "input-number",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "select",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": [
+      {
+        "tag": "SELECT",
+        "type": "select-one",
+        "placeholder": null
+      }
+    ]
+  },
+  {
+    "system": "carbon",
+    "key": "upload",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "search-bar",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "ai-code-block",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "accordion",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "breadcrumb",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "tabs-segmented",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "pagination",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "dropdown-menu",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "tag-chip",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "card-list",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "tree",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "sidebar-nav",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "modal",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "notification",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "progress",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "tooltip-popover",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [
+      {
+        "label": "实例帮助",
+        "cls": ""
+      }
+    ],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "ai-label",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "date-picker",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "carbon",
+    "key": "table",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "linear",
+    "key": "issue-workspace",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "button",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "choice-controls",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "tabs-segmented",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "float-button",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "extended-fab",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "fab-menu",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "slider-rate",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "tag-chip",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "m3-toolbars",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "icon-badge",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "card-list",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "m3-lists",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "carousel",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "divider-space",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "search-bar",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "dropdown-menu",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "bottom-bar",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "sidebar-nav",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "app-bars",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "tooltip-popover",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [
+      {
+        "label": "项目设置",
+        "cls": ""
+      }
+    ],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "modal",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "toast-message",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "progress",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "skeleton-spin",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "drawer",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "bottom-sheet",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "time-picker",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "form",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "date-picker",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "material3",
+    "key": "navigation-rail",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "neo-brutalism",
+    "key": "action-workspace",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "notion",
+    "key": "block-editor",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "polaris",
+    "key": "date-picker",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "polaris",
+    "key": "color-picker",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "polaris",
+    "key": "icon-badge",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "polaris",
+    "key": "form",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "polaris",
+    "key": "choice-controls",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "polaris",
+    "key": "select",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "polaris",
+    "key": "upload",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "polaris",
+    "key": "button",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "polaris",
+    "key": "alert",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "polaris",
+    "key": "empty-result",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "polaris",
+    "key": "modal",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "polaris",
+    "key": "typography",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "polaris",
+    "key": "table",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "stripe",
+    "key": "checkout-workspace",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "image-preview",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "tour",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "time-picker",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "qrcode-statistic",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "table",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "card-list",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "accordion",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "descriptions",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "comment",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "timeline",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "tree",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "empty-result",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "carousel",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "modal",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "drawer",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "alert",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "tooltip-popover",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "progress",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "watermark",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "button",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "typography",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "icon-badge",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "divider-space",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "sidebar-nav",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "tabs-segmented",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "pagination",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "steps",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "anchor",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "tdesign-input-family",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "input-number",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "select",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "cascader",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "choice-controls",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "slider-rate",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "upload",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "tree-select",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "form",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "date-picker",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "condition-builder",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "transfer",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "color-picker",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "calendar",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "tdesign",
+    "key": "notification",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "relative-time-card",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "video",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "icon-badge",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "address-phone",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "calendar",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "developer-media",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "dropdown-menu",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "divider-space",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "table",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "accordion",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "modal",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "drawer",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "alert",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "progress",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "tooltip-popover",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "button",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "form",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "choice-controls",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "select",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "kbd-action",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "ai-code-block",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "tree",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  },
+  {
+    "system": "vercel-geist",
+    "key": "deployment-workspace",
+    "root": true,
+    "nestedButtons": [],
+    "unwiredButtons": [],
+    "invalidLabels": []
+  }
+]

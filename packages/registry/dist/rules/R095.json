@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R095",
+  "slugId": "gr-chart-hover-crosshair",
+  "severity": "recommended",
+  "category": "图表与数据口径",
+  "markdownSection": "图表与数据口径",
+  "title": "柱状图悬停高亮柱体，折线图展示垂直准线与聚焦圆点",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "鼠标悬停图表时必须给予明确的视觉锚定反馈：柱状图当前柱体轻高亮、其余略微降噪；折线与面积图渲染垂直准线（crosshair）与数据聚焦圆点，让人一眼看清 Tooltip 对应哪一根柱或哪一个点。",
+  "dontSummary": "折线图鼠标划过去黑框乱跳，但线上没有准线也没有点，不知道当前对应哪个拐点。",
+  "doSummary": "悬停柱体即时提亮，折线图跟随呈现垂直准线与当前聚焦数据点。",
+  "fixPrompt": "请为图表补全悬停视觉锚定：柱状图高亮当前柱子，折线/面积图显示垂直准线与聚焦圆点。",
+  "antiExample": "折线图鼠标划过去黑框乱跳，但线上没有准线也没有点，不知道当前对应哪个拐点。"
+}

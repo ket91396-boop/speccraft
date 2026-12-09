@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R044",
+  "slugId": "gr-layout-inline-meta-gap",
+  "severity": "must",
+  "category": "布局与页面减法",
+  "markdownSection": "布局与页面减法",
+  "title": "相邻行内元信息必须设 gap 或分隔符，严禁文字贴死粘连",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "同一行或换行排列的多个元信息单元（时间戳 + 告警数、来源库 + 指标值、标签 + 说明）必须通过 inline-flex 的 gap（>= 6px）或 · / 分隔点清晰隔开，严禁依赖源码空格导致渲染后时间与数字粘连成“10:40:1234 次超时”。",
+  "dontSummary": "日志时间与统计文字挨着写，界面上连成“10:40:1234 次超时”，根本分不清时间到哪位结束。",
+  "doSummary": "用 flex-wrap + column-gap 与圆点分隔，每个字段边界独立清晰、折行也保留呼吸感。",
+  "fixPrompt": "请检查所有卡片摘要、元信息行与副标题拼装区：将并排文本改为带 gap 与显式分隔符的结构化节点，杜绝时间、数值与标签之间粘连无间距。",
+  "antiExample": "日志时间与统计文字挨着写，界面上连成“10:40:1234 次超时”，根本分不清时间到哪位结束。"
+}

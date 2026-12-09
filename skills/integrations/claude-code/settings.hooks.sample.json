@@ -1,0 +1,25 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"const fs=require('fs'),cp=require('child_process');const inp=JSON.parse(fs.readFileSync(0,'utf8'));const p=inp.tool_input?.file_path||'';if(!/\\.(html|css|jsx|tsx)$/i.test(p)||p.includes('/dist/'))process.exit(0);const cli=fs.existsSync('packages/cli/bin/speccraft.js')?'node packages/cli/bin/speccraft.js':'speccraft';const r=cp.spawnSync(cli,['audit',p,'--static-only','--fix-prompt'],{shell:true,encoding:'utf8'});if(r.status===1){process.stderr.write(r.stdout||r.stderr||'SpecCraft static audit failed\\n');process.exit(2);}\""
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node -e \"const fs=require('fs'),cp=require('child_process');if(!fs.existsSync('speccraft.config.json'))process.exit(0);const cfg=JSON.parse(fs.readFileSync('speccraft.config.json','utf8'));const cli=fs.existsSync('packages/cli/bin/speccraft.js')?'node packages/cli/bin/speccraft.js':'speccraft';const target=cfg.target==='html'?(cfg.build?.entryDir||'src')+'/index.html':(cfg.build?.entryDir||'src');const mode=cfg.target==='html'?'--runtime':'--static-only';const r=cp.spawnSync(cli,['audit',target,mode,'--fix-prompt'],{shell:true,encoding:'utf8'});if(r.status===1){process.stderr.write(r.stdout||r.stderr||'SpecCraft final audit blocked completion\\n');process.exit(2);}\""
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R007",
+  "slugId": "gr-no-dead-buttons",
+  "severity": "must",
+  "category": "禁令与真实感",
+  "markdownSection": "禁令与真实感",
+  "title": "禁止保留“敬请期待 / TODO”死按钮或空壳入口",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "界面上可见的每个按钮、菜单项、标签页与卡片入口都必须有真实可执行的交互闭环；尚未实现的功能不得摆出假按钮或点击只弹出“敬请期待”。",
+  "dontSummary": "页面放了 5 个功能入口按钮，点开 2 个只弹“功能开发中，敬请期待”。",
+  "doSummary": "只呈现已真实落地的可操作入口，所有可见按钮点击都有明确反馈与结果。",
+  "fixPrompt": "请逐一检查页面中的所有按钮与入口，清理无实际行为的 TODO 空壳入口或补全其真实交互闭环。",
+  "antiExample": "页面放了 5 个功能入口按钮，点开 2 个只弹“功能开发中，敬请期待”。"
+}

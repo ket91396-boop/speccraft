@@ -1,0 +1,37 @@
+{
+  "name": "@speccraft/devbar",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "SpecCraft embeddable toggleable review DevBar with live 15-style switching and audit viewer (W5).",
+  "keywords": ["speccraft", "devbar", "shadow-dom", "theme-switcher"],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "src",
+    "dist",
+    "README.md"
+  ],
+  "main": "./src/index.mjs",
+  "homepage": "https://github.com/ket91396-boop/speccraft#readme",
+  "bugs": {
+    "url": "https://github.com/ket91396-boop/speccraft/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ket91396-boop/speccraft.git",
+    "directory": "packages/devbar"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./dist/sc-devbar.js": "./dist/sc-devbar.js"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node test/devbar.test.mjs"
+  }
+}

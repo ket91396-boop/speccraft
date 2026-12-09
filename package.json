@@ -1,0 +1,21 @@
+{
+  "name": "speccraft-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SpecCraft monorepo root (packages/* only; web/ remains an isolated standalone app).",
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "verify:contracts": "node contracts/validate-contracts.mjs",
+    "verify:skills": "node skills/validate-skills.mjs",
+    "release:dry-run": "node scripts/release.mjs --dry-run",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  }
+}

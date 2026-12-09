@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-command-search",
+  "code": "88",
+  "title": "Search 紧凑指令搜索面板",
+  "subtitle": "支持实时过滤、键盘 ↑/↓ 联动高亮与无结果空态的紧凑 Agent 指令检索器。",
+  "category": "AI 原生",
+  "ruleId": "ai-command-search",
+  "highlights": [
+    "实时过滤",
+    "键盘导航",
+    "零匹配空态"
+  ],
+  "rules": [
+    "AI 快捷指令检索面板保持紧凑宽度（≤360px），顶部输入框自带清除出口并支持全局快捷键提示。",
+    "列表项支持鼠标悬停与键盘 ↑/↓ 方向键共用同一活跃高亮态，按 Enter 立即触发当前指令动作。",
+    "输入无匹配关键词时，必须呈现明确的“未找到相关指令”空态与一键重置搜索框按钮。"
+  ],
+  "dontText": "Agent 指令搜索面板做得像超宽全页列表，既不支持 ↑/↓ 方向键切换高亮，输入无匹配词时也只剩一片尴尬空白。",
+  "createPrompt": "构建 AI 快捷指令搜索浮层时支持实时高亮、↑/↓/Enter 键盘导航与零匹配清空出口。",
+  "refactorPrompt": "请参考 beautifului.dev #15 Search 规范优化 Agent 指令面板：收紧宽度、统一键盘/鼠标选中高亮并补齐无结果空态。",
+  "verifyChecks": [
+    "输入关键词实时过滤列表并支持方向键上下移动高亮",
+    "输入不匹配字符时正确显示空态与清空按钮"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiCommandSearchDemo"
+  }
+}

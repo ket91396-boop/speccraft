@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R073",
+  "slugId": "gr-overlay-custom-select",
+  "severity": "must",
+  "category": "浮层与键盘交互",
+  "markdownSection": "浮层与键盘交互",
+  "title": "禁用原生 alert/confirm/prompt 与原生下拉弹框",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "全站严禁调用 window.alert / confirm / prompt 浏览器阻塞弹框，也禁止弹出外观割裂的系统原生 <select> 下拉框；一律使用与系统设计体系一致的自绘弹窗与 CustomSelect 组件。",
+  "dontSummary": "在精雕浅色系统里点删除突然弹出浏览器丑陋的灰白原生 confirm 对话框。",
+  "doSummary": "所有确认走体系内居中二次确认框，所有下拉走自绘 CustomSelect 菜单。",
+  "fixPrompt": "请扫描并替换项目中所有的 window.alert / confirm / prompt 及原生 <select> 弹框，统一接入设计体系自绘浮层。",
+  "antiExample": "在精雕浅色系统里点删除突然弹出浏览器丑陋的灰白原生 confirm 对话框。"
+}

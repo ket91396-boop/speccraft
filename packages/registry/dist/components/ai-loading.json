@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-loading",
+  "code": "83",
+  "title": "Loading State 像素点阵与流光计时",
+  "subtitle": "3×3 像素矩阵动画（Drive/Dots/Orbit/Surfer）、流光状态文案与等宽实时耗时。",
+  "category": "AI 原生",
+  "ruleId": "ai-loading",
+  "highlights": [
+    "4 种点阵模式",
+    "Shimmer 文案",
+    "tabular-nums 计时"
+  ],
+  "rules": [
+    "Agent 长时间工具调用或模型推理期间，使用 3×3 像素点阵微动画配流光状态文案（.ai-shimmer），替代单调的大号居中转圈。",
+    "状态标签旁始终附带等宽实时耗时（font-variant-numeric: tabular-nums），避免秒数跳动造成横向抖动。",
+    "组件卸载时必须清理定时器，并提供平滑暂停或模式切换（Drive / Dots / Orbit / Surfer）便于状态辨识。"
+  ],
+  "dontText": "等待 20 秒以上只放一个死板的大转圈和静态「加载中…」，用户分不清是否卡死，计时数字未开启 tabular-nums 导致每秒横向抖动。",
+  "createPrompt": "实现 AI 等待加载态组件（Loading State）时使用 .ai-pixel-grid 与 .ai-shimmer，并提供实时等宽计时展示。",
+  "refactorPrompt": "请参考 beautifului.dev #01 规范重构 AI 加载等待态：采用 3×3 像素点阵动画配流光文本与 tabular-nums 实时计时器，消除大转圈与数值抖动。",
+  "verifyChecks": [
+    "支持在 Drive / Dots / Orbit / Surfer 四种点阵动画间切换",
+    "计时数字始终等宽对齐且支持暂停与归零"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiLoadingDemo"
+  }
+}

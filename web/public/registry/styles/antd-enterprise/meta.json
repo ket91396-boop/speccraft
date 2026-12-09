@@ -1,0 +1,150 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "antd-enterprise",
+  "name": "蚂蚁企业 · Ant Design + X",
+  "badge": "Ant Design",
+  "sourceType": "derived-preset",
+  "baseFolder": "浅色悬浮-青绿",
+  "componentsCssKey": "crafted-studio",
+  "stagingSystemId": "antd",
+  "isDark": false,
+  "hasWireframeExtras": false,
+  "tagline": "Ant Design 5.x + AntD X 企业级标准：6px 标准圆角、#1677FF 蚂蚁蓝主色、清晰必填星号表单与双栏联动日历。",
+  "defaultAccentId": "antd-blue",
+  "accents": [
+    {
+      "id": "antd-blue",
+      "name": "蚂蚁蓝 #1677FF",
+      "isDefault": true,
+      "brand": "#1677FF",
+      "brandD": "#0958D9",
+      "brand2": "#4096FF",
+      "brandBg": "#E6F4FF",
+      "brandLine": "#91CAFF",
+      "brandRing": "rgba(22,119,255,.16)"
+    },
+    {
+      "id": "antd-cyan",
+      "name": "极客青 #13C2C2",
+      "isDefault": false,
+      "brand": "#13C2C2",
+      "brandD": "#08979C",
+      "brand2": "#36CFC9",
+      "brandBg": "#E6FFFB",
+      "brandLine": "#87E8DE",
+      "brandRing": "rgba(19,194,194,.16)"
+    }
+  ],
+  "accentOverrideFiles": {
+    "antd-cyan": "styles/antd-enterprise/accents/antd-cyan.css"
+  },
+  "previewPalette": {
+    "bg": "#F5F5F5",
+    "sideBg": "#FFFFFF",
+    "panelBg": "#FFFFFF",
+    "surface": "#FFFFFF",
+    "brand": "#1677FF",
+    "ink": "#1F1F1F",
+    "line": "#D9D9D9",
+    "radius": "6px"
+  },
+  "nativeSignature": {
+    "tableLabel": "AntD Table / EditableProTable · 行内编辑 + 固定列 + 密度切换",
+    "formLabel": "AntD Form.Item · 必填红星 + 水平/垂直切换 + 错误提示",
+    "interactionNote": "规范严谨的企业级 B 端标准：双月联动 RangePicker、Bubble/ThoughtChain 对话流与完整 68 项大厂组件"
+  },
+  "fonts": {
+    "sans": "PingFang SC",
+    "fallback": "Microsoft YaHei",
+    "mono": "JetBrains Mono"
+  },
+  "spacingSpec": {
+    "baseUnit": "4px",
+    "borderRadius": "6px · 8px",
+    "controlHeight": "32px / lg 40px",
+    "shadowStrategy": "极轻底部扩散投影 + 1px #D9D9D9 边界"
+  },
+  "personality": {
+    "tone": "自然 · 确定 · 意义感",
+    "energy": "稳重高效 · 规范严谨",
+    "target": "中后台系统 / AntD X 应用"
+  },
+  "suitableFor": [
+    "复杂后台管理系统、金融/政务/SaaS 控制台、AntD X AI 对话应用"
+  ],
+  "notSuitableFor": [
+    "重创意营销着陆页或拟物游戏界面"
+  ],
+  "forbidden": [
+    "不要过度叠加彩色渐变阴影",
+    "校验文案必须紧贴字段下方留出 22px 稳定高度"
+  ],
+  "coreTokens": [
+    {
+      "label": "Color Primary",
+      "variable": "--brand",
+      "hex": "#1677FF"
+    },
+    {
+      "label": "Layout Bg",
+      "variable": "--bg",
+      "hex": "#F5F5F5"
+    },
+    {
+      "label": "Container Surface",
+      "variable": "--surface",
+      "hex": "#FFFFFF"
+    },
+    {
+      "label": "Border Base",
+      "variable": "--line",
+      "hex": "#E6E8EB"
+    }
+  ],
+  "swatches": [
+    {
+      "name": "蚂蚁蓝",
+      "variable": "--brand",
+      "hex": "#1677FF",
+      "usage": "主按钮与激活控件",
+      "group": "品牌与主题"
+    },
+    {
+      "name": "浅蓝高亮底",
+      "variable": "--brand-bg",
+      "hex": "#E6F4FF",
+      "usage": "选中行与胶囊底",
+      "group": "品牌与主题"
+    },
+    {
+      "name": "中性灰底",
+      "variable": "--bg",
+      "hex": "#F5F5F5",
+      "usage": "工作区背景",
+      "group": "表面与线条"
+    },
+    {
+      "name": "主文字",
+      "variable": "--ink",
+      "hex": "#1F1F1F",
+      "usage": "88% 不透明度墨黑",
+      "group": "文字层级"
+    },
+    {
+      "name": "成功绿",
+      "variable": "--ok",
+      "hex": "#52C41A",
+      "usage": "完成态语义",
+      "group": "语义状态"
+    }
+  ],
+  "initPrompt": "请严格遵循 Ant Design 5.x + Ant Design X 规范：#1677FF 蚂蚁蓝主色、6px 标准圆角、带必填星号 Form.Item 及双栏联动 RangePicker。",
+  "paths": {
+    "metaJson": "styles/antd-enterprise/meta.json",
+    "tokensCss": "styles/antd-enterprise/tokens.css",
+    "componentsCss": "styles/antd-enterprise/components.css",
+    "tailwindV4Css": "exports/antd-enterprise/tailwind-v4.css",
+    "tokensJson": "exports/antd-enterprise/tokens.json",
+    "cssVarsCss": "exports/antd-enterprise/css-vars.css"
+  }
+}

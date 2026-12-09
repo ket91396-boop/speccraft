@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-recommendation",
+  "code": "85",
+  "title": "Recommendation Card 置信度建议卡",
+  "subtitle": "内联实体徽章、分段置信度刻度条、可展开备选方案（Alternatives）与采纳动作。",
+  "category": "AI 原生",
+  "ruleId": "ai-recommendation",
+  "highlights": [
+    "置信度刻度",
+    "备选方案",
+    "一键采纳"
+  ],
+  "rules": [
+    "当 AI 主动提出决策建议时，卡片标题允许内联单字母实体徽章（如 C 供应商），并明确告知建议缘由。",
+    "通过分段式置信度刻度条（.ai-conf-seg）直观传递模型把握度（High / Medium），避免只写枯燥百分比数字。",
+    "主动作提供明确的“Accept 采纳”胶囊按钮，次出口提供可原地展开的“Alternatives 备选方案”切换器。"
+  ],
+  "dontText": "Agent 直接弹出生硬模态框逼用户点确认，既没有标注建议把握度（置信度），也找不到备选方案。",
+  "createPrompt": "设计 AI 主动建议卡时使用分段置信度条（.ai-conf-seg）并搭配可展开 Alternatives 面板与主采纳按钮。",
+  "refactorPrompt": "请参考 beautifului.dev #09 Recommendation Card 规范改造 AI 主动建议弹窗：增加实体徽章、分段置信度刻度与原地展开的备选方案切换。",
+  "verifyChecks": [
+    "点击 Alternatives 可原地展开并替换选中的备选方案",
+    "点击 Accept 后卡片进入已采纳确认态"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiRecommendationDemo"
+  }
+}

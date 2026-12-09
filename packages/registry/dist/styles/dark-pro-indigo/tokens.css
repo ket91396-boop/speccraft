@@ -1,0 +1,38 @@
+/* ============================================================
+   风格：深色专业-靛紫 · 设计变量 tokens.css
+   用法：先引入本文件，再引入同目录 components.css。
+   要点：深色底 + 逐级提亮的面板（bg < panel < surface），靠"亮度台阶"分层而不是阴影；
+        状态色浅底全部改为半透明，深字改为提亮色，保证在深底上可读。
+   ============================================================ */
+:root{
+  color-scheme:dark;
+  /* 底色与面板：越"上层"越亮 */
+  --bg:#0A0D14;--panel:#10141D;--surface:#161B26;--surface-2:#1A202C;
+  --line:#252C3A;--line-2:#1E2431;--line-h:#363F52;--line-soft:rgba(255,255,255,.06);
+  --fill:#212836;--hover:#1D2330;--tint:rgba(255,255,255,.05);--tint-2:rgba(255,255,255,.09);
+  --glass:rgba(16,20,29,.82);--glass-2:rgba(22,27,38,.7);--scrim:rgba(0,0,0,.55);--tip-bg:#2A3242;
+  /* 文字 */
+  --ink:#E7EAF0;--ink-2:#A9B1C1;--ink-3:#747E92;--ink-4:#596276;
+  /* 主色：靛紫（深色下 brand-d 用作"浅底上的文字"，所以比主色更亮） */
+  --brand:#7C7FFF;--brand-d:#A9ABFF;--brand-2:#A78BFA;--brand-bg:rgba(124,127,255,.14);--brand-line:rgba(124,127,255,.38);
+  --brand-ring:rgba(124,127,255,.28);--brand-sel:rgba(124,127,255,.35);--brand-on-dark:#B4B6FF;
+  --btn-primary-bg:linear-gradient(180deg,#8B8EFF,#6A6DF2);--btn-primary-bg-h:linear-gradient(180deg,#9598FF,#7376F5);
+  --btn-primary-line:#6366F1;--btn-primary-sh:rgba(99,102,241,.45);
+  /* 氛围 */
+  --bg-glow-1:#1B1B45;--bg-glow-2:#0F2A3A;--ai-line:rgba(124,127,255,.28);--ai-a:rgba(124,127,255,.10);--ai-b:rgba(56,189,248,.06);
+  /* 状态色：半透明浅底 + 提亮文字 */
+  --fatal:#C084FC;--error:#F87171;--warn:#FBBF24;--info:#60A5FA;--debug:#747E92;
+  --fatal-bg:rgba(192,132,252,.16);--error-bg:rgba(248,113,113,.14);--warn-bg:rgba(251,191,36,.14);--info-bg:rgba(96,165,250,.14);--debug-bg:rgba(255,255,255,.06);
+  --ok:#34D399;--ok-bg:rgba(52,211,153,.14);
+  --error-ink:#FCA5A5;--error-line:rgba(248,113,113,.4);--warn-ink:#FCD34D;--warn-line:rgba(251,191,36,.4);--ok-line:rgba(52,211,153,.4);
+  --incident-a:rgba(248,113,113,.16);--incident-b:rgba(248,113,113,.04);--incident-line:rgba(248,113,113,.35);--mark:rgba(250,204,21,.38);
+  /* 数字大屏 */
+  --bs-bg:#05060C;--bs-glow-1:#1E1B4B;--bs-glow-2:#0C2F44;--bs-title-1:#B4B6FF;--bs-title-2:#7DD3FC;
+  --bs-line:rgba(180,182,255,.18);--bs-orb:#7C7FFF55;--bs-glow-text:rgba(124,127,255,.55);--bs-h3:#C7C8FF;
+  /* 字体与阴影：深色下阴影更重、更短 */
+  --mono:"JetBrains Mono","SF Mono",ui-monospace,Menlo,Consolas,monospace;
+  --sans:"PingFang SC","HarmonyOS Sans SC","Microsoft YaHei",-apple-system,"Segoe UI",sans-serif;
+  --sh-sm:0 1px 2px rgba(0,0,0,.35);
+  --sh-card:0 1px 2px rgba(0,0,0,.3),0 0 0 1px rgba(255,255,255,.02);
+  --shadow-lg:0 24px 64px rgba(0,0,0,.6),0 4px 14px rgba(0,0,0,.4);
+}

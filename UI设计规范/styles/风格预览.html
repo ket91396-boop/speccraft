@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>原型风格预览</title>
+<!-- 风格切换只换这两份 css；所有风格类名一致 -->
+<link id="css-tokens" rel="stylesheet" href="浅色悬浮-青绿/tokens.css">
+<link id="css-comp" rel="stylesheet" href="浅色悬浮-青绿/components.css">
+<style>
+  /* 预览页自身的小件（不属于任何风格） */
+  .switcher{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:45;display:flex;gap:4px;padding:5px;border-radius:14px;background:rgba(20,22,28,.88);backdrop-filter:blur(10px);box-shadow:0 10px 30px rgba(0,0,0,.25);font:12.5px/1 "PingFang SC",sans-serif;max-width:calc(100vw - 24px);overflow-x:auto}
+  .switcher button{height:30px;padding:0 12px;border-radius:9px;color:#C9CED8;background:none;border:0;cursor:pointer;white-space:nowrap}
+  .switcher button:hover{color:#fff;background:rgba(255,255,255,.08)}
+  .switcher button.on{background:#fff;color:#111;font-weight:600}
+  .switcher i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:0}
+  body:not([data-style="低保真线框-灰阶"]) .wf-only{display:none}
+  .demo-bars{height:180px}
+  .ph-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+  <symbol id="cart" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .8h9.7a1 1 0 0 0 1-.8L21 7H6"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="4"/><path d="M2 21a7 7 0 0 1 14 0M16 3.5a4 4 0 0 1 0 9M22 21a6 6 0 0 0-4-5.6"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="m8 10 4 4 4-4"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
+  <symbol id="box" viewBox="0 0 24 24"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol>
+  <symbol id="money" viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></symbol>
+  <symbol id="alert" viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/></symbol>
+</svg>
+
+<div class="app">
+  <aside class="side">
+    <div class="brand">
+      <div class="logo"><svg viewBox="0 0 34 34"><rect width="34" height="34" rx="10" style="fill:var(--brand)"/><path d="M10 22l5-10 4 7 2-3 3 6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+      <div class="bn"><b>云枢运营平台</b><small>原型风格预览</small></div>
+    </div>
+    <button class="env"><span class="dot"></span><div><small>当前环境</small><b>生产环境</b></div><svg class="i"><use href="#chev"/></svg></button>
+    <nav class="nav">
+      <div class="grp">工作台</div>
+      <a class="on"><svg class="i"><use href="#home"/></svg>运营概览</a>
+      <a><svg class="i"><use href="#chart"/></svg>数据分析<span class="cnt">12</span></a>
+      <a><svg class="i"><use href="#cart"/></svg>订单管理<span class="count">3</span></a>
+      <a><svg class="i"><use href="#users"/></svg>用户管理</a>
+      <div class="grp">配置</div>
+      <a><svg class="i"><use href="#shield"/></svg>权限与角色</a>
+      <a><svg class="i"><use href="#gear"/></svg>系统设置</a>
+    </nav>
+    <div class="grow"></div>
+    <div class="side-foot">
+      <div class="usage"><div class="t"><b>存储用量</b>62%<em>6.2 / 10 TB</em></div><div class="bar"><i></i></div><p>预计 18 天后达到上限</p></div>
+      <button class="me"><span class="avatar">王</span><div class="who"><b>王产品</b><small>产品经理</small></div><svg class="i"><use href="#chev"/></svg></button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="top">
+      <h1>运营概览</h1><span class="sub">数据每 5 分钟刷新</span>
+      <span class="sp"></span>
+      <span class="sync"><i></i>实时同步</span>
+      <button class="iconbtn" title="通知"><svg class="i"><use href="#bell"/></svg><span class="pip"></span></button>
+      <button class="btn" onclick="openDrawer()">打开抽屉</button>
+      <button class="btn primary" onclick="openModal()"><svg class="i"><use href="#plus"/></svg>新建活动</button>
+    </header>
+    <nav class="tabbar"><button class="on">总览</button><button>趋势分析<span class="n">4</span></button><button>明细数据</button><button>告警记录</button></nav>
+
+    <section class="view on">
+      <div class="banner-guide">
+        <svg class="i" style="width:20px;height:20px;color:var(--brand)"><use href="#spark"/></svg>
+        <div class="grow"><b>新功能：智能经营周报</b><div class="muted">每周一自动汇总关键指标变化与异常原因，可一键分享给团队。</div></div>
+        <button class="btn sm">稍后</button><button class="btn sm primary">立即体验</button>
+      </div>
+
+      <div class="kpis">
+        <div class="card kpi" style="--tb:var(--brand-bg);--tc:var(--brand)"><div class="h"><span class="tile"><svg class="i"><use href="#money"/></svg></span>今日成交额</div><div class="v">128.6<small>万元</small></div><div class="d"><span class="dl good">▲ 12.4%</span>较昨日</div><svg class="spark" viewBox="0 0 100 34" preserveAspectRatio="none"><path d="M0 26 L12 22 L24 24 L36 16 L48 18 L60 10 L72 13 L84 6 L100 8 L100 34 L0 34Z" style="fill:var(--brand);opacity:.1"/><path d="M0 26 L12 22 L24 24 L36 16 L48 18 L60 10 L72 13 L84 6 L100 8" fill="none" style="stroke:var(--brand)" stroke-width="1.6"/></svg></div>
+        <div class="card kpi" style="--tb:var(--info-bg);--tc:var(--info)"><div class="h"><span class="tile"><svg class="i"><use href="#cart"/></svg></span>订单数</div><div class="v">3,482<small>单</small></div><div class="d"><span class="dl good">▲ 6.1%</span>较昨日</div><svg class="spark" viewBox="0 0 100 34" preserveAspectRatio="none"><path d="M0 20 L14 24 L28 18 L42 20 L56 14 L70 16 L84 11 L100 12" fill="none" style="stroke:var(--info)" stroke-width="1.6"/></svg></div>
+        <div class="card kpi" style="--tb:var(--warn-bg);--tc:var(--warn-ink)"><div class="h"><span class="tile"><svg class="i"><use href="#box"/></svg></span>待发货</div><div class="v warn">216<small>单</small></div><div class="d"><span class="dl flat">— 0.0%</span>与昨日持平</div><svg class="spark" viewBox="0 0 100 34" preserveAspectRatio="none"><path d="M0 17 L20 18 L40 16 L60 18 L80 17 L100 17" fill="none" style="stroke:var(--warn)" stroke-width="1.6"/></svg></div>
+        <div class="card kpi" style="--tb:var(--error-bg);--tc:var(--error)"><div class="h"><span class="tile"><svg class="i"><use href="#alert"/></svg></span>售后异常</div><div class="v bad">18<small>件</small></div><div class="d"><span class="dl bad">▲ 3 件</span>需优先处理</div><svg class="spark" viewBox="0 0 100 34" preserveAspectRatio="none"><path d="M0 28 L16 26 L32 27 L48 22 L64 20 L80 12 L100 6" fill="none" style="stroke:var(--error)" stroke-width="1.6"/></svg></div>
+      </div>
+
+      <div class="grid g-21 mb16">
+        <div class="card">
+          <div class="card-h"><h3>近 14 日成交趋势</h3><span class="grow"></span><div class="seg"><button class="on">按日</button><button>按周</button><button>按月</button></div></div>
+          <div class="card-b">
+            <div class="bc demo-bars" id="bars"></div>
+            <div class="axis"><span>11-20</span><span>11-23</span><span>11-26</span><span>11-29</span><span>12-03</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-h"><h3>渠道占比</h3></div>
+          <div class="card-b row-b">
+            <div class="donut" style="width:132px;height:132px">
+              <svg viewBox="0 0 42 42"><circle cx="21" cy="21" r="15.915" fill="none" style="stroke:var(--fill)" stroke-width="4"/>
+                <circle cx="21" cy="21" r="15.915" fill="none" style="stroke:var(--brand)" stroke-width="4" stroke-dasharray="46 54" stroke-dashoffset="25"/>
+                <circle cx="21" cy="21" r="15.915" fill="none" style="stroke:var(--info)" stroke-width="4" stroke-dasharray="26 74" stroke-dashoffset="79"/>
+                <circle cx="21" cy="21" r="15.915" fill="none" style="stroke:var(--warn)" stroke-width="4" stroke-dasharray="18 82" stroke-dashoffset="53"/>
+                <circle cx="21" cy="21" r="15.915" fill="none" style="stroke:var(--ink-4,var(--ink-3))" stroke-width="4" stroke-dasharray="10 90" stroke-dashoffset="35"/></svg>
+              <div class="dc">3,482<small>总订单</small></div>
+            </div>
+            <div class="legend grow">
+              <span><i style="background:var(--brand)"></i>小程序<b>46%</b></span>
+              <span><i style="background:var(--info)"></i>App<b>26%</b></span>
+              <span><i style="background:var(--warn)"></i>H5<b>18%</b></span>
+              <span><i style="background:var(--ink-4,var(--ink-3))"></i>其他<b>10%</b></span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card mb16">
+        <div class="card-h">
+          <h3>活动列表</h3><span class="tag">共 4 条</span><span class="grow"></span>
+          <div class="search-in"><svg class="i"><use href="#search"/></svg><input class="input" placeholder="搜索活动名称 / 负责人"></div>
+          <button class="select sm" style="width:120px;text-align:left">全部状态</button>
+          <button class="btn sm">导出</button>
+        </div>
+        <div class="card-b" style="padding-left:0;padding-right:0;padding-bottom:4px">
+          <table class="tbl">
+            <thead><tr><th>活动名称</th><th>状态</th><th>渠道</th><th>完成度</th><th>负责人</th><th class="table-actions-head">操作</th></tr></thead>
+            <tbody>
+              <tr><td><button class="table-main-name">双十二品类日</button><div class="muted" style="font-size:12px">ACT-20261212</div></td><td><span class="tag ok"><i class="d"></i>进行中</span></td><td>小程序 / App</td><td><span class="pbar"><i style="width:72%;background:var(--brand)"></i></span> <span class="mono muted">72%</span></td><td>李运营</td><td class="table-actions-cell"><div class="table-row-actions"><button class="tra-action tra-primary">编辑</button><button class="tra-action tra-secondary">复制</button><button class="tra-more">⋯</button></div></td></tr>
+              <tr><td><button class="table-main-name">新人首单立减</button><div class="muted" style="font-size:12px">ACT-20261201</div></td><td><span class="tag brand"><i class="d"></i>待审核</span></td><td>全渠道</td><td><span class="pbar"><i style="width:30%;background:var(--info)"></i></span> <span class="mono muted">30%</span></td><td>赵市场</td><td class="table-actions-cell"><div class="table-row-actions"><button class="tra-action tra-primary">审核</button><button class="tra-action tra-secondary">复制</button><button class="tra-more">⋯</button></div></td></tr>
+              <tr><td><button class="table-main-name">会员日积分翻倍</button><div class="muted" style="font-size:12px">ACT-20261118</div></td><td><span class="tag warn pulse"><i class="d"></i>库存预警</span></td><td>App</td><td><span class="pbar"><i style="width:88%;background:var(--warn)"></i></span> <span class="mono muted">88%</span></td><td>孙会员</td><td class="table-actions-cell"><div class="table-row-actions"><button class="tra-action tra-primary">补货</button><button class="tra-action tra-secondary">复制</button><button class="tra-more">⋯</button></div></td></tr>
+              <tr><td><button class="table-main-name">秋季清仓</button><div class="muted" style="font-size:12px">ACT-20261020</div></td><td><span class="tag err"><i class="d"></i>已终止</span></td><td>H5</td><td><span class="pbar"><i style="width:100%;background:var(--ink-4,var(--ink-3))"></i></span> <span class="mono muted">100%</span></td><td>周商品</td><td class="table-actions-cell"><div class="table-row-actions"><button class="tra-action tra-primary">复盘</button><button class="tra-action tra-secondary">复制</button><button class="tra-more">⋯</button></div></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="grid g-2 mb16">
+        <div class="card">
+          <div class="card-h"><h3>表单控件</h3></div>
+          <div class="card-b">
+            <div class="stepper"><div class="s done"><i>1</i>基础信息</div><span class="ln"></span><div class="s on"><i>2</i>规则配置</div><span class="ln"></span><div class="s"><i>3</i>确认发布</div></div>
+            <div class="formgrid">
+              <div class="field"><label>活动名称</label><input class="input" value="双十二品类日"></div>
+              <div class="field"><label>适用渠道</label><button class="select open" style="text-align:left">小程序、App</button></div>
+            </div>
+            <div class="field"><label>优惠方式</label>
+              <div class="opts c2">
+                <label class="opt"><input type="radio" name="o" checked><div><b>满减</b><span>满 200 减 30，可叠加</span></div></label>
+                <label class="opt"><input type="radio" name="o"><div><b>折扣</b><span>指定商品 8.5 折</span></div></label>
+              </div>
+            </div>
+            <div class="field"><label>人群</label><div class="chk-list"><label class="chk"><input type="checkbox" checked>新用户</label><label class="chk"><input type="checkbox" checked>沉睡用户</label><label class="chk"><input type="checkbox">高价值会员</label></div></div>
+            <div class="row"><span class="switch on"></span>活动开始前 1 小时推送提醒<span class="grow"></span><span class="hint">可在发布后修改</span></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-h"><h3>按钮 · 标签 · 提示</h3></div>
+          <div class="card-b">
+            <div class="ph-row mb16"><button class="btn primary">主按钮</button><button class="btn">次按钮</button><button class="btn ghost">文字按钮</button><button class="btn on">选中态</button><button class="btn danger">删除</button><button class="btn danger solid">确认删除</button></div>
+            <div class="ph-row mb16"><span class="tag ok"><i class="d"></i>正常</span><span class="tag warn"><i class="d"></i>警告</span><span class="tag err"><i class="d"></i>异常</span><span class="tag brand">主色标签</span><span class="tag">默认</span><span class="lv FATAL">FATAL</span><span class="lv ERROR">ERROR</span><span class="lv WARN">WARN</span><span class="lv INFO">INFO</span></div>
+            <div class="ph-row mb16"><span class="chip on">本周</span><span class="chip">本月</span><span class="chip">自定义</span><span class="chip q">channel = 小程序 <button>×</button></span><kbd>⌘ K</kbd></div>
+            <div class="incident"><span class="ic"><svg class="i"><use href="#alert"/></svg></span><div class="tx"><b>支付回调成功率下降至 92.1%</b><span>影响 3 个渠道，持续 12 分钟</span></div><button class="btn sm">查看</button></div>
+            <div class="ai-box"><div class="ah"><svg class="i"><use href="#spark"/></svg>AI 解读</div><p>成交额上涨主要来自小程序渠道新人券核销（+38%），建议在 App 端同步投放。</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card mb16 wf-only">
+        <div class="card-h"><h3>线框专用组件</h3><span class="tag">仅低保真线框风格提供</span></div>
+        <div class="card-b grid g-3">
+          <div><div class="wf-img" style="min-height:140px"><span>Banner 750×300</span></div><div class="wf-line w80"></div><div class="wf-line w60"></div></div>
+          <div><div class="wf-box">待定区域：二期接入第三方客服</div><div style="height:12px"></div><div class="wf-callout"><span class="wf-no">1</span> 点击"立即体验"进入周报配置页，未开通时弹出开通引导。</div></div>
+          <div><div class="wf-sticky">待确认：周报是否需要支持自定义指标？@业务方 周五前回复</div></div>
+        </div>
+      </div>
+
+      <div class="card mb16">
+        <div class="card-h"><h3>全量企业级组件预览（面包屑 · 手风琴 · 警告提示 · 分页）</h3></div>
+        <div class="card-b" style="display:flex;flex-direction:column;gap:14px">
+          <nav class="crumb"><a>工作台</a><span class="sep">/</span><a>组件规范库</a><span class="sep">/</span><span class="cur">活动策略配置</span></nav>
+          <div class="acc">
+            <div class="acc-item open">
+              <button class="acc-head" onclick="this.parentElement.classList.toggle('open')"><span>策略生效窗口与防抖规则</span><span class="acc-sub">已展开</span><span class="acc-chev">▸</span></button>
+              <div class="acc-body">支持互斥手风琴或独立折叠面板，收起后在右侧保留关键摘要标签，避免表单页面纵向过长。</div>
+            </div>
+            <div class="acc-item">
+              <button class="acc-head" onclick="this.parentElement.classList.toggle('open')"><span>异常降级与回调重试</span><span class="acc-sub">默认折叠</span><span class="acc-chev">▸</span></button>
+            </div>
+          </div>
+          <div class="alert ok"><div><b>配置校验已通过</b>所有分支触发条件与限流阈值均在安全区间，可直接发布上线。</div></div>
+          <div class="pager"><button disabled>上一页</button><button class="on">1</button><button>2</button><button>3</button><span>…</span><button>12</button><button>下一页</button></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="empty"><div class="art"><svg class="i"><use href="#box"/></svg></div><b>暂无告警记录</b><span>当指标触达阈值时，会在这里列出并推送给值班人。</span><button class="btn sm primary" style="margin-top:6px">配置告警规则</button></div>
+      </div>
+      <div style="height:60px"></div>
+    </section>
+  </main>
+</div>
+
+<!-- 浮层 -->
+<div class="scrim" id="scrim" onclick="closeAll()"></div>
+<aside class="drawer" id="drawer">
+  <div class="dr-h"><h2>活动详情 · 双十二品类日</h2><button class="iconbtn" onclick="closeAll()"><svg class="i"><use href="#x"/></svg></button></div>
+  <div class="dr-b">
+    <div class="tabs"><button class="on">基本信息</button><button>操作记录<span class="n">8</span></button></div>
+    <dl class="kv"><dt>活动编号</dt><dd class="mono">ACT-20261212</dd><dt>状态</dt><dd><span class="tag ok"><i class="d"></i>进行中</span></dd><dt>负责人</dt><dd>李运营</dd><dt>时间</dt><dd class="mono">2026-12-10 ~ 2026-12-12</dd></dl>
+    <div class="sect">执行时间线</div>
+    <div class="tl"><div class="ti"><div class="tm">12-01 10:20</div><b>创建活动</b><span>李运营 提交草稿</span></div><div class="ti" style="--c:var(--info)"><div class="tm">12-02 15:02</div><b>审核通过</b><span>赵主管 审批</span></div><div class="ti" style="--c:var(--warn)"><div class="tm">12-03 09:10</div><b>库存预警</b><span>剩余库存低于 10%</span></div></div>
+  </div>
+  <div class="dr-f"><button class="btn" onclick="closeAll()">取消</button><button class="btn primary" onclick="closeAll();toast('已保存')">保存</button></div>
+</aside>
+<div class="modal-wrap" id="modal" onclick="if(event.target===this)closeAll()">
+  <div class="modal">
+    <div class="mh"><div style="flex:1"><h2>新建活动</h2><p>选择活动类型后进入详细配置</p></div><button class="iconbtn" onclick="closeAll()"><svg class="i"><use href="#x"/></svg></button></div>
+    <div class="mb"><div class="field"><label>活动名称</label><input class="input" placeholder="例如：年货节满减"></div><div class="preview">预计覆盖 <b>12.8 万</b> 用户，预算消耗约 <b>3.2 万元</b>。</div></div>
+    <div class="mf"><span class="l">草稿会自动保存</span><button class="btn" onclick="closeAll()">取消</button><button class="btn primary" onclick="closeAll();toast('活动已创建')">创建</button></div>
+  </div>
+</div>
+<div class="toasts" id="toasts"></div>
+
+<div class="switcher" id="switcher"></div>
+
+<script>
+const STYLES=[
+  ['浅色悬浮-青绿','#0E9F8E'],['浅色悬浮-科技蓝','#2B63F0'],['暖色活力-橙','#F2600C'],
+  ['极简黑白','#111'],['精雕素白-晴蓝','#0285FF'],['色阶柔和-莫兰迪','#6750A4'],
+  ['瑞士直角-工业蓝','#0F62FE'],['通透磨砂-极光蓝','#007AFF'],['商家务实-墨绿','#008060'],
+  ['经典侧栏-深海蓝','#0E2341'],['深色专业-靛紫','#7C7FFF'],['低保真线框-灰阶','#9E9E9E']];
+function use(name){
+  document.getElementById('css-tokens').href=name+'/tokens.css';
+  document.getElementById('css-comp').href=name+'/components.css';
+  document.body.dataset.style=name;
+  document.querySelectorAll('#switcher button').forEach(b=>b.classList.toggle('on',b.dataset.s===name));
+  history.replaceState(null,'','?s='+encodeURIComponent(name)+location.hash);
+}
+document.getElementById('switcher').innerHTML=STYLES.map(([n,c])=>`<button data-s="${n}" onclick="use('${n}')"><i style="background:${c}"></i>${n}</button>`).join('');
+// 柱状图
+const v=[42,55,48,62,58,71,66,52,60,74,80,69,88,95];
+document.getElementById('bars').innerHTML=v.map((h,i)=>`<div class="bc-c"><i style="height:${h}%;background:${i===v.length-1?'var(--brand)':'var(--brand-2,var(--brand))'};opacity:${i===v.length-1?1:.55}"></i></div>`).join('');
+// 浮层
+function openDrawer(){scrim.classList.add('on');drawer.classList.add('on');requestAnimationFrame(()=>{scrim.classList.add('show');drawer.classList.add('show')})}
+function openModal(){modal.classList.add('on');requestAnimationFrame(()=>modal.classList.add('show'))}
+function closeAll(){[scrim,drawer,modal].forEach(e=>e.classList.remove('show','on'))}
+function toast(t){const d=document.createElement('div');d.className='toast';d.innerHTML='<svg class="i"><use href="#check"/></svg>'+t;toasts.appendChild(d);setTimeout(()=>d.remove(),2200)}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll()});
+const q=new URLSearchParams(location.search).get('s');
+use(STYLES.some(s=>s[0]===q)?q:STYLES[0][0]);
+if(location.hash==='#drawer')openDrawer();if(location.hash==='#modal')openModal();
+</script>
+</body>
+</html>

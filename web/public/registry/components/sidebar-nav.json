@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "sidebar-nav",
+  "code": "10",
+  "title": "Sidebar 折叠侧栏与分组导航",
+  "subtitle": "220px ↔ 56px 平滑收起图标轨（含 Material 3 Navigation Rail）、工作区切换器与风格激活态。",
+  "category": "导航与布局",
+  "ruleId": "sidebar-nav",
+  "highlights": [
+    "56px 图标轨",
+    "Navigation Rail",
+    "工作区切换"
+  ],
+  "rules": [
+    "侧栏支持一键切换展开（220px）与图标轨收起态（56px），收起态隐藏文字并居中对齐图标。",
+    "激活指示随风格自适应：浅色悬浮为白色投影卡片、IBM Carbon 为左侧 3px 实色蓝条、Material 3 为 999px 浅紫胶囊。",
+    "一级菜单保持在 5–8 项以内，二级页面收进顶栏下方的标签页。"
+  ],
+  "dontText": "一级侧栏堆砌 15 个菜单项且不提供折叠图标轨，窄屏直接挤压主表格。",
+  "createPrompt": "构建可折叠侧栏导航，支持工作区切换器与图标轨模式。",
+  "refactorPrompt": "请为侧栏加上 220px ↔ 56px 折叠能力，检查收起态无文字换行溢出，并让激活项样式与当前风格一致。",
+  "verifyChecks": [
+    "收起侧栏后图标居中且无文字溢出",
+    "激活项视觉随风格准确切换"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/NavLayoutDemos.tsx",
+    "exportName": "UnifiedSidebarNavDemo"
+  }
+}

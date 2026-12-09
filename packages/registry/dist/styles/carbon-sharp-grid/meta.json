@@ -1,0 +1,237 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "carbon-sharp-grid",
+  "name": "瑞士直角 · IBM Carbon",
+  "badge": "IBM Carbon",
+  "sourceType": "dedicated-folder",
+  "baseFolder": "瑞士直角-工业蓝",
+  "componentsCssKey": "carbon-sharp",
+  "stagingSystemId": "carbon",
+  "isDark": false,
+  "hasWireframeExtras": false,
+  "tagline": "参考 IBM Carbon Gray 10：0px 绝对锐利直角、勾选行顶部滑出整条实色 Batch Action Bar、可展开详情行与底线输入框。",
+  "defaultAccentId": "ibm-blue",
+  "accents": [
+    {
+      "id": "ibm-blue",
+      "name": "IBM Blue 60（原版）",
+      "isDefault": true,
+      "brand": "#0F62FE",
+      "brandD": "#0043CE",
+      "brand2": "#4589FF",
+      "brandBg": "#EDF5FF",
+      "brandLine": "#A6C8FF",
+      "brandRing": "rgba(15,98,254,.24)"
+    },
+    {
+      "id": "carbon-teal",
+      "name": "工业青 Teal 60",
+      "isDefault": false,
+      "brand": "#007D79",
+      "brandD": "#005D5D",
+      "brand2": "#08BDBA",
+      "brandBg": "#D9FBFB",
+      "brandLine": "#9EF0F0",
+      "brandRing": "rgba(0,125,121,.22)",
+      "btnBg": "#007D79",
+      "btnBgH": "#005D5D",
+      "btnLine": "#007D79",
+      "btnSh": "transparent"
+    },
+    {
+      "id": "carbon-magenta",
+      "name": "警示洋红 Magenta 60",
+      "isDefault": false,
+      "brand": "#D02670",
+      "brandD": "#9F1853",
+      "brand2": "#EE5396",
+      "brandBg": "#FFF0F7",
+      "brandLine": "#FFAFD2",
+      "brandRing": "rgba(208,38,112,.22)",
+      "btnBg": "#D02670",
+      "btnBgH": "#9F1853",
+      "btnLine": "#D02670",
+      "btnSh": "transparent"
+    }
+  ],
+  "accentOverrideFiles": {
+    "carbon-teal": "styles/carbon-sharp-grid/accents/carbon-teal.css",
+    "carbon-magenta": "styles/carbon-sharp-grid/accents/carbon-magenta.css"
+  },
+  "previewPalette": {
+    "bg": "#F4F4F4",
+    "sideBg": "#FFFFFF",
+    "panelBg": "#F4F4F4",
+    "surface": "#FFFFFF",
+    "brand": "#0F62FE",
+    "ink": "#161616",
+    "line": "#E0E0E0",
+    "radius": "0px"
+  },
+  "nativeSignature": {
+    "tableLabel": "Carbon DataTable · 勾选即滑出整条蓝色 Batch Action Bar",
+    "formLabel": "Carbon Fluid Form · 顶部标签 + 灰底底线 + 2px 内嵌蓝框聚焦",
+    "interactionNote": "选中 ≥1 行后工具栏切为高强调批量操作条；全组件 0px 直角与展开子行"
+  },
+  "fonts": {
+    "sans": "IBM Plex Sans / PingFang SC",
+    "fallback": "HarmonyOS Sans SC",
+    "mono": "IBM Plex Mono"
+  },
+  "spacingSpec": {
+    "baseUnit": "4px",
+    "borderRadius": "0px 锐利直角（仅标签胶囊圆角）",
+    "controlHeight": "34px / sm 28px",
+    "shadowStrategy": "零阴影 · 1px 瑞士精密网格分层"
+  },
+  "personality": {
+    "tone": "精密 · 工业 · 理性",
+    "energy": "超高密度 · 零装饰秩序",
+    "target": "金融风控 / 云控制台 / 工业平台"
+  },
+  "suitableFor": [
+    "金融风控、云基础设施控制台、工业监控与硬核数据分析平台",
+    "要求极高信息密度、精密网格秩序与零装饰噪声的专业工作台"
+  ],
+  "notSuitableFor": [
+    "需要圆润亲和感的 C 端消费运营页"
+  ],
+  "forbidden": [
+    "严禁在卡片、按钮、输入框与弹窗上恢复大圆角与模糊投影（保持 0px 锐利直角）",
+    "不要去掉输入框的“底线 1px + 聚焦 2px 内嵌蓝框”特征"
+  ],
+  "coreTokens": [
+    {
+      "label": "IBM Blue 60",
+      "variable": "--brand",
+      "hex": "#0F62FE"
+    },
+    {
+      "label": "Blue Hover",
+      "variable": "--brand-d",
+      "hex": "#0043CE"
+    },
+    {
+      "label": "Layer 01",
+      "variable": "--bg",
+      "hex": "#F4F4F4"
+    },
+    {
+      "label": "Surface White",
+      "variable": "--surface",
+      "hex": "#FFFFFF"
+    },
+    {
+      "label": "Border Strong",
+      "variable": "--line-h",
+      "hex": "#8D8D8D"
+    },
+    {
+      "label": "Gray 100",
+      "variable": "--ink",
+      "hex": "#161616"
+    }
+  ],
+  "swatches": [
+    {
+      "name": "IBM 工业蓝",
+      "variable": "--brand",
+      "hex": "#0F62FE",
+      "usage": "主按钮、Batch Bar、3px 导航条",
+      "group": "品牌与主题"
+    },
+    {
+      "name": "深蓝悬停态",
+      "variable": "--brand-d",
+      "hex": "#0043CE",
+      "usage": "主操作加深与链接文字",
+      "group": "品牌与主题"
+    },
+    {
+      "name": "浅蓝高亮底",
+      "variable": "--brand-bg",
+      "hex": "#EDF5FF",
+      "usage": "选中行与 AI 提示底",
+      "group": "品牌与主题"
+    },
+    {
+      "name": "Gray 10 底色",
+      "variable": "--bg",
+      "hex": "#F4F4F4",
+      "usage": "工作区层与输入框底色",
+      "group": "表面与线条"
+    },
+    {
+      "name": "纯白表层",
+      "variable": "--surface",
+      "hex": "#FFFFFF",
+      "usage": "侧栏、顶栏、数据卡片",
+      "group": "表面与线条"
+    },
+    {
+      "name": "网格细线",
+      "variable": "--line",
+      "hex": "#E0E0E0",
+      "usage": "结构分割与表格行线",
+      "group": "表面与线条"
+    },
+    {
+      "name": "Gray 100 主字",
+      "variable": "--ink",
+      "hex": "#161616",
+      "usage": "超高对比主文字",
+      "group": "文字层级"
+    },
+    {
+      "name": "Gray 70 次字",
+      "variable": "--ink-2",
+      "hex": "#525252",
+      "usage": "次要正文与操作",
+      "group": "文字层级"
+    },
+    {
+      "name": "Gray 60 弱字",
+      "variable": "--ink-3",
+      "hex": "#6F6F6F",
+      "usage": "表头与时间戳",
+      "group": "文字层级"
+    },
+    {
+      "name": "错误红",
+      "variable": "--error",
+      "hex": "#DA1E28",
+      "usage": "Carbon Support Error",
+      "group": "语义状态"
+    },
+    {
+      "name": "警告黄",
+      "variable": "--warn",
+      "hex": "#F1C21B",
+      "usage": "Carbon Support Warning",
+      "group": "语义状态"
+    },
+    {
+      "name": "信息蓝",
+      "variable": "--info",
+      "hex": "#0072C3",
+      "usage": "Carbon Support Info",
+      "group": "语义状态"
+    },
+    {
+      "name": "正常绿",
+      "variable": "--ok",
+      "hex": "#198038",
+      "usage": "Carbon Support Success",
+      "group": "语义状态"
+    }
+  ],
+  "initPrompt": "请严格采用「瑞士直角 · IBM Carbon」设计语言构建界面：\n1. 绝对 0px 锐利直角：卡片、按钮、输入框、抽屉、弹窗全部保持 0px 直角（仅状态胶囊保留圆角以区分属性），严禁加投影。\n2. Carbon 表格交互：勾选 ≥1 行后，顶部工具栏立即切换为整条主色 Batch Action Bar（展示已选计数与批量动作）；支持行展开子详情区。\n3. 底线输入框：采用 #F4F4F4 底 + 底部 1px #8D8D8D 实线，聚焦时显示 2px 内嵌蓝框（outline-offset: -2px）。",
+  "paths": {
+    "metaJson": "styles/carbon-sharp-grid/meta.json",
+    "tokensCss": "styles/carbon-sharp-grid/tokens.css",
+    "componentsCss": "styles/carbon-sharp-grid/components.css",
+    "tailwindV4Css": "exports/carbon-sharp-grid/tailwind-v4.css",
+    "tokensJson": "exports/carbon-sharp-grid/tokens.json",
+    "cssVarsCss": "exports/carbon-sharp-grid/css-vars.css"
+  }
+}

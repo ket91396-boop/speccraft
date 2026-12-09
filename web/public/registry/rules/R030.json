@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R030",
+  "slugId": "gr-table-batch-selection",
+  "severity": "must",
+  "category": "表格与操作列",
+  "markdownSection": "表格与操作列",
+  "title": "批量选择支持三态全选、0 选中隐藏且操作后自动清空",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "表头复选框必须正确呈现未选、半选（indeterminate）与全选三态；0 条选中时隐藏批量操作栏（不占高度）；执行批量删除/变更或切换筛选条件后，自动清空已失效的选中 ID 集。",
+  "dontSummary": "删完 3 条记录后批量栏仍显示“已选 3 项”；只选了 1 行表头全选框却没半选态。",
+  "doSummary": "支持半选状态，仅在选中 > 0 时浮现批量栏，操作或筛选变化后自动清理失效选中项。",
+  "fixPrompt": "请完善表格批量选择逻辑：补齐表头半选态、0 选中隐藏批量栏，并在批量提交或筛选条件变化后自动清空选中态。",
+  "antiExample": "删完 3 条记录后批量栏仍显示“已选 3 项”；只选了 1 行表头全选框却没半选态。"
+}

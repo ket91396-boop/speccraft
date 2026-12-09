@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R082",
+  "slugId": "gr-overlay-menu-mutex",
+  "severity": "must",
+  "category": "浮层与键盘交互",
+  "markdownSection": "浮层与键盘交互",
+  "title": "行内 ··· 菜单与气泡严格互斥，点外部或再点触发钮立即收起",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "表格或卡片上的 ··· 更多菜单与 Popover 气泡必须全页互斥：打开第 2 行的菜单时自动关闭第 1 行的菜单，点击页面空白处、打开其他下拉或按 Esc 时立即收起。",
+  "dontSummary": "连点三行的 ··· 按钮，页面上同时挂着 3 个悬浮菜单互相遮挡盖住文字。",
+  "doSummary": "全局广播互斥关闭信号，任何时刻页面上最多只有 1 个气泡或行内菜单处于展开态。",
+  "fixPrompt": "请为行内更多菜单与气泡增加互斥关闭机制：打开新菜单时自动关闭已打开的旧菜单，并支持点击外部收起。",
+  "antiExample": "连点三行的 ··· 按钮，页面上同时挂着 3 个悬浮菜单互相遮挡盖住文字。"
+}

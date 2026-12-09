@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R018",
+  "slugId": "gr-table-no-detail",
+  "severity": "must",
+  "category": "表格与操作列",
+  "markdownSection": "表格与操作列",
+  "title": "操作列与更多菜单严禁「详情 / 查看」按钮及纯箭头列",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "表格操作列和 ··· 更多菜单中禁止放置“详情”“查看”按钮，也不得保留仅用于跳转的纯箭头列；详情统一通过点击加粗主名称或整行触发，无详情能力的纯展示表不造假入口。",
+  "dontSummary": "每行操作列挂着“查看详情”按钮或末尾放单独的 > 箭头列。",
+  "doSummary": "主名称加粗、悬停切主题色并支持键盘/点击进详情，操作列只放真实业务动作。",
+  "fixPrompt": "请排查所有表格操作列与更多菜单：移除“详情 / 查看”按钮及纯详情箭头列，改为点击加粗主名称或整行打开详情视图。",
+  "antiExample": "每行操作列挂着“查看详情”按钮或末尾放单独的 > 箭头列。",
+  "visualId": "table-actions"
+}

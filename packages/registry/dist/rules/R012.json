@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R012",
+  "slugId": "gr-consistent-terminology",
+  "severity": "must",
+  "category": "禁令与真实感",
+  "markdownSection": "禁令与真实感",
+  "title": "同一实体、动作与状态全站锁定唯一枚举词",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "同一动作不得在不同页面混用“新建 / 创建 / 添加 / 新增”，同一状态不得混用“启用中 / 已开启 / 正常”，筛选语境统一叫“筛选”不混用“下钻 / 路径”。",
+  "dontSummary": "工具栏按钮叫“新建策略”，弹窗标题叫“添加规则”，提示却说“创建成功”。",
+  "doSummary": "按钮、弹窗标题、状态标签与提示文案严格使用同一名词与动词（如统一用“新建策略”）。",
+  "fixPrompt": "请梳理页面与浮层文案：统一同一业务实体、状态枚举与操作动词的命名，消除同义混用。",
+  "antiExample": "工具栏按钮叫“新建策略”，弹窗标题叫“添加规则”，提示却说“创建成功”。"
+}

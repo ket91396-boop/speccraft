@@ -1,0 +1,456 @@
+{
+  "systemId": "carbon",
+  "scope": "IBM Carbon Core",
+  "auditComplete": true,
+  "entries": [
+    {
+      "title": "Accordion",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/accordion",
+      "componentKey": "accordion",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "accordion",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "AI label",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/ai-label",
+      "componentKey": "ai-label",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-label",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Breadcrumb",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/breadcrumb",
+      "componentKey": "breadcrumb",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "breadcrumb",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Button",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/button",
+      "componentKey": "button",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "button",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Checkbox",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/checkbox",
+      "componentKey": "choice-controls",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "choice-controls",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Code snippet",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/code-snippet",
+      "componentKey": "code-snippet",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-code-block",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Contained list",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/contained-list",
+      "componentKey": "contained-list",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "card-list",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Content switcher",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/content-switcher",
+      "componentKey": "tabs-segmented",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tabs-segmented",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Data table",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/data-table",
+      "componentKey": "table",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "table",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Date picker",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/date-picker",
+      "componentKey": "date-picker",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "date-picker",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Dropdown",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/dropdown",
+      "componentKey": "dropdown-menu",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "select",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "File uploader",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/file-uploader",
+      "componentKey": "upload",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "upload",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Form",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/form",
+      "componentKey": "form",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "form",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Inline loading",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/inline-loading",
+      "componentKey": "skeleton-spin",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "progress",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Link",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/link",
+      "componentKey": "link",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "link",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "List",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/list",
+      "componentKey": "card-list",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "card-list",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Loading",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/loading",
+      "componentKey": "skeleton-spin",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "progress",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Menu",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/menu",
+      "componentKey": "dropdown-menu",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "dropdown-menu",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Menu buttons",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/menu-buttons",
+      "componentKey": "dropdown-menu",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "dropdown-menu",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Modal",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/modal",
+      "componentKey": "modal",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "modal",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Notification",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/notification",
+      "componentKey": "notification",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "notification",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Number input",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/number-input",
+      "componentKey": "input-number",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "input-number",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Pagination",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/pagination",
+      "componentKey": "pagination",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "pagination",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Popover",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/popover",
+      "componentKey": "tooltip-popover",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tooltip-popover",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Progress bar",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/progress-bar",
+      "componentKey": "progress",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "progress",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Progress indicator",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/progress-indicator",
+      "componentKey": "steps",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "progress",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Radio button",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/radio-button",
+      "componentKey": "choice-controls",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "choice-controls",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Search",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/search",
+      "componentKey": "search-bar",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "search-bar",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Select",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/select",
+      "componentKey": "select",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "select",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Slider",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/slider",
+      "componentKey": "slider-rate",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "input-number",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Structured list",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/structured-list",
+      "componentKey": "structured-list",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "card-list",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Tabs",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/tabs",
+      "componentKey": "tabs-segmented",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tabs-segmented",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Tag",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/tag",
+      "componentKey": "tag-chip",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tag-chip",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Text input",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/text-input",
+      "componentKey": "form",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "form",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Tile",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/tile",
+      "componentKey": "tile",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tag-chip",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Toggle",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/toggle",
+      "componentKey": "choice-controls",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "choice-controls",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Toggletip",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/toggletip",
+      "componentKey": "toggletip",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tooltip-popover",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Tooltip",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/tooltip",
+      "componentKey": "tooltip-popover",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tooltip-popover",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Tree view",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/tree-view",
+      "componentKey": "tree",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tree",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "UI shell",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/ui-shell-header",
+      "componentKey": "ui-shell-header",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "sidebar-nav",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "UI shell left panel",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/ui-shell-left-panel",
+      "componentKey": "sidebar-nav",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "sidebar-nav",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "UI shell right panel",
+      "officialUrl": "https://www.carbondesignsystem.com/building-blocks/core/components/ui-shell-right-panel",
+      "componentKey": "ui-shell-right-panel",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "sidebar-nav",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    }
+  ],
+  "implementedRegistryKeys": [
+    "link",
+    "button",
+    "form",
+    "choice-controls",
+    "input-number",
+    "select",
+    "upload",
+    "search-bar",
+    "ai-code-block",
+    "accordion",
+    "breadcrumb",
+    "tabs-segmented",
+    "pagination",
+    "dropdown-menu",
+    "tag-chip",
+    "card-list",
+    "tree",
+    "sidebar-nav",
+    "modal",
+    "notification",
+    "progress",
+    "tooltip-popover",
+    "ai-label",
+    "date-picker",
+    "table"
+  ],
+  "complete": false,
+  "registryCount": 25
+}

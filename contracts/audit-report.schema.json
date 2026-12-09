@@ -1,0 +1,145 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://speccraft.dev/contracts/audit-report.schema.json",
+  "title": "SpecCraft Unified Audit Report Schema",
+  "description": "Structured audit output produced by W3 (@speccraft/auditor) and consumed by W4 (@speccraft/cli), W5 (@speccraft/devbar), and W6 (Agent Hook). Exit code contract: 0 = no errors (passed), 1 = error issues present (gate blocked), 2 = tool execution failure.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "target",
+    "mode",
+    "timestamp",
+    "passed",
+    "exitCode",
+    "summary",
+    "issues",
+    "fixPrompt"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0",
+      "description": "Contract schema version."
+    },
+    "target": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Audited file path, directory path, or URL."
+    },
+    "mode": {
+      "type": "string",
+      "enum": ["static", "runtime", "full"],
+      "description": "Audit execution mode."
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 timestamp of audit completion."
+    },
+    "durationMs": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Total audit execution time in milliseconds."
+    },
+    "passed": {
+      "type": "boolean",
+      "description": "True when gate passes (summary.errorCount === 0 under default error gate)."
+    },
+    "exitCode": {
+      "type": "integer",
+      "enum": [0, 1, 2],
+      "description": "CLI exit code contract: 0 = no errors, 1 = gate blocked by errors, 2 = runtime/tool exception."
+    },
+    "viewport": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["width", "height"],
+      "properties": {
+        "width": { "type": "integer", "minimum": 320 },
+        "height": { "type": "integer", "minimum": 320 }
+      }
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "totalIssues",
+        "errorCount",
+        "warningCount",
+        "infoCount",
+        "staticCount",
+        "runtimeCount",
+        "checkedRulesCount"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "totalIssues": { "type": "integer", "minimum": 0 },
+        "errorCount": { "type": "integer", "minimum": 0 },
+        "warningCount": { "type": "integer", "minimum": 0 },
+        "infoCount": { "type": "integer", "minimum": 0 },
+        "staticCount": { "type": "integer", "minimum": 0 },
+        "runtimeCount": { "type": "integer", "minimum": 0 },
+        "checkedRulesCount": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "issues": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/auditIssue" }
+    },
+    "fixPrompt": {
+      "type": "string",
+      "description": "Ready-to-use structured fix instruction for a local coding Agent."
+    },
+    "toolError": {
+      "type": "string",
+      "description": "Populated only when exitCode === 2 (execution failure)."
+    }
+  },
+  "$defs": {
+    "issueLocation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "file": { "type": "string", "description": "Relative or absolute source file path." },
+        "line": { "type": "integer", "minimum": 1 },
+        "column": { "type": "integer", "minimum": 1 },
+        "selector": { "type": "string", "description": "CSS selector or data-sc-* locator for runtime DOM checks." }
+      }
+    },
+    "auditIssue": {
+      "type": "object",
+      "required": [
+        "id",
+        "ruleId",
+        "engine",
+        "severity",
+        "category",
+        "message",
+        "location",
+        "suggestion"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "description": "Unique issue instance ID." },
+        "ruleId": {
+          "type": "string",
+          "pattern": "^(R\\d{3}|custom-[a-z0-9-]+|[a-z][a-z0-9-]+)$",
+          "description": "Canonical rule ID (R001-R106) or custom/scanner rule ID."
+        },
+        "engine": {
+          "type": "string",
+          "enum": ["static", "runtime"]
+        },
+        "severity": {
+          "type": "string",
+          "enum": ["error", "warning", "info"]
+        },
+        "category": { "type": "string", "minLength": 1 },
+        "message": { "type": "string", "minLength": 1 },
+        "location": { "$ref": "#/$defs/issueLocation" },
+        "snippet": { "type": "string", "description": "Offending source line or DOM outerHTML excerpt." },
+        "suggestion": { "type": "string", "minLength": 1 },
+        "screenshotPath": { "type": "string", "description": "Optional path to runtime failure screenshot." }
+      }
+    }
+  }
+}

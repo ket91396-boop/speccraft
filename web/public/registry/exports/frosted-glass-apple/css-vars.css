@@ -1,0 +1,113 @@
+/* SpecCraft Framework-Agnostic CSS Custom Properties: 通透磨砂 · Apple HIG (frosted-glass-apple) */
+:root, [data-sc-style="frosted-glass-apple"] {
+  --bg: #E7ECF3;
+  --panel: rgba(255,255,255,.76);
+  --surface: rgba(255,255,255,.88);
+  --surface-2: rgba(246,248,252,.78);
+  --line: rgba(15,23,42,.09);
+  --line-2: rgba(15,23,42,.06);
+  --line-h: rgba(15,23,42,.18);
+  --line-soft: rgba(15,23,42,.06);
+  --fill: rgba(15,23,42,.055);
+  --hover: rgba(15,23,42,.045);
+  --tint: rgba(15,23,42,.045);
+  --tint-2: rgba(15,23,42,.08);
+  --glass: rgba(255,255,255,.68);
+  --glass-2: rgba(255,255,255,.52);
+  --scrim: rgba(15,23,42,.26);
+  --tip-bg: rgba(29,29,31,.92);
+  --ink: #1D1D1F;
+  --ink-2: #515154;
+  --ink-3: #86868B;
+  --ink-4: #AEAEB2;
+  --brand: #007AFF;
+  --brand-d: #005EC4;
+  --brand-2: #4DA3FF;
+  --brand-bg: rgba(0,122,255,.11);
+  --brand-line: rgba(0,122,255,.28);
+  --brand-ring: rgba(0,122,255,.22);
+  --brand-sel: rgba(0,122,255,.18);
+  --brand-on-dark: #64B5FF;
+  --btn-primary-bg: linear-gradient(180deg,#1A88FF,#0071EB);
+  --btn-primary-bg-h: linear-gradient(180deg,#0A7DF8,#0062CC);
+  --btn-primary-line: #0066D6;
+  --btn-primary-sh: rgba(0,122,255,.28);
+  --bg-glow-1: #C8DEFF;
+  --bg-glow-2: #DFD2FA;
+  --ai-line: rgba(0,122,255,.22);
+  --ai-a: rgba(235,244,255,.78);
+  --ai-b: rgba(246,240,255,.78);
+  --fatal: #AF52DE;
+  --error: #FF3B30;
+  --warn: #FF9500;
+  --info: #0EA5E9;
+  --debug: #86868B;
+  --fatal-bg: rgba(175,82,222,.12);
+  --error-bg: rgba(255,59,48,.11);
+  --warn-bg: rgba(255,149,0,.13);
+  --info-bg: rgba(14,165,233,.13);
+  --debug-bg: rgba(15,23,42,.06);
+  --ok: #28A745;
+  --ok-bg: rgba(52,199,89,.13);
+  --error-ink: #C62118;
+  --error-line: rgba(255,59,48,.28);
+  --warn-ink: #A85F00;
+  --warn-line: rgba(255,149,0,.32);
+  --ok-line: rgba(52,199,89,.32);
+  --incident-a: rgba(255,59,48,.10);
+  --incident-b: rgba(255,255,255,.82);
+  --incident-line: rgba(255,59,48,.24);
+  --mark: #FFF0A6;
+  --bs-bg: #0D1320;
+  --bs-glow-1: #0B366B;
+  --bs-glow-2: #2F1E57;
+  --bs-title-1: #7DC3FF;
+  --bs-title-2: #D6B8FF;
+  --bs-line: rgba(255,255,255,.14);
+  --bs-orb: #007AFF55;
+  --bs-glow-text: rgba(0,122,255,.45);
+  --bs-h3: #DCE8F7;
+  --mono: "SF Mono","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --sans: -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","HarmonyOS Sans SC",sans-serif;
+  --sh-sm: 0 1px 2px rgba(15,23,42,.06),inset 0 1px 0 rgba(255,255,255,.8);
+  --sh-card: 0 4px 20px rgba(15,23,42,.06),0 1px 2px rgba(15,23,42,.04),inset 0 1px 0 rgba(255,255,255,.85);
+  --shadow-lg: 0 24px 60px rgba(15,23,42,.18),0 2px 10px rgba(15,23,42,.08),inset 0 1px 0 rgba(255,255,255,.75);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 9999px;
+}
+
+/* SpecCraft Accent Override: frosted-glass-apple / apple-purple (System Purple) */
+:root,
+[data-sc-style="frosted-glass-apple"][data-sc-accent="apple-purple"] {
+  --brand: #AF52DE;
+  --brand-d: #8944AB;
+  --brand-2: #DA8FFF;
+  --brand-bg: rgba(175,82,222,.12);
+  --brand-line: rgba(175,82,222,.28);
+  --brand-ring: rgba(175,82,222,.22);
+  --brand-sel: rgba(175,82,222,.12);
+  --brand-on-dark: #DA8FFF;
+  --btn-primary-bg: linear-gradient(180deg,#C066EC,#A042CE);
+  --btn-primary-bg-h: linear-gradient(180deg,#B054DD,#8F36BC);
+  --btn-primary-line: #8F36BC;
+  --btn-primary-sh: rgba(175,82,222,.26);
+}
+
+/* SpecCraft Accent Override: frosted-glass-apple / graphite (macOS 石墨灰) */
+:root,
+[data-sc-style="frosted-glass-apple"][data-sc-accent="graphite"] {
+  --brand: #515154;
+  --brand-d: #1D1D1F;
+  --brand-2: #86868B;
+  --brand-bg: rgba(81,81,84,.10);
+  --brand-line: rgba(81,81,84,.24);
+  --brand-ring: rgba(81,81,84,.18);
+  --brand-sel: rgba(81,81,84,.10);
+  --brand-on-dark: #86868B;
+  --btn-primary-bg: linear-gradient(180deg,#68686C,#4A4A4E);
+  --btn-primary-bg-h: linear-gradient(180deg,#58585C,#3A3A3E);
+  --btn-primary-line: #3A3A3E;
+  --btn-primary-sh: rgba(29,29,31,.22);
+}

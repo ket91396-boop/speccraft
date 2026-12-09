@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R065",
+  "slugId": "gr-form-dirty-guard",
+  "severity": "recommended",
+  "category": "表单与渐进展开",
+  "markdownSection": "表单与渐进展开",
+  "title": "长表单脏修改浮现 Save Bar，关闭前提示防误丢输入",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "长配置页修改任意字段进入脏状态后，底部浮现 Save Bar（提供“放弃更改”与“保存”两个明确出口）；抽屉或弹窗表单存在未保存修改时，点击遮罩或关闭按钮前先做轻确认，防止误触点空辛苦填的内容全没了。",
+  "dontSummary": "在抽屉里填了 5 分钟表单，不小心点到旁边灰色遮罩，抽屉瞬间关掉所有输入清零。",
+  "doSummary": "检测到表单脏状态时拦截误关确认或浮现 Save Bar 支持一键放弃还原。",
+  "fixPrompt": "请为长配置表单增加脏状态保护（Save Bar 或未保存关闭确认），避免误触遮罩导致用户输入丢失。",
+  "antiExample": "在抽屉里填了 5 分钟表单，不小心点到旁边灰色遮罩，抽屉瞬间关掉所有输入清零。"
+}

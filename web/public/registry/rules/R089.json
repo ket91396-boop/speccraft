@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R089",
+  "slugId": "gr-chart-tooltip-clamped",
+  "severity": "must",
+  "category": "图表与数据口径",
+  "markdownSection": "图表与数据口径",
+  "title": "三段式 Tooltip 严格钳制在图表容器内，首尾柱悬停不越界",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "图表悬浮提示固定输出三段：① 图表主体（对象/指标名）→ ② 时间或类目 → ③ 带单位数值；定位坐标必须按图表容器宽高钳制，悬浮最左或最右柱子时绝不允许飘出卡片遮挡上方 KPI。",
+  "dontSummary": "鼠标移到最右边一根柱子时，黑色 Tooltip 向右飘出卡片外甚至盖住上面的 KPI 数字。",
+  "doSummary": "根据容器边界动态左翻或内缩钳制坐标，Tooltip 始终完整留在图区内部并输出三段信息。",
+  "fixPrompt": "请修复图表 Tooltip 定位与结构：增加容器边界钳制确保首尾数据柱悬停不越界，并输出“主体 → 时间 → 带单位数值”三段式内容。",
+  "antiExample": "鼠标移到最右边一根柱子时，黑色 Tooltip 向右飘出卡片外甚至盖住上面的 KPI 数字。"
+}

@@ -1,0 +1,450 @@
+[
+  {
+    "title": "Action sheets",
+    "slug": "action-sheets",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/action-sheets"
+  },
+  {
+    "title": "Activity rings",
+    "slug": "activity-rings",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/activity-rings"
+  },
+  {
+    "title": "Activity views",
+    "slug": "activity-views",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/activity-views"
+  },
+  {
+    "title": "Alerts",
+    "slug": "alerts",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/alerts"
+  },
+  {
+    "title": "App Shortcuts",
+    "slug": "app-shortcuts",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/app-shortcuts"
+  },
+  {
+    "title": "Boxes",
+    "slug": "boxes",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/boxes"
+  },
+  {
+    "title": "Buttons",
+    "slug": "buttons",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/buttons"
+  },
+  {
+    "title": "Charts",
+    "slug": "charts",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/charts"
+  },
+  {
+    "title": "Collections",
+    "slug": "collections",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/collections"
+  },
+  {
+    "title": "Color wells",
+    "slug": "color-wells",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/color-wells"
+  },
+  {
+    "title": "Column views",
+    "slug": "column-views",
+    "platforms": [],
+    "macOS": "unknown",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/column-views"
+  },
+  {
+    "title": "Combo boxes",
+    "slug": "combo-boxes",
+    "platforms": [],
+    "macOS": "unknown",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/combo-boxes"
+  },
+  {
+    "title": "Complications",
+    "slug": "complications",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/complications"
+  },
+  {
+    "title": "Context menus",
+    "slug": "context-menus",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/context-menus"
+  },
+  {
+    "title": "Controls",
+    "slug": "controls",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/controls"
+  },
+  {
+    "title": "Digit entry views",
+    "slug": "digit-entry-views",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/digit-entry-views"
+  },
+  {
+    "title": "Disclosure controls",
+    "slug": "disclosure-controls",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/disclosure-controls"
+  },
+  {
+    "title": "Dock menus",
+    "slug": "dock-menus",
+    "platforms": [],
+    "macOS": "unknown",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/dock-menus"
+  },
+  {
+    "title": "Edit menus",
+    "slug": "edit-menus",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/edit-menus"
+  },
+  {
+    "title": "Gauges",
+    "slug": "gauges",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/gauges"
+  },
+  {
+    "title": "Home Screen quick actions",
+    "slug": "home-screen-quick-actions",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/home-screen-quick-actions"
+  },
+  {
+    "title": "Image views",
+    "slug": "image-views",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/image-views"
+  },
+  {
+    "title": "Image wells",
+    "slug": "image-wells",
+    "platforms": [],
+    "macOS": "unknown",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/image-wells"
+  },
+  {
+    "title": "Labels",
+    "slug": "labels",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/labels"
+  },
+  {
+    "title": "Lists and tables",
+    "slug": "lists-and-tables",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/lists-and-tables"
+  },
+  {
+    "title": "Live Activities",
+    "slug": "live-activities",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/live-activities"
+  },
+  {
+    "title": "Lockups",
+    "slug": "lockups",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/lockups"
+  },
+  {
+    "title": "Menus",
+    "slug": "menus",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/menus"
+  },
+  {
+    "title": "Notifications",
+    "slug": "notifications",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/notifications"
+  },
+  {
+    "title": "Ornaments",
+    "slug": "ornaments",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/ornaments"
+  },
+  {
+    "title": "Outline views",
+    "slug": "outline-views",
+    "platforms": [],
+    "macOS": "unknown",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/outline-views"
+  },
+  {
+    "title": "Page controls",
+    "slug": "page-controls",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/page-controls"
+  },
+  {
+    "title": "Panels",
+    "slug": "panels",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/panels"
+  },
+  {
+    "title": "Path controls",
+    "slug": "path-controls",
+    "platforms": [],
+    "macOS": "unknown",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/path-controls"
+  },
+  {
+    "title": "Pickers",
+    "slug": "pickers",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/pickers"
+  },
+  {
+    "title": "Pop-up buttons",
+    "slug": "pop-up-buttons",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/pop-up-buttons"
+  },
+  {
+    "title": "Popovers",
+    "slug": "popovers",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/popovers"
+  },
+  {
+    "title": "Progress indicators",
+    "slug": "progress-indicators",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/progress-indicators"
+  },
+  {
+    "title": "Pull-down buttons",
+    "slug": "pull-down-buttons",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/pull-down-buttons"
+  },
+  {
+    "title": "Rating indicators",
+    "slug": "rating-indicators",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/rating-indicators"
+  },
+  {
+    "title": "Scroll views",
+    "slug": "scroll-views",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/scroll-views"
+  },
+  {
+    "title": "Search fields",
+    "slug": "search-fields",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/search-fields"
+  },
+  {
+    "title": "Segmented controls",
+    "slug": "segmented-controls",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/segmented-controls"
+  },
+  {
+    "title": "Sheets",
+    "slug": "sheets",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/sheets"
+  },
+  {
+    "title": "Sidebars",
+    "slug": "sidebars",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/sidebars"
+  },
+  {
+    "title": "Sliders",
+    "slug": "sliders",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/sliders"
+  },
+  {
+    "title": "Snippets",
+    "slug": "snippets",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/snippets"
+  },
+  {
+    "title": "Split views",
+    "slug": "split-views",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/split-views"
+  },
+  {
+    "title": "Status bars",
+    "slug": "status-bars",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/status-bars"
+  },
+  {
+    "title": "Steppers",
+    "slug": "steppers",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/steppers"
+  },
+  {
+    "title": "Tab bars",
+    "slug": "tab-bars",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/tab-bars"
+  },
+  {
+    "title": "Tab views",
+    "slug": "tab-views",
+    "platforms": [],
+    "macOS": "unknown",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/tab-views"
+  },
+  {
+    "title": "Text fields",
+    "slug": "text-fields",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/text-fields"
+  },
+  {
+    "title": "Text views",
+    "slug": "text-views",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/text-views"
+  },
+  {
+    "title": "The menu bar",
+    "slug": "the-menu-bar",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/the-menu-bar"
+  },
+  {
+    "title": "Toggles",
+    "slug": "toggles",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/toggles"
+  },
+  {
+    "title": "Token fields",
+    "slug": "token-fields",
+    "platforms": [],
+    "macOS": "unknown",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/token-fields"
+  },
+  {
+    "title": "Toolbars",
+    "slug": "toolbars",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/toolbars"
+  },
+  {
+    "title": "Top Shelf",
+    "slug": "top-shelf",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/top-shelf"
+  },
+  {
+    "title": "Virtual keyboards",
+    "slug": "virtual-keyboards",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/virtual-keyboards"
+  },
+  {
+    "title": "Watch faces",
+    "slug": "watch-faces",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/watch-faces"
+  },
+  {
+    "title": "Web views",
+    "slug": "web-views",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/web-views"
+  },
+  {
+    "title": "Widgets",
+    "slug": "widgets",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/widgets"
+  },
+  {
+    "title": "Windows",
+    "slug": "windows",
+    "platforms": [],
+    "macOS": "mentioned",
+    "source": "https://developer.apple.com/design/human-interface-guidelines/windows"
+  }
+]

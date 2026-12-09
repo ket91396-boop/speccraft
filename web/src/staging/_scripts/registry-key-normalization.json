@@ -1,0 +1,25 @@
+{
+  "changes": [
+    {
+      "system": "antd",
+      "key": "image-preview",
+      "exclusive": false
+    },
+    {
+      "system": "antd",
+      "key": "tree-select",
+      "exclusive": false
+    },
+    {
+      "system": "tdesign",
+      "key": "image-preview",
+      "exclusive": false
+    },
+    {
+      "system": "tdesign",
+      "key": "tree-select",
+      "exclusive": false
+    }
+  ],
+  "note": "Nonstandard keys shared across systems are not labeled exclusive; standard vocabulary always takes precedence."
+}

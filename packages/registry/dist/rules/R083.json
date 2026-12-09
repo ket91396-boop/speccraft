@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R083",
+  "slugId": "gr-overlay-tooltip-pure",
+  "severity": "must",
+  "category": "浮层与键盘交互",
+  "markdownSection": "浮层与键盘交互",
+  "title": "Tooltip 仅放纯文本且 pointer-events: none，交互元素一律用 Popover",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "Tooltip 仅用于承载简短纯文本说明或快捷键提示，必须设置 pointer-events: none 不抢占鼠标；严禁在 Tooltip 里塞链接、按钮或开关（凡需要鼠标移上去点击的内容必须改用 Popover）。",
+  "dontSummary": "鼠标悬停问号弹出 Tooltip 里面放了个“查看口径文档”链接，鼠标刚想移过去点一下 Tooltip 就消失了。",
+  "doSummary": "纯文案说明用 pointer-events: none 的 Tooltip；带链接或按钮的富提示改用点击/可控 Popover。",
+  "fixPrompt": "请检查所有悬浮提示：Tooltip 强制 pointer-events: none 且仅放纯文本；将包含按钮或链接的提示迁入 Popover。",
+  "antiExample": "鼠标悬停问号弹出 Tooltip 里面放了个“查看口径文档”链接，鼠标刚想移过去点一下 Tooltip 就消失了。"
+}

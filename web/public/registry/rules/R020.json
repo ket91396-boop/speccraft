@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R020",
+  "slugId": "gr-table-unified-component",
+  "severity": "must",
+  "category": "表格与操作列",
+  "markdownSection": "表格与操作列",
+  "title": "全站复用唯一公共 RowActions 组件，禁止各页手写平行按钮",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "所有列表页、抽屉内嵌表与弹窗内表格必须调用同一个公共 RowActions 组合组件渲染操作列，声明主操作、次操作与更多列表；严禁在各个业务页面私自复制粘贴按钮组。",
+  "dontSummary": "A 页面手写 <button>编辑</button>，B 页面又手写一套间距颜色全不同的操作组。",
+  "doSummary": "全站统一复用唯一 RowActions 组件契约，自动保证截断预算、顺序、间距与危险分组。",
+  "fixPrompt": "请提取并全局复用唯一的公共 RowActions 组件，清理各页面手写的分散操作列按钮代码。",
+  "antiExample": "A 页面手写 <button>编辑</button>，B 页面又手写一套间距颜色全不同的操作组。"
+}

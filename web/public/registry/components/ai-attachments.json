@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-attachments",
+  "code": "79",
+  "title": "Attachments 对话附件横轨",
+  "subtitle": "参考 AntD X Attachments：输入栏上方可横向滚动的附件条，区分图像缩略图与文档图标，支持进度与移除。",
+  "category": "AI 原生",
+  "ruleId": "ai-attachments",
+  "highlights": [
+    "附件横轨",
+    "图片/文档区分",
+    "单条移除"
+  ],
+  "rules": [
+    "对话附件横向单行排布并支持左右滚动，不把输入区垂直撑破。",
+    "图片附件展示方形预览缩略图，代码/PDF 展示类型角标与大小，每项右上角提供单独移除按钮。"
+  ],
+  "dontText": "上传 6 个文件后竖向堆叠占满半个屏幕，遮住上方对话历史。",
+  "createPrompt": "构建「Attachments 对话附件横轨」组件时请严格遵守：\n1. 对话附件横向单行排布并支持左右滚动，不把输入区垂直撑破。\n2. 图片附件展示方形预览缩略图，代码/PDF 展示类型角标与大小，每项右上角提供单独移除按钮。",
+  "refactorPrompt": "请按「Attachments 对话附件横轨」规范重构现有实现：\n1. 对话附件横向单行排布并支持左右滚动，不把输入区垂直撑破。\n2. 图片附件展示方形预览缩略图，代码/PDF 展示类型角标与大小，每项右上角提供单独移除按钮。\n禁止出现：上传 6 个文件后竖向堆叠占满半个屏幕，遮住上方对话历史。",
+  "verifyChecks": [
+    "支持添加模拟文件并展示上传进度",
+    "点击关闭钮可独立移除单条附件"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiAttachmentsDemo"
+  }
+}

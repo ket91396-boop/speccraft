@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R013",
+  "slugId": "gr-disabled-reason",
+  "severity": "recommended",
+  "category": "禁令与真实感",
+  "markdownSection": "禁令与真实感",
+  "title": "禁用态按钮必须提供可解释的悬停原因",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "当按钮因权限不足、前置条件未满足或状态不允许而处于 disabled 时，必须通过原生 title 或 Tooltip 告知具体原因，避免只灰置让用户以为页面卡死。",
+  "dontSummary": "发布按钮灰置不可点，鼠标放上去没有任何解释。",
+  "doSummary": "悬停明确提示“当前状态为已归档，不可重复发布”或“请至少勾选 1 项后再导出”。",
+  "fixPrompt": "请为所有可触发禁用态的按钮补充原因提示（title 或 Tooltip），明确告知解除禁用的前提条件。",
+  "antiExample": "发布按钮灰置不可点，鼠标放上去没有任何解释。"
+}

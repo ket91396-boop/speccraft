@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R004",
+  "slugId": "gr-real-domain-data",
+  "severity": "must",
+  "category": "禁令与真实感",
+  "markdownSection": "禁令与真实感",
+  "title": "禁用敷衍假数据，保持确定性真实业务命名",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "严禁出现 Test 1、Demo、Lorem ipsum、张三/李四、123456、xxx.com 等敷衍假数据；统一使用贴合业务域的真实单号、人名与确定性数据，刷新页面不乱跳。",
+  "dontSummary": "列表充斥“Test 1”“张三”“abc@xxx.com”或每次刷新随机乱跳的假数字。",
+  "doSummary": "使用真实业务编号与命名（如“#SO-24091 · 陈思远”），列表条目与指标口径稳定一致。",
+  "fixPrompt": "请替换所有敷衍假数据（Test 1 / Lorem / 张三 / 123456 / xxx.com），改为贴合当前业务域的确定性真实数据。",
+  "antiExample": "列表充斥“Test 1”“张三”“abc@xxx.com”或每次刷新随机乱跳的假数字。"
+}

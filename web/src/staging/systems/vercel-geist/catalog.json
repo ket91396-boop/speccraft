@@ -1,0 +1,784 @@
+{
+  "systemId": "vercel-geist",
+  "scope": "Vercel Geist",
+  "auditComplete": true,
+  "entries": [
+    {
+      "title": "Avatar",
+      "officialUrl": "https://vercel.com/geist/avatar",
+      "componentKey": "icon-badge",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "icon-badge",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Terminal",
+      "officialUrl": "https://vercel.com/geist/terminal",
+      "componentKey": "terminal",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-code-block",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Address Input",
+      "officialUrl": "https://vercel.com/geist/address-input",
+      "componentKey": "address-input",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "address-phone",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Pill",
+      "officialUrl": "https://vercel.com/geist/badge",
+      "componentKey": "icon-badge",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "icon-badge",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Banner",
+      "officialUrl": "https://vercel.com/geist/banner",
+      "componentKey": "alert",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "alert",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Book",
+      "officialUrl": "https://vercel.com/geist/book",
+      "componentKey": "book",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "developer-media",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Breadcrumbs",
+      "officialUrl": "https://vercel.com/geist/breadcrumbs",
+      "componentKey": "breadcrumb",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "table",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Browser",
+      "officialUrl": "https://vercel.com/geist/browser",
+      "componentKey": "browser",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "developer-media",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Button",
+      "officialUrl": "https://vercel.com/geist/button",
+      "componentKey": "button",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "button",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Calendar",
+      "officialUrl": "https://vercel.com/geist/calendar",
+      "componentKey": "calendar",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "calendar",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Checkbox",
+      "officialUrl": "https://vercel.com/geist/checkbox",
+      "componentKey": "choice-controls",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "choice-controls",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Choicebox",
+      "officialUrl": "https://vercel.com/geist/choicebox",
+      "componentKey": "choicebox",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "choice-controls",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Clearable Input",
+      "officialUrl": "https://vercel.com/geist/clearable-input",
+      "componentKey": "clearable-input",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "form",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Code",
+      "officialUrl": "https://vercel.com/geist/code",
+      "componentKey": "code",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-code-block",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Code Block",
+      "officialUrl": "https://vercel.com/geist/code-block",
+      "componentKey": "code-block",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-code-block",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Collapse",
+      "officialUrl": "https://vercel.com/geist/collapse",
+      "componentKey": "accordion",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "accordion",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Combobox",
+      "officialUrl": "https://vercel.com/geist/combobox",
+      "componentKey": "select",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "select",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Command Menu",
+      "officialUrl": "https://vercel.com/geist/command-menu",
+      "componentKey": "command-menu",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-command-search",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Context Card",
+      "officialUrl": "https://vercel.com/geist/context-card",
+      "componentKey": "context-card",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tooltip-popover",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Context Menu",
+      "officialUrl": "https://vercel.com/geist/context-menu",
+      "componentKey": "context-menu",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "dropdown-menu",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Copy Button",
+      "officialUrl": "https://vercel.com/geist/copy-button",
+      "componentKey": "copy-button",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "button",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Description",
+      "officialUrl": "https://vercel.com/geist/description",
+      "componentKey": "descriptions",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "accordion",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Destructive Action Modal",
+      "officialUrl": "https://vercel.com/geist/destructive-action-modal",
+      "componentKey": "destructive-action-modal",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "modal",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Destructive Confirmation Input",
+      "officialUrl": "https://vercel.com/geist/destructive-confirmation-input",
+      "componentKey": "destructive-confirmation-input",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "modal",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Dots Menu",
+      "officialUrl": "https://vercel.com/geist/dots-menu",
+      "componentKey": "dots-menu",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "dropdown-menu",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Drawer",
+      "officialUrl": "https://vercel.com/geist/drawer",
+      "componentKey": "drawer",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "drawer",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Empty State",
+      "officialUrl": "https://vercel.com/geist/empty-state",
+      "componentKey": "empty-result",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "alert",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Entity",
+      "officialUrl": "https://vercel.com/geist/entity",
+      "componentKey": "entity",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "icon-badge",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Error",
+      "officialUrl": "https://vercel.com/geist/error",
+      "componentKey": "error",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "alert",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Error Card",
+      "officialUrl": "https://vercel.com/geist/error-card",
+      "componentKey": "error-card",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "alert",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Feedback",
+      "officialUrl": "https://vercel.com/geist/feedback",
+      "componentKey": "feedback",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tooltip-popover",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Fieldset",
+      "officialUrl": "https://vercel.com/geist/fieldset",
+      "componentKey": "form",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "form",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "File Tree",
+      "officialUrl": "https://vercel.com/geist/file-tree",
+      "componentKey": "tree",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tree",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Filter Params",
+      "officialUrl": "https://vercel.com/geist/filter-params",
+      "componentKey": "filter",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "table",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Gauge",
+      "officialUrl": "https://vercel.com/geist/gauge",
+      "componentKey": "gauge",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "progress",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Input",
+      "officialUrl": "https://vercel.com/geist/input",
+      "componentKey": "form",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "form",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "JSON View",
+      "officialUrl": "https://vercel.com/geist/json-view",
+      "componentKey": "json-view",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tree",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Keyboard Input",
+      "officialUrl": "https://vercel.com/geist/keyboard-input",
+      "componentKey": "ai-command-search",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-command-search",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Label",
+      "officialUrl": "https://vercel.com/geist/label",
+      "componentKey": "label",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "divider-space",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Load More Button",
+      "officialUrl": "https://vercel.com/geist/load-more-button",
+      "componentKey": "load-more-button",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "developer-media",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Loading Dots",
+      "officialUrl": "https://vercel.com/geist/loading-dots",
+      "componentKey": "skeleton-spin",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "progress",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Menu",
+      "officialUrl": "https://vercel.com/geist/menu",
+      "componentKey": "dropdown-menu",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "dropdown-menu",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "MiddleTruncate",
+      "officialUrl": "https://vercel.com/geist/middle-truncate",
+      "componentKey": "middle-truncate",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "developer-media",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Modal",
+      "officialUrl": "https://vercel.com/geist/modal",
+      "componentKey": "modal",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "modal",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Multi Select",
+      "officialUrl": "https://vercel.com/geist/multi-select",
+      "componentKey": "select",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "select",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Note",
+      "officialUrl": "https://vercel.com/geist/note",
+      "componentKey": "alert",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "alert",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Pagination",
+      "officialUrl": "https://vercel.com/geist/pagination",
+      "componentKey": "pagination",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "table",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Phone",
+      "officialUrl": "https://vercel.com/geist/phone",
+      "componentKey": "phone",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "address-phone",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Pie Gauge",
+      "officialUrl": "https://vercel.com/geist/pie-gauge",
+      "componentKey": "pie-gauge",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "progress",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Progress",
+      "officialUrl": "https://vercel.com/geist/progress",
+      "componentKey": "progress",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "progress",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Project Banner",
+      "officialUrl": "https://vercel.com/geist/project-banner",
+      "componentKey": "project-banner",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "alert",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Radio",
+      "officialUrl": "https://vercel.com/geist/radio",
+      "componentKey": "choice-controls",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "choice-controls",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Relative Time Card",
+      "officialUrl": "https://vercel.com/geist/relative-time-card",
+      "componentKey": "relative-time-card",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "relative-time-card",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Scroller",
+      "officialUrl": "https://vercel.com/geist/scroller",
+      "componentKey": "scroller",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "developer-media",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Search Input",
+      "officialUrl": "https://vercel.com/geist/search-input",
+      "componentKey": "search-bar",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "select",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Select",
+      "officialUrl": "https://vercel.com/geist/select",
+      "componentKey": "select",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "select",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Separator",
+      "officialUrl": "https://vercel.com/geist/separator",
+      "componentKey": "divider-space",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "divider-space",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Sheet",
+      "officialUrl": "https://vercel.com/geist/sheet",
+      "componentKey": "sheet",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "drawer",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Show more",
+      "officialUrl": "https://vercel.com/geist/show-more",
+      "componentKey": "show-more",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "accordion",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Skeleton",
+      "officialUrl": "https://vercel.com/geist/skeleton",
+      "componentKey": "skeleton-spin",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "progress",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Slider",
+      "officialUrl": "https://vercel.com/geist/slider",
+      "componentKey": "slider-rate",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "divider-space",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Snippet",
+      "officialUrl": "https://vercel.com/geist/snippet",
+      "componentKey": "snippet",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "ai-code-block",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Spinner",
+      "officialUrl": "https://vercel.com/geist/spinner",
+      "componentKey": "skeleton-spin",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "progress",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Split Button",
+      "officialUrl": "https://vercel.com/geist/split-button",
+      "componentKey": "split-button",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "button",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Status Dot",
+      "officialUrl": "https://vercel.com/geist/status-dot",
+      "componentKey": "status-dot",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "icon-badge",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Switch",
+      "officialUrl": "https://vercel.com/geist/switch",
+      "componentKey": "choice-controls",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "choice-controls",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Table",
+      "officialUrl": "https://vercel.com/geist/table",
+      "componentKey": "table",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "table",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Tabs",
+      "officialUrl": "https://vercel.com/geist/tabs",
+      "componentKey": "tabs-segmented",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "table",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Text With Copy Button",
+      "officialUrl": "https://vercel.com/geist/text-with-copy-button",
+      "componentKey": "text-with-copy-button",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "divider-space",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Textarea",
+      "officialUrl": "https://vercel.com/geist/textarea",
+      "componentKey": "form",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "form",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Theme Switcher",
+      "officialUrl": "https://vercel.com/geist/theme-switcher",
+      "componentKey": "theme-switcher",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "divider-space",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Toast",
+      "officialUrl": "https://vercel.com/geist/toast",
+      "componentKey": "toast-message",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tooltip-popover",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Toggle",
+      "officialUrl": "https://vercel.com/geist/toggle",
+      "componentKey": "choice-controls",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "choice-controls",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Tooltip",
+      "officialUrl": "https://vercel.com/geist/tooltip",
+      "componentKey": "tooltip-popover",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tooltip-popover",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Video",
+      "officialUrl": "https://vercel.com/geist/video",
+      "componentKey": "video",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "video",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    }
+  ],
+  "implementedRegistryKeys": [
+    "relative-time-card",
+    "video",
+    "icon-badge",
+    "address-phone",
+    "calendar",
+    "developer-media",
+    "dropdown-menu",
+    "divider-space",
+    "table",
+    "accordion",
+    "modal",
+    "drawer",
+    "alert",
+    "progress",
+    "tooltip-popover",
+    "button",
+    "form",
+    "choice-controls",
+    "select",
+    "ai-command-search",
+    "ai-code-block",
+    "tree",
+    "deployment-workspace"
+  ],
+  "complete": false,
+  "registryCount": 23
+}

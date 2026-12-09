@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R101",
+  "slugId": "gr-chart-quota-thresholds",
+  "severity": "recommended",
+  "category": "图表与数据口径",
+  "markdownSection": "图表与数据口径",
+  "title": "资源配额与任务进度条按阈值分色（≥80% 橙 / ≥95% 红）",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "容量、配额与任务进度条应随百分比动态切换语义色（正常主题/绿、≥80% 警告橙、≥95% 错误红），右侧百分比数值使用 tabular-nums 对齐，并在接近上限时给出明确文字提醒。",
+  "dontSummary": "存储空间已经用到 98% 快爆盘了，进度条还是悠闲的天蓝色。",
+  "doSummary": "超过 80% 自动切换预警橙、超过 95% 切错误红，等宽数值一眼辨识风险。",
+  "fixPrompt": "请为资源配额与容量进度条接入阈值分级变色（≥80% --warn，≥95% --error）及等宽数字对齐。",
+  "antiExample": "存储空间已经用到 98% 快爆盘了，进度条还是悠闲的天蓝色。"
+}

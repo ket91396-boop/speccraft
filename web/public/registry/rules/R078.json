@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R078",
+  "slugId": "gr-overlay-drawer-istop",
+  "severity": "must",
+  "category": "浮层与键盘交互",
+  "markdownSection": "浮层与键盘交互",
+  "title": "抽屉四周留缝悬浮可层叠，顶层状态类名严禁命名为 .top",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "右侧详情抽屉应距屏幕顶/右/底留缝悬浮而非死贴边缘，支持多级层叠；最上层激活抽屉类名建议用 is-top（严禁叫 .top，避免与顶栏 .top { height: 56px } 冲突把抽屉压扁成一条细线）。",
+  "dontSummary": "二层抽屉加上 class=\"drawer top\" 后直接命中顶栏 .top 样式，整块抽屉高度塌缩成 56px 细条。",
+  "doSummary": "悬浮留缝抽屉使用语义化 .is-top 标识最上层，层叠顺序与定位完全独立不冲突。",
+  "fixPrompt": "请检查抽屉样式与类名：确保四周留缝悬浮支持层叠，最上层状态类名使用 .is-top 并排查与顶栏的命名冲突。",
+  "antiExample": "二层抽屉加上 class=\"drawer top\" 后直接命中顶栏 .top 样式，整块抽屉高度塌缩成 56px 细条。"
+}

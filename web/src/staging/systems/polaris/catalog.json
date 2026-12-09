@@ -1,0 +1,537 @@
+{
+  "systemId": "polaris",
+  "scope": "Shopify Polaris App Home Web Components",
+  "auditComplete": true,
+  "entries": [
+    {
+      "title": "Button",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/actions/button",
+      "componentKey": "button",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "button",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Button Group",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/actions/button-group",
+      "componentKey": "button-group",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "button",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Clickable",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/actions/clickable",
+      "componentKey": "clickable",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "button",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Clickable Chip",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/actions/clickable-chip",
+      "componentKey": "clickable-chip",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "button",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Link",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/actions/link",
+      "componentKey": "link",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "button",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Menu",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/actions/menu",
+      "componentKey": "dropdown-menu",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "button",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Badge",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/feedback-and-status-indicators/badge",
+      "componentKey": "icon-badge",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tag-chip",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Banner",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/feedback-and-status-indicators/banner",
+      "componentKey": "alert",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "alert",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Empty State",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/feedback-and-status-indicators/empty-state",
+      "componentKey": "empty-result",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "empty-result",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Progress",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/feedback-and-status-indicators/progress",
+      "componentKey": "progress",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "progress",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Spinner",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/feedback-and-status-indicators/spinner",
+      "componentKey": "skeleton-spin",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "spinner",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Number Field",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/number-field",
+      "componentKey": "input-number",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "form",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Checkbox",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/checkbox",
+      "componentKey": "choice-controls",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "choice-controls",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Choice List",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/choice-list",
+      "componentKey": "choice-list",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "choice-controls",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Color Field",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/color-field",
+      "componentKey": "color-picker",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "color-picker",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Color Picker",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/color-picker",
+      "componentKey": "color-picker",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "color-picker",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Date Field",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/date-field",
+      "componentKey": "date-picker",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "date-picker",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Date Picker",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/date-picker",
+      "componentKey": "date-picker",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "date-picker",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Drop Zone",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/drop-zone",
+      "componentKey": "upload",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "upload",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Email Field",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/email-field",
+      "componentKey": "email-field",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "form",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Money Field",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/money-field",
+      "componentKey": "money-field",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "form",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Password Field",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/password-field",
+      "componentKey": "password-field",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "form",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Search Field",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/search-field",
+      "componentKey": "search-bar",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "select",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Select",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/select",
+      "componentKey": "select",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "select",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Switch",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/switch",
+      "componentKey": "choice-controls",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "choice-controls",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Text Area",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/text-area",
+      "componentKey": "form",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "form",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Text Field",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/text-field",
+      "componentKey": "form",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "form",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Url Field",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/forms/url-field",
+      "componentKey": "url-field",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "form",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Box",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/layout-and-structure/box",
+      "componentKey": "box",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "typography",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Divider",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/layout-and-structure/divider",
+      "componentKey": "divider-space",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "typography",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Grid",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/layout-and-structure/grid",
+      "componentKey": "grid",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "typography",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Ordered List",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/layout-and-structure/ordered-list",
+      "componentKey": "ordered-list",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "typography",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Page",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/layout-and-structure/page",
+      "componentKey": "page",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "typography",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Query Container",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/layout-and-structure/query-container",
+      "componentKey": "query-container",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "typography",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Section",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/layout-and-structure/section",
+      "componentKey": "section",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "typography",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Stack",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/layout-and-structure/stack",
+      "componentKey": "stack",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "typography",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Table",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/layout-and-structure/table",
+      "componentKey": "table",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "table",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Unordered List",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/layout-and-structure/unordered-list",
+      "componentKey": "unordered-list",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "typography",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Avatar",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/media-and-visuals/avatar",
+      "componentKey": "icon-badge",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "icon-badge",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Icon",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/media-and-visuals/icon",
+      "componentKey": "icon-badge",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "icon-badge",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Image",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/media-and-visuals/image",
+      "componentKey": "image",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "icon-badge",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Thumbnail",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/media-and-visuals/thumbnail",
+      "componentKey": "thumbnail",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "icon-badge",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Modal",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/overlays/modal",
+      "componentKey": "modal",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "modal",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Popover",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/overlays/popover",
+      "componentKey": "tooltip-popover",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "popover",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Chip",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/typography-and-content/chip",
+      "componentKey": "tag-chip",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "button",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Heading",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/typography-and-content/heading",
+      "componentKey": "heading",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "typography",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Number",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/typography-and-content/number",
+      "componentKey": "qrcode-statistic",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "typography",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Paragraph",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/typography-and-content/paragraph",
+      "componentKey": "paragraph",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "typography",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Text",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/typography-and-content/text",
+      "componentKey": "text",
+      "exclusive": true,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "typography",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    },
+    {
+      "title": "Tooltip",
+      "officialUrl": "https://shopify.dev/docs/api/app-home/latest/web-components/typography-and-content/tooltip",
+      "componentKey": "tooltip-popover",
+      "exclusive": false,
+      "status": "相关交互演示已实现；官网完整变体与 1:1 未验收",
+      "implementedEntry": "tooltip-popover",
+      "implementationStatus": "本地交互演示，非全 API/像素级验收",
+      "verifiedOneToOne": false
+    }
+  ],
+  "implementedRegistryKeys": [
+    "date-picker",
+    "color-picker",
+    "icon-badge",
+    "form",
+    "choice-controls",
+    "select",
+    "upload",
+    "button",
+    "alert",
+    "empty-result",
+    "modal",
+    "typography",
+    "table",
+    "drawer",
+    "tabs-segmented",
+    "pagination",
+    "tag-chip",
+    "resource-table",
+    "semantic-fields",
+    "card",
+    "breadcrumb",
+    "tooltip-popover",
+    "progress",
+    "skeleton",
+    "popover",
+    "spinner"
+  ],
+  "complete": false,
+  "registryCount": 26
+}

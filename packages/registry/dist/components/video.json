@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "video",
+  "code": "50",
+  "title": "Video 媒体播放器控件",
+  "subtitle": "参考 Vercel Geist Video：内嵌自适应视频容器、播放/暂停、时间轴拖动、倍速与静音控制。",
+  "category": "数据展示",
+  "ruleId": "video",
+  "highlights": [
+    "倍速与字幕",
+    "等宽进度计时",
+    "键盘空格控制"
+  ],
+  "rules": [
+    "视频容器保持 16:9 稳定宽高比不发生布局跳动，控制条采用深色半透渐变衬底保障可读性。",
+    "当前进度与总时长采用 tabular-nums 等宽字体，支持 0.75x / 1x / 1.5x / 2x 倍速切换与字幕开关。"
+  ],
+  "dontText": "在浅色画面上放纯白色透明播放按钮且无底衬，导致完全看不见控件。",
+  "createPrompt": "构建「Video 媒体播放器控件」组件时请严格遵守：\n1. 视频容器保持 16:9 稳定宽高比不发生布局跳动，控制条采用深色半透渐变衬底保障可读性。\n2. 当前进度与总时长采用 tabular-nums 等宽字体，支持 0.75x / 1x / 1.5x / 2x 倍速切换与字幕开关。",
+  "refactorPrompt": "请按「Video 媒体播放器控件」规范重构现有实现：\n1. 视频容器保持 16:9 稳定宽高比不发生布局跳动，控制条采用深色半透渐变衬底保障可读性。\n2. 当前进度与总时长采用 tabular-nums 等宽字体，支持 0.75x / 1x / 1.5x / 2x 倍速切换与字幕开关。\n禁止出现：在浅色画面上放纯白色透明播放按钮且无底衬，导致完全看不见控件。",
+  "verifyChecks": [
+    "播放/暂停状态与进度条同步推进",
+    "倍速与静音切换即时反馈",
+    "时间展示等宽不跳动"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/DataDisplayDemos.tsx",
+    "exportName": "UnifiedVideoDemo"
+  }
+}

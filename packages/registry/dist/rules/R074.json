@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R074",
+  "slugId": "gr-overlay-select-portal",
+  "severity": "must",
+  "category": "浮层与键盘交互",
+  "markdownSection": "浮层与键盘交互",
+  "title": "自绘下拉通过 Portal 挂载顶层，严禁在弹窗或表格内被裁切",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "自绘下拉菜单必须通过 Portal 挂载到文档顶层（z-index 高于抽屉与弹窗），彻底解决放在带 overflow: hidden/auto 的弹窗、抽屉或表格单元格内时菜单被截断看不见的问题。",
+  "dontSummary": "在弹窗表单里点开下拉框，菜单下半截被弹窗的 overflow: hidden 剪掉一半。",
+  "doSummary": "下拉弹出层走 document.body Portal 顶层渲染，在任何抽屉与弹窗内都完整显示。",
+  "fixPrompt": "请将自绘下拉菜单弹出层改为 Portal 顶层挂载并确保 z-index 高于抽屉与居中弹窗，防止被父容器裁切。",
+  "antiExample": "在弹窗表单里点开下拉框，菜单下半截被弹窗的 overflow: hidden 剪掉一半。"
+}

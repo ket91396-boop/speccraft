@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectName": "order-fulfillment-workbench",
+  "style": "crafted-studio-blue",
+  "accent": "sky",
+  "template": "list-detail-workbench",
+  "target": "html",
+  "tokensOverride": {
+    "--brand": "#0B76D1",
+    "--brand-d": "#085EA8"
+  },
+  "rules": {
+    "disabled": ["R053"],
+    "severityOverrides": {
+      "R081": "info"
+    },
+    "customDisallowedTerms": ["内部测试版", "待补充文案"],
+    "teamRulesFile": ".speccraft/team-rules.md"
+  },
+  "build": {
+    "entryDir": "src",
+    "outFile": "dist/index.html",
+    "injectDevBar": true
+  },
+  "audit": {
+    "enableStatic": true,
+    "enableRuntime": true,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "ignorePaths": ["dist/**", "assets/**"],
+    "failOn": "error"
+  }
+}

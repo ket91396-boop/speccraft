@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R010",
+  "slugId": "gr-no-broken-media",
+  "severity": "must",
+  "category": "禁令与真实感",
+  "markdownSection": "禁令与真实感",
+  "title": "禁止依赖易失效外链头像图床，缺失时回退字母头像",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "不得写死随机外部图片 URL 充当用户头像或商品缩略图；图片缺失或加载失败时，必须优雅回退为单色/语义底色的姓名首字母头像或统一占位图标，不出现裂图图标。",
+  "dontSummary": "列表头像引用外链图片超时裂开，显示浏览器默认破损小图标。",
+  "doSummary": "内建可靠的字母/首字头像组件（如“陈”），零外链依赖且深浅色下均清晰。",
+  "fixPrompt": "请移除不可靠的外链图片占位，为头像与缩略图补齐确定性的本地 SVG 或姓名首字头像回退。",
+  "antiExample": "列表头像引用外链图片超时裂开，显示浏览器默认破损小图标。"
+}

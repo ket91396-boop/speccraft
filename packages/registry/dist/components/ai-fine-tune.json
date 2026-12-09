@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-fine-tune",
+  "code": "92",
+  "title": "FineTuneCard 属性微调检查器",
+  "subtitle": "Agent 侧属性微调检查器：Row/Col/Grid 布局切换、支持步进拖动数值输入框与复位控制。",
+  "category": "AI 原生",
+  "ruleId": "ai-fine-tune",
+  "legacySpecId": "ai-workspace",
+  "highlights": [
+    "属性检查器",
+    "数值拖动微调",
+    "实时预览联动"
+  ],
+  "rules": [
+    "Agent 修改界面或配置参数时，提供结构化属性检查器（Inspector）展示可微调数值（W / H / Radius / Opacity），数值启用 tabular-nums。",
+    "用户在文档或回复中划词选中段落时，就地浮现紧凑的 Selection Actions 条（输入改写要求 / 解释 / 润色），避免跳转独立对话框。"
+  ],
+  "dontText": "参数微调让用户手写裸 JSON 配置对象，缺少范围限制与预设档位；改完只能手工重置。",
+  "createPrompt": "为 AI 设计/文档协同场景引入紧凑属性检查器（.inspector-grid）与划词改写浮条（.sel-float-bar）。",
+  "refactorPrompt": "请参考 beautifului.dev #19/#20 补齐 AI 工作台协同交互：属性检查器微调卡与文本划词悬浮改写条。",
+  "verifyChecks": [
+    "调整检查器参数后右侧预览图形实时同步变化",
+    "点击划词浮条快捷动作立即输出改写结果"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiFineTuneDemo"
+  }
+}

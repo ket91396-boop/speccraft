@@ -1,0 +1,16 @@
+/* SpecCraft Accent Override: crafted-studio-blue / ink (石墨黑) */
+:root,
+[data-sc-style="crafted-studio-blue"][data-sc-accent="ink"] {
+  --brand: #1F2124;
+  --brand-d: #000000;
+  --brand-2: #52555B;
+  --brand-bg: #F1F2F3;
+  --brand-line: #D5D8DD;
+  --brand-ring: rgba(31,33,36,.12);
+  --brand-sel: #F1F2F3;
+  --brand-on-dark: #52555B;
+  --btn-primary-bg: #1F2124;
+  --btn-primary-bg-h: #000000;
+  --btn-primary-line: #1F2124;
+  --btn-primary-sh: rgba(0,0,0,.18);
+}

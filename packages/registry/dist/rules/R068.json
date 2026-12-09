@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R068",
+  "slugId": "gr-form-number-bounds",
+  "severity": "must",
+  "category": "表单与渐进展开",
+  "markdownSection": "表单与渐进展开",
+  "title": "数字步进器显式限 min/max，防越界并拦截非法字符",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "所有数字输入与步进器（InputNumber）必须显式配置 min、max 与 step，到达极限值时禁用对应的 - / + 按钮，并拦截无意义的科学计数法 e、负号或超界值提交。",
+  "dontSummary": "超时秒数框点减号减到了 -5 秒，或者能往数量框里输入字母 e。",
+  "doSummary": "到达 min/max 自动禁用步进按钮，失焦或输入时拦截非法字符与越界值。",
+  "fixPrompt": "请加固数字输入与步进器控件：补充 min/max 边界禁用态及非数字字符/越界拦截校验。",
+  "antiExample": "超时秒数框点减号减到了 -5 秒，或者能往数量框里输入字母 e。"
+}

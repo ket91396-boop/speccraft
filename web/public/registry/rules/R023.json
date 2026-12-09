@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R023",
+  "slugId": "gr-table-row-compact",
+  "severity": "must",
+  "category": "表格与操作列",
+  "markdownSection": "表格与操作列",
+  "title": "整行点击防误触排除复选框、Switch 与操作区",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "支持整行点击打开详情的表格，事件处理必须显式排除复选框、Switch、输入框、链接、按钮以及操作列与更多菜单容器，确保勾选批量选择或切换开关时绝不误弹详情抽屉。",
+  "dontSummary": "用户只是想勾选行首复选框做批量删除，结果每次点击都把右侧详情抽屉弹出来。",
+  "doSummary": "交互子控件独立响应并阻断行点击冒泡，只有点击非交互行区域或主名称才进详情。",
+  "fixPrompt": "请加固表格整行点击逻辑：显式排除 checkbox、Switch、input、a、button 及操作列区域，防止误触打开详情。",
+  "antiExample": "用户只是想勾选行首复选框做批量删除，结果每次点击都把右侧详情抽屉弹出来。"
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R087",
+  "slugId": "gr-overlay-motion-safe",
+  "severity": "must",
+  "category": "浮层与键盘交互",
+  "markdownSection": "浮层与键盘交互",
+  "title": "动画必写齐 from 与 to（both）、禁 rAF 入场，存储读写包 try/catch",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "交互过渡控制在 0.12–0.28s；所有 @keyframes 动画必须显式写清 from 与 to 终点（配 animation-fill-mode: both）且禁止依赖 requestAnimationFrame 触发入场态（防无头截图停在透明起点）；localStorage 读写必须包裹 try/catch。",
+  "dontSummary": "CSS keyframe 只写了 from { opacity: 0 }，自动化截图截出来弹窗全是透明的；隐私模式下 localStorage 直接白屏崩溃。",
+  "doSummary": "全部 keyframe 写齐 from/to 与 both，状态挂载不靠 rAF，localStorage 读写安全兜底。",
+  "fixPrompt": "请检查所有 @keyframes 补齐 to 终态与 both，移除依赖 rAF 的入场切换，并为所有 localStorage 调用加上 try/catch。",
+  "antiExample": "CSS keyframe 只写了 from { opacity: 0 }，自动化截图截出来弹窗全是透明的；隐私模式下 localStorage 直接白屏崩溃。"
+}

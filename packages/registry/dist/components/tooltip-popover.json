@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "tooltip-popover",
+  "code": "65",
+  "title": "Tooltip 提示与 Popover 气泡卡片",
+  "subtitle": "四向纯文案黑底 Tooltip（仅悬停），以及点击触发可交互的富内容 Popover 卡片。",
+  "category": "反馈与可视化",
+  "ruleId": "tooltip-popover",
+  "highlights": [
+    "四向纯文案",
+    "点击交互卡",
+    "不越界定位"
+  ],
+  "rules": [
+    "Tooltip 仅承载简短纯文本说明或快捷键提示（如 ⌘K），禁止在 Tooltip 内放置按钮或表单交互元素。",
+    "需要展示富内容、链接或迷你开关时使用 Popover 气泡卡片，点击外部或按 Esc 可关闭。",
+    "表格行或卡片内的轻量化删除/重置确认可使用就地 Popconfirm 气泡，保留“取消”与红色“确认”双按钮，避免频繁打断用户弹居中大弹窗。"
+  ],
+  "dontText": "在 Tooltip 里塞交互按钮导致鼠标刚移上去提示就消失；表格删一条草稿也弹出全屏居中大弹窗打断操作流。",
+  "createPrompt": "构建悬浮提示与轻确认交互时：\n1. Tooltip 保持深底白字、纯文本简短提示并支持上下左右四个方向定位。\n2. Popconfirm 紧贴触发按钮弹出，明确告知不可逆后果，确认按钮使用实心红或主题强调色。",
+  "refactorPrompt": "请理清 Tooltip、Popover 与 Popconfirm 的职责边界：\n1. 把塞在 Tooltip 里的按钮或复杂富文本迁入交互式 Popover 气泡卡片。\n2. 对列表中频繁操作的轻量确认动作接入就地 Popconfirm 气泡确认，减少整屏居中弹窗的打断感。",
+  "verifyChecks": [
+    "Tooltip 中不包含可点击链接或表单控件",
+    "Popconfirm 弹出后点击取消或确认均可正常关闭并反馈状态",
+    "Popover 支持通过 Esc 或点击外部关闭"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FeedbackVizDemos.tsx",
+    "exportName": "UnifiedTooltipPopoverDemo"
+  },
+  "reactSnippetPath": "components/snippets/tooltip-popover.react.tsx"
+}

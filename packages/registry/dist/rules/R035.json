@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R035",
+  "slugId": "gr-table-copyable-id",
+  "severity": "recommended",
+  "category": "表格与操作列",
+  "markdownSection": "表格与操作列",
+  "title": "关键单号/Trace ID 截断时配原生 title 与快捷复制",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "表格或详情中的订单号、任务 ID、Webhook URL 等长编号截断展示时，应附带轻量复制图标，点击后复制到剪贴板、图标短暂变为对勾并弹出 Toast 反馈。",
+  "dontSummary": "长 ID 被截断成“ord_92a8…”，用户既没法悬停看全称也没法一键复制去排查。",
+  "doSummary": "悬停 title 显示完整 ID，旁边提供小巧复制按钮，点击立即复制并提示成功。",
+  "fixPrompt": "请为表格与详情中的关键长编号补全原生 title 全称提示与一键复制按钮反馈。",
+  "antiExample": "长 ID 被截断成“ord_92a8…”，用户既没法悬停看全称也没法一键复制去排查。"
+}

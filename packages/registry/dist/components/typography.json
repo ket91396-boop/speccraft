@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "typography",
+  "code": "03",
+  "title": "Typography 排版与等宽数字",
+  "subtitle": "三级字色（--ink / --ink-2 / --ink-3）、全局 tabular-nums 等宽对齐、可编辑与代码字体规范。",
+  "category": "通用基础",
+  "ruleId": "typography",
+  "highlights": [
+    "三级字色",
+    "tabular-nums",
+    "单行省略"
+  ],
+  "rules": [
+    "严格区分三级字色：一级正文标题 var(--ink)、二级辅助文案 var(--ink-2)、三级表头/时间戳 var(--ink-3)。",
+    "全局数值、计数、耗时、百分比与页码必须开启 font-variant-numeric: tabular-nums，保证纵向或实时刷新时不抖动。",
+    "表格与列表单行文本截断使用 text-overflow: ellipsis，并补全原生 title 属性方便悬停看全称。"
+  ],
+  "dontText": "所有正文和辅助时间都用纯黑；数字列不开启 tabular-nums 导致刷新时小数点左右跳动。",
+  "createPrompt": "排版遵循三级对比色阶、等宽数字对齐（--mono / tabular-nums）与单行省略规范。",
+  "refactorPrompt": "请排查页面排版：统一三级字色变量，为所有数字与 KPI 指标启用 tabular-nums，并为截断文案补齐原生 title。",
+  "verifyChecks": [
+    "所有统计数字纵向对齐无横向抖动",
+    "超长截断文本悬停显示完整 title"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/GeneralDemos.tsx",
+    "exportName": "UnifiedTypographyDemo"
+  }
+}

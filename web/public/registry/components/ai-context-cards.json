@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-context-cards",
+  "code": "86",
+  "title": "Context Cards RAG 知识切片卡",
+  "subtitle": "顶部切片总数与格式筛选，展示等宽字符长度、命中片段与底部来源文件条。",
+  "category": "AI 原生",
+  "ruleId": "ai-context-cards",
+  "highlights": [
+    "RAG 切片",
+    "字符数对齐",
+    "来源追溯"
+  ],
+  "rules": [
+    "检索增强生成（RAG）命中的参考切片采用独立 Context Card（.ai-ctx-card）堆叠展示，顶部标明命中的总切片数与格式筛选胶囊。",
+    "卡片首行呈现章节标题与等宽字符计数（如 1,250 characters），正文突出关键词匹配片段且支持点击展开完整引用。",
+    "每张切片底部固定附着统一高程的文件来源条（.ai-ctx-source），以文件类型徽标与文件名明确可溯源依据。"
+  ],
+  "dontText": "RAG 引用只塞在回答结尾的 [1][2] 上标数字里，既不展示检索命中的原文片段与字符跨度，也看不到来源文件类型。",
+  "createPrompt": "构建 RAG 知识库引用面板时采用 .ai-ctx-card 与 .ai-ctx-source 结构，支持按文件格式筛选与片段展开。",
+  "refactorPrompt": "请参考 beautifului.dev #10 Context Cards 规范展示 AI 引用依据：按独立切片卡片排布，标注等宽字符数并在底部挂载来源文件条。",
+  "verifyChecks": [
+    "切换 PDF/CSV 筛选芯片实时过滤展示对应切片",
+    "每张卡片均包含字符数对齐与底部来源文件名"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiContextCardsDemo"
+  }
+}

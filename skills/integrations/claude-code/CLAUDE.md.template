@@ -1,0 +1,14 @@
+# SpecCraft Workspace Instructions
+
+Use the `speccraft` toolchain and local SpecCraft skills (`speccraft-prototype`, `speccraft-engineering`, `speccraft-audit-gate`) whenever building or modifying UI pages, admin prototypes, or design tokens.
+
+## Non-Negotiable Workflow
+
+1. **Discover first**: Run `speccraft list styles --json`, `speccraft list templates --json`, and `speccraft list components --query <kw> --json` before choosing styles or layouts.
+2. **Reuse SpecCraft runtime & tokens**: Bootstrap prototypes with `speccraft init` (Track A `html`) or export React/Tailwind contracts via `speccraft export tokens --format all` and `speccraft add ... --target react-tailwind` (Track B). Never hand-write competing overlay Esc handlers, native `<select>`, or hardcoded hex colors.
+3. **Always pass the audit gate before finishing**:
+   - Run `speccraft audit src/index.html --runtime --json` (HTML prototypes) or `speccraft audit src --static-only --json` (React/TSX source).
+   - When exit code is `1`, follow `fixPrompt` to repair every `error` and re-run until `exitCode === 0` (`passed: true`).
+4. **Build deliverables cleanly**:
+   - Preview build (with DevBar): `speccraft build`
+   - Clean external handoff build: `speccraft build --clean --out dist/clean.html`

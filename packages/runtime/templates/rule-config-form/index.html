@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-sc-app data-sc-style="crafted-studio-blue" data-sc-accent="sky">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>告警路由策略配置 · 规则与渐进展开表单</title>
+  <link rel="stylesheet" href="../../../registry/dist/styles/crafted-studio-blue/tokens.css" />
+  <link rel="stylesheet" href="../../../registry/dist/styles/crafted-studio-blue/components.css" />
+  <style>
+    .sc-dot { width: 7px; height: 7px; min-width: 7px; max-width: 7px; flex: 0 0 auto; border-radius: 999px; display: inline-block; }
+    .sc-ifthen { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 16px; }
+    .sc-err-text { color: var(--error); font-size: 12px; margin-top: 4px; }
+    .sc-err-text[hidden] { display: none; }
+    .sc-foot-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; margin-top: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+    @media (max-width: 960px) { .sc-ifthen { grid-template-columns: minmax(0, 1fr); } }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <aside class="side" data-sc-sidebar>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 34 34" fill="none"><rect width="34" height="34" rx="10" fill="var(--brand)"/><path d="M10 12h14M10 17h10M10 22h7" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </div>
+        <div class="bn"><b>稳定云控台</b><small>告警策略中心</small></div>
+      </div>
+      <nav class="nav" aria-label="主导航">
+        <div class="grp">策略管理</div>
+        <a class="on" href="#rule-editor"><span>告警路由策略</span></a>
+        <a href="#workorders"><span>工单处置台</span></a>
+        <a href="#rbac"><span>角色与密钥</span></a>
+      </nav>
+      <div class="grow"></div>
+      <div class="side-foot">
+        <div class="me"><div class="avatar">陈</div><div class="who"><b>陈思远</b><small>策略管理员</small></div></div>
+      </div>
+    </aside>
+
+    <main class="main" data-sc-main>
+      <header class="top" data-sc-topbar>
+        <h1>告警路由策略配置</h1>
+        <span class="sub" id="mode-badge">编辑已有策略</span>
+        <div class="sp"></div>
+        <div class="seg" role="group" aria-label="策略模式切换">
+          <button type="button" class="on" data-mode="existing">已有配置（摘要优先）</button>
+          <button type="button" data-mode="new">新建配置（默认展开）</button>
+        </div>
+      </header>
+
+      <div class="view on">
+        <div class="pad">
+          <section class="preview" id="rule-summary-card" style="margin-bottom:16px">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+              <div>
+                <div style="font-size:12px;opacity:.85">实时策略语义摘要</div>
+                <b id="summary-text">如果「支付网关 · 错误率 &gt; 2.5%（持续 5 分钟）」，则发送通知至「飞书值班群」，并在超时 15 分钟未认领时自动升级。</b>
+              </div>
+              <button type="button" class="btn sm" id="btn-toggle-edit">收起明细</button>
+            </div>
+          </section>
+
+          <form id="rule-form" novalidate>
+            <div class="sc-ifthen">
+              <section class="card">
+                <div class="card-h"><h3>如果 · 触发条件</h3></div>
+                <div class="card-b">
+                  <div class="field">
+                    <label for="rule-name">策略名称</label>
+                    <input id="rule-name" class="input" value="支付网关高错误率路由" />
+                    <div class="sc-err-text" id="err-name" hidden>策略名称不能为空</div>
+                  </div>
+                  <div class="field">
+                    <label>监控指标与比较符</label>
+                    <div class="row">
+                      <div data-sc-select data-value="error_rate" id="sel-metric" style="flex:1">
+                        <select aria-label="监控指标">
+                          <option value="error_rate">接口错误率 (%)</option>
+                          <option value="p99_ms">P99 响应耗时 (ms)</option>
+                          <option value="repl_lag">副本复制延迟 (s)</option>
+                        </select>
+                      </div>
+                      <input id="rule-threshold" class="input" type="number" min="0.1" max="10000" step="0.1" value="2.5" style="width:120px" />
+                    </div>
+                    <div class="sc-err-text" id="err-threshold" hidden>阈值必须为大于 0 的有效数字</div>
+                  </div>
+                  <div class="field" style="margin-bottom:0">
+                    <label>统计窗口</label>
+                    <div data-sc-select data-value="5m" id="sel-window">
+                      <select aria-label="统计时间窗口">
+                        <option value="1m">最近 1 分钟</option>
+                        <option value="5m">最近 5 分钟</option>
+                        <option value="15m">最近 15 分钟</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <section class="card">
+                <div class="card-h"><h3>则 · 执行动作</h3></div>
+                <div class="card-b">
+                  <div class="field">
+                    <label>通知通道</label>
+                    <div data-sc-select data-value="feishu" id="sel-channel">
+                      <select aria-label="通知通道">
+                        <option value="feishu">飞书值班群</option>
+                        <option value="pager">值班电话呼叫</option>
+                        <option value="webhook">自定义 Webhook</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="field" id="webhook-field" hidden>
+                    <label for="webhook-url">Webhook 回调地址</label>
+                    <input id="webhook-url" class="input" placeholder="https://hooks.internal.company/alert" />
+                    <div class="sc-err-text" id="err-webhook" hidden>请输入合法的 https:// 回调地址</div>
+                  </div>
+
+                  <div class="field">
+                    <label style="justify-content:space-between;width:100%">
+                      <span>超时未响应自动升级</span>
+                      <input type="checkbox" id="chk-escalate" checked />
+                    </label>
+                  </div>
+
+                  <div class="field" id="escalate-fields" style="margin-bottom:0">
+                    <label for="esc-minutes">等待升级时长（分钟）</label>
+                    <input id="esc-minutes" class="input" type="number" min="1" max="240" value="15" />
+                  </div>
+                </div>
+              </section>
+            </div>
+
+            <!-- 互斥折叠分组（同一容器只展开一个） -->
+            <div class="acc" id="rule-acc">
+              <div class="acc-item" data-acc="scope">
+                <button type="button" class="acc-head">
+                  <span class="acc-chev">▸</span>
+                  <span>生效系统范围</span>
+                  <span class="acc-sub" id="acc-scope-sub">已选 2 个系统（支付网关、核心交易系统）</span>
+                </button>
+                <div class="acc-body" hidden>
+                  <div class="chk-list">
+                    <label class="chk"><input type="checkbox" class="scope-chk" value="支付网关" checked /> 支付网关</label>
+                    <label class="chk"><input type="checkbox" class="scope-chk" value="核心交易系统" checked /> 核心交易系统</label>
+                    <label class="chk"><input type="checkbox" class="scope-chk" value="订单履约中心" /> 订单履约中心</label>
+                  </div>
+                </div>
+              </div>
+              <div class="acc-item" data-acc="advanced">
+                <button type="button" class="acc-head">
+                  <span class="acc-chev">▸</span>
+                  <span>高级与集成配置（抑制去重 / 静默时段）</span>
+                  <span class="acc-sub" id="acc-adv-sub">默认去重 5 分钟 · 夜间不静默</span>
+                </button>
+                <div class="acc-body" hidden>
+                  <div class="row">
+                    <div style="flex:1">
+                      <label class="lbl" for="dedup-min">告警去重抑制窗口（分钟）</label>
+                      <input id="dedup-min" class="input" type="number" min="1" max="120" value="5" />
+                    </div>
+                    <div style="flex:1">
+                      <label class="lbl" for="quiet-hours">静默时段</label>
+                      <input id="quiet-hours" class="input" value="全天实时告警（无静默）" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="sc-foot-bar">
+              <button type="button" class="btn ghost" id="btn-reset-form">还原修改</button>
+              <div style="display:flex;align-items:center;gap:10px">
+                <span class="hint" id="dirty-hint">当前与已保存版本一致</span>
+                <button type="submit" class="btn primary" id="btn-save-rule">保存策略</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="../../src/sc-runtime.js"></script>
+  <script>
+    (function () {
+      var form = document.getElementById('rule-form');
+      var chkEscalate = document.getElementById('chk-escalate');
+      var escalateFields = document.getElementById('escalate-fields');
+      var webhookField = document.getElementById('webhook-field');
+      var formBodyHidden = false;
+
+      function updateSummary() {
+        var metricMap = { error_rate: '错误率', p99_ms: 'P99 耗时', repl_lag: '副本延迟' };
+        var unitMap = { error_rate: '%', p99_ms: 'ms', repl_lag: 's' };
+        var chanMap = { feishu: '飞书值班群', pager: '值班电话呼叫', webhook: '自定义 Webhook' };
+        var m = document.getElementById('sel-metric').getAttribute('data-value') || 'error_rate';
+        var th = document.getElementById('rule-threshold').value || '—';
+        var win = document.getElementById('sel-window').getAttribute('data-value') || '5m';
+        var ch = document.getElementById('sel-channel').getAttribute('data-value') || 'feishu';
+        var escText = chkEscalate.checked
+          ? '，并在超时 ' + (document.getElementById('esc-minutes').value || 15) + ' 分钟未认领时自动升级。'
+          : '。';
+        document.getElementById('summary-text').textContent =
+          '如果「' + metricMap[m] + ' > ' + th + unitMap[m] + '（窗口 ' + win + '）」，则通知「' + chanMap[ch] + '」' + escText;
+      }
+
+      function syncConditionalFields() {
+        escalateFields.hidden = !chkEscalate.checked;
+        var ch = document.getElementById('sel-channel').getAttribute('data-value');
+        webhookField.hidden = ch !== 'webhook';
+        updateSummary();
+      }
+
+      function markDirty() {
+        document.getElementById('dirty-hint').textContent = '存在未保存修改';
+        updateSummary();
+      }
+
+      // 互斥展开手风琴
+      document.querySelectorAll('#rule-acc .acc-item').forEach(function (item) {
+        item.querySelector('.acc-head').addEventListener('click', function () {
+          var body = item.querySelector('.acc-body');
+          var willOpen = body.hidden;
+          document.querySelectorAll('#rule-acc .acc-item').forEach(function (other) {
+            other.classList.remove('open');
+            other.querySelector('.acc-body').hidden = true;
+          });
+          if (willOpen) {
+            item.classList.add('open');
+            body.hidden = false;
+          }
+        });
+      });
+
+      document.querySelectorAll('.scope-chk').forEach(function (chk) {
+        chk.addEventListener('change', function () {
+          var picked = Array.from(document.querySelectorAll('.scope-chk:checked')).map(function (c) { return c.value; });
+          document.getElementById('acc-scope-sub').textContent =
+            picked.length ? '已选 ' + picked.length + ' 个系统（' + picked.join('、') + '）' : '未选择生效系统';
+          markDirty();
+        });
+      });
+
+      document.getElementById('dedup-min').addEventListener('input', function (e) {
+        document.getElementById('acc-adv-sub').textContent = '默认去重 ' + (e.target.value || 5) + ' 分钟';
+        markDirty();
+      });
+
+      chkEscalate.addEventListener('change', function () { syncConditionalFields(); markDirty(); });
+      document.getElementById('sel-channel').addEventListener('sc:change', function () { syncConditionalFields(); markDirty(); });
+      document.getElementById('sel-metric').addEventListener('sc:change', markDirty);
+      document.getElementById('sel-window').addEventListener('sc:change', markDirty);
+      form.addEventListener('input', markDirty);
+
+      document.getElementById('btn-toggle-edit').addEventListener('click', function (e) {
+        formBodyHidden = !formBodyHidden;
+        document.querySelector('.sc-ifthen').hidden = formBodyHidden;
+        document.getElementById('rule-acc').hidden = formBodyHidden;
+        e.currentTarget.textContent = formBodyHidden ? '展开编辑' : '收起明细';
+      });
+
+      document.querySelectorAll('[data-mode]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('[data-mode]').forEach(function (b) { b.classList.remove('on'); });
+          btn.classList.add('on');
+          var isNew = btn.getAttribute('data-mode') === 'new';
+          document.getElementById('mode-badge').textContent = isNew ? '新建策略' : '编辑已有策略';
+          formBodyHidden = !isNew;
+          document.querySelector('.sc-ifthen').hidden = formBodyHidden;
+          document.getElementById('rule-acc').hidden = formBodyHidden;
+          document.getElementById('btn-toggle-edit').textContent = formBodyHidden ? '展开编辑' : '收起明细';
+          if (isNew) {
+            document.getElementById('rule-name').value = '';
+            document.getElementById('rule-threshold').value = '5';
+          } else {
+            document.getElementById('rule-name').value = '支付网关高错误率路由';
+            document.getElementById('rule-threshold').value = '2.5';
+          }
+          updateSummary();
+        });
+      });
+
+      document.getElementById('btn-reset-form').addEventListener('click', function () {
+        document.getElementById('rule-name').value = '支付网关高错误率路由';
+        document.getElementById('rule-threshold').value = '2.5';
+        chkEscalate.checked = true;
+        document.getElementById('err-name').hidden = true;
+        document.getElementById('err-threshold').hidden = true;
+        document.getElementById('err-webhook').hidden = true;
+        document.getElementById('dirty-hint').textContent = '已还原至最近保存快照';
+        syncConditionalFields();
+        SC.showToast('已还原修改', 'ok');
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var nameVal = document.getElementById('rule-name').value.trim();
+        var thVal = Number(document.getElementById('rule-threshold').value);
+        var chVal = document.getElementById('sel-channel').getAttribute('data-value');
+        var whVal = document.getElementById('webhook-url').value.trim();
+
+        var errName = document.getElementById('err-name');
+        var errTh = document.getElementById('err-threshold');
+        var errWh = document.getElementById('err-webhook');
+        errName.hidden = Boolean(nameVal);
+        errTh.hidden = Number.isFinite(thVal) && thVal > 0;
+        errWh.hidden = chVal !== 'webhook' || /^https:\/\/\S+/.test(whVal);
+
+        if (!errName.hidden || !errTh.hidden || !errWh.hidden) {
+          SC.showToast('请修正标红字段后再保存', 'error');
+          return;
+        }
+
+        var saveBtn = document.getElementById('btn-save-rule');
+        saveBtn.disabled = true;
+        saveBtn.textContent = '正在下发…';
+        setTimeout(function () {
+          saveBtn.disabled = false;
+          saveBtn.textContent = '保存策略';
+          document.getElementById('dirty-hint').textContent = '已保存并下发至全部策略引擎节点';
+          SC.showToast('策略已保存生效', 'ok');
+        }, 350);
+      });
+
+      syncConditionalFields();
+    })();
+  </script>
+  <!-- SPECCRAFT:DEVBAR -->
+</body>
+</html>

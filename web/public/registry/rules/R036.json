@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R036",
+  "slugId": "gr-layout-single-title",
+  "severity": "must",
+  "category": "布局与页面减法",
+  "markdownSection": "布局与页面减法",
+  "title": "页面标题只保留一处，左侧空白右侧孤立按钮归位工具栏",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "顶栏或页头已展示模块名称后，内容区严禁再重复放置同级大标题；新建/导出/筛选按钮必须贴近作用对象，绝不允许出现左侧大片空白、右侧仅一两个孤立按钮的独立行。",
+  "dontSummary": "顶栏写了“工单管理”，内容区又放个 H1“工单管理”，下面再占一整行在最右放个按钮。",
+  "doSummary": "顶栏承担标题，内容区第一行直接左放搜索筛选、右放主操作按钮，紧凑零废行。",
+  "fixPrompt": "请执行页面减法：删除内容区与顶栏重复的大标题，将孤立在右侧的操作按钮归位至筛选工具栏或卡片标题行右侧。",
+  "antiExample": "顶栏写了“工单管理”，内容区又放个 H1“工单管理”，下面再占一整行在最右放个按钮。",
+  "visualId": "layout-title-cta"
+}

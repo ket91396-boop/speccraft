@@ -1,0 +1,16 @@
+/* SpecCraft Accent Override: crafted-studio-blue / emerald (翡翠绿) */
+:root,
+[data-sc-style="crafted-studio-blue"][data-sc-accent="emerald"] {
+  --brand: #199A4D;
+  --brand-d: #137A3C;
+  --brand-2: #34C76E;
+  --brand-bg: #E8F5ED;
+  --brand-line: #B7E4C9;
+  --brand-ring: rgba(25,154,77,.16);
+  --brand-sel: #E8F5ED;
+  --brand-on-dark: #34C76E;
+  --btn-primary-bg: #199A4D;
+  --btn-primary-bg-h: #137A3C;
+  --btn-primary-line: #137A3C;
+  --btn-primary-sh: rgba(25,154,77,.22);
+}

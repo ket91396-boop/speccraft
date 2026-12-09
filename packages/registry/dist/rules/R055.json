@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R055",
+  "slugId": "gr-layout-sticky-safe-pad",
+  "severity": "recommended",
+  "category": "布局与页面减法",
+  "markdownSection": "布局与页面减法",
+  "title": "吸底栏不遮挡末行内容，异步加载使用贴合结构的骨架屏防跳动",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "存在固定吸底操作栏（如 Save Bar）时，页面底部必须预留足够安全底边距，保证最后一条数据或表单按钮能完整滚出来不被挡住；异步加载区域优先使用贴近最终高度的骨架屏占位，不造成整页剧烈跳动。",
+  "dontSummary": "页面底部浮动保存条死死盖住了最后一个“Webhook 密钥”输入框，滚到底也点不到。",
+  "doSummary": "底部留足安全 padding-bottom，加载态骨架屏与真实卡片高度接近、平滑切换。",
+  "fixPrompt": "请为带吸底栏的容器补足底部安全留白，并用贴合真实布局高度的骨架屏替换会造成跳动的空白等待。",
+  "antiExample": "页面底部浮动保存条死死盖住了最后一个“Webhook 密钥”输入框，滚到底也点不到。"
+}

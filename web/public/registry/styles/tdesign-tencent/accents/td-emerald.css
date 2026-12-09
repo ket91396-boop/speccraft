@@ -1,0 +1,16 @@
+/* SpecCraft Accent Override: tdesign-tencent / td-emerald (云服务绿 #00A870) */
+:root,
+[data-sc-style="tdesign-tencent"][data-sc-accent="td-emerald"] {
+  --brand: #00A870;
+  --brand-d: #008858;
+  --brand-2: #2BA471;
+  --brand-bg: #E3F9E9;
+  --brand-line: #92DAB2;
+  --brand-ring: rgba(0,168,112,.16);
+  --brand-sel: #E3F9E9;
+  --brand-on-dark: #2BA471;
+  --btn-primary-bg: #00A870;
+  --btn-primary-bg-h: #008858;
+  --btn-primary-line: #00A870;
+  --btn-primary-sh: rgba(0,168,112,.16);
+}

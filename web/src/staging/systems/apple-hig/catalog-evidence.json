@@ -1,0 +1,4887 @@
+{
+  "source": "Apple official DocC JSON",
+  "links": [
+    {
+      "title": "Charts",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/charts",
+      "group": "content"
+    },
+    {
+      "title": "Image views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/image-views",
+      "group": "content"
+    },
+    {
+      "title": "Text views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/text-views",
+      "group": "content"
+    },
+    {
+      "title": "Web views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/web-views",
+      "group": "content"
+    },
+    {
+      "title": "Boxes",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/boxes",
+      "group": "layout-and-organization"
+    },
+    {
+      "title": "Collections",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/collections",
+      "group": "layout-and-organization"
+    },
+    {
+      "title": "Column views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/column-views",
+      "group": "layout-and-organization"
+    },
+    {
+      "title": "Disclosure controls",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/disclosure-controls",
+      "group": "layout-and-organization"
+    },
+    {
+      "title": "Labels",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/labels",
+      "group": "layout-and-organization"
+    },
+    {
+      "title": "Lists and tables",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/lists-and-tables",
+      "group": "layout-and-organization"
+    },
+    {
+      "title": "Lockups",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/lockups",
+      "group": "layout-and-organization"
+    },
+    {
+      "title": "Outline views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/outline-views",
+      "group": "layout-and-organization"
+    },
+    {
+      "title": "Split views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/split-views",
+      "group": "layout-and-organization"
+    },
+    {
+      "title": "Tab views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/tab-views",
+      "group": "layout-and-organization"
+    },
+    {
+      "title": "Activity views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/activity-views",
+      "group": "menus-and-actions"
+    },
+    {
+      "title": "Buttons",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/buttons",
+      "group": "menus-and-actions"
+    },
+    {
+      "title": "Context menus",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/context-menus",
+      "group": "menus-and-actions"
+    },
+    {
+      "title": "Dock menus",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/dock-menus",
+      "group": "menus-and-actions"
+    },
+    {
+      "title": "Edit menus",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/edit-menus",
+      "group": "menus-and-actions"
+    },
+    {
+      "title": "Home Screen quick actions",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/home-screen-quick-actions",
+      "group": "menus-and-actions"
+    },
+    {
+      "title": "Menus",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/menus",
+      "group": "menus-and-actions"
+    },
+    {
+      "title": "Ornaments",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/ornaments",
+      "group": "menus-and-actions"
+    },
+    {
+      "title": "Pop-up buttons",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/pop-up-buttons",
+      "group": "menus-and-actions"
+    },
+    {
+      "title": "Pull-down buttons",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/pull-down-buttons",
+      "group": "menus-and-actions"
+    },
+    {
+      "title": "The menu bar",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/the-menu-bar",
+      "group": "menus-and-actions"
+    },
+    {
+      "title": "Toolbars",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/toolbars",
+      "group": "menus-and-actions"
+    },
+    {
+      "title": "Path controls",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/path-controls",
+      "group": "navigation-and-search"
+    },
+    {
+      "title": "Search fields",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/search-fields",
+      "group": "navigation-and-search"
+    },
+    {
+      "title": "Sidebars",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/sidebars",
+      "group": "navigation-and-search"
+    },
+    {
+      "title": "Tab bars",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/tab-bars",
+      "group": "navigation-and-search"
+    },
+    {
+      "title": "Token fields",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/token-fields",
+      "group": "navigation-and-search"
+    },
+    {
+      "title": "Action sheets",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/action-sheets",
+      "group": "presentation"
+    },
+    {
+      "title": "Alerts",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/alerts",
+      "group": "presentation"
+    },
+    {
+      "title": "Page controls",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/page-controls",
+      "group": "presentation"
+    },
+    {
+      "title": "Panels",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/panels",
+      "group": "presentation"
+    },
+    {
+      "title": "Popovers",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/popovers",
+      "group": "presentation"
+    },
+    {
+      "title": "Scroll views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/scroll-views",
+      "group": "presentation"
+    },
+    {
+      "title": "Sheets",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/sheets",
+      "group": "presentation"
+    },
+    {
+      "title": "Windows",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/windows",
+      "group": "presentation"
+    },
+    {
+      "title": "Color wells",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/color-wells",
+      "group": "selection-and-input"
+    },
+    {
+      "title": "Combo boxes",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/combo-boxes",
+      "group": "selection-and-input"
+    },
+    {
+      "title": "Digit entry views",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/digit-entry-views",
+      "group": "selection-and-input"
+    },
+    {
+      "title": "Image wells",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/image-wells",
+      "group": "selection-and-input"
+    },
+    {
+      "title": "Pickers",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/pickers",
+      "group": "selection-and-input"
+    },
+    {
+      "title": "Segmented controls",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/segmented-controls",
+      "group": "selection-and-input"
+    },
+    {
+      "title": "Sliders",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/sliders",
+      "group": "selection-and-input"
+    },
+    {
+      "title": "Steppers",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/steppers",
+      "group": "selection-and-input"
+    },
+    {
+      "title": "Text fields",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/text-fields",
+      "group": "selection-and-input"
+    },
+    {
+      "title": "Toggles",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/toggles",
+      "group": "selection-and-input"
+    },
+    {
+      "title": "Virtual keyboards",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/virtual-keyboards",
+      "group": "selection-and-input"
+    },
+    {
+      "title": "Activity rings",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/activity-rings",
+      "group": "status"
+    },
+    {
+      "title": "Gauges",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/gauges",
+      "group": "status"
+    },
+    {
+      "title": "Progress indicators",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/progress-indicators",
+      "group": "status"
+    },
+    {
+      "title": "Rating indicators",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/rating-indicators",
+      "group": "status"
+    },
+    {
+      "title": "App Shortcuts",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/app-shortcuts",
+      "group": "system-experiences"
+    },
+    {
+      "title": "Complications",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/complications",
+      "group": "system-experiences"
+    },
+    {
+      "title": "Controls",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/controls",
+      "group": "system-experiences"
+    },
+    {
+      "title": "Live Activities",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/live-activities",
+      "group": "system-experiences"
+    },
+    {
+      "title": "Notifications",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/notifications",
+      "group": "system-experiences"
+    },
+    {
+      "title": "Snippets",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/snippets",
+      "group": "system-experiences"
+    },
+    {
+      "title": "Status bars",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/status-bars",
+      "group": "system-experiences"
+    },
+    {
+      "title": "Top Shelf",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/top-shelf",
+      "group": "system-experiences"
+    },
+    {
+      "title": "Watch faces",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/watch-faces",
+      "group": "system-experiences"
+    },
+    {
+      "title": "Widgets",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/widgets",
+      "group": "system-experiences"
+    }
+  ],
+  "groups": [
+    {
+      "group": "content",
+      "url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/content.json",
+      "data": {
+        "hierarchy": {
+          "paths": [
+            [
+              "doc://com.apple.documentation/documentation/technologies",
+              "doc://com.apple.HIG/design/human-interface-guidelines",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/components"
+            ]
+          ]
+        },
+        "identifier": {
+          "interfaceLanguage": "swift",
+          "url": "doc://com.apple.HIG/design/Human-Interface-Guidelines/content"
+        },
+        "kind": "article",
+        "legalNotices": {
+          "copyright": "Copyright &copy; 2026 Apple Inc. All rights reserved.",
+          "privacyPolicy": "https://www.apple.com/privacy/privacy-policy",
+          "termsOfUse": "https://www.apple.com/legal/internet-services/terms/site.html"
+        },
+        "metadata": {
+          "availableLanguages": [
+            "en-US",
+            "zh-CN",
+            "ja-JP",
+            "ko-KR"
+          ],
+          "images": [
+            {
+              "identifier": "content.svg",
+              "type": "icon"
+            },
+            {
+              "identifier": "components-content-thumbnail.png",
+              "type": "card"
+            }
+          ],
+          "role": "collectionGroup",
+          "title": "Content"
+        },
+        "primaryContentSections": [
+          {
+            "content": [
+              {
+                "items": [
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/charts",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/image-views",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/text-views",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/web-views"
+                ],
+                "style": "compactGrid",
+                "type": "links"
+              }
+            ],
+            "kind": "content"
+          }
+        ],
+        "schemaVersion": {
+          "major": 0,
+          "minor": 3,
+          "patch": 0
+        },
+        "sections": [],
+        "topicSections": [
+          {
+            "anchor": "Topics",
+            "identifiers": [
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/charts",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/image-views",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/text-views",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/web-views"
+            ]
+          }
+        ],
+        "topicSectionsStyle": "hidden",
+        "references": {
+          "components-charts-thumbnail.png": {
+            "alt": "A stylized representation of a bar chart. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-charts-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-charts-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-charts-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-content-thumbnail.png": {
+            "alt": "A stylized representation of a music note icon above a movie file suggesting content. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-content-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-content-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-content-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-image-views-thumbnail.png": {
+            "alt": "A stylized representation of a photo. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-image-views-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-image-views-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-image-views-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-text-views-thumbnail.png": {
+            "alt": "A stylized representation of a field containing text. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-text-views-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-text-views-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-text-views-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-web-views-thumbnail.png": {
+            "alt": "A stylized representation of a compass icon. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-web-views-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-web-views-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-web-views-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components.png": {
+            "alt": "",
+            "identifier": "components.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components~dark@2x.png"
+              }
+            ]
+          },
+          "content.svg": {
+            "alt": "An icon of a music note above a movie file suggesting content.",
+            "identifier": "content.svg",
+            "type": "image",
+            "variants": [
+              {
+                "svgID": "content",
+                "traits": [
+                  "1x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/content.svg"
+              }
+            ]
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/charts": {
+            "abstract": [
+              {
+                "text": "Organize data in a chart to communicate information with clarity and visual appeal.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/charts",
+            "images": [
+              {
+                "identifier": "components-charts-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Charts",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/charts"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/components": {
+            "abstract": [
+              {
+                "text": "Learn how to use and customize system-defined components to give people a familiar and consistent experience.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/components",
+            "images": [
+              {
+                "identifier": "overview.svg",
+                "type": "icon"
+              },
+              {
+                "identifier": "components.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "collectionGroup",
+            "title": "Components",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/components"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/image-views": {
+            "abstract": [
+              {
+                "text": "An image view displays a single image — or in some cases, an animated sequence of images — on a transparent or opaque background.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/image-views",
+            "images": [
+              {
+                "identifier": "components-image-views-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Image views",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/image-views"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/text-views": {
+            "abstract": [
+              {
+                "text": "A text view displays multiline, styled text content, which can optionally be editable.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/text-views",
+            "images": [
+              {
+                "identifier": "components-text-views-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Text views",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/text-views"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/web-views": {
+            "abstract": [
+              {
+                "text": "A web view loads and displays rich web content, such as embedded HTML and websites, directly within your app.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/web-views",
+            "images": [
+              {
+                "identifier": "components-web-views-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Web views",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/web-views"
+          },
+          "doc://com.apple.HIG/design/human-interface-guidelines": {
+            "abstract": [
+              {
+                "text": "The HIG contains guidance and best practices that can help you design a",
+                "type": "text"
+              },
+              {
+                "text": " ",
+                "type": "text"
+              },
+              {
+                "text": "great experience for any Apple platform.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/human-interface-guidelines",
+            "images": [
+              {
+                "identifier": "human-interface-guidelines-page-image-card.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "collection",
+            "title": "Human Interface Guidelines",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines"
+          },
+          "doc://com.apple.documentation/documentation/technologies": {
+            "abstract": [],
+            "identifier": "doc://com.apple.documentation/documentation/technologies",
+            "kind": "technologies",
+            "role": "overview",
+            "title": "Technologies",
+            "type": "topic",
+            "url": "/documentation/technologies"
+          },
+          "human-interface-guidelines-page-image-card.png": {
+            "alt": "An illustration of several Liquid Glass components such as toggles, sliders, and buttons, atop a neutral background. The transparent components cast shadows on the background and allow their colored elements, like a blue slider track and a green toggle backing, to show through, highlighting the Liquid Glass material's lensing effect.",
+            "identifier": "human-interface-guidelines-page-image-card.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/human-interface-guidelines-page-image-card@2x.png"
+              }
+            ]
+          },
+          "overview.svg": {
+            "alt": "An icon of a grid comprised of four squares.",
+            "identifier": "overview.svg",
+            "type": "image",
+            "variants": [
+              {
+                "svgID": "overview",
+                "traits": [
+                  "1x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/overview.svg"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "group": "layout-and-organization",
+      "url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/layout-and-organization.json",
+      "data": {
+        "hierarchy": {
+          "paths": [
+            [
+              "doc://com.apple.documentation/documentation/technologies",
+              "doc://com.apple.HIG/design/human-interface-guidelines",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/components"
+            ]
+          ]
+        },
+        "identifier": {
+          "interfaceLanguage": "swift",
+          "url": "doc://com.apple.HIG/design/Human-Interface-Guidelines/layout-and-organization"
+        },
+        "kind": "article",
+        "legalNotices": {
+          "copyright": "Copyright &copy; 2026 Apple Inc. All rights reserved.",
+          "privacyPolicy": "https://www.apple.com/privacy/privacy-policy",
+          "termsOfUse": "https://www.apple.com/legal/internet-services/terms/site.html"
+        },
+        "metadata": {
+          "availableLanguages": [
+            "en-US",
+            "zh-CN",
+            "ja-JP",
+            "ko-KR"
+          ],
+          "images": [
+            {
+              "identifier": "layout-and-organization.svg",
+              "type": "icon"
+            },
+            {
+              "identifier": "components-layout-and-organization-thumbnail.png",
+              "type": "card"
+            }
+          ],
+          "role": "collectionGroup",
+          "title": "Layout and organization"
+        },
+        "primaryContentSections": [
+          {
+            "content": [
+              {
+                "items": [
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/boxes",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/collections",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/column-views",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/disclosure-controls",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/labels",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/lists-and-tables",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/lockups",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/outline-views",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/split-views",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/tab-views"
+                ],
+                "style": "compactGrid",
+                "type": "links"
+              }
+            ],
+            "kind": "content"
+          }
+        ],
+        "schemaVersion": {
+          "major": 0,
+          "minor": 3,
+          "patch": 0
+        },
+        "sections": [],
+        "topicSections": [
+          {
+            "anchor": "Topics",
+            "identifiers": [
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/boxes",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/collections",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/column-views",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/disclosure-controls",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/labels",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/lists-and-tables",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/lockups",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/outline-views",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/split-views",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/tab-views"
+            ]
+          }
+        ],
+        "topicSectionsStyle": "hidden",
+        "references": {
+          "components-boxes-thumbnail.png": {
+            "alt": "A stylized representation of a group of interface elements within a rounded rectangle. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-boxes-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-boxes-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-boxes-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-collections-thumbnail.png": {
+            "alt": "A stylized representation of six image icons, separated into two rows of three. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-collections-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-collections-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-collections-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-column-views-thumbnail.png": {
+            "alt": "A stylized representation of two columns containing a list of folders and images. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-column-views-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-column-views-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-column-views-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-disclosure-controls-thumbnail.png": {
+            "alt": "A stylized representation of collapsed and expanded disclosure buttons. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-disclosure-controls-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-disclosure-controls-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-disclosure-controls-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-labels-thumbnail.png": {
+            "alt": "A stylized representation of a text label. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-labels-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-labels-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-labels-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-layout-and-organization-thumbnail.png": {
+            "alt": "A stylized representation of a window that's divided into three areas: a toolbar above two side-by-side views, suggesting layout and organization. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-layout-and-organization-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-layout-and-organization-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-layout-and-organization-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-lists-and-tables-thumbnail.png": {
+            "alt": "A stylized representation of a three-row table. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-lists-and-tables-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-lists-and-tables-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-lists-and-tables-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-lockups-thumbnail.png": {
+            "alt": "A stylized representation of a person icon above a line of headline text and a line of footnote text. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-lockups-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-lockups-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-lockups-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-outline-views-thumbnail.png": {
+            "alt": "A stylized representation of a list of folders and images, displayed in an outline view with their names and modified dates. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-outline-views-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-outline-views-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-outline-views-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-split-views-thumbnail.png": {
+            "alt": "A stylized representation of a window consisting of three areas: a sidebar, a canvas, and an inspector. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-split-views-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-split-views-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-split-views-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-tab-views-thumbnail.png": {
+            "alt": "A stylized representation of a view with two tabs, the first of which is selected. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-tab-views-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-tab-views-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-tab-views-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components.png": {
+            "alt": "",
+            "identifier": "components.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components~dark@2x.png"
+              }
+            ]
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/boxes": {
+            "abstract": [
+              {
+                "text": "A box creates a visually distinct group of logically related information and components.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/boxes",
+            "images": [
+              {
+                "identifier": "components-boxes-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Boxes",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/boxes"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/collections": {
+            "abstract": [
+              {
+                "text": "A collection manages an ordered set of content and presents it in a customizable and highly visual layout.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/collections",
+            "images": [
+              {
+                "identifier": "components-collections-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Collections",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/collections"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/column-views": {
+            "abstract": [
+              {
+                "text": "A column view — also called a ",
+                "type": "text"
+              },
+              {
+                "inlineContent": [
+                  {
+                    "text": "browser",
+                    "type": "text"
+                  }
+                ],
+                "type": "emphasis"
+              },
+              {
+                "text": " — lets people view and navigate a data hierarchy using a series of vertical columns.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/column-views",
+            "images": [
+              {
+                "identifier": "components-column-views-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Column views",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/column-views"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/components": {
+            "abstract": [
+              {
+                "text": "Learn how to use and customize system-defined components to give people a familiar and consistent experience.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/components",
+            "images": [
+              {
+                "identifier": "overview.svg",
+                "type": "icon"
+              },
+              {
+                "identifier": "components.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "collectionGroup",
+            "title": "Components",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/components"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/disclosure-controls": {
+            "abstract": [
+              {
+                "text": "Disclosure controls reveal and hide information and functionality related to specific controls or views.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/disclosure-controls",
+            "images": [
+              {
+                "identifier": "components-disclosure-controls-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Disclosure controls",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/disclosure-controls"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/labels": {
+            "abstract": [
+              {
+                "text": "A label is a static piece of text that people can read and often copy, but not edit.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/labels",
+            "images": [
+              {
+                "identifier": "components-labels-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Labels",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/labels"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/lists-and-tables": {
+            "abstract": [
+              {
+                "text": "Lists and tables present data in one or more columns of rows.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/lists-and-tables",
+            "images": [
+              {
+                "identifier": "components-lists-and-tables-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Lists and tables",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/lists-and-tables"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/lockups": {
+            "abstract": [
+              {
+                "text": "Lockups combine multiple separate views into a single, interactive unit.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/lockups",
+            "images": [
+              {
+                "identifier": "components-lockups-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Lockups",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/lockups"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/outline-views": {
+            "abstract": [
+              {
+                "text": "An outline view presents hierarchical data in a scrolling list of cells that are organized into columns and rows.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/outline-views",
+            "images": [
+              {
+                "identifier": "components-outline-views-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Outline views",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/outline-views"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/split-views": {
+            "abstract": [
+              {
+                "text": "A split view manages the presentation of multiple adjacent panes of content, each of which can contain a variety of components, including tables, collections, images, and custom views.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/split-views",
+            "images": [
+              {
+                "identifier": "components-split-views-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Split views",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/split-views"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/tab-views": {
+            "abstract": [
+              {
+                "text": "A tab view presents multiple mutually exclusive panes of content in the same area, which people can switch between using a tabbed control.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/tab-views",
+            "images": [
+              {
+                "identifier": "components-tab-views-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Tab views",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/tab-views"
+          },
+          "doc://com.apple.HIG/design/human-interface-guidelines": {
+            "abstract": [
+              {
+                "text": "The HIG contains guidance and best practices that can help you design a",
+                "type": "text"
+              },
+              {
+                "text": " ",
+                "type": "text"
+              },
+              {
+                "text": "great experience for any Apple platform.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/human-interface-guidelines",
+            "images": [
+              {
+                "identifier": "human-interface-guidelines-page-image-card.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "collection",
+            "title": "Human Interface Guidelines",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines"
+          },
+          "doc://com.apple.documentation/documentation/technologies": {
+            "abstract": [],
+            "identifier": "doc://com.apple.documentation/documentation/technologies",
+            "kind": "technologies",
+            "role": "overview",
+            "title": "Technologies",
+            "type": "topic",
+            "url": "/documentation/technologies"
+          },
+          "human-interface-guidelines-page-image-card.png": {
+            "alt": "An illustration of several Liquid Glass components such as toggles, sliders, and buttons, atop a neutral background. The transparent components cast shadows on the background and allow their colored elements, like a blue slider track and a green toggle backing, to show through, highlighting the Liquid Glass material's lensing effect.",
+            "identifier": "human-interface-guidelines-page-image-card.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/human-interface-guidelines-page-image-card@2x.png"
+              }
+            ]
+          },
+          "layout-and-organization.svg": {
+            "alt": "An icon of a window that's divided into three areas: a toolbar above two side-by-side views, suggesting layout and organization.",
+            "identifier": "layout-and-organization.svg",
+            "type": "image",
+            "variants": [
+              {
+                "svgID": "layout-and-organization",
+                "traits": [
+                  "1x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/layout-and-organization.svg"
+              }
+            ]
+          },
+          "overview.svg": {
+            "alt": "An icon of a grid comprised of four squares.",
+            "identifier": "overview.svg",
+            "type": "image",
+            "variants": [
+              {
+                "svgID": "overview",
+                "traits": [
+                  "1x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/overview.svg"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "group": "menus-and-actions",
+      "url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/menus-and-actions.json",
+      "data": {
+        "hierarchy": {
+          "paths": [
+            [
+              "doc://com.apple.documentation/documentation/technologies",
+              "doc://com.apple.HIG/design/human-interface-guidelines",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/components"
+            ]
+          ]
+        },
+        "identifier": {
+          "interfaceLanguage": "swift",
+          "url": "doc://com.apple.HIG/design/Human-Interface-Guidelines/menus-and-actions"
+        },
+        "kind": "article",
+        "legalNotices": {
+          "copyright": "Copyright &copy; 2026 Apple Inc. All rights reserved.",
+          "privacyPolicy": "https://www.apple.com/privacy/privacy-policy",
+          "termsOfUse": "https://www.apple.com/legal/internet-services/terms/site.html"
+        },
+        "metadata": {
+          "availableLanguages": [
+            "en-US",
+            "zh-CN",
+            "ja-JP",
+            "ko-KR"
+          ],
+          "images": [
+            {
+              "identifier": "menus-and-actions.svg",
+              "type": "icon"
+            },
+            {
+              "identifier": "components-menus-and-actions-thumbnail.png",
+              "type": "card"
+            }
+          ],
+          "role": "collectionGroup",
+          "title": "Menus and actions"
+        },
+        "primaryContentSections": [
+          {
+            "content": [
+              {
+                "items": [
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/activity-views",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/buttons",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/context-menus",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/dock-menus",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/edit-menus",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/home-screen-quick-actions",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/menus",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/ornaments",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/pop-up-buttons",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/pull-down-buttons",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/the-menu-bar",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/toolbars"
+                ],
+                "style": "compactGrid",
+                "type": "links"
+              }
+            ],
+            "kind": "content"
+          }
+        ],
+        "schemaVersion": {
+          "major": 0,
+          "minor": 3,
+          "patch": 0
+        },
+        "sections": [],
+        "topicSections": [
+          {
+            "anchor": "Topics",
+            "identifiers": [
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/activity-views",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/buttons",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/context-menus",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/dock-menus",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/edit-menus",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/home-screen-quick-actions",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/menus",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/ornaments",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/pop-up-buttons",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/pull-down-buttons",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/the-menu-bar",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/toolbars"
+            ]
+          }
+        ],
+        "topicSectionsStyle": "hidden",
+        "references": {
+          "components-activity-views-thumbnail.png": {
+            "alt": "A stylized representation of a share button. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-activity-views-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-activity-views-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-activity-views-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-buttons-thumbnail.png": {
+            "alt": "A stylized representation of a button. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-buttons-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-buttons-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-buttons-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-context-menus-thumbnail.png": {
+            "alt": "A stylized representation of a contextual menu beneath a clicking pointer. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-context-menus-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-context-menus-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-context-menus-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-dock-menus-thumbnail.png": {
+            "alt": "A stylized representation of a menu extending from an icon in the Dock. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-dock-menus-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-dock-menus-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-dock-menus-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-edit-menus-thumbnail.png": {
+            "alt": "A stylized representation of an edit menu. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-edit-menus-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-edit-menus-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-edit-menus-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-home-screen-quick-actions-thumbnail.png": {
+            "alt": "A stylized representation of a set of menu items extending up from an app icon. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-home-screen-quick-actions-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-home-screen-quick-actions-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-home-screen-quick-actions-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-menus-and-actions-thumbnail.png": {
+            "alt": "A stylized representation of a selected menu item, suggesting menus and actions. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-menus-and-actions-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-menus-and-actions-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-menus-and-actions-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-menus-thumbnail.png": {
+            "alt": "A stylized representation of a menu containing a selected item and displaying a submenu. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-menus-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-menus-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-menus-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-ornaments-thumbnail.png": {
+            "alt": "A stylized representation of an ornament at the bottom of a window. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-ornaments-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-ornaments-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-ornaments-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-pop-up-buttons-thumbnail.png": {
+            "alt": "A stylized representation of a pop-up button containing a selected option. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-pop-up-buttons-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-pop-up-buttons-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-pop-up-buttons-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-pull-down-buttons-thumbnail.png": {
+            "alt": "A stylized representation of a pull-down menu containing a selected item. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-pull-down-buttons-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-pull-down-buttons-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-pull-down-buttons-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-the-menu-bar-thumbnail.png": {
+            "alt": "A stylized representation of the macOS menu bar displaying a selected menu. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-the-menu-bar-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-the-menu-bar-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-the-menu-bar-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-toolbars-thumbnail.png": {
+            "alt": "A stylized representation of top and bottom toolbars. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-toolbars-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-toolbars-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-toolbars-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components.png": {
+            "alt": "",
+            "identifier": "components.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components~dark@2x.png"
+              }
+            ]
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/activity-views": {
+            "abstract": [
+              {
+                "text": "An activity view — often called a ",
+                "type": "text"
+              },
+              {
+                "inlineContent": [
+                  {
+                    "text": "share sheet",
+                    "type": "text"
+                  }
+                ],
+                "type": "emphasis"
+              },
+              {
+                "text": " — presents a range of tasks that people can perform in the current context.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/activity-views",
+            "images": [
+              {
+                "identifier": "components-activity-views-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Activity views",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/activity-views"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/buttons": {
+            "abstract": [
+              {
+                "text": "A button initiates an instantaneous action.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/buttons",
+            "images": [
+              {
+                "identifier": "components-buttons-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Buttons",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/buttons"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/components": {
+            "abstract": [
+              {
+                "text": "Learn how to use and customize system-defined components to give people a familiar and consistent experience.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/components",
+            "images": [
+              {
+                "identifier": "overview.svg",
+                "type": "icon"
+              },
+              {
+                "identifier": "components.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "collectionGroup",
+            "title": "Components",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/components"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/context-menus": {
+            "abstract": [
+              {
+                "text": "A context menu provides access to functionality that’s directly related to an item, without cluttering the interface.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/context-menus",
+            "images": [
+              {
+                "identifier": "components-context-menus-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Context menus",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/context-menus"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/dock-menus": {
+            "abstract": [
+              {
+                "text": "On a Mac, people can secondary click an app’s or game’s icon in the Dock to reveal a Dock menu, which presents both system-provided and custom items.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/dock-menus",
+            "images": [
+              {
+                "identifier": "components-dock-menus-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Dock menus",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/dock-menus"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/edit-menus": {
+            "abstract": [
+              {
+                "text": "An edit menu lets people make changes to selected content in the current view, in addition to offering related commands like Copy, Select, Translate, and Look Up.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/edit-menus",
+            "images": [
+              {
+                "identifier": "components-edit-menus-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Edit menus",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/edit-menus"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/home-screen-quick-actions": {
+            "abstract": [
+              {
+                "text": "Home Screen quick actions give people a way to perform app-specific actions from the Home Screen.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/home-screen-quick-actions",
+            "images": [
+              {
+                "identifier": "components-home-screen-quick-actions-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Home Screen quick actions",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/home-screen-quick-actions"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/menus": {
+            "abstract": [
+              {
+                "text": "A menu reveals its options when people interact with it, making it a space-efficient way to present commands in your app or game.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/menus",
+            "images": [
+              {
+                "identifier": "components-menus-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Menus",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/menus"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/ornaments": {
+            "abstract": [
+              {
+                "text": "In visionOS, an ornament presents controls and information related to a window, without crowding or obscuring the window’s contents.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/ornaments",
+            "images": [
+              {
+                "identifier": "components-ornaments-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Ornaments",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/ornaments"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/pop-up-buttons": {
+            "abstract": [
+              {
+                "text": "A pop-up button displays a menu of mutually exclusive options.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/pop-up-buttons",
+            "images": [
+              {
+                "identifier": "components-pop-up-buttons-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Pop-up buttons",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/pop-up-buttons"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/pull-down-buttons": {
+            "abstract": [
+              {
+                "text": "A pull-down button displays a menu of items or actions that directly relate to the button’s purpose.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/pull-down-buttons",
+            "images": [
+              {
+                "identifier": "components-pull-down-buttons-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Pull-down buttons",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/pull-down-buttons"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/the-menu-bar": {
+            "abstract": [
+              {
+                "text": "On a Mac or an iPad, the menu bar at the top of the screen displays the top-level menus in your app or game.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/the-menu-bar",
+            "images": [
+              {
+                "identifier": "components-the-menu-bar-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "The menu bar",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/the-menu-bar"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/toolbars": {
+            "abstract": [
+              {
+                "text": "A toolbar provides convenient access to frequently used commands, controls, navigation, and search.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/toolbars",
+            "images": [
+              {
+                "identifier": "components-toolbars-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Toolbars",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/toolbars"
+          },
+          "doc://com.apple.HIG/design/human-interface-guidelines": {
+            "abstract": [
+              {
+                "text": "The HIG contains guidance and best practices that can help you design a",
+                "type": "text"
+              },
+              {
+                "text": " ",
+                "type": "text"
+              },
+              {
+                "text": "great experience for any Apple platform.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/human-interface-guidelines",
+            "images": [
+              {
+                "identifier": "human-interface-guidelines-page-image-card.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "collection",
+            "title": "Human Interface Guidelines",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines"
+          },
+          "doc://com.apple.documentation/documentation/technologies": {
+            "abstract": [],
+            "identifier": "doc://com.apple.documentation/documentation/technologies",
+            "kind": "technologies",
+            "role": "overview",
+            "title": "Technologies",
+            "type": "topic",
+            "url": "/documentation/technologies"
+          },
+          "human-interface-guidelines-page-image-card.png": {
+            "alt": "An illustration of several Liquid Glass components such as toggles, sliders, and buttons, atop a neutral background. The transparent components cast shadows on the background and allow their colored elements, like a blue slider track and a green toggle backing, to show through, highlighting the Liquid Glass material's lensing effect.",
+            "identifier": "human-interface-guidelines-page-image-card.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/human-interface-guidelines-page-image-card@2x.png"
+              }
+            ]
+          },
+          "menus-and-actions.svg": {
+            "alt": "An icon of a menu with a selected menu item, suggesting menus and actions.",
+            "identifier": "menus-and-actions.svg",
+            "type": "image",
+            "variants": [
+              {
+                "svgID": "menus-and-actions",
+                "traits": [
+                  "1x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/menus-and-actions.svg"
+              }
+            ]
+          },
+          "overview.svg": {
+            "alt": "An icon of a grid comprised of four squares.",
+            "identifier": "overview.svg",
+            "type": "image",
+            "variants": [
+              {
+                "svgID": "overview",
+                "traits": [
+                  "1x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/overview.svg"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "group": "navigation-and-search",
+      "url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/navigation-and-search.json",
+      "data": {
+        "hierarchy": {
+          "paths": [
+            [
+              "doc://com.apple.documentation/documentation/technologies",
+              "doc://com.apple.HIG/design/human-interface-guidelines",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/components"
+            ]
+          ]
+        },
+        "identifier": {
+          "interfaceLanguage": "swift",
+          "url": "doc://com.apple.HIG/design/Human-Interface-Guidelines/navigation-and-search"
+        },
+        "kind": "article",
+        "legalNotices": {
+          "copyright": "Copyright &copy; 2026 Apple Inc. All rights reserved.",
+          "privacyPolicy": "https://www.apple.com/privacy/privacy-policy",
+          "termsOfUse": "https://www.apple.com/legal/internet-services/terms/site.html"
+        },
+        "metadata": {
+          "availableLanguages": [
+            "en-US",
+            "zh-CN",
+            "ja-JP",
+            "ko-KR"
+          ],
+          "images": [
+            {
+              "identifier": "navigation-and-search.svg",
+              "type": "icon"
+            },
+            {
+              "identifier": "components-navigation-and-search-thumbnail.png",
+              "type": "card"
+            }
+          ],
+          "role": "collectionGroup",
+          "title": "Navigation and search"
+        },
+        "primaryContentSections": [
+          {
+            "content": [
+              {
+                "items": [
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/path-controls",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/search-fields",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/sidebars",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/tab-bars",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/token-fields"
+                ],
+                "style": "compactGrid",
+                "type": "links"
+              }
+            ],
+            "kind": "content"
+          }
+        ],
+        "schemaVersion": {
+          "major": 0,
+          "minor": 3,
+          "patch": 0
+        },
+        "sections": [],
+        "topicSections": [
+          {
+            "anchor": "Topics",
+            "identifiers": [
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/path-controls",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/search-fields",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/sidebars",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/tab-bars",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/token-fields"
+            ]
+          }
+        ],
+        "topicSectionsStyle": "hidden",
+        "references": {
+          "components-navigation-and-search-thumbnail.png": {
+            "alt": "A stylized representation of a window with a sidebar, suggesting navigation and search. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-navigation-and-search-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-navigation-and-search-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-navigation-and-search-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-path-controls-thumbnail.png": {
+            "alt": "A stylized representation of a path control for a document showing its parent folder. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-path-controls-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-path-controls-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-path-controls-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-search-fields-thumbnail.png": {
+            "alt": "A stylized representation of a search field containing placeholder text and a dictation icon. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-search-fields-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-search-fields-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-search-fields-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-sidebars-thumbnail.png": {
+            "alt": "A stylized representation of a portion of a window's sidebar displaying a section and some folders. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-sidebars-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-sidebars-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-sidebars-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-tab-bars-thumbnail.png": {
+            "alt": "A stylized representation of a tab bar containing three placeholder icons with names. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-tab-bars-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-tab-bars-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-tab-bars-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-token-fields-thumbnail.png": {
+            "alt": "A stylized representation of a text field containing tokens for prefix and number values. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-token-fields-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-token-fields-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-token-fields-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components.png": {
+            "alt": "",
+            "identifier": "components.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components~dark@2x.png"
+              }
+            ]
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/components": {
+            "abstract": [
+              {
+                "text": "Learn how to use and customize system-defined components to give people a familiar and consistent experience.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/components",
+            "images": [
+              {
+                "identifier": "overview.svg",
+                "type": "icon"
+              },
+              {
+                "identifier": "components.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "collectionGroup",
+            "title": "Components",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/components"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/path-controls": {
+            "abstract": [
+              {
+                "text": "A path control shows the file system path of a selected file or folder.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/path-controls",
+            "images": [
+              {
+                "identifier": "components-path-controls-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Path controls",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/path-controls"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/search-fields": {
+            "abstract": [
+              {
+                "text": "A search field lets people search a collection of content for specific terms they enter.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/search-fields",
+            "images": [
+              {
+                "identifier": "components-search-fields-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Search fields",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/search-fields"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/sidebars": {
+            "abstract": [
+              {
+                "text": "A sidebar appears on the leading side of a view and lets people navigate between areas of your app or top-level collections of content, like folders and playlists.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/sidebars",
+            "images": [
+              {
+                "identifier": "components-sidebars-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Sidebars",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/sidebars"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/tab-bars": {
+            "abstract": [
+              {
+                "text": "A tab bar lets people navigate between top-level sections of your app.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/tab-bars",
+            "images": [
+              {
+                "identifier": "components-tab-bars-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Tab bars",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/tab-bars"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/token-fields": {
+            "abstract": [
+              {
+                "text": "A token field is a type of text field that can convert text into ",
+                "type": "text"
+              },
+              {
+                "inlineContent": [
+                  {
+                    "text": "tokens",
+                    "type": "text"
+                  }
+                ],
+                "type": "emphasis"
+              },
+              {
+                "text": " that are easy to select and manipulate.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/token-fields",
+            "images": [
+              {
+                "identifier": "components-token-fields-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Token fields",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/token-fields"
+          },
+          "doc://com.apple.HIG/design/human-interface-guidelines": {
+            "abstract": [
+              {
+                "text": "The HIG contains guidance and best practices that can help you design a",
+                "type": "text"
+              },
+              {
+                "text": " ",
+                "type": "text"
+              },
+              {
+                "text": "great experience for any Apple platform.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/human-interface-guidelines",
+            "images": [
+              {
+                "identifier": "human-interface-guidelines-page-image-card.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "collection",
+            "title": "Human Interface Guidelines",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines"
+          },
+          "doc://com.apple.documentation/documentation/technologies": {
+            "abstract": [],
+            "identifier": "doc://com.apple.documentation/documentation/technologies",
+            "kind": "technologies",
+            "role": "overview",
+            "title": "Technologies",
+            "type": "topic",
+            "url": "/documentation/technologies"
+          },
+          "human-interface-guidelines-page-image-card.png": {
+            "alt": "An illustration of several Liquid Glass components such as toggles, sliders, and buttons, atop a neutral background. The transparent components cast shadows on the background and allow their colored elements, like a blue slider track and a green toggle backing, to show through, highlighting the Liquid Glass material's lensing effect.",
+            "identifier": "human-interface-guidelines-page-image-card.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/human-interface-guidelines-page-image-card@2x.png"
+              }
+            ]
+          },
+          "navigation-and-search.svg": {
+            "alt": "An icon of a window with a sidebar, suggesting navigation and search.",
+            "identifier": "navigation-and-search.svg",
+            "type": "image",
+            "variants": [
+              {
+                "svgID": "navigation-and-search",
+                "traits": [
+                  "1x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/navigation-and-search.svg"
+              }
+            ]
+          },
+          "overview.svg": {
+            "alt": "An icon of a grid comprised of four squares.",
+            "identifier": "overview.svg",
+            "type": "image",
+            "variants": [
+              {
+                "svgID": "overview",
+                "traits": [
+                  "1x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/overview.svg"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "group": "presentation",
+      "url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/presentation.json",
+      "data": {
+        "hierarchy": {
+          "paths": [
+            [
+              "doc://com.apple.documentation/documentation/technologies",
+              "doc://com.apple.HIG/design/human-interface-guidelines",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/components"
+            ]
+          ]
+        },
+        "identifier": {
+          "interfaceLanguage": "swift",
+          "url": "doc://com.apple.HIG/design/Human-Interface-Guidelines/presentation"
+        },
+        "kind": "article",
+        "legalNotices": {
+          "copyright": "Copyright &copy; 2026 Apple Inc. All rights reserved.",
+          "privacyPolicy": "https://www.apple.com/privacy/privacy-policy",
+          "termsOfUse": "https://www.apple.com/legal/internet-services/terms/site.html"
+        },
+        "metadata": {
+          "availableLanguages": [
+            "en-US",
+            "zh-CN",
+            "ja-JP",
+            "ko-KR"
+          ],
+          "images": [
+            {
+              "identifier": "presentation.svg",
+              "type": "icon"
+            },
+            {
+              "identifier": "components-presentation-thumbnail.png",
+              "type": "card"
+            }
+          ],
+          "role": "collectionGroup",
+          "title": "Presentation"
+        },
+        "primaryContentSections": [
+          {
+            "content": [
+              {
+                "items": [
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/action-sheets",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/alerts",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/page-controls",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/panels",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/popovers",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/scroll-views",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/sheets",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/windows"
+                ],
+                "style": "compactGrid",
+                "type": "links"
+              }
+            ],
+            "kind": "content"
+          }
+        ],
+        "schemaVersion": {
+          "major": 0,
+          "minor": 3,
+          "patch": 0
+        },
+        "sections": [],
+        "topicSections": [
+          {
+            "anchor": "Topics",
+            "identifiers": [
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/action-sheets",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/alerts",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/page-controls",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/panels",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/popovers",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/scroll-views",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/sheets",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/windows"
+            ]
+          }
+        ],
+        "topicSectionsStyle": "hidden",
+        "references": {
+          "components-action-sheets-thumbnail.png": {
+            "alt": "A stylized representation of a set of action sheet buttons. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-action-sheets-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-action-sheets-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-action-sheets-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-alerts-thumbnail.png": {
+            "alt": "A stylized representation of an alert mockup that includes a title, description, primary button, and secondary button. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-alerts-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-alerts-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-alerts-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-page-controls-thumbnail.png": {
+            "alt": "A stylized representation of a page control with an indicator denoting the active page. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-page-controls-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-page-controls-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-page-controls-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-panels-thumbnail.png": {
+            "alt": "A stylized representation of a floating panel. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-panels-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-panels-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-panels-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-popovers-thumbnail.png": {
+            "alt": "A stylized representation of a popover view. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-popovers-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-popovers-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-popovers-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-presentation-thumbnail.png": {
+            "alt": "A stylized representation of two overlapping windows, the front of which is modal, suggesting presentation. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-presentation-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-presentation-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-presentation-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-scroll-views-thumbnail.png": {
+            "alt": "A stylized representation of a scrollable image view. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-scroll-views-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-scroll-views-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-scroll-views-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-sheets-thumbnail.png": {
+            "alt": "A stylized representation of a sheet extending down from the top of a window. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-sheets-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-sheets-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-sheets-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-windows-thumbnail.png": {
+            "alt": "A stylized representation of a window with close, minimize, and full-screen buttons. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-windows-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-windows-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-windows-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components.png": {
+            "alt": "",
+            "identifier": "components.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components~dark@2x.png"
+              }
+            ]
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/action-sheets": {
+            "abstract": [
+              {
+                "text": "An action sheet is a modal view that presents choices related to an action people initiate.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/action-sheets",
+            "images": [
+              {
+                "identifier": "components-action-sheets-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Action sheets",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/action-sheets"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/alerts": {
+            "abstract": [
+              {
+                "text": "An alert gives people critical information they need right away.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/alerts",
+            "images": [
+              {
+                "identifier": "components-alerts-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Alerts",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/alerts"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/components": {
+            "abstract": [
+              {
+                "text": "Learn how to use and customize system-defined components to give people a familiar and consistent experience.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/components",
+            "images": [
+              {
+                "identifier": "overview.svg",
+                "type": "icon"
+              },
+              {
+                "identifier": "components.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "collectionGroup",
+            "title": "Components",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/components"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/page-controls": {
+            "abstract": [
+              {
+                "text": "A page control displays a row of indicator images, each of which represents a page in a flat list.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/page-controls",
+            "images": [
+              {
+                "identifier": "components-page-controls-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Page controls",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/page-controls"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/panels": {
+            "abstract": [
+              {
+                "text": "In a macOS app, a panel typically floats above other open windows providing supplementary controls, options, or information related to the active window or current selection.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/panels",
+            "images": [
+              {
+                "identifier": "components-panels-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Panels",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/panels"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/popovers": {
+            "abstract": [
+              {
+                "text": "A popover is a transient view that appears above other content when people click or tap a control or interactive area.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/popovers",
+            "images": [
+              {
+                "identifier": "components-popovers-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Popovers",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/popovers"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/scroll-views": {
+            "abstract": [
+              {
+                "text": "A scroll view lets people view content that’s larger than the view’s boundaries by moving the content vertically or horizontally.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/scroll-views",
+            "images": [
+              {
+                "identifier": "components-scroll-views-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Scroll views",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/scroll-views"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/sheets": {
+            "abstract": [
+              {
+                "text": "A sheet helps people perform a scoped task that’s closely related to their current context.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/sheets",
+            "images": [
+              {
+                "identifier": "components-sheets-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Sheets",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/sheets"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/windows": {
+            "abstract": [
+              {
+                "text": "A window presents UI views and components in your app or game.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/windows",
+            "images": [
+              {
+                "identifier": "components-windows-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Windows",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/windows"
+          },
+          "doc://com.apple.HIG/design/human-interface-guidelines": {
+            "abstract": [
+              {
+                "text": "The HIG contains guidance and best practices that can help you design a",
+                "type": "text"
+              },
+              {
+                "text": " ",
+                "type": "text"
+              },
+              {
+                "text": "great experience for any Apple platform.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/human-interface-guidelines",
+            "images": [
+              {
+                "identifier": "human-interface-guidelines-page-image-card.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "collection",
+            "title": "Human Interface Guidelines",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines"
+          },
+          "doc://com.apple.documentation/documentation/technologies": {
+            "abstract": [],
+            "identifier": "doc://com.apple.documentation/documentation/technologies",
+            "kind": "technologies",
+            "role": "overview",
+            "title": "Technologies",
+            "type": "topic",
+            "url": "/documentation/technologies"
+          },
+          "human-interface-guidelines-page-image-card.png": {
+            "alt": "An illustration of several Liquid Glass components such as toggles, sliders, and buttons, atop a neutral background. The transparent components cast shadows on the background and allow their colored elements, like a blue slider track and a green toggle backing, to show through, highlighting the Liquid Glass material's lensing effect.",
+            "identifier": "human-interface-guidelines-page-image-card.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/human-interface-guidelines-page-image-card@2x.png"
+              }
+            ]
+          },
+          "overview.svg": {
+            "alt": "An icon of a grid comprised of four squares.",
+            "identifier": "overview.svg",
+            "type": "image",
+            "variants": [
+              {
+                "svgID": "overview",
+                "traits": [
+                  "1x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/overview.svg"
+              }
+            ]
+          },
+          "presentation.svg": {
+            "alt": "An icon of two overlapping windows, the front of which is modal, suggesting presentation.",
+            "identifier": "presentation.svg",
+            "type": "image",
+            "variants": [
+              {
+                "svgID": "presentation",
+                "traits": [
+                  "1x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/presentation.svg"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "group": "selection-and-input",
+      "url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/selection-and-input.json",
+      "data": {
+        "hierarchy": {
+          "paths": [
+            [
+              "doc://com.apple.documentation/documentation/technologies",
+              "doc://com.apple.HIG/design/human-interface-guidelines",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/components"
+            ]
+          ]
+        },
+        "identifier": {
+          "interfaceLanguage": "swift",
+          "url": "doc://com.apple.HIG/design/Human-Interface-Guidelines/selection-and-input"
+        },
+        "kind": "article",
+        "legalNotices": {
+          "copyright": "Copyright &copy; 2026 Apple Inc. All rights reserved.",
+          "privacyPolicy": "https://www.apple.com/privacy/privacy-policy",
+          "termsOfUse": "https://www.apple.com/legal/internet-services/terms/site.html"
+        },
+        "metadata": {
+          "availableLanguages": [
+            "en-US",
+            "zh-CN",
+            "ja-JP",
+            "ko-KR"
+          ],
+          "images": [
+            {
+              "identifier": "selection-and-input.svg",
+              "type": "icon"
+            },
+            {
+              "identifier": "components-selection-and-input-thumbnail.png",
+              "type": "card"
+            }
+          ],
+          "role": "collectionGroup",
+          "title": "Selection and input"
+        },
+        "primaryContentSections": [
+          {
+            "content": [
+              {
+                "items": [
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/color-wells",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/combo-boxes",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/digit-entry-views",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/image-wells",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/pickers",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/segmented-controls",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/sliders",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/steppers",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/text-fields",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/toggles",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/virtual-keyboards"
+                ],
+                "style": "compactGrid",
+                "type": "links"
+              }
+            ],
+            "kind": "content"
+          }
+        ],
+        "schemaVersion": {
+          "major": 0,
+          "minor": 3,
+          "patch": 0
+        },
+        "sections": [],
+        "topicSections": [
+          {
+            "anchor": "Topics",
+            "identifiers": [
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/color-wells",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/combo-boxes",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/digit-entry-views",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/image-wells",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/pickers",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/segmented-controls",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/sliders",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/steppers",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/text-fields",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/toggles",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/virtual-keyboards"
+            ]
+          }
+        ],
+        "topicSectionsStyle": "hidden",
+        "references": {
+          "components-color-wells-thumbnail.png": {
+            "alt": "A stylized representation of a color-selection popover extending down from an expanded button. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-color-wells-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-color-wells-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-color-wells-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-combo-boxes-thumbnail.png": {
+            "alt": "A stylized representation of a combo box control displaying a list of cities. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-combo-boxes-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-combo-boxes-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-combo-boxes-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-digit-entry-views-thumbnail.png": {
+            "alt": "A stylized representation of an Apple TV five-digit passcode entry screen. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-digit-entry-views-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-digit-entry-views-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-digit-entry-views-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-image-wells-thumbnail.png": {
+            "alt": "A stylized representation of an image well. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-image-wells-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-image-wells-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-image-wells-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-pickers-thumbnail.png": {
+            "alt": "A stylized representation of a selected item in a scrollable list. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-pickers-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-pickers-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-pickers-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-segmented-controls-thumbnail.png": {
+            "alt": "A stylized representation of a selected segment in a segmented control. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-segmented-controls-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-segmented-controls-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-segmented-controls-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-selection-and-input-thumbnail.png": {
+            "alt": "A stylized representation of a calendar in month view, suggesting selection and input. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-selection-and-input-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-selection-and-input-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-selection-and-input-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-sliders-thumbnail.png": {
+            "alt": "A stylized representation of a brightness slider. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-sliders-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-sliders-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-sliders-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-steppers-thumbnail.png": {
+            "alt": "A stylized representation of a stepper control. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-steppers-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-steppers-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-steppers-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-text-fields-thumbnail.png": {
+            "alt": "A stylized representation of a text field containing a value. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-text-fields-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-text-fields-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-text-fields-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-toggles-thumbnail.png": {
+            "alt": "A stylized representation of a switch control. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-toggles-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-toggles-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-toggles-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-virtual-keyboards-thumbnail.png": {
+            "alt": "A stylized representation of a numeric keypad. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-virtual-keyboards-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-virtual-keyboards-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-virtual-keyboards-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components.png": {
+            "alt": "",
+            "identifier": "components.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components~dark@2x.png"
+              }
+            ]
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/color-wells": {
+            "abstract": [
+              {
+                "text": "A color well lets people adjust the color of text, shapes, guides, and other onscreen elements.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/color-wells",
+            "images": [
+              {
+                "identifier": "components-color-wells-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Color wells",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/color-wells"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/combo-boxes": {
+            "abstract": [
+              {
+                "text": "A combo box combines a text field with a pull-down button in a single control.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/combo-boxes",
+            "images": [
+              {
+                "identifier": "components-combo-boxes-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Combo boxes",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/combo-boxes"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/components": {
+            "abstract": [
+              {
+                "text": "Learn how to use and customize system-defined components to give people a familiar and consistent experience.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/components",
+            "images": [
+              {
+                "identifier": "overview.svg",
+                "type": "icon"
+              },
+              {
+                "identifier": "components.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "collectionGroup",
+            "title": "Components",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/components"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/digit-entry-views": {
+            "abstract": [
+              {
+                "text": "A digit entry view fills the entire screen and prompts people to enter a series of digits, like a PIN, using a digit-specific keyboard.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/digit-entry-views",
+            "images": [
+              {
+                "identifier": "components-digit-entry-views-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Digit entry views",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/digit-entry-views"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/image-wells": {
+            "abstract": [
+              {
+                "text": "An image well is an editable version of an image view.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/image-wells",
+            "images": [
+              {
+                "identifier": "components-image-wells-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Image wells",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/image-wells"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/pickers": {
+            "abstract": [
+              {
+                "text": "A picker displays one or more scrollable lists of distinct values that people can choose from.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/pickers",
+            "images": [
+              {
+                "identifier": "components-pickers-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Pickers",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/pickers"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/segmented-controls": {
+            "abstract": [
+              {
+                "text": "A segmented control is a linear set of two or more segments, each of which functions as a button.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/segmented-controls",
+            "images": [
+              {
+                "identifier": "components-segmented-controls-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Segmented controls",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/segmented-controls"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/sliders": {
+            "abstract": [
+              {
+                "text": "A slider is a horizontal track with a control, called a thumb, that people can adjust between a minimum and maximum value.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/sliders",
+            "images": [
+              {
+                "identifier": "components-sliders-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Sliders",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/sliders"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/steppers": {
+            "abstract": [
+              {
+                "text": "A stepper is a two-segment control that people use to increase or decrease an incremental value.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/steppers",
+            "images": [
+              {
+                "identifier": "components-steppers-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Steppers",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/steppers"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/text-fields": {
+            "abstract": [
+              {
+                "text": "A text field is a rectangular area in which people enter or edit small, specific pieces of text.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/text-fields",
+            "images": [
+              {
+                "identifier": "components-text-fields-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Text fields",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/text-fields"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/toggles": {
+            "abstract": [
+              {
+                "text": "A toggle lets people choose between a pair of opposing states, like on and off, using a different appearance to indicate each state.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/toggles",
+            "images": [
+              {
+                "identifier": "components-toggles-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Toggles",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/toggles"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/virtual-keyboards": {
+            "abstract": [
+              {
+                "text": "On devices without physical keyboards, the system offers various types of virtual keyboards people can use to enter data.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/virtual-keyboards",
+            "images": [
+              {
+                "identifier": "components-virtual-keyboards-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Virtual keyboards",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/virtual-keyboards"
+          },
+          "doc://com.apple.HIG/design/human-interface-guidelines": {
+            "abstract": [
+              {
+                "text": "The HIG contains guidance and best practices that can help you design a",
+                "type": "text"
+              },
+              {
+                "text": " ",
+                "type": "text"
+              },
+              {
+                "text": "great experience for any Apple platform.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/human-interface-guidelines",
+            "images": [
+              {
+                "identifier": "human-interface-guidelines-page-image-card.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "collection",
+            "title": "Human Interface Guidelines",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines"
+          },
+          "doc://com.apple.documentation/documentation/technologies": {
+            "abstract": [],
+            "identifier": "doc://com.apple.documentation/documentation/technologies",
+            "kind": "technologies",
+            "role": "overview",
+            "title": "Technologies",
+            "type": "topic",
+            "url": "/documentation/technologies"
+          },
+          "human-interface-guidelines-page-image-card.png": {
+            "alt": "An illustration of several Liquid Glass components such as toggles, sliders, and buttons, atop a neutral background. The transparent components cast shadows on the background and allow their colored elements, like a blue slider track and a green toggle backing, to show through, highlighting the Liquid Glass material's lensing effect.",
+            "identifier": "human-interface-guidelines-page-image-card.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/human-interface-guidelines-page-image-card@2x.png"
+              }
+            ]
+          },
+          "overview.svg": {
+            "alt": "An icon of a grid comprised of four squares.",
+            "identifier": "overview.svg",
+            "type": "image",
+            "variants": [
+              {
+                "svgID": "overview",
+                "traits": [
+                  "1x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/overview.svg"
+              }
+            ]
+          },
+          "selection-and-input.svg": {
+            "alt": "An icon of a calendar in month view, suggesting selection and input.",
+            "identifier": "selection-and-input.svg",
+            "type": "image",
+            "variants": [
+              {
+                "svgID": "selection-and-input",
+                "traits": [
+                  "1x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/selection-and-input.svg"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "group": "status",
+      "url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/status.json",
+      "data": {
+        "hierarchy": {
+          "paths": [
+            [
+              "doc://com.apple.documentation/documentation/technologies",
+              "doc://com.apple.HIG/design/human-interface-guidelines",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/components"
+            ]
+          ]
+        },
+        "identifier": {
+          "interfaceLanguage": "swift",
+          "url": "doc://com.apple.HIG/design/Human-Interface-Guidelines/status"
+        },
+        "kind": "article",
+        "legalNotices": {
+          "copyright": "Copyright &copy; 2026 Apple Inc. All rights reserved.",
+          "privacyPolicy": "https://www.apple.com/privacy/privacy-policy",
+          "termsOfUse": "https://www.apple.com/legal/internet-services/terms/site.html"
+        },
+        "metadata": {
+          "availableLanguages": [
+            "en-US",
+            "zh-CN",
+            "ja-JP",
+            "ko-KR"
+          ],
+          "images": [
+            {
+              "identifier": "status.svg",
+              "type": "icon"
+            },
+            {
+              "identifier": "components-status-thumbnail.png",
+              "type": "card"
+            }
+          ],
+          "role": "collectionGroup",
+          "title": "Status"
+        },
+        "primaryContentSections": [
+          {
+            "content": [
+              {
+                "items": [
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/activity-rings",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/gauges",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/progress-indicators",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/rating-indicators"
+                ],
+                "style": "compactGrid",
+                "type": "links"
+              }
+            ],
+            "kind": "content"
+          }
+        ],
+        "schemaVersion": {
+          "major": 0,
+          "minor": 3,
+          "patch": 0
+        },
+        "sections": [],
+        "topicSections": [
+          {
+            "anchor": "Topics",
+            "identifiers": [
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/activity-rings",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/gauges",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/progress-indicators",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/rating-indicators"
+            ]
+          }
+        ],
+        "topicSectionsStyle": "hidden",
+        "references": {
+          "components-activity-rings-thumbnail.png": {
+            "alt": "A stylized representation of activity rings denoting progress. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-activity-rings-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-activity-rings-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-activity-rings-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-gauges-thumbnail.png": {
+            "alt": "A stylized representation of a circular numeric gauge. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-gauges-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-gauges-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-gauges-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-progress-indicators-thumbnail.png": {
+            "alt": "A stylized representation of a spinning indeterminate activity indicator above a progress bar. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-progress-indicators-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-progress-indicators-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-progress-indicators-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-rating-indicators-thumbnail.png": {
+            "alt": "A stylized representation of a rating indicator denoting a ranking of three out of five stars. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-rating-indicators-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-rating-indicators-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-rating-indicators-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-status-thumbnail.png": {
+            "alt": "A stylized representation of a spinning indeterminate activity indicator suggesting status. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-status-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-status-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-status-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components.png": {
+            "alt": "",
+            "identifier": "components.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components~dark@2x.png"
+              }
+            ]
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/activity-rings": {
+            "abstract": [
+              {
+                "text": "Activity rings show an individual’s daily progress toward Move, Exercise, and Stand goals.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/activity-rings",
+            "images": [
+              {
+                "identifier": "components-activity-rings-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Activity rings",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/activity-rings"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/components": {
+            "abstract": [
+              {
+                "text": "Learn how to use and customize system-defined components to give people a familiar and consistent experience.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/components",
+            "images": [
+              {
+                "identifier": "overview.svg",
+                "type": "icon"
+              },
+              {
+                "identifier": "components.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "collectionGroup",
+            "title": "Components",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/components"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/gauges": {
+            "abstract": [
+              {
+                "text": "A gauge displays a specific numerical value within a range of values.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/gauges",
+            "images": [
+              {
+                "identifier": "components-gauges-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Gauges",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/gauges"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/progress-indicators": {
+            "abstract": [
+              {
+                "text": "Progress indicators let people know that your app isn’t stalled while it loads content or performs lengthy operations.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/progress-indicators",
+            "images": [
+              {
+                "identifier": "components-progress-indicators-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Progress indicators",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/progress-indicators"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/rating-indicators": {
+            "abstract": [
+              {
+                "text": "A rating indicator uses a series of horizontally arranged graphical symbols — by default, stars — to communicate a ranking level.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/rating-indicators",
+            "images": [
+              {
+                "identifier": "components-rating-indicators-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Rating indicators",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/rating-indicators"
+          },
+          "doc://com.apple.HIG/design/human-interface-guidelines": {
+            "abstract": [
+              {
+                "text": "The HIG contains guidance and best practices that can help you design a",
+                "type": "text"
+              },
+              {
+                "text": " ",
+                "type": "text"
+              },
+              {
+                "text": "great experience for any Apple platform.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/human-interface-guidelines",
+            "images": [
+              {
+                "identifier": "human-interface-guidelines-page-image-card.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "collection",
+            "title": "Human Interface Guidelines",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines"
+          },
+          "doc://com.apple.documentation/documentation/technologies": {
+            "abstract": [],
+            "identifier": "doc://com.apple.documentation/documentation/technologies",
+            "kind": "technologies",
+            "role": "overview",
+            "title": "Technologies",
+            "type": "topic",
+            "url": "/documentation/technologies"
+          },
+          "human-interface-guidelines-page-image-card.png": {
+            "alt": "An illustration of several Liquid Glass components such as toggles, sliders, and buttons, atop a neutral background. The transparent components cast shadows on the background and allow their colored elements, like a blue slider track and a green toggle backing, to show through, highlighting the Liquid Glass material's lensing effect.",
+            "identifier": "human-interface-guidelines-page-image-card.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/human-interface-guidelines-page-image-card@2x.png"
+              }
+            ]
+          },
+          "overview.svg": {
+            "alt": "An icon of a grid comprised of four squares.",
+            "identifier": "overview.svg",
+            "type": "image",
+            "variants": [
+              {
+                "svgID": "overview",
+                "traits": [
+                  "1x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/overview.svg"
+              }
+            ]
+          },
+          "status.svg": {
+            "alt": "An icon of a spinning indeterminate activity indicator suggesting status.",
+            "identifier": "status.svg",
+            "type": "image",
+            "variants": [
+              {
+                "svgID": "status",
+                "traits": [
+                  "1x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/status.svg"
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "group": "system-experiences",
+      "url": "https://developer.apple.com/tutorials/data/design/human-interface-guidelines/system-experiences.json",
+      "data": {
+        "hierarchy": {
+          "paths": [
+            [
+              "doc://com.apple.documentation/documentation/technologies",
+              "doc://com.apple.HIG/design/human-interface-guidelines",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/components"
+            ]
+          ]
+        },
+        "identifier": {
+          "interfaceLanguage": "swift",
+          "url": "doc://com.apple.HIG/design/Human-Interface-Guidelines/system-experiences"
+        },
+        "kind": "article",
+        "legalNotices": {
+          "copyright": "Copyright &copy; 2026 Apple Inc. All rights reserved.",
+          "privacyPolicy": "https://www.apple.com/privacy/privacy-policy",
+          "termsOfUse": "https://www.apple.com/legal/internet-services/terms/site.html"
+        },
+        "metadata": {
+          "availableLanguages": [
+            "en-US",
+            "zh-CN",
+            "ja-JP",
+            "ko-KR"
+          ],
+          "images": [
+            {
+              "identifier": "system.svg",
+              "type": "icon"
+            },
+            {
+              "identifier": "components-system-experiences-thumbnail.png",
+              "type": "card"
+            }
+          ],
+          "role": "collectionGroup",
+          "title": "System experiences"
+        },
+        "primaryContentSections": [
+          {
+            "content": [
+              {
+                "items": [
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/app-shortcuts",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/complications",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/controls",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/live-activities",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/notifications",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/snippets",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/status-bars",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/top-shelf",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/watch-faces",
+                  "doc://com.apple.HIG/design/Human-Interface-Guidelines/widgets"
+                ],
+                "style": "compactGrid",
+                "type": "links"
+              }
+            ],
+            "kind": "content"
+          }
+        ],
+        "schemaVersion": {
+          "major": 0,
+          "minor": 3,
+          "patch": 0
+        },
+        "sections": [],
+        "topicSections": [
+          {
+            "anchor": "Topics",
+            "identifiers": [
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/app-shortcuts",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/complications",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/controls",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/live-activities",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/notifications",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/snippets",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/status-bars",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/top-shelf",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/watch-faces",
+              "doc://com.apple.HIG/design/Human-Interface-Guidelines/widgets"
+            ]
+          }
+        ],
+        "topicSectionsStyle": "hidden",
+        "references": {
+          "components-app-shortcuts-thumbnail.png": {
+            "alt": "A sketch of the Shortcuts icon. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-app-shortcuts-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-app-shortcuts-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-app-shortcuts-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-complications-thumbnail.png": {
+            "alt": "A stylized representation of an Apple Watch face that includes the time and a set of differently sized complications. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-complications-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-complications-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-complications-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-controls-thumbnail.png": {
+            "alt": "A stylized representation of empty controls in Control Center that are different sizes. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-controls-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-controls-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-controls-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-live-activities-thumbnail.png": {
+            "alt": "A stylized representation of the Dynamic Island, in collapsed form, displaying the score of a live sporting event. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-live-activities-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-live-activities-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-live-activities-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-notifications-thumbnail.png": {
+            "alt": "A stylized representation of a notification mockup. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-notifications-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-notifications-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-notifications-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-snippets-thumbnail.png": {
+            "alt": "A sketch of a snippet. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-snippets-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-snippets-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-snippets-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-status-bars-thumbnail.png": {
+            "alt": "A stylized representation of an iPhone status bar showing the time and cellular, Wi-Fi, and battery levels. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-status-bars-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-status-bars-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-status-bars-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-system-experiences-thumbnail.png": {
+            "alt": "A stylized representation of an iPad frame overlapping a Mac, suggesting system experiences. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-system-experiences-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-system-experiences-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-system-experiences-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-top-shelf-thumbnail.png": {
+            "alt": "A stylized representation of a horizontal list of media previews above a row of Apple TV apps. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-top-shelf-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-top-shelf-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-top-shelf-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-watch-faces-thumbnail.png": {
+            "alt": "A stylized representation of a series of Apple Watch faces. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-watch-faces-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-watch-faces-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-watch-faces-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components-widgets-thumbnail.png": {
+            "alt": "A stylized representation of a set of different-sized widgets on an iPad Home Screen. The image is tinted red to subtly reflect the red in the original six-color Apple logo.",
+            "identifier": "components-widgets-thumbnail.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components-widgets-thumbnail@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components-widgets-thumbnail~dark@2x.png"
+              }
+            ]
+          },
+          "components.png": {
+            "alt": "",
+            "identifier": "components.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/components@2x.png"
+              },
+              {
+                "traits": [
+                  "2x",
+                  "dark"
+                ],
+                "url": "/images/com.apple.HIG/components~dark@2x.png"
+              }
+            ]
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/app-shortcuts": {
+            "abstract": [
+              {
+                "text": "An App Shortcut gives people access to your app’s key functions or content throughout the system.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/app-shortcuts",
+            "images": [
+              {
+                "identifier": "components-app-shortcuts-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "App Shortcuts",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/app-shortcuts"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/complications": {
+            "abstract": [
+              {
+                "text": "A complication displays timely, relevant information on the watch face, where people can view it each time they raise their wrist.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/complications",
+            "images": [
+              {
+                "identifier": "components-complications-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Complications",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/complications"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/components": {
+            "abstract": [
+              {
+                "text": "Learn how to use and customize system-defined components to give people a familiar and consistent experience.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/components",
+            "images": [
+              {
+                "identifier": "overview.svg",
+                "type": "icon"
+              },
+              {
+                "identifier": "components.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "collectionGroup",
+            "title": "Components",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/components"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/controls": {
+            "abstract": [
+              {
+                "text": "A control provides quick access to a feature of your app from Control Center, the Lock Screen, or the Action button.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/controls",
+            "images": [
+              {
+                "identifier": "components-controls-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Controls",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/controls"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/live-activities": {
+            "abstract": [
+              {
+                "text": "A Live Activity lets people track the progress of an activity, event, or task at a glance.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/live-activities",
+            "images": [
+              {
+                "identifier": "components-live-activities-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Live Activities",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/live-activities"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/notifications": {
+            "abstract": [
+              {
+                "text": "A notification gives people timely, high-value information they can understand at a glance.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/notifications",
+            "images": [
+              {
+                "identifier": "components-notifications-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Notifications",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/notifications"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/snippets": {
+            "abstract": [
+              {
+                "text": "When someone performs a task with Siri or an App Shortcut, a snippet shows the result or asks for confirmation.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/snippets",
+            "images": [
+              {
+                "identifier": "components-snippets-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Snippets",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/snippets"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/status-bars": {
+            "abstract": [
+              {
+                "text": "A status bar appears along the upper edge of the screen and displays information about the device’s current state, like the time, cellular carrier, and battery level.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/status-bars",
+            "images": [
+              {
+                "identifier": "components-status-bars-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Status bars",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/status-bars"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/top-shelf": {
+            "abstract": [
+              {
+                "text": "The Apple TV Home Screen provides an area called Top Shelf, which showcases your content in a rich, engaging way while also giving people access to their favorite apps in the Dock.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/top-shelf",
+            "images": [
+              {
+                "identifier": "components-top-shelf-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Top Shelf",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/top-shelf"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/watch-faces": {
+            "abstract": [
+              {
+                "text": "A watch face is a view that people choose as their primary view in watchOS.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/watch-faces",
+            "images": [
+              {
+                "identifier": "components-watch-faces-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Watch faces",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/watch-faces"
+          },
+          "doc://com.apple.HIG/design/Human-Interface-Guidelines/widgets": {
+            "abstract": [
+              {
+                "text": "A widget provides quick access to essential information and focused interactions from your app or game in additional contexts.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/Human-Interface-Guidelines/widgets",
+            "images": [
+              {
+                "identifier": "components-widgets-thumbnail.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "article",
+            "title": "Widgets",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines/widgets"
+          },
+          "doc://com.apple.HIG/design/human-interface-guidelines": {
+            "abstract": [
+              {
+                "text": "The HIG contains guidance and best practices that can help you design a",
+                "type": "text"
+              },
+              {
+                "text": " ",
+                "type": "text"
+              },
+              {
+                "text": "great experience for any Apple platform.",
+                "type": "text"
+              }
+            ],
+            "identifier": "doc://com.apple.HIG/design/human-interface-guidelines",
+            "images": [
+              {
+                "identifier": "human-interface-guidelines-page-image-card.png",
+                "type": "card"
+              }
+            ],
+            "kind": "article",
+            "role": "collection",
+            "title": "Human Interface Guidelines",
+            "type": "topic",
+            "url": "/design/human-interface-guidelines"
+          },
+          "doc://com.apple.documentation/documentation/technologies": {
+            "abstract": [],
+            "identifier": "doc://com.apple.documentation/documentation/technologies",
+            "kind": "technologies",
+            "role": "overview",
+            "title": "Technologies",
+            "type": "topic",
+            "url": "/documentation/technologies"
+          },
+          "human-interface-guidelines-page-image-card.png": {
+            "alt": "An illustration of several Liquid Glass components such as toggles, sliders, and buttons, atop a neutral background. The transparent components cast shadows on the background and allow their colored elements, like a blue slider track and a green toggle backing, to show through, highlighting the Liquid Glass material's lensing effect.",
+            "identifier": "human-interface-guidelines-page-image-card.png",
+            "type": "image",
+            "variants": [
+              {
+                "traits": [
+                  "2x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/human-interface-guidelines-page-image-card@2x.png"
+              }
+            ]
+          },
+          "overview.svg": {
+            "alt": "An icon of a grid comprised of four squares.",
+            "identifier": "overview.svg",
+            "type": "image",
+            "variants": [
+              {
+                "svgID": "overview",
+                "traits": [
+                  "1x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/overview.svg"
+              }
+            ]
+          },
+          "system.svg": {
+            "alt": "An icon consisting of an iPad frame overlapping a Mac, suggesting system experiences.",
+            "identifier": "system.svg",
+            "type": "image",
+            "variants": [
+              {
+                "svgID": "system",
+                "traits": [
+                  "1x",
+                  "light"
+                ],
+                "url": "/images/com.apple.HIG/system.svg"
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "tokens": {}
+}

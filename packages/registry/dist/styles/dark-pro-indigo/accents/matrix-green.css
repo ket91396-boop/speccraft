@@ -1,0 +1,16 @@
+/* SpecCraft Accent Override: dark-pro-indigo / matrix-green (终端绿) */
+:root,
+[data-sc-style="dark-pro-indigo"][data-sc-accent="matrix-green"] {
+  --brand: #10B981;
+  --brand-d: #6EE7B7;
+  --brand-2: #34D399;
+  --brand-bg: rgba(16,185,129,.14);
+  --brand-line: rgba(16,185,129,.32);
+  --brand-ring: rgba(16,185,129,.24);
+  --brand-sel: rgba(16,185,129,.14);
+  --brand-on-dark: #34D399;
+  --btn-primary-bg: linear-gradient(180deg,#10B981,#059669);
+  --btn-primary-bg-h: linear-gradient(180deg,#34D399,#10B981);
+  --btn-primary-line: #059669;
+  --btn-primary-sh: rgba(16,185,129,.28);
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "input-number",
+  "code": "22",
+  "title": "InputNumber 数字步进与单位输入",
+  "subtitle": "等宽数值输入、上下/左右加减步进按钮、步长精度与最小/最大边界禁用保护。",
+  "category": "表单录入",
+  "ruleId": "input-number",
+  "highlights": [
+    "步进防越界",
+    "等宽数字",
+    "精度控制"
+  ],
+  "rules": [
+    "校验失败必须在边框标红的同时，紧贴字段下方展示具体可操作的错误原因文案。",
+    "数字步进器（InputNumber）显式配置 min/max 边界，到达极限值时禁用对应的 - / + 按钮。",
+    "遵循风格原生外观：Carbon 为底线灰底输入，M3 为填充上浮标签，Beautiful UI 为浅灰内嵌输入。"
+  ],
+  "dontText": "输入错误时只把框变红不说明原因；数字步进器没有上下限保护导致出现负数副本。",
+  "createPrompt": "规范输入框六态视觉与 InputNumber 步进防越界控制。",
+  "refactorPrompt": "请补全输入框错误提示文案与数字步进器边界禁用状态，消除只变红不给提示的校验体验。",
+  "verifyChecks": [
+    "触发校验失败时字段下方显示明确错误文案",
+    "到达 min/max 后步进按钮自动禁用"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FormEntryDemos.tsx",
+    "exportName": "UnifiedInputNumberDemo"
+  }
+}

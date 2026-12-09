@@ -1,0 +1,16 @@
+/* SpecCraft Accent Override: light-float-teal / tech-blue (科技蓝（SaaS / CRM）) */
+:root,
+[data-sc-style="light-float-teal"][data-sc-accent="tech-blue"] {
+  --brand: #2B63F0;
+  --brand-d: #1D4ED8;
+  --brand-2: #4F8BFF;
+  --brand-bg: #EBF1FF;
+  --brand-line: #C3D5FD;
+  --brand-ring: rgba(43,99,240,.16);
+  --brand-sel: #EBF1FF;
+  --brand-on-dark: #4F8BFF;
+  --btn-primary-bg: linear-gradient(180deg,#3B73F7,#2457E0);
+  --btn-primary-bg-h: linear-gradient(180deg,#336AF0,#1F4FD3);
+  --btn-primary-line: #2152D6;
+  --btn-primary-sh: rgba(33,82,214,.35);
+}

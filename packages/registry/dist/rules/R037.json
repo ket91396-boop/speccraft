@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R037",
+  "slugId": "gr-layout-zero-empty-filter",
+  "severity": "must",
+  "category": "布局与页面减法",
+  "markdownSection": "布局与页面减法",
+  "title": "无筛选条件时已选条件条与重置按钮必须零高度隐藏",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "存在激活筛选条件时才展示已选 Chip 与“清除全部”按钮；没有任何筛选条件时，已选条件条必须完全不渲染或零高度隐藏，绝不允许留一条“暂无筛选”占位行顶开列表。",
+  "dontSummary": "未选任何条件时仍常驻一行“已选条件：暂无”与灰置重置按钮，白白占掉 44px 高度。",
+  "doSummary": "无筛选时条件栏 0px 彻底消失，列表紧贴筛选栏；选中任一条件后才自然显现。",
+  "fixPrompt": "请修复筛选条件栏：当没有任何已选筛选条件时彻底隐藏已选条与“清除全部/重置”按钮，保证占高为 0px。",
+  "antiExample": "未选任何条件时仍常驻一行“已选条件：暂无”与灰置重置按钮，白白占掉 44px 高度。",
+  "visualId": "filter-empty-bar"
+}

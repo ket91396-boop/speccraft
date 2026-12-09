@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "accordion",
+  "code": "41",
+  "title": "Accordion 手风琴与折叠面板",
+  "subtitle": "互斥手风琴 / 自由多开切换，收起时头部右侧保留清晰状态摘要与已配计数。",
+  "category": "数据展示",
+  "ruleId": "accordion",
+  "highlights": [
+    "互斥模式",
+    "摘要前置",
+    "平滑箭头"
+  ],
+  "rules": [
+    "手风琴（.acc）头部整行可点击并带 90° 旋转指示箭头，存在排他分组时开启互斥模式（展开新项自动收起旧项）。",
+    "收起状态必须在 .acc-sub 展示配置摘要（如“已配 3 项”或“未启用”）。"
+  ],
+  "dontText": "折叠后头部右侧没有状态摘要，用户必须点开每一个面板才能知道有没有配置。",
+  "createPrompt": "使用 .acc 构建可互斥展开的手风琴组件，禁止收起后只留空白标题。",
+  "refactorPrompt": "请使用 .acc / .acc-item 重构页面折叠面板，补全收起后的右侧状态摘要与旋转指示箭头。",
+  "verifyChecks": [
+    "互斥模式下展开第二项自动收起第一项",
+    "收起状态下右侧摘要保持可读"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/DataDisplayDemos.tsx",
+    "exportName": "UnifiedAccordionDemo"
+  }
+}

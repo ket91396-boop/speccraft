@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "slider-rate",
+  "code": "28",
+  "title": "Slider 滑块与 Rate 星级评分",
+  "subtitle": "连续/分档数值滑块配实时气泡读数，以及支持半星悬停预览与再次点击清除的 Rate 评分。",
+  "category": "表单录入",
+  "ruleId": "slider-rate",
+  "legacySpecId": "choice-controls",
+  "highlights": [
+    "分档刻度",
+    "悬停预览",
+    "再点可清零"
+  ],
+  "rules": [
+    "互斥且需要解释差异的选项优先用 .opt 大单选卡，选中态带主题边框与浅底。",
+    "Switch 仅用于无需点击保存即可生效的开关；需提交保存的选项使用 Checkbox 或 Radio。",
+    "五星评分（Rate）支持点击打分与文字语义反馈（如“非常满意”）。"
+  ],
+  "dontText": "需要精确输入 1–1000 整数配额时强行使用极短 Slider 导致拖拽难以精准停靠。",
+  "createPrompt": "根据即时生效 vs 表单提交区分 Switch 与 Checkbox，结合 Slider 与 Rate 丰富配置交互。",
+  "refactorPrompt": "请清理误用 Switch 替代 Checkbox 提交的场景，把平铺长单选重构为 .opt 说明卡片。",
+  "verifyChecks": [
+    "单选卡选中态高亮明显",
+    "滑动 Slider 与点击 Rate 实时反馈数值"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FormEntryDemos.tsx",
+    "exportName": "UnifiedSliderRateDemo"
+  }
+}

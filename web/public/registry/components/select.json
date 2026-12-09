@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "select",
+  "code": "24",
+  "title": "Select 自绘下拉与多选搜索",
+  "subtitle": "禁用原生 select！使用自绘 Portal 下拉菜单（z-index: 75），支持单选、多选标签与关键词搜索。",
+  "category": "表单录入",
+  "ruleId": "select",
+  "highlights": [
+    "禁用原生框",
+    "多选标签",
+    "层级穿透"
+  ],
+  "rules": [
+    "所有下拉选择保留原生表单语义与取值契约，但必须由全站统一下拉组件接管弹出自绘菜单，禁止使用浏览器默认下拉弹框。",
+    "菜单样式：语义卡片表面（var(--surface)）配圆角与柔和投影，当前项主题色加粗并带对勾，紧贴触发框下方。",
+    "空间与滚动：下方空间不足时自动翻转至触发框上方；菜单宽度不小于触发框；高度超过 320px 内部滚动。",
+    "键盘无障碍：支持 ↑ / ↓ 移动高亮、Enter / Space 确认、Esc / Tab 收起。",
+    "通过顶层 Portal 挂载，确保层级高于抽屉、弹窗与普通气泡，打开下拉时先关闭其他气泡。",
+    "仅在窗口尺寸真正变化（width/height 改变）或外部滚动时关闭菜单，禁止在无变化的 resize 事件里误关菜单。"
+  ],
+  "dontText": "直接依赖操作系统原生弹窗样式导致深浅与圆角割裂；或把菜单渲染在 overflow: hidden 的弹窗内部造成裁切；按 Esc 时把外层弹窗一并关掉。",
+  "createPrompt": "新增下拉筛选或表单选择器时：\n1. 直接使用统一封装的自绘 CustomSelect 组件，不要另外编写自定义下拉实现。\n2. 下拉选项支持键盘导航、当前项对勾标识、底部自动向上翻转，以及在弹窗内部正常层级展示。",
+  "refactorPrompt": "请检查并统一当前项目中的所有下拉框实现：\n1. 禁止出现浏览器原生下拉弹框或各页面私自手写的多套下拉 DOM，所有下拉统一接入设计体系的 CustomSelect 自绘菜单组件。\n2. 确保弹出菜单通过 Portal 挂载在文档顶层且层级高于抽屉与弹窗，避免在抽屉或弹窗内被 overflow 裁切或遮挡。\n3. 检查边界自适应：靠近视口底部时自动向上翻转；高度上限 320px；支持方向键、回车、空格与 Esc 独立关闭。\n4. 修复 resize 监听逻辑：仅当视口宽高真实变化时才收起下拉菜单。",
+  "verifyChecks": [
+    "弹窗内的下拉菜单在弹窗之上完整显示、不被 overflow 裁剪",
+    "位于屏幕底部的下拉能自动向上展开",
+    "按 Esc 时先关闭下拉菜单，不会连带关闭外层弹窗"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FormEntryDemos.tsx",
+    "exportName": "UnifiedSelectDemo"
+  },
+  "reactSnippetPath": "components/snippets/select.react.tsx"
+}

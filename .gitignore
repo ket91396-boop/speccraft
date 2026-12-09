@@ -1,0 +1,31 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Dependencies & Build Caches
+node_modules/
+**/node_modules/
+.vite/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Generated Packages & Logs
+*.tgz
+npm-debug.log*
+.npm/
+
+# Standalone Website Build Output (built on Pages / Vercel)
+web/dist/
+
+# Local Agent Workspaces & Internal Snapshots
+.workbuddy/
+.knodo/
+.screenshot-images/

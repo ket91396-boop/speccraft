@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "ai-tasks",
+  "code": "84",
+  "title": "Task Rows 实时 Agent 任务行",
+  "subtitle": "运行/失败/完成三态任务行、等宽对象计数，支持 Capsules 悬浮卡与 List 列表切换。",
+  "category": "AI 原生",
+  "ruleId": "ai-tasks",
+  "highlights": [
+    "三态任务流",
+    "Capsules / List",
+    "日志可展开"
+  ],
+  "rules": [
+    "多步骤后台 Agent 执行使用独立任务行展示，每行明确区分“运行中 / 失败可重试 / 已完成”左侧状态标与语义状态胶囊。",
+    "对象数量与耗时使用等宽数字右对齐（tabular-nums），点击整行可平滑展开子执行日志，不阻塞其它并发任务状态阅读。",
+    "底部或顶栏支持在“Capsules 独立圆角分卡”与“List 细线紧贴列表”两种结构间切换，适配不同信息密度。"
+  ],
+  "dontText": "多个后台并发任务只打印一段纯文本日志或单一阻塞进度条；单条任务失败后只能整页重来。",
+  "createPrompt": "开发 Agent 任务队列视图时采用 .ai-task-card / .ai-task-list 结构，支持失败任务单行重试与视图密度切换。",
+  "refactorPrompt": "请参考 beautifului.dev #06 Task Rows 规范重塑 Agent 任务进度区：补齐三态标、点击展开日志及 Capsules / List 形态切换。",
+  "verifyChecks": [
+    "失败任务行点击重试后可切换至完成态",
+    "Capsules 与 List 模式切换明显改变卡片间距与分隔结构"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/AiNativeDemos.tsx",
+    "exportName": "UnifiedAiTasksDemo"
+  }
+}

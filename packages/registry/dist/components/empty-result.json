@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "empty-result",
+  "code": "69",
+  "title": "Empty 空态与 Result 结果页",
+  "subtitle": "空数据必须解释原因并提供 1 个明确下一步按钮；覆盖成功、403 权限不足与 404 异常结果态。",
+  "category": "反馈与可视化",
+  "ruleId": "empty-result",
+  "highlights": [
+    "引导行动钮",
+    "原因解释",
+    "403/404 结果"
+  ],
+  "rules": [
+    "任何空状态（.empty）均不得只放“暂无数据”四字，必须附带图标底座、原因说明及主引导按钮。",
+    "异常与结果页明确区分成功（绿色对勾）、403 权限不足（申请权限按钮）与 404（返回首页）。"
+  ],
+  "dontText": "空表格和无权限页面全写冷冰冰的「暂无数据」，既不说明原因也不提供任何可点击引导按钮。",
+  "createPrompt": "使用 .empty 规范构建带明确行动出口的空态与多语义 Result 结果视图。",
+  "refactorPrompt": "请检查所有列表与卡片的空状态，补齐说明文案与引导按钮，并完善 403/404/成功结果页。",
+  "verifyChecks": [
+    "空态与结果页均至少提供 1 个有效引导按钮"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FeedbackVizDemos.tsx",
+    "exportName": "UnifiedEmptyResultDemo"
+  },
+  "reactSnippetPath": "components/snippets/empty-result.react.tsx"
+}

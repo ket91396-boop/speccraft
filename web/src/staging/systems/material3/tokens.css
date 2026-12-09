@@ -1,0 +1,46 @@
+/* Values observed on the official documentation page; documentation shell values are not automatically component defaults. */
+[data-stg-system="material3"] {
+}
+
+/* Local exposed defaults. AntD picker values are documented on ant.design/components/date-picker-cn; platform emulation values are reference defaults, not a claim of exhaustive measurement. */
+[data-stg-system="material3"] {
+  --stg-m3-primary: #6750a4;
+  --stg-m3-text: #1d1b20;
+  --stg-m3-on-primary: #ffffff;
+  --stg-m3-container: #ece6f0;
+  --stg-m3-range: #e8def8;
+  --stg-m3-field: #e7e0ec;
+  --stg-m3-outline: #79747e;
+  --stg-m3-error: #b3261e;
+  --stg-m3-radius: 28px;
+}
+
+/* TOKEN FORWARDING */
+[data-stg-system="material3"] {
+  --stg-m3-primary: #6750a4;
+  --stg-m3-text: #1d1b20;
+  --stg-m3-tonal: #e8def8;
+  --stg-m3-outline: #79747e;
+  --stg-m3-on-primary: #fff;
+  --stg-m3-container: #ece6f0;
+  --stg-m3-range: #e8def8;
+  --stg-m3-radius: 28px;
+  --stg-m3-error: #b3261e;
+  --stg-m3-field: #e7e0ec;
+  --stg-m3-bg: #fffbfe;
+  --stg-m3-surface: #f3edf7;
+}
+[data-stg-system="material3"] :is(.stg-m3, [class^="stg-m3-"], [class*=" stg-m3-"]) {
+  --stg-m3-primary: inherit;
+  --stg-m3-text: inherit;
+  --stg-m3-tonal: inherit;
+  --stg-m3-outline: inherit;
+  --stg-m3-on-primary: inherit;
+  --stg-m3-container: inherit;
+  --stg-m3-range: inherit;
+  --stg-m3-radius: inherit;
+  --stg-m3-error: inherit;
+  --stg-m3-field: inherit;
+  --stg-m3-bg: inherit;
+  --stg-m3-surface: inherit;
+}

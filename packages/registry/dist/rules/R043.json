@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R043",
+  "slugId": "gr-layout-no-text-overflow",
+  "severity": "must",
+  "category": "布局与页面减法",
+  "markdownSection": "布局与页面减法",
+  "title": "严禁文字、代码块或长英文穿出卡片与容器边框",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "任何卡片、侧栏面板、表格单元格与提示框内的长标题、报错日志、API 路径、URL 及代码片段必须被约束在边框之内：父容器设置 min-width: 0 与 overflow: hidden，文本启用 overflow-wrap: anywhere / truncate，多行代码块提供局部 overflow-x: auto，绝不允许字符顶破或悬空冲出卡片右边框。",
+  "dontSummary": "侧栏证据卡片里一句 `[ERROR] upstream=unionpay-direct` 直接捅穿白色右边框飘到外头。",
+  "doSummary": "卡片锁死 min-width: 0，代码片段自动折行或局部横向滚动，100% 严丝合缝留在边框内。",
+  "fixPrompt": "请全面排查卡片、侧栏与代码展示组件：为弹性/网格子项补齐 min-width: 0，为 pre/code/长标识添加 max-width: 100% 与 overflow-wrap: anywhere（或局部 overflow-x: auto），杜绝文字越出边框。",
+  "antiExample": "侧栏证据卡片里一句 `[ERROR] upstream=unionpay-direct` 直接捅穿白色右边框飘到外头。",
+  "visualId": "card-text-overflow"
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R102",
+  "slugId": "gr-chart-metric-definition",
+  "severity": "recommended",
+  "category": "图表与数据口径",
+  "markdownSection": "图表与数据口径",
+  "title": "专业缩写指标标题旁附口径定义提示，明确统计与去重规则",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "遇到易产生歧义的指标（如 MTTR、P99、SLA、活跃留存、转化率），必须在标题旁提供轻量问号 Tooltip，一句话写清分子分母、统计时间口径与去重规则，避免业务方各执一词。",
+  "dontSummary": "看板上挂着“故障恢复率 92.4%”，但根本没人知道分母包不包括已忽略的低优告警。",
+  "doSummary": "标题旁附 14px 问号提示：“近 7 天已关闭工单 / 全部有效工单（按单号去重）”。",
+  "fixPrompt": "请为看板中的专业指标或复合比率标题旁增加轻量口径 Tooltip，写明分子分母、去重与时间口径。",
+  "antiExample": "看板上挂着“故障恢复率 92.4%”，但根本没人知道分母包不包括已忽略的低优告警。"
+}

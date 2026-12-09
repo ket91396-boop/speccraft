@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R032",
+  "slugId": "gr-table-filter-reset-page",
+  "severity": "must",
+  "category": "表格与操作列",
+  "markdownSection": "表格与操作列",
+  "title": "筛选条件、搜索词或每页条数变化时自动重置回第 1 页",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "用户翻到第 4 页后输入搜索词或切换状态筛选、修改每页条数时，必须自动将页码重置回第 1 页，杜绝因停留在第 4 页而返回空列表的假象。",
+  "dontSummary": "在第 5 页切了一下状态筛选，结果总数据只有 8 条，第 5 页直接显示空表。",
+  "doSummary": "监听筛选、搜索与 pageSize 变更自动重置 page = 1，立即呈现有效首屏结果。",
+  "fixPrompt": "请修复列表分页联动 bug：当搜索词、筛选条件或每页条数改变时，强制重置当前页码为第 1 页。",
+  "antiExample": "在第 5 页切了一下状态筛选，结果总数据只有 8 条，第 5 页直接显示空表。"
+}

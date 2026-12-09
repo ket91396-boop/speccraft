@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R072",
+  "slugId": "gr-overlay-esc-confirm",
+  "severity": "must",
+  "category": "浮层与键盘交互",
+  "markdownSection": "浮层与键盘交互",
+  "title": "Esc 按优先级一次只关最上层 1 个浮层，绝不连带误关",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "按下键盘 Esc 严格一次只关闭当前最上层的一个浮层，顺序为：下拉菜单 → 气泡/右键菜单 → 弹窗 → 全屏视图 → 最上层抽屉。在弹窗里打开下拉后按 Esc，绝不能连带把外层弹窗也关掉。",
+  "dontSummary": "每个弹窗和抽屉各自 window.addEventListener(\"keydown\")，按一次 Esc 把三层浮层全关光。",
+  "doSummary": "接入全站统一 Esc 优先级栈，每次按下仅消费并关闭最顶层 1 个浮层。",
+  "fixPrompt": "请重构浮层 Esc 监听为全站统一优先级栈（下拉 > 气泡 > 弹窗 > 全屏 > 顶层抽屉），保证一次 Esc 只关最上层。",
+  "antiExample": "每个弹窗和抽屉各自 window.addEventListener(\"keydown\")，按一次 Esc 把三层浮层全关光。"
+}

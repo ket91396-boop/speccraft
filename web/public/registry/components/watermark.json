@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "watermark",
+  "code": "71",
+  "title": "Watermark 防泄密水印与 Affix 固钉",
+  "subtitle": "参考 AntD / TDesign Watermark：SVG 重复斜向水印叠层（pointer-events: none 不挡操作），支持文案/角度实时调节。",
+  "category": "反馈与可视化",
+  "ruleId": "watermark",
+  "highlights": [
+    "不拦截点击选择",
+    "文字角度可调",
+    "容器内隔离"
+  ],
+  "rules": [
+    "水印层必须设置 pointer-events: none 与 user-select: none，绝不阻挡下层文字复制与按钮点击。",
+    "透明度控制在低干扰区间（如 0.08–0.15），深色与浅色主题下均不可糊掉正文。"
+  ],
+  "dontText": "水印透明度过高盖住表格数字，或覆盖层挡住按钮点击事件。",
+  "createPrompt": "构建「Watermark 防泄密水印与 Affix 固钉」组件时请严格遵守：\n1. 水印层必须设置 pointer-events: none 与 user-select: none，绝不阻挡下层文字复制与按钮点击。\n2. 透明度控制在低干扰区间（如 0.08–0.15），深色与浅色主题下均不可糊掉正文。",
+  "refactorPrompt": "请按「Watermark 防泄密水印与 Affix 固钉」规范重构现有实现：\n1. 水印层必须设置 pointer-events: none 与 user-select: none，绝不阻挡下层文字复制与按钮点击。\n2. 透明度控制在低干扰区间（如 0.08–0.15），深色与浅色主题下均不可糊掉正文。\n禁止出现：水印透明度过高盖住表格数字，或覆盖层挡住按钮点击事件。",
+  "verifyChecks": [
+    "水印下方的按钮和文本选中完全正常",
+    "支持实时修改水印文案、倾斜角与透明度"
+  ],
+  "reactReference": {
+    "sourceFile": "web/src/components/unified/FeedbackVizDemos.tsx",
+    "exportName": "UnifiedWatermarkDemo"
+  }
+}

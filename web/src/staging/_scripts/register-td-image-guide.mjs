@@ -1,0 +1,4 @@
+import fs from 'node:fs/promises';const file='/Users/kt/Desktop/UIWEB/web/src/staging/systems/tdesign/registry.ts';let text=await fs.readFile(file,'utf8');text="import { ImageViewerDemo, GuideDemo } from './components/ImageAndGuide';\n"+text;text=text.replace('export const SYSTEM_REGISTRY: StagedComponentEntry[] = [',`export const SYSTEM_REGISTRY: StagedComponentEntry[] = [
+{componentKey:'image-preview',exclusive:true,title:'Image / ImageViewer',category:'数据展示',officialUrl:'https://tdesign.tencent.com/react/components/image-viewer',anatomyDiff:['缩略图适配与大图查看器分开，hover 显示预览遮罩。','上一张/下一张、缩放/旋转/重置、失败重试与键盘关闭。'],Component:ImageViewerDemo},
+{componentKey:'tour',title:'Guide / StickyTool / BackTop',category:'反馈与可视化',officialUrl:'https://tdesign.tencent.com/react/components/guide',anatomyDiff:['聚光灯按实际目标区域测量，说明卡与目标分别定位。','步骤前后/跳过、侧边工具与回到局部顶部均有真实动作。'],Component:GuideDemo},
+`);await fs.writeFile(file,text);

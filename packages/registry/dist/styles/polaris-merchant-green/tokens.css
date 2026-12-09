@@ -1,0 +1,37 @@
+/* ============================================================
+   风格：商家务实-墨绿 · 设计变量 tokens.css
+   用法：先引入本文件，再引入同目录 components.css。
+   灵感参考：Shopify Polaris — 务实商家后台、#F1F1F1 浅灰底配微立体白卡、
+            标志性底部微立体倒角按钮（3D Bevel）与墨绿主操作。
+   ============================================================ */
+:root{
+  /* 底色与面板（Polaris Flat Gray + White Cards） */
+  --bg:#F1F1F1;--panel:#F1F1F1;--surface:#fff;--surface-2:#F7F7F7;
+  --line:#E3E3E3;--line-2:#EBEBEB;--line-h:#B5B5B5;--line-soft:rgba(26,26,26,.08);
+  --fill:#EBEBEB;--hover:#F3F3F3;--tint:rgba(26,26,26,.04);--tint-2:rgba(26,26,26,.07);
+  --glass:#FFFFFF;--glass-2:#F7F7F7;--scrim:rgba(26,26,26,.40);--tip-bg:#1A1A1A;
+  /* 文字 */
+  --ink:#303030;--ink-2:#616161;--ink-3:#8A8A8A;--ink-4:#B5B5B5;
+  /* 主色：Polaris 商家墨绿 */
+  --brand:#008060;--brand-d:#006E52;--brand-2:#00A47C;--brand-bg:#E3F1DF;--brand-line:#95C9B4;
+  --brand-ring:rgba(0,128,96,.18);--brand-sel:#C2E5D5;--brand-on-dark:#5EEAD4;
+  --btn-primary-bg:linear-gradient(180deg,#008D6A,#007558);--btn-primary-bg-h:linear-gradient(180deg,#007B5C,#00664D);
+  --btn-primary-line:#005E46;--btn-primary-sh:rgba(0,70,50,.28);
+  /* 氛围 */
+  --bg-glow-1:transparent;--bg-glow-2:transparent;--ai-line:#C2E5D5;--ai-a:#F2FAF6;--ai-b:#FFFFFF;
+  /* 状态色（Polaris Status） */
+  --fatal:#6E3FF3;--error:#D72C0D;--warn:#B98900;--info:#2C6ECB;--debug:#8A8A8A;
+  --fatal-bg:#F3EEFE;--error-bg:#FED3D1;--warn-bg:#FFD79D;--info-bg:#EBF5FA;--debug-bg:#EBEBEB;
+  --ok:#008060;--ok-bg:#AEE9D1;
+  --error-ink:#8E1F0B;--error-line:#F2A7A2;--warn-ink:#5E4200;--warn-line:#E8B866;--ok-line:#76CEAE;
+  --incident-a:#FFF4F4;--incident-b:#FFFFFF;--incident-line:#F2A7A2;--mark:#FFE799;
+  /* 数字大屏 */
+  --bs-bg:#111514;--bs-glow-1:#0B3B2E;--bs-glow-2:#1A2421;--bs-title-1:#5EEAD4;--bs-title-2:#A7F3D0;
+  --bs-line:rgba(167,243,208,.18);--bs-orb:#00A47C55;--bs-glow-text:rgba(0,164,124,.45);--bs-h3:#D1FAE5;
+  /* 字体与 Polaris 微立体倒角阴影 */
+  --mono:"JetBrains Mono","SF Mono",ui-monospace,Menlo,Consolas,monospace;
+  --sans:"Inter","PingFang SC","HarmonyOS Sans SC",-apple-system,sans-serif;
+  --sh-sm:0 -1px 0 0 #B5B5B5 inset,0 1px 0 0 rgba(26,26,26,.07);
+  --sh-card:0 1px 0 0 rgba(26,26,26,.07),0 -1px 0 0 rgba(0,0,0,.04),1px 0 0 0 rgba(0,0,0,.04),-1px 0 0 0 rgba(0,0,0,.04);
+  --shadow-lg:0 20px 24px -8px rgba(26,26,26,.18),0 0 0 1px rgba(26,26,26,.08);
+}

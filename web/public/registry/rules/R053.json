@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R053",
+  "slugId": "gr-layout-sidebar-collapse",
+  "severity": "recommended",
+  "category": "布局与页面减法",
+  "markdownSection": "布局与页面减法",
+  "title": "侧栏收起为图标轨时彻底隐藏文字并居中对齐，悬停给 Tooltip",
+  "automation": "runtime",
+  "defaultEnabled": true,
+  "rule": "可折叠左侧导航收起后（如 56px 图标轨），必须彻底隐藏文字与分组小标题、将图标严格水平居中对齐，并在悬停图标时通过 Tooltip 提示完整模块名；严禁文字被截半或露出一两个残字。",
+  "dontSummary": "侧栏收起后每个图标右边还露着半个“管”“设”残字，或者图标靠左偏斜。",
+  "doSummary": "收起态彻底隐去文本标签，图标居中对齐，鼠标悬停立即提示模块名称。",
+  "fixPrompt": "请修复侧栏折叠态样式：收起时隐藏文本与角标并居中图标，补齐悬停 Tooltip。",
+  "antiExample": "侧栏收起后每个图标右边还露着半个“管”“设”残字，或者图标靠左偏斜。"
+}

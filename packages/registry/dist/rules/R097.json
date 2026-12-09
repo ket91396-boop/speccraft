@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R097",
+  "slugId": "gr-chart-topn-rollup",
+  "severity": "recommended",
+  "category": "图表与数据口径",
+  "markdownSection": "图表与数据口径",
+  "title": "饼图与环形图超过 6–8 类自动归并 Top N +“其他”",
+  "automation": "manual",
+  "defaultEnabled": true,
+  "rule": "占比图分类超过 6–8 个时，必须按数值降序仅保留 Top 5–7 项并将长尾合并为“其他”，严禁画出一张切出 20 条 1px 细丝、图例排了 3 列撑爆卡片的“彩虹披萨”。",
+  "dontSummary": "环形图硬塞了 18 个来源分类，圆环细成毛刺，图例占了整张卡片三分之二高度。",
+  "doSummary": "自动降序取前 6 项，其余长尾归并入中性灰“其他”扇区，图形清晰图例紧凑。",
+  "fixPrompt": "请为分类过多的饼图/环形图增加 Top N +“其他”归并逻辑，保持扇区数不超过 7 个。",
+  "antiExample": "环形图硬塞了 18 个来源分类，圆环细成毛刺，图例占了整张卡片三分之二高度。"
+}

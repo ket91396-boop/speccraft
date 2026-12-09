@@ -1,0 +1,36 @@
+/* Values observed on the official documentation page; documentation shell values are not automatically component defaults. */
+[data-stg-system="neo-brutalism"] {
+}
+/* Local showcase defaults; see tokens-raw.json verification boundary. */
+[data-stg-system="neo-brutalism"] {
+  --stg-neo-brand: #ffdc58;
+  --stg-neo-background: #fffdf5;
+  --stg-neo-foreground: #000000;
+  --stg-neo-pink: #ff90e8;
+  --stg-neo-blue: #a6d8ff;
+  --stg-neo-border: #000000;
+  --stg-neo-font: Space Grotesk, Arial Black, sans-serif;
+  --stg-neo-mono: monospace;
+  --stg-neo-radius: 0px;
+  --stg-neo-shadow: 4px 4px 0 #000;
+}
+
+/* TOKEN FORWARDING */
+[data-stg-system="neo-brutalism"] {
+  --stg-neo-bg: #fffdf5;
+  --stg-neo-ink: #000;
+  --stg-neo-brand: #ffdc58;
+  --stg-neo-pink: #ff90e8;
+  --stg-neo-blue: #a6d8ff;
+  --stg-neo-radius: 0px;
+  --stg-neo-shadow: 4px 4px 0 #000;
+}
+[data-stg-system="neo-brutalism"] :is(.stg-neo, [class^="stg-neo-"], [class*=" stg-neo-"]) {
+  --stg-neo-bg: inherit;
+  --stg-neo-ink: inherit;
+  --stg-neo-brand: inherit;
+  --stg-neo-pink: inherit;
+  --stg-neo-blue: inherit;
+  --stg-neo-radius: inherit;
+  --stg-neo-shadow: inherit;
+}

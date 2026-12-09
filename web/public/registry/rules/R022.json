@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "R022",
+  "slugId": "gr-table-no-dup-switch",
+  "severity": "must",
+  "category": "表格与操作列",
+  "markdownSection": "表格与操作列",
+  "title": "状态列已有独立 Switch 开关时，操作列严禁重复放置启停按钮",
+  "automation": "static",
+  "defaultEnabled": true,
+  "rule": "如果表格状态列已经渲染了可即时切换的 Switch 开关，操作列或 ··· 更多菜单里绝不能再重复放置“启用 / 停用”文字按钮，避免同一状态出现两个入口。",
+  "dontSummary": "第 3 列有个“已启用”Switch 开关，第 6 列操作区又放了一个“停用”按钮。",
+  "doSummary": "状态列承担即时启停 Switch，操作列仅保留业务流转与编辑/删除操作，零入口重复。",
+  "fixPrompt": "请检查带有状态 Switch 列的表格，删除操作列与更多菜单里重复的“启用 / 停用”按钮。",
+  "antiExample": "第 3 列有个“已启用”Switch 开关，第 6 列操作区又放了一个“停用”按钮。"
+}
