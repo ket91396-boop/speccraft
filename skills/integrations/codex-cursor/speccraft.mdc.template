@@ -1,24 +1,19 @@
 ---
-description: Enforce SpecCraft UI tokens, DOM interaction contracts, and automated audit gate across prototypes and React/Tailwind frontend code.
+description: Follow the SpecCraft AI_RULES.md entry, 15 hot rules, managed scaffold, and runtime audit gate for UI work.
 globs:
   - "**/*.html"
   - "**/*.css"
   - "**/*.tsx"
   - "**/*.jsx"
   - "speccraft.config.json"
-alwaysApply: false
+  - "AI_RULES.md"
+alwaysApply: true
 ---
 
-# SpecCraft Cursor Rule
+# SpecCraft UI Entry
 
-When creating or modifying UI files:
-
-1. **Prefer CLI-Driven Assets**:
-   - Use `speccraft list styles --json` and `speccraft list templates --json` to choose styles and templates.
-   - Use `speccraft add <componentIds...> --target <html|react-tailwind>` instead of inventing new dropdowns, row actions, or Esc handlers.
-2. **Core DOM & CSS Red Lines**:
-   - Never use demo/placeholder text (`原型演示`, `模拟数据`, `Lorem ipsum`, `张三`, `Test 1`, `敬请期待`).
-   - Never hardcode hex/rgb colors in component styles; use semantic tokens (`var(--bg)`, `var(--surface)`, `var(--ink)`, `var(--line)`, `var(--brand)`).
-   - Enforce `repeat(N, minmax(0, 1fr))` on multi-column grids, `flex: 0 0 auto` on status dots, `is-top` (never `.top`) on topmost stacked drawers, and `RowActions` with at most `1 primary + 1 secondary + ···` (no `"查看"`/`"详情"` buttons).
-3. **Exit Gate**:
-   - Before completing edits, run `speccraft audit <target> --runtime --json` (or `--static-only --json`) and verify exit code `0`.
+1. Read root `AI_RULES.md`; run `speccraft prompt` (`--json` supported) for the 15 first-pass core rules. Without config, start with the generated `speccraft init` command; do not overwrite an existing scaffold.
+2. Reuse `tokens.css` / `components.css` / `sc-runtime.js` and official styles; never rewrite the base or duplicate the full rule catalog here.
+3. Keep other rules in the 二线自动兜底库; retrieve details with `speccraft list rules --query <keyword>` only when needed.
+4. Run `speccraft audit src/index.html --runtime --fix-prompt`, repair, and re-run until exit `0`; nonzero exits block delivery, including tool errors (`2`).
+5. Build clean HTML and runtime-audit the output; for React, static-audit source and runtime-audit the running preview URL.

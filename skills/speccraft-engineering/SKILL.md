@@ -1,11 +1,13 @@
 ---
 name: speccraft-engineering
-description: Use when migrating SpecCraft prototypes or design tokens into React + Tailwind CSS v4 engineering codebases, exporting CSS Variables or W3C Design Tokens, or consuming typed interaction contracts (useEscStack, CustomSelect, RowActions).
+description: This skill should be used when migrating SpecCraft prototypes or tokens into React and Tailwind v4 codebases, exporting design tokens, or consuming typed interaction contracts.
+agent_created: true
 ---
 
 # SpecCraft Engineering (Track B React & Tailwind Workflow)
 
-Export deterministic Design Tokens and typed React interaction contracts from `@speccraft/registry` and `@speccraft/runtime`, enforcing token purity and unified UI rules across engineering codebases.
+Export deterministic Design Tokens and typed React interaction contracts from `@speccraft/registry` and `@speccraft/runtime`.
+After init, read root `AI_RULES.md` and run `speccraft prompt` for the shared 15 first-pass core rules. Keep remaining rules in the 二线自动兜底库: query `speccraft list rules --query <keyword>` only when relevant, and let audit emit repair instructions instead of loading all 106 rules.
 
 ## Workflow
 
@@ -45,5 +47,6 @@ speccraft audit src --static-only --json
 - If exit code is `1`, inspect `issues[]` and `fixPrompt` (or run `speccraft audit src --static-only --fix-prompt`), resolve violations, and re-run until `exitCode === 0`.
 - When running against a local Vite/dev server (`http://localhost:...`), verify live layout and interaction rules with:
 ```bash
-speccraft audit http://localhost:5173 --runtime --json
+speccraft audit http://localhost:5173 --runtime --fix-prompt
 ```
+Require runtime exit `0` before final UI delivery; static-only verifies source constraints, not live layout or interactions.

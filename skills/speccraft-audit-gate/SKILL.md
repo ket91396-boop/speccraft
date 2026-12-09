@@ -1,11 +1,13 @@
 ---
 name: speccraft-audit-gate
-description: Use when auditing, refactoring, or signing off existing HTML, React, JSX/TSX, or running web pages against SpecCraft's 106 UI rules, interpreting audit-report JSON exit codes, and running fixPrompt self-healing loops.
+description: This skill should be used when auditing existing UI or preview URLs against SpecCraft rules, interpreting audit-report exit codes, or running fixPrompt self-healing loops.
+agent_created: true
 ---
 
 # SpecCraft Audit Gate (Static + Runtime Compliance Loop)
 
 Audit existing prototypes, frontend components, or live preview URLs using `@speccraft/auditor` via `speccraft audit`, triage blockers by severity, and iterate until the gate passes with exit code `0`.
+Treat this skill as the 二线自动兜底库 entry: for first-pass generation read root `AI_RULES.md` or run `speccraft prompt` for the 15 core rules; do not preload all 106 rules. Retrieve details only via `speccraft list rules --query <keyword>` or relevant references. Automated checks do not replace judgment for manual rules.
 
 ## Workflow
 

@@ -24,11 +24,14 @@ cp -R skills/speccraft-engineering ~/.workbuddy/skills/
 cp -R skills/speccraft-audit-gate ~/.workbuddy/skills/
 ```
 
-## 触发示例指令
+## 极简开工入口
 
-- **Track A 零配置 HTML 原型**：
-  > “用 SpecCraft（speccraft-prototype）搭建一个安全告警工单工作台原型，优先从 `speccraft list styles --json` 选一套专业浅色风格和 `list-detail-workbench` 样板，跑完 `speccraft audit --runtime --json` 归零后输出 `dist/clean.html`。”
-- **Track B React + Tailwind v4 工程化落地**：
-  > “按 `speccraft-engineering` 规范将 `minimal-bw` 风格导出为 Tailwind v4 与 W3C Tokens，并拉取 `useEscStack`、`CustomSelect`、`RowActions` 到 `src/`，最后运行 `speccraft audit src --static-only --json` 验证零违规。”
-- **已有界面合规体检与自愈**：
-  > “使用 `speccraft-audit-gate` 对 `src/index.html` 执行 `speccraft audit src/index.html --runtime --json`，按 `fixPrompt` 逐项修复阻塞 error 并复检至退出码 0。”
+1. 先读项目根目录 `AI_RULES.md`，运行 `speccraft prompt` 获取 15 条首轮核心规范（支持 `--json`）。
+2. 无配置时，先执行提示词附带的 `speccraft init` 命令；已初始化项目只增量开发，不重复初始化业务页。
+3. 复用 `tokens.css` / `components.css` / `sc-runtime.js`，禁止覆盖底座或仿写官方风格。
+4. 其余规则作为二线自动兜底库，不在首轮堆砌；按需 `speccraft list rules --query <关键词>`。
+5. 执行 `speccraft audit src/index.html --runtime --fix-prompt`，修复并复检至退出码 `0`。退出码 `1`（违规）和 `2`（执行错误）均不可交付。
+6. 执行 `speccraft build --clean --out dist/clean.html`，对干净产物再次运行 runtime audit 归零后交付。
+
+开工提示词示例：先读 AI_RULES.md，按 speccraft prompt 的规则在现有骨架上完成工单工作台，审计归零后交付。
+React/Tailwind 使用 `speccraft-engineering`：复用生成契约，静态自检后再对运行中的预览 URL 执行 runtime audit；存量页面体检使用 `speccraft-audit-gate`。

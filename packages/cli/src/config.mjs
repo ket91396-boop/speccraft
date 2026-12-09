@@ -79,12 +79,12 @@ export async function resolveProjectStyle(registry, styleInput, accentInput) {
   } catch {
     resolved = null;
   }
-  if (!resolved) {
+  const meta = resolved ? await registry.getStyle(resolved.styleId) : null;
+  if (!meta) {
     const allStyles = await registry.listStyles();
     const validIds = allStyles.map((item) => item.id).join(', ');
     throw new CliUsageError(`Unknown style "${styleInput}". Valid styles: ${validIds}`);
   }
-  const meta = await registry.getStyle(resolved.styleId);
   const effectiveAccent = accentInput ?? resolved.accentId ?? meta?.defaultAccentId;
   if (effectiveAccent && meta?.accents?.length) {
     const validAccents = new Set(meta.accents.map((item) => item.id));

@@ -1,14 +1,10 @@
-# SpecCraft Workspace Instructions
+# SpecCraft UI Entry
 
-Use the `speccraft` toolchain and local SpecCraft skills (`speccraft-prototype`, `speccraft-engineering`, `speccraft-audit-gate`) whenever building or modifying UI pages, admin prototypes, or design tokens.
+For UI work, follow this workflow instead of loading the full rule catalog:
+1. Read root `AI_RULES.md` and run `speccraft prompt` (`--json` for structured output). Without config, use its `speccraft init` command first; never reinitialize existing business pages.
+2. Follow the 15 first-pass core rules from that shared source. Reuse `tokens.css` / `components.css` / `sc-runtime.js`; never overwrite the base or imitate a fourth style.
+3. Treat remaining rules as the 二线自动兜底库; query `speccraft list rules --query <keyword>` only on demand.
+4. Run `speccraft audit src/index.html --runtime --fix-prompt`; fix and re-run until exit `0`. Exit `1` blocks on violations; `2` blocks on execution errors. Never substitute static-only for the final HTML gate.
+5. Run `speccraft build --clean --out dist/clean.html`, then audit that output with `--runtime --fix-prompt` before handoff.
 
-## Non-Negotiable Workflow
-
-1. **Discover first**: Run `speccraft list styles --json`, `speccraft list templates --json`, and `speccraft list components --query <kw> --json` before choosing styles or layouts.
-2. **Reuse SpecCraft runtime & tokens**: Bootstrap prototypes with `speccraft init` (Track A `html`) or export React/Tailwind contracts via `speccraft export tokens --format all` and `speccraft add ... --target react-tailwind` (Track B). Never hand-write competing overlay Esc handlers, native `<select>`, or hardcoded hex colors.
-3. **Always pass the audit gate before finishing**:
-   - Run `speccraft audit src/index.html --runtime --json` (HTML prototypes) or `speccraft audit src --static-only --json` (React/TSX source).
-   - When exit code is `1`, follow `fixPrompt` to repair every `error` and re-run until `exitCode === 0` (`passed: true`).
-4. **Build deliverables cleanly**:
-   - Preview build (with DevBar): `speccraft build`
-   - Clean external handoff build: `speccraft build --clean --out dist/clean.html`
+For React/Tailwind, use `speccraft-engineering`: reuse generated contracts, run `speccraft audit src --static-only --fix-prompt`, then runtime audit the running preview URL before delivery.

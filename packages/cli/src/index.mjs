@@ -7,6 +7,7 @@ import { EXPORT_HELP, runExport } from './commands/export.mjs';
 import { BUILD_HELP, runBuild } from './commands/build.mjs';
 import { AUDIT_HELP, runAudit } from './commands/audit.mjs';
 import { UPGRADE_HELP, runUpgrade } from './commands/upgrade.mjs';
+import { PROMPT_HELP, runPrompt } from './commands/prompt.mjs';
 
 export const MAIN_HELP = `SpecCraft CLI (speccraft) — UI Design Spec & Prototype Toolchain
 
@@ -23,6 +24,7 @@ Commands:
   build                               Compile standalone single-file HTML (--clean strips DevBar)
   audit [targetPathOrUrl]             Run static and/or runtime SpecCraft audit checks
   upgrade                             Upgrade managed tokens, components CSS, and sc-runtime.js
+  prompt                              Print a copy-ready AI kickoff prompt with 15 iron rules
 
 Global Options:
   -h, --help                          Show help
@@ -39,7 +41,8 @@ const COMMAND_MAP = {
   export: runExport,
   build: runBuild,
   audit: runAudit,
-  upgrade: runUpgrade
+  upgrade: runUpgrade,
+  prompt: runPrompt
 };
 
 const HELP_MAP = {
@@ -50,7 +53,8 @@ const HELP_MAP = {
   export: EXPORT_HELP,
   build: BUILD_HELP,
   audit: AUDIT_HELP,
-  upgrade: UPGRADE_HELP
+  upgrade: UPGRADE_HELP,
+  prompt: PROMPT_HELP
 };
 
 async function getCliVersion() {
@@ -109,5 +113,6 @@ export {
   runExport,
   runBuild,
   runAudit,
-  runUpgrade
+  runUpgrade,
+  runPrompt
 };

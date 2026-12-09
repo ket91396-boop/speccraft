@@ -35,6 +35,14 @@ skills/
 2. **`speccraft-engineering`**：服务主线 B React + Tailwind CSS v4 工程落地。通过 `speccraft export tokens --format all` 与 `speccraft add ... --target react-tailwind` 提取 Token 资产和 `useEscStack` / `CustomSelect` / `RowActions` 契约，并在提交前以 `speccraft audit --static-only --json` 拦截硬编码色值与交互违规。
 3. **`speccraft-audit-gate`**：服务存量界面体检与自修复闭环。统一执行 `speccraft audit`、按 `0 / 1 / 2` 退出码分流、优先清零 `error` 再处理 `warning`，并强制复检归零。
 
+## 冷热分层与唯一入口
+
+- 新项目先 `speccraft init`，现有项目先读根目录 `AI_RULES.md`；禁止跳过骨架手写或覆盖重做底座。
+- `speccraft prompt` 一键打印不超过 40 行的开工提示词，支持 `--json`；有配置自动读取且参数可覆盖，无配置附带 init 起手命令。
+- 15 条首轮核心规范唯一来源为 `packages/cli/src/core-rules.mjs`，供 `AI_RULES.md`（不超过 80 行）与 prompt 共用，不在集成模板中复制维护。
+- 其余规则作为二线自动兜底库：通过 `speccraft audit src/index.html --runtime --fix-prompt` 自动检查，按需 `speccraft list rules --query <关键词>` 检索人工或场景规则，不在首轮堆砌 106 条。
+- 审计退出码 `0` 才允许交付；`1` 修复违规，`2` 修复运行错误，均须复检。React 源码静态检查后，还需运行页面的 runtime 检查。
+
 ## 依赖契约与自动化校验
 
 - 契约基准：`../contracts/catalog-alignment.json`、`../contracts/registry.schema.json`、`../contracts/dom-contract.md`、`../contracts/audit-report.schema.json`、`../contracts/speccraft.config.schema.json`

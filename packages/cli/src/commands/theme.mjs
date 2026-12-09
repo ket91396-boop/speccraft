@@ -1,6 +1,8 @@
 import fs from 'node:fs/promises';
+import path from 'node:path';
 import { parseArgs } from 'node:util';
 import { loadRegistry } from '../adapters.mjs';
+import { AI_RULES_FILE_NAME } from '../core-rules.mjs';
 import {
   CliUsageError,
   collectFilesByExt,
@@ -78,6 +80,18 @@ export async function runTheme(args) {
         updatedHtmlFiles.push(htmlFile);
       }
     }
+  }
+
+  const aiRulesPath = path.join(projectDir, AI_RULES_FILE_NAME);
+  try {
+    const original = await fs.readFile(aiRulesPath, 'utf8');
+    const styleLabel = accentId ? `${styleId} (accent: ${accentId})` : styleId;
+    const updated = original.replace(/^(- \*\*当前风格\*\*: )`[^`]*`/m, `$1\`${styleLabel}\``);
+    if (updated !== original) {
+      await writeTextFile(aiRulesPath, updated);
+    }
+  } catch (err) {
+    if (err.code !== 'ENOENT') throw err;
   }
 
   const summary = {

@@ -7,6 +7,8 @@ import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { loadAuditor } from '../src/adapters.mjs';
+import { CANONICAL_STYLES, CORE_FIRST_PASS_RULES, buildAiRulesMarkdown, buildStarterPrompt,
+  getAuditCommand } from '../src/core-rules.mjs';
 
 const CLI_PKG_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const MONOREPO_ROOT = path.resolve(CLI_PKG_DIR, '../..');
@@ -103,6 +105,12 @@ test('CLI help, version, and usage error exit codes', async () => {
   assert.match(helpRes.stdout, /SpecCraft CLI/);
   assert.match(helpRes.stdout, /\binit\b/);
   assert.match(helpRes.stdout, /\baudit\b/);
+  assert.match(helpRes.stdout, /\bprompt\b/);
+
+  const promptHelp = runBin(['prompt', '--help']);
+  assert.equal(promptHelp.exitCode, 0, promptHelp.stderr);
+  assert.match(promptHelp.stdout, /--json/);
+  assert.equal(runBin(['help', 'prompt']).stdout, promptHelp.stdout);
 
   const verRes = runBin(['--version']);
   assert.equal(verRes.exitCode, 0);
@@ -143,6 +151,27 @@ test('Track A full lifecycle: init -> list -> add -> theme -> export -> build ->
     assert.match(indexHtml, /data-sc-style="crafted-studio-blue"/);
     assert.match(indexHtml, /href="\.\/styles\/tokens\.css"/);
     assert.match(indexHtml, /src="\.\/runtime\/sc-runtime\.js"/);
+
+    const aiRulesPath = path.join(tmpDir, 'AI_RULES.md');
+    assert.equal(await fs.realpath(initData.aiRulesPath), await fs.realpath(aiRulesPath));
+    assert.ok(initData.files.includes('AI_RULES.md'));
+    const aiRules = await fs.readFile(aiRulesPath, 'utf8');
+    assert.ok(aiRules.trimEnd().split(/\r?\n/).length <= 80, 'AI_RULES.md must stay within 80 lines');
+    assert.match(aiRules, /demo-workbench/);
+    assert.match(aiRules, /当前风格.*crafted-studio-blue \(accent: sky\)/);
+    assert.match(aiRules, /list-detail-workbench/);
+    assert.match(aiRules, /src\/styles\/tokens\.css/);
+    assert.match(aiRules, /src\/styles\/components\.css/);
+    assert.match(aiRules, /src\/runtime\/sc-runtime\.js/);
+    assert.match(aiRules, /首轮生成 15 条铁律/);
+    assert.equal((aiRules.match(/^\d+\. \*\*\[/gm) || []).length, 15);
+    for (const rule of CORE_FIRST_PASS_RULES) {
+      assert.ok(aiRules.includes(`${rule.index}. **[${rule.tag}]** ${rule.text}`));
+    }
+    assert.match(aiRules, /二线自动兜底库/);
+    assert.doesNotMatch(aiRules, /91 条/);
+    assert.match(aiRules, /speccraft list rules --query/);
+    assert.ok(aiRules.includes('speccraft audit src/index.html --runtime --fix-prompt'));
 
     // 2. list queries
     const listStyles = JSON.parse(runBin(['list', 'styles', '--json'], tmpDir).stdout);
@@ -185,6 +214,11 @@ test('Track A full lifecycle: init -> list -> add -> theme -> export -> build ->
     assert.match(updatedTokensCss, /--sc-custom-gap:\s*18px;/);
     const themedCustomHtml = await fs.readFile(customPagePath, 'utf8');
     assert.match(themedCustomHtml, /data-sc-style="minimal-bw"/);
+    const themedAiRules = await fs.readFile(aiRulesPath, 'utf8');
+    assert.match(themedAiRules, /当前风格.*minimal-bw/);
+    assert.equal(themedAiRules, aiRules.replace('**当前风格**: `crafted-studio-blue (accent: sky)`',
+      '**当前风格**: `minimal-bw (accent: ink)`'), 'theme must preserve every other AI rule');
+    assert.ok(themedAiRules.trimEnd().split(/\r?\n/).length <= 80);
 
     // 6. export tokens --format all (and cross-style override test)
     const exportRes = runBin(['export', 'tokens', '--format', 'all', '--out', 'dist/tokens', '--json'], tmpDir);
@@ -259,6 +293,7 @@ test('Track A full lifecycle: init -> list -> add -> theme -> export -> build ->
     assert.match(postUpgradeTokens, /--sc-custom-gap:\s*18px;/);
     assert.equal(await fs.readFile(path.join(tmpDir, '.speccraft/team-rules.md'), 'utf8'), customTeamRules);
     assert.equal(await fs.readFile(customPagePath, 'utf8'), themedCustomHtml);
+    assert.equal(await fs.readFile(aiRulesPath, 'utf8'), themedAiRules);
   } finally {
     await fs.rm(tmpDir, { recursive: true, force: true });
   }
@@ -294,6 +329,32 @@ test('Track B react-tailwind init and component snippet export', async () => {
     await fs.access(path.join(tmpDir, 'src/contracts/RowActions.tsx'));
     await fs.access(path.join(tmpDir, 'src/App.tsx'));
 
+    const initData = JSON.parse(initRes.stdout);
+    assert.equal(await fs.realpath(initData.aiRulesPath), await fs.realpath(path.join(tmpDir, 'AI_RULES.md')));
+    assert.ok(initData.files.includes('AI_RULES.md'));
+    const aiRules = await fs.readFile(initData.aiRulesPath, 'utf8');
+    assert.ok(aiRules.trimEnd().split(/\r?\n/).length <= 80);
+    assert.match(aiRules, /当前风格.*minimal-bw/);
+    assert.match(aiRules, /react-tailwind.*src\/App\.tsx/);
+    for (const file of ['styles/tokens.css', 'styles/tailwind.theme.css', 'styles/tokens.json',
+      'contracts/useEscStack.ts', 'contracts/CustomSelect.tsx', 'contracts/RowActions.tsx']) {
+      assert.ok(aiRules.includes(`src/${file}`));
+    }
+    for (const rule of CORE_FIRST_PASS_RULES) {
+      assert.ok(aiRules.includes(`${rule.index}. **[${rule.tag}]** ${rule.text}`));
+    }
+    assert.ok(aiRules.includes('speccraft audit src --static-only --fix-prompt'));
+    assert.ok(aiRules.includes('speccraft audit http://localhost:5173 --runtime --fix-prompt'));
+
+    const promptRes = runBin(['prompt', '--json'], tmpDir);
+    assert.equal(promptRes.exitCode, 0, promptRes.stderr);
+    const promptData = JSON.parse(promptRes.stdout);
+    assert.equal(promptData.target, 'react-tailwind');
+    assert.equal(promptData.template, null);
+    assert.equal(promptData.auditCommand, 'speccraft audit src --static-only --fix-prompt');
+    assert.ok(promptData.prompt.trimEnd().split(/\r?\n/).length <= 40);
+    assert.deepEqual(promptData.coreRules, CORE_FIRST_PASS_RULES);
+
     const addReactRes = runBin(['add', 'modal', 'button', '--target', 'react-tailwind', '--json'], tmpDir);
     assert.equal(addReactRes.exitCode, 0, addReactRes.stderr);
     const added = JSON.parse(addReactRes.stdout);
@@ -306,6 +367,150 @@ test('Track B react-tailwind init and component snippet export', async () => {
     assert.equal(addMoreReact.exitCode, 0, addMoreReact.stderr);
     const approvalCode = await fs.readFile(path.join(tmpDir, 'src/components/AiApproval.tsx'), 'utf8');
     assert.match(approvalCode, /AiApprovalCard/);
+  } finally {
+    await fs.rm(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('AI rules and kickoff prompts share 15 rules and respect line budgets across tracks and styles', () => {
+  assert.equal(CORE_FIRST_PASS_RULES.length, 15);
+  assert.deepEqual(CORE_FIRST_PASS_RULES.map((rule) => rule.index), Array.from({ length: 15 }, (_, i) => i + 1));
+  for (const styleId of CANONICAL_STYLES) {
+    for (const target of ['html', 'react-tailwind']) {
+      const options = { projectName: 'ops-console', styleId, target,
+        templateId: target === 'html' ? 'list-detail-workbench' : null };
+      const markdown = buildAiRulesMarkdown(options);
+      assert.ok(markdown.trimEnd().split(/\r?\n/).length <= 80);
+      for (const hasConfig of [true, false]) {
+        const prompt = buildStarterPrompt({ ...options, hasConfig });
+        assert.ok(prompt.trimEnd().split(/\r?\n/).length <= 40);
+        for (const rule of CORE_FIRST_PASS_RULES) {
+          assert.ok(markdown.includes(`${rule.index}. **[${rule.tag}]** ${rule.text}`));
+          assert.ok(prompt.includes(`${rule.index}. [${rule.tag}] ${rule.text}`));
+        }
+      }
+    }
+  }
+  assert.equal(getAuditCommand('html', 'app views/'), "speccraft audit 'app views/index.html' --runtime --fix-prompt");
+  assert.equal(getAuditCommand('react-tailwind', 'app views/'), "speccraft audit 'app views' --static-only --fix-prompt");
+});
+
+test('prompt without config uses defaults or flags and prints a copy-ready init command', async () => {
+  const tmpDir = await fs.mkdtemp(path.join(os.tmpdir(), 'speccraft-cli-prompt '));
+  try {
+    const defaults = runBin(['prompt', '--json'], tmpDir);
+    assert.equal(defaults.exitCode, 0, defaults.stderr);
+    const data = JSON.parse(defaults.stdout);
+    assert.equal(data.hasConfig, false);
+    assert.equal(data.configPath, null);
+    assert.equal(data.projectName, path.basename(tmpDir));
+    assert.equal(data.style, 'crafted-studio-blue');
+    assert.equal(data.template, 'list-detail-workbench');
+    assert.equal(data.target, 'html');
+    assert.equal(data.aiRulesFile, 'AI_RULES.md');
+    assert.equal(data.coreRulesCount, 15);
+    assert.deepEqual(data.coreRules, CORE_FIRST_PASS_RULES);
+    assert.ok(data.prompt.includes('speccraft init .'));
+    assert.ok(data.prompt.includes('speccraft audit src/index.html --runtime --fix-prompt'));
+    const text = runBin(['prompt'], tmpDir);
+    assert.equal(text.exitCode, 0, text.stderr);
+    assert.equal(text.stdout.trimEnd(), data.prompt);
+    assert.ok(text.stdout.trimEnd().split(/\r?\n/).length <= 40);
+    for (const rule of CORE_FIRST_PASS_RULES) {
+      assert.ok(text.stdout.includes(`${rule.index}. [${rule.tag}] ${rule.text}`));
+    }
+    assert.deepEqual(await fs.readdir(tmpDir), [], 'prompt must not write files');
+
+    for (const args of [
+      ['--style', 'not-a-style'], ['--template', 'not-a-template'],
+      ['--target', 'vue'], ['--accent', 'not-an-accent'], ['--unknown'], ['--name'], ['extra']
+    ]) {
+      const invalid = runBin(['prompt', ...args], tmpDir);
+      assert.equal(invalid.exitCode, 2, `${args.join(' ')}: ${invalid.stdout}`);
+      assert.match(invalid.stderr, /Error:/);
+    }
+
+    const projectName = "Ops Team's $HOME";
+    const flags = ['--name', projectName, '--style', 'light-float-blue', '--template', 'rule-config-form'];
+    const explicit = runBin(['prompt', ...flags, '--json'], tmpDir);
+    assert.equal(explicit.exitCode, 0, explicit.stderr);
+    const selected = JSON.parse(explicit.stdout);
+    assert.equal(selected.projectName, projectName);
+    assert.equal(selected.style, 'crafted-studio-blue');
+    assert.equal(selected.accent, 'sky');
+    assert.equal(selected.aliasMatched, 'light-float-blue');
+    assert.equal(selected.template, 'rule-config-form');
+    assert.deepEqual(await fs.readdir(tmpDir), []);
+
+    const initCommand = selected.prompt.match(/先执行 `([^`]+)`/);
+    assert.ok(initCommand, 'cold-start prompt must contain an init command');
+    const localInit = initCommand[1].replace(/^speccraft\b/, `"${process.execPath}" "${BIN_PATH}"`);
+    execFileSync('/bin/sh', ['-c', localInit], { cwd: tmpDir, encoding: 'utf8', stdio: 'pipe' });
+    const config = JSON.parse(await fs.readFile(path.join(tmpDir, 'speccraft.config.json'), 'utf8'));
+    assert.equal(config.projectName, projectName, 'copying the command must preserve spaces, quotes and dollar signs');
+    assert.equal(config.style, selected.style);
+    assert.equal(config.accent, selected.accent);
+    assert.equal(config.template, selected.template);
+  } finally {
+    await fs.rm(tmpDir, { recursive: true, force: true });
+  }
+});
+
+test('prompt reads parent config, supports overrides, and never rewrites project files', async () => {
+  const tmpDir = await fs.mkdtemp(path.join(os.tmpdir(), 'speccraft-cli-prompt-config-'));
+  try {
+    const init = runBin(['init', '.', '--name', 'ops-console', '--style', 'crafted-studio-blue',
+      '--accent', 'emerald', '--template', 'ops-monitoring-dashboard'], tmpDir);
+    assert.equal(init.exitCode, 0, init.stderr);
+    assert.match(init.stdout, /AI_RULES\.md/);
+    assert.match(init.stdout, /speccraft prompt/);
+    const configPath = path.join(tmpDir, 'speccraft.config.json');
+    const config = JSON.parse(await fs.readFile(configPath, 'utf8'));
+    config.build.entryDir = 'app/views';
+    const configText = `${JSON.stringify(config, null, 2)}\n`;
+    await fs.writeFile(configPath, configText, 'utf8');
+    const aiRules = await fs.readFile(path.join(tmpDir, 'AI_RULES.md'), 'utf8');
+    const nestedDir = path.join(tmpDir, 'src/features');
+    await fs.mkdir(nestedDir, { recursive: true });
+
+    const detected = runBin(['prompt', '--json'], nestedDir);
+    assert.equal(detected.exitCode, 0, detected.stderr);
+    const data = JSON.parse(detected.stdout);
+    assert.equal(data.hasConfig, true);
+    assert.equal(await fs.realpath(data.configPath), await fs.realpath(configPath));
+    assert.equal(data.projectName, 'ops-console');
+    assert.equal(data.style, 'crafted-studio-blue');
+    assert.equal(data.accent, 'emerald');
+    assert.equal(data.template, 'ops-monitoring-dashboard');
+    assert.equal(data.auditCommand, 'speccraft audit app/views/index.html --runtime --fix-prompt');
+    assert.deepEqual(data.lockedFiles, ['app/views/styles/tokens.css', 'app/views/styles/components.css',
+      'app/views/runtime/sc-runtime.js']);
+    assert.doesNotMatch(data.prompt, /speccraft init \./);
+    assert.deepEqual(data.coreRules, CORE_FIRST_PASS_RULES);
+    assert.ok(data.prompt.trimEnd().split(/\r?\n/).length <= 40);
+
+    const overridden = runBin(['prompt', '--name', 'overridden-console', '--style', 'minimal-bw',
+      '--template', 'rule-config-form', '--json'], nestedDir);
+    assert.equal(overridden.exitCode, 0, overridden.stderr);
+    const overrideData = JSON.parse(overridden.stdout);
+    assert.equal(overrideData.projectName, 'overridden-console');
+    assert.equal(overrideData.style, 'minimal-bw');
+    assert.equal(overrideData.accent, 'ink', 'overriding style must not inherit an incompatible config accent');
+    assert.equal(overrideData.template, 'rule-config-form');
+
+    const explicitAccent = runBin(['prompt', '--style', 'minimal-bw', '--accent', 'blue', '--json'], nestedDir);
+    assert.equal(explicitAccent.exitCode, 0, explicitAccent.stderr);
+    assert.equal(JSON.parse(explicitAccent.stdout).accent, 'blue');
+    const react = runBin(['prompt', '--target', 'react-tailwind', '--json'], nestedDir);
+    assert.equal(react.exitCode, 0, react.stderr);
+    const reactData = JSON.parse(react.stdout);
+    assert.equal(reactData.target, 'react-tailwind');
+    assert.equal(reactData.template, null);
+    assert.equal(reactData.auditCommand, 'speccraft audit app/views --static-only --fix-prompt');
+    assert.ok(reactData.lockedFiles.includes('app/views/contracts/CustomSelect.tsx'));
+    assert.equal(await fs.readFile(configPath, 'utf8'), configText);
+    assert.equal(await fs.readFile(path.join(tmpDir, 'AI_RULES.md'), 'utf8'), aiRules);
+    assert.deepEqual(await fs.readdir(nestedDir), []);
   } finally {
     await fs.rm(tmpDir, { recursive: true, force: true });
   }

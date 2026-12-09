@@ -1,55 +1,40 @@
 ---
 name: speccraft-prototype
-description: Use when building B2B admin consoles, dashboards, rule forms, AI copilot workspaces, or interactive HTML prototypes with SpecCraft Track A single-file workflow, 15 isomorphic CSS skins, runtime contracts, and automated audit self-healing.
+description: This skill should be used when building B2B HTML prototypes with SpecCraft init scaffolds, 3 canonical styles, 15 first-pass core rules, and runtime audit self-healing.
+agent_created: true
 ---
 
-# SpecCraft Prototype (Track A Zero-Config HTML Workflow)
+# SpecCraft Prototype (Track A)
 
-Build self-contained HTML prototypes powered by `@speccraft/registry`, `@speccraft/runtime`, `@speccraft/devbar`, and `@speccraft/auditor`. Keep each `SKILL.md` step strictly tied to CLI queries rather than guessing tokens or rules.
+## 1. Initialize Before Writing UI
 
-## Workflow
-
-### 1. Align Business Entities & Real-World Copy
-- Clarify core entities, status enums, primary actions, and role permissions before writing markup.
-- Never write placeholder or demo copy (`原型演示`, `演示数据`, `模拟数据`, `Test 1`, `张三`, `xxx.com`, `敬请期待`) (`R001`, `R004`, `R007`).
-
-### 2. Dynamically Query Styles, Templates & Component Rules
-Run CLI queries instead of hardcoding catalogs:
+Clarify business entities, status enums, actions, and permissions. Query `speccraft list styles --json` and `speccraft list templates --json`; select an official style and template instead of imitating them.
+For a new project, run:
 ```bash
-speccraft list styles --json
-speccraft list templates --json
-speccraft list components --query <keyword> --json
-speccraft list rules --query <ruleOrKeyword> --json
+speccraft init . --name <project-name> --style <styleId> --template <templateId> --target html
 ```
-- Select one of the 3 canonical style IDs (`crafted-studio-blue`, `minimal-bw`, `wireframe-gray`) and one of the 6 templates (`list-detail-workbench`, `ops-monitoring-dashboard`, `ai-copilot-workspace`, `rule-config-form`, `settings-rbac-center`, `workflow-approval-kanban`).
+For an existing initialized project, keep its scaffold; do not re-run init over business pages.
 
-### 3. Initialize Scaffold (Do Not Reimplement Base Runtime)
+## 2. Load Only the Hot Rules
+
+Read root `AI_RULES.md` first; run `speccraft prompt` for a copy-ready kickoff prompt (`--json` for structured output).
+Follow its 15 first-pass core rules. Reuse `src/styles/tokens.css`, `src/styles/components.css`, and `src/runtime/sc-runtime.js`; never overwrite the base or hand-write a competing HTML shell.
+Keep core rule wording in `packages/cli/src/core-rules.mjs`, shared by init and prompt; do not duplicate rule lists in prompts or integrations.
+
+## 3. Assemble Incrementally; Load Cold Rules on Demand
+
+Preserve scaffold `data-sc-*` contracts. Query `speccraft list components --query <keyword> --json` before adding components; switch styles with `speccraft theme <styleId>`.
+Treat remaining rules as the **二线自动兜底库**: do not load all 106 rules into the first-pass context. Let audit trigger automated checks and repair instructions; query `speccraft list rules --query <keyword>` for scenario-specific or manual rules.
+Read [DOM & Interaction Checklist](references/dom-checklist.md) only when implementing a relevant interaction or resolving a finding.
+
+## 4. Audit, Repair, Re-run, Then Deliver
+
 ```bash
-speccraft init . --name <project-name> --style <styleId> --template <templateId> --target html --json
+speccraft audit src/index.html --runtime --fix-prompt
 ```
-- Inspect `src/styles/tokens.css`, `src/styles/components.css`, `src/runtime/sc-runtime.js`, and `src/index.html`.
-- Reuse `EscStack`, portal `CustomSelect`, `RowActions`, clamped chart tooltips, Toast, and Modal/Drawer helpers provided by `sc-runtime.js`; never rewrite custom native `<select>` overrides or `window.alert`/`confirm` (`R072`–`R074`).
-- To switch skins at any stage: `speccraft theme <styleId> [--accent <accentId>]`.
-
-### 4. Assemble Domain Pages Against `data-sc-*` Contracts
-Read [DOM & Interaction Checklist](references/dom-checklist.md) for attribute details before adding custom sections:
-- Root `<html>` carries `data-sc-app data-sc-style="<styleId>" data-sc-accent="<accentId>"`.
-- Keep one primary page title (`R036`), collapse empty active filter bars to zero height (`R037`), and lock status dots with `flex: 0 0 auto` (`R029`).
-- Table `RowActions`: at most 1 primary + 1 secondary action + `···` menu; ban `"查看"`/`"详情"` buttons (`R018`, `R019`), exclude checkboxes/switches from row-click handlers (`R023`), and mark top stacked drawers with `.is-top` (never `.top`, `R078`).
-- All visual styles must use semantic CSS variables (`var(--bg)`, `var(--surface)`, `var(--ink)`, `var(--line)`, `var(--brand)`, `R046`) and `repeat(N, minmax(0, 1fr))` (`R041`).
-
-### 5. Mandatory Self-Healing Audit Gate
-Run static + headless Chrome runtime verification before presenting output:
+Require real headless Chrome verification: exit `0` = pass; `1` = fix reported violations and re-run; `2` = fix path/config/browser execution errors and re-run. Never claim completion on a nonzero exit or use static-only as the final HTML gate.
 ```bash
-speccraft audit src/index.html --runtime --json
+speccraft build --clean --out dist/clean.html
+speccraft audit dist/clean.html --runtime --fix-prompt
 ```
-- Exit code `0`: passed (`errorCount: 0`).
-- Exit code `1`: blocked by rule errors. Follow the JSON `fixPrompt` (or run `speccraft audit src/index.html --runtime --fix-prompt`), patch issues, and **re-run `speccraft audit`** until exit code `0`.
-- Exit code `2`: invalid path, config, or tool error; resolve input path/runtime issue and re-run.
-
-### 6. Build Preview & Clean Handoff Deliverables
-```bash
-speccraft build                 # Single-file HTML with DevBar (dist/index.html)
-speccraft build --clean --out dist/clean.html  # Strips SPECCRAFT:DEVBAR & [data-sc-devbar]
-speccraft audit dist/clean.html --runtime --json
-```
+Deliver only after the clean output also exits `0`.

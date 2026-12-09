@@ -11,10 +11,12 @@ import {
   syncManagedStyleAssets,
   writeTextFile
 } from '../config.mjs';
+import { AI_RULES_FILE_NAME, buildAiRulesMarkdown } from '../core-rules.mjs';
 
 export const INIT_HELP = `Usage: speccraft init [dir] [options]
 
 Initialize a SpecCraft prototype or engineering workspace.
+Creates AI_RULES.md (at most 80 lines) with 15 core rules and the audit workflow.
 
 Options:
   --name <name>               Project name (defaults to directory name)
@@ -171,9 +173,23 @@ export async function runInit(args) {
   const teamRulesPath = path.join(targetDir, TEAM_RULES_REL_PATH);
   await writeTextFile(teamRulesPath, buildStarterTeamRules(projectName, styleId, target));
 
+  const aiRulesPath = path.join(targetDir, AI_RULES_FILE_NAME);
+  await writeTextFile(
+    aiRulesPath,
+    buildAiRulesMarkdown({
+      projectName,
+      styleId,
+      accentId,
+      templateId: target === 'html' ? templateId : null,
+      target,
+      entryDir: config.build.entryDir
+    })
+  );
+
   const { entryDir } = await syncManagedStyleAssets(targetDir, registry, config);
   const createdFiles = [
     CONFIG_FILE_NAME,
+    AI_RULES_FILE_NAME,
     TEAM_RULES_REL_PATH,
     'src/styles/tokens.css'
   ];
@@ -205,6 +221,7 @@ export async function runInit(args) {
     template: target === 'html' ? templateId : null,
     target,
     configPath,
+    aiRulesPath,
     files: createdFiles
   };
 
@@ -218,7 +235,8 @@ export async function runInit(args) {
       console.log(`  Style: ${styleId}${accentId ? ` (accent: ${accentId})` : ''}`);
     }
     console.log(`  Target: ${target}${target === 'html' ? ` (template: ${templateId})` : ''}`);
-    console.log(`  Created ${createdFiles.length} files.`);
+    console.log(`  Created ${createdFiles.length} files (including ${AI_RULES_FILE_NAME}).`);
+    console.log('  Next: run "speccraft prompt" to copy the AI kickoff prompt.');
   }
 
   return { exitCode: 0, summary, toPascalCase };
