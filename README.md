@@ -6,7 +6,7 @@
 
 15 套同构皮肤 · 106 条 UI 铁律 · 95 项组件 · 6 套整页样板 · 无头浏览器真机审计门禁
 
-[快速上手](#-30-秒快速上手) · [发给 AI 的一句话](#-发给-local-agent-的一句话冷启动) · [实景效果对比](#-真机端到端闭环实景对比) · [团队规范接入](#-团队治理与定制) · [架构分工](#-架构与仓库布局)
+[在线官网大厅](https://ket91396-boop.github.io/speccraft/) · [在线 Registry (`manifest.json`)](https://ket91396-boop.github.io/speccraft/registry/manifest.json) · [GitHub Packages](https://github.com/ket91396-boop?tab=packages) · [快速上手](#-30-秒快速上手) · [发给 AI 的一句话](#-发给-local-agent-的一句话冷启动)
 
 </div>
 
@@ -27,31 +27,43 @@ SpecCraft 提供两条互补交付主线 + 自动化审计门禁：
 
 ## 🚀 30 秒快速上手
 
-> 仓库地址：[https://github.com/ket91396-boop/speccraft](https://github.com/ket91396-boop/speccraft) · 环境要求：Node.js `>= 22.0.0`、npm `>= 10.0.0`
+> 仓库地址：[https://github.com/ket91396-boop/speccraft](https://github.com/ket91396-boop/speccraft) · 在线官网：[https://ket91396-boop.github.io/speccraft/](https://ket91396-boop.github.io/speccraft/) · 环境要求：Node.js `>= 22.0.0`、npm `>= 10.0.0`
+
+**方式 1：零账号本地直装（推荐）**
 
 ```bash
-# 从 GitHub Packages (@ket91396-boop scope) 安装或本地 link 后在任意空目录启动
-# echo "@ket91396-boop:registry=https://npm.pkg.github.com" >> ~/.npmrc
-npx speccraft init release-console --style crafted-studio-blue --template list-detail-workbench
-cd release-console
+git clone https://github.com/ket91396-boop/speccraft.git
+cd speccraft && npm link --workspace=@speccraft/cli
+
+# 在任意空目录初始化原型（默认 crafted-studio-blue + list-detail-workbench）
+speccraft init ../release-console --style crafted-studio-blue --template list-detail-workbench
+cd ../release-console
 
 # 按需查看风格、切换 15 套皮肤，或从已发布官网热更新皮肤资产
-npx speccraft list styles --json
-npx speccraft theme linear-dark
-npx speccraft upgrade --registry-url https://ket91396-boop.github.io/speccraft/registry
+speccraft list styles --json
+speccraft theme linear-dark
+speccraft upgrade --registry-url https://ket91396-boop.github.io/speccraft/registry
 
 # 静态 + 无头 Chrome 真机规范体检（退出码 0 才算过关）
-npx speccraft audit src/index.html --runtime --json
+speccraft audit src/index.html --runtime --json
 
 # 构建可现场换肤的评审版，或彻底剥离 DevBar 的纯净客户交付版
-npx speccraft build
-npx speccraft build --clean --out dist/clean.html
+speccraft build
+speccraft build --clean --out dist/clean.html
 
 # 导出工程侧 React / Tailwind v4 / W3C Design Tokens
-npx speccraft export tokens --style crafted-studio-blue --format all --out src/styles
+speccraft export tokens --style crafted-studio-blue --format all --out src/styles
 ```
 
-在仓库根目录开发联调时，可直接运行 `npm link --workspace=@speccraft/cli` 或 `node packages/cli/bin/speccraft.js`。
+**方式 2：从 GitHub Packages 安装（已随 `v0.1.0` 发布）**
+
+```bash
+# 在 ~/.npmrc 绑定 @ket91396-boop scope 到 GitHub Packages 并配置 GitHub read:packages Token 后：
+npm config set @ket91396-boop:registry https://npm.pkg.github.com
+npx @ket91396-boop/cli init release-console --style crafted-studio-blue --template list-detail-workbench
+```
+
+> 若后续需要同步发布到公网 `npmjs.org`，在 GitHub 仓库 `Settings → Secrets and variables → Actions` 添加 `NPM_TOKEN` Secret（以及可选的 `NPM_SCOPE` 变量）后，触发 [release.yml](.github/workflows/release.yml) 即可自动发包。
 如使用支持 MCP 的 AI 客户端（Claude Code / Cursor / Codex / WorkBuddy），可挂载零依赖 stdio 服务：
 
 ```json

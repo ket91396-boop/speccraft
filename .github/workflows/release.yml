@@ -61,9 +61,10 @@ jobs:
         if: startsWith(github.ref, 'refs/tags/v') || inputs.publish_npmjs == true
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+          NPM_SCOPE: ${{ vars.NPM_SCOPE || '@ket91396-boop' }}
         run: |
           if [ -n "$NODE_AUTH_TOKEN" ]; then
-            node scripts/release.mjs --publish --scope @ket91396-boop --registry https://registry.npmjs.org --skip-tests
+            node scripts/release.mjs --publish --scope "$NPM_SCOPE" --registry https://registry.npmjs.org --skip-tests
           else
             echo "NPM_TOKEN secret not configured; skipping npmjs.org publish."
           fi
