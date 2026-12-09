@@ -1,6 +1,6 @@
 /**
  * SpecCraft Embeddable Review DevBar (W5) — Zero external dependencies, Shadow DOM isolated.
- * Built at 2026-12-09T07:55:13.093Z
+ * Built at 2026-12-09T12:48:25.740Z
  */
 (function (root) {
   'use strict';
