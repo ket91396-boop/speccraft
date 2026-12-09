@@ -1,6 +1,6 @@
 # SpecCraft Registry Index (`llms.txt`)
 
-> SSOT Registry v0.1.0 (Schema 1.0.0) · Generated 2026-12-09T16:29:06.183Z
+> SSOT Registry v0.1.0 (Schema 1.0.0) · Generated 2026-12-09T16:49:02.505Z
 > Counts: 3 styles, 106 global rules, 95 components, 6 page templates.
 
 ## Core Entry Paths (relative to `packages/registry/dist/`)

@@ -65,7 +65,8 @@ export async function runAudit(args) {
   let target = rawTarget;
   if (!target) {
     if (projectConfig) {
-      target = resolveConfiguredPath(projectDir, projectConfig.build?.entryDir || 'src');
+      const entryDir = resolveConfiguredPath(projectDir, projectConfig.build?.entryDir || 'src');
+      target = projectConfig.target === 'html' ? path.join(entryDir, 'index.html') : entryDir;
     } else {
       target = process.cwd();
     }

@@ -173,6 +173,10 @@ test('Track A full lifecycle: init -> list -> add -> theme -> export -> build ->
     assert.match(aiRules, /speccraft list rules --query/);
     assert.ok(aiRules.includes('speccraft audit src/index.html --runtime --fix-prompt'));
 
+    const defaultAudit = runBin(['audit', '--static-only', '--json'], tmpDir);
+    assert.equal(defaultAudit.exitCode, 0, defaultAudit.stdout || defaultAudit.stderr);
+    assert.equal(JSON.parse(defaultAudit.stdout).target, await fs.realpath(path.join(tmpDir, 'src/index.html')));
+
     // 2. list queries
     const listStyles = JSON.parse(runBin(['list', 'styles', '--json'], tmpDir).stdout);
     assert.equal(listStyles.count, 3);

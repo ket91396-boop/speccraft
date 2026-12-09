@@ -2341,64 +2341,7 @@ button.select > span {
   color: var(--brand-d);
 }
 
-/* ================= 多套风格针对官网外壳的差异化质感增强 ================= */
-/* 经典侧栏-深海蓝：顶栏呈现深海蓝正式导航条 + 反白文字 */
-[data-style="classic-navy"] .site-header {
-  background: linear-gradient(180deg, var(--side-bg), var(--side-bg-2));
-  border-bottom-color: rgba(255, 255, 255, 0.1);
-}
-
-[data-style="classic-navy"] .site-brand,
-[data-style="classic-navy"] .site-brand-text b {
-  color: #fff;
-}
-
-[data-style="classic-navy"] .site-brand-text small {
-  color: var(--side-ink-2);
-}
-
-[data-style="classic-navy"] .site-nav a {
-  color: var(--side-ink);
-  border-radius: 4px;
-}
-
-[data-style="classic-navy"] .site-nav a:hover {
-  color: #fff;
-  background: var(--side-hover);
-}
-
-[data-style="classic-navy"] .site-nav a.on {
-  background: var(--side-on);
-  color: #fff;
-}
-
-[data-style="classic-navy"] .site-header .style-switcher-btn,
-[data-style="classic-navy"] .site-header .cmdk-trigger,
-[data-style="classic-navy"] .site-header .header-bundle-btn {
-  background: rgba(255, 255, 255, 0.1);
-  border-color: rgba(255, 255, 255, 0.18);
-  color: #fff;
-}
-
-[data-style="classic-navy"] .site-header .header-bundle-count {
-  background: rgba(255, 255, 255, 0.22);
-  color: #fff;
-}
-
-[data-style="classic-navy"] .site-header .cmdk-trigger kbd {
-  background: rgba(255, 255, 255, 0.14);
-  border-color: rgba(255, 255, 255, 0.2);
-  color: #fff;
-}
-
-[data-style="classic-navy"] .btn-ink,
-[data-style="classic-navy"] .swiss-section .card,
-[data-style="classic-navy"] .detail-hero,
-[data-style="classic-navy"] .spec-bento-card,
-[data-style="classic-navy"] .personality-bar {
-  border-radius: 6px;
-}
-
+/* ================= 核心风格针对官网外壳的差异化质感增强 ================= */
 /* 极简黑白：高对比纯黑激活态与极简圆角 */
 [data-style="minimal-bw"] .site-nav a.on,
 [data-style="minimal-bw"] .style-pill-tab.on {
@@ -2413,14 +2356,6 @@ button.select > span {
 [data-style="minimal-bw"] .style-mini-card {
   box-shadow: none;
   border-radius: 10px;
-}
-
-/* 暖色活力-橙：大圆角亲和卡片 */
-[data-style="warm-orange"] .detail-hero,
-[data-style="warm-orange"] .spec-bento-card,
-[data-style="warm-orange"] .personality-bar,
-[data-style="warm-orange"] .style-mini-card {
-  border-radius: 16px;
 }
 
 /* 低保真线框-灰阶：虚线舞台、小圆角、零阴影 */
@@ -2442,15 +2377,6 @@ button.select > span {
 [data-style="wireframe-gray"] .checker-stage {
   border-radius: 6px;
   box-shadow: none;
-}
-
-/* 深色专业-靛紫：确保内联反色标签与按钮描边清晰 */
-[data-style="dark-pro-indigo"] .site-header .mobile-menu-btn {
-  color: var(--ink);
-}
-
-[data-style="dark-pro-indigo"] .btn-ink {
-  color: #fff;
 }
 
 /* 精雕素白-晴蓝：beautifului.dev 建筑感斜线底纹 + 虚线分隔 + 细线环漫反射卡片 + 胶囊晴蓝主钮 */
@@ -2533,171 +2459,6 @@ html[data-style="crafted-studio-blue"] body {
 
 [data-style="crafted-studio-blue"] .btn-pill:hover {
   background: var(--surface-2);
-}
-
-/* 色阶柔和-莫兰迪（Material Design 3）：Tonal 色阶表面 + 胶囊按钮与导航 */
-[data-style="material-tonal-violet"] .site-header {
-  background: var(--glass);
-  border-bottom: 1px solid var(--line-2);
-}
-
-[data-style="material-tonal-violet"] .site-nav a {
-  border-radius: 999px;
-}
-
-[data-style="material-tonal-violet"] .site-nav a.on,
-[data-style="material-tonal-violet"] .style-pill-tab.on {
-  background: var(--brand-bg);
-  color: var(--brand-d);
-  border-color: transparent;
-}
-
-[data-style="material-tonal-violet"] .swiss-section,
-[data-style="material-tonal-violet"] .detail-hero,
-[data-style="material-tonal-violet"] .spec-bento-card,
-[data-style="material-tonal-violet"] .personality-bar,
-[data-style="material-tonal-violet"] .style-mini-card {
-  border-radius: 16px;
-  border-color: var(--line-2);
-  box-shadow: none;
-}
-
-[data-style="material-tonal-violet"] .btn-ink {
-  border-radius: 999px;
-  background: var(--brand);
-  color: #fff;
-  box-shadow: none;
-}
-
-[data-style="material-tonal-violet"] .btn-ink:hover {
-  background: var(--brand-d);
-}
-
-[data-style="material-tonal-violet"] .btn-pill {
-  border-radius: 999px;
-  background: var(--surface-2);
-  border-color: var(--line);
-}
-
-/* 瑞士直角-工业蓝（IBM Carbon）：全面 0px 锐利直角 + 零阴影网格 */
-[data-style="carbon-sharp-grid"] .site-nav a,
-[data-style="carbon-sharp-grid"] .btn-ink,
-[data-style="carbon-sharp-grid"] .btn-pill,
-[data-style="carbon-sharp-grid"] .swiss-section,
-[data-style="carbon-sharp-grid"] .swiss-stage,
-[data-style="carbon-sharp-grid"] .mini-frame,
-[data-style="carbon-sharp-grid"] .detail-hero,
-[data-style="carbon-sharp-grid"] .spec-bento-card,
-[data-style="carbon-sharp-grid"] .personality-bar,
-[data-style="carbon-sharp-grid"] .style-mini-card,
-[data-style="carbon-sharp-grid"] .style-mini-ui,
-[data-style="carbon-sharp-grid"] .style-mini-panel,
-[data-style="carbon-sharp-grid"] .checker-stage,
-[data-style="carbon-sharp-grid"] .compare-card,
-[data-style="carbon-sharp-grid"] .cmdk-trigger {
-  border-radius: 0;
-  box-shadow: none;
-}
-
-[data-style="carbon-sharp-grid"] .site-nav a.on {
-  background: var(--bg);
-  color: var(--ink);
-  box-shadow: inset 0 -2px 0 var(--brand);
-}
-
-[data-style="carbon-sharp-grid"] .btn-ink {
-  background: var(--brand);
-  color: #fff;
-}
-
-[data-style="carbon-sharp-grid"] .btn-ink:hover {
-  background: var(--brand-d);
-}
-
-/* 通透磨砂-极光蓝（Apple HIG / Fluent 2）：磨砂玻璃材质 + 顶部白色高光边 */
-[data-style="frosted-glass-apple"] .site-header {
-  background: rgba(255, 255, 255, 0.62);
-  backdrop-filter: blur(22px) saturate(180%);
-  -webkit-backdrop-filter: blur(22px) saturate(180%);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.68);
-}
-
-[data-style="frosted-glass-apple"] .swiss-section,
-[data-style="frosted-glass-apple"] .detail-hero,
-[data-style="frosted-glass-apple"] .spec-bento-card,
-[data-style="frosted-glass-apple"] .personality-bar,
-[data-style="frosted-glass-apple"] .style-mini-card {
-  background: var(--panel);
-  backdrop-filter: blur(18px) saturate(160%);
-  -webkit-backdrop-filter: blur(18px) saturate(160%);
-  border-color: rgba(255, 255, 255, 0.78);
-  box-shadow: var(--sh-card);
-}
-
-[data-style="frosted-glass-apple"] .swiss-cell {
-  background: transparent;
-}
-
-[data-style="frosted-glass-apple"] .swiss-cell:hover {
-  background: rgba(255, 255, 255, 0.48);
-}
-
-[data-style="frosted-glass-apple"] .btn-ink {
-  background: var(--btn-primary-bg);
-  color: #fff;
-  box-shadow: 0 2px 8px var(--btn-primary-sh), inset 0 1px 0 rgba(255, 255, 255, 0.28);
-}
-
-/* 商家务实-墨绿（Shopify Polaris）：炭黑顶栏 + 3D 倒角绿主钮 + 灰底白卡 */
-[data-style="polaris-merchant-green"] .site-header {
-  background: #1A1A1A;
-  border-bottom-color: #2E2E2E;
-}
-
-[data-style="polaris-merchant-green"] .site-brand,
-[data-style="polaris-merchant-green"] .site-brand-text b {
-  color: #fff;
-}
-
-[data-style="polaris-merchant-green"] .site-brand-text small {
-  color: #A6A6A6;
-}
-
-[data-style="polaris-merchant-green"] .site-nav a {
-  color: #D4D4D4;
-}
-
-[data-style="polaris-merchant-green"] .site-nav a:hover {
-  color: #fff;
-  background: rgba(255, 255, 255, 0.1);
-}
-
-[data-style="polaris-merchant-green"] .site-nav a.on {
-  color: #fff;
-  background: #303030;
-}
-
-[data-style="polaris-merchant-green"] .site-header .style-switcher-btn,
-[data-style="polaris-merchant-green"] .site-header .cmdk-trigger {
-  background: rgba(255, 255, 255, 0.12);
-  border-color: rgba(255, 255, 255, 0.2);
-  color: #fff;
-}
-
-[data-style="polaris-merchant-green"] .site-header .cmdk-trigger kbd {
-  background: rgba(255, 255, 255, 0.14);
-  border-color: rgba(255, 255, 255, 0.22);
-  color: #fff;
-}
-
-[data-style="polaris-merchant-green"] .site-header .mobile-menu-btn {
-  color: #fff;
-}
-
-[data-style="polaris-merchant-green"] .btn-ink {
-  background: var(--btn-primary-bg);
-  color: #fff;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), inset 0 -1.5px 0 rgba(0, 0, 0, 0.24), 0 1px 0 rgba(26, 26, 26, 0.16);
 }
 
 /* ================= 补充企业级与 AI 原生组件 Demo 辅助样式 ================= */
@@ -3466,120 +3227,6 @@ html[data-style="crafted-studio-blue"] body {
   opacity: 1;
 }
 
-/* 8. 新增 6 套设计系统全站外壳差异化 + 12 大系统真身舞台样式 */
-[data-style="antd-enterprise"] .detail-hero,
-[data-style="antd-enterprise"] .spec-bento-card,
-[data-style="antd-enterprise"] .style-mini-card,
-[data-style="antd-enterprise"] .swiss-section,
-[data-style="antd-enterprise"] .card {
-  border-radius: 8px;
-}
-
-[data-style="antd-enterprise"] .btn-ink {
-  border-radius: 6px;
-  background: var(--brand);
-  color: #fff;
-}
-
-[data-style="tdesign-tencent"] .detail-hero,
-[data-style="tdesign-tencent"] .spec-bento-card,
-[data-style="tdesign-tencent"] .style-mini-card,
-[data-style="tdesign-tencent"] .swiss-section,
-[data-style="tdesign-tencent"] .card {
-  border-radius: 6px;
-}
-
-[data-style="tdesign-tencent"] .btn-ink,
-[data-style="tdesign-tencent"] .site-nav a {
-  border-radius: 3px;
-}
-
-[data-style="linear-dark"] .site-header {
-  background: rgba(16, 16, 18, 0.86);
-  border-bottom-color: rgba(255, 255, 255, 0.08);
-}
-
-[data-style="linear-dark"] .site-header .mobile-menu-btn {
-  color: var(--ink);
-}
-
-[data-style="linear-dark"] .btn-ink {
-  background: var(--brand);
-  color: #fff;
-  box-shadow: inset 0 1px rgba(255, 255, 255, 0.16);
-}
-
-[data-style="stripe-fintech"] .detail-hero,
-[data-style="stripe-fintech"] .spec-bento-card,
-[data-style="stripe-fintech"] .style-mini-card,
-[data-style="stripe-fintech"] .card {
-  border-radius: 12px;
-  box-shadow: var(--sh-card);
-}
-
-[data-style="stripe-fintech"] .btn-ink {
-  background: var(--brand);
-  color: #fff;
-  border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(99, 91, 255, 0.28);
-}
-
-[data-style="notion-blocks"] .swiss-section,
-[data-style="notion-blocks"] .detail-hero,
-[data-style="notion-blocks"] .spec-bento-card,
-[data-style="notion-blocks"] .style-mini-card,
-[data-style="notion-blocks"] .card {
-  box-shadow: none;
-  border-radius: 6px;
-}
-
-[data-style="notion-blocks"] .btn-ink {
-  border-radius: 4px;
-  background: var(--brand);
-  color: #fff;
-}
-
-[data-style="neo-brutalism"] .site-header {
-  border-bottom: 2px solid #000;
-  background: #FFFDF5;
-}
-
-[data-style="neo-brutalism"] .swiss-section,
-[data-style="neo-brutalism"] .detail-hero,
-[data-style="neo-brutalism"] .spec-bento-card,
-[data-style="neo-brutalism"] .style-mini-card,
-[data-style="neo-brutalism"] .card,
-[data-style="neo-brutalism"] .mini-frame,
-[data-style="neo-brutalism"] .compare-card {
-  border: 2px solid #000;
-  border-radius: 4px;
-  box-shadow: 4px 4px 0 #000;
-}
-
-[data-style="neo-brutalism"] .btn-ink {
-  background: #FFDC58;
-  color: #000;
-  border: 2px solid #000;
-  border-radius: 4px;
-  box-shadow: 3px 3px 0 #000;
-  font-weight: 700;
-}
-
-[data-style="neo-brutalism"] .btn-ink:active {
-  transform: translate(2px, 2px);
-  box-shadow: 1px 1px 0 #000;
-}
-
-[data-style="neo-brutalism"] .btn-pill,
-[data-style="neo-brutalism"] .site-nav a.on {
-  background: #FF90E8;
-  color: #000;
-  border: 2px solid #000;
-  border-radius: 4px;
-  box-shadow: 2px 2px 0 #000;
-  font-weight: 700;
-}
-
 /* 12 大系统真身舞台与矩阵样式 */
 .stg-stage-card {
   border: 1px solid var(--line);
@@ -4270,14 +3917,6 @@ html[data-style="crafted-studio-blue"] body {
   color: var(--brand-d);
   font-weight: 600;
   box-shadow: var(--sh-sm);
-}
-
-[data-style="carbon-sharp-grid"] .cfb-toolbar,
-[data-style="carbon-sharp-grid"] .cfb-search-input,
-[data-style="carbon-sharp-grid"] .cfb-seg,
-[data-style="carbon-sharp-grid"] .cfb-seg-btn {
-  border-radius: 0;
-  box-shadow: none;
 }
 
 [data-style="wireframe-gray"] .cfb-toolbar {
