@@ -1,16 +1,16 @@
 {
   "schemaVersion": "1.0.0",
   "registryVersion": "0.1.0",
-  "generatedAt": "2026-12-09T07:55:13.260Z",
+  "generatedAt": "2026-12-09T16:29:06.183Z",
   "sourceHashes": {
-    "catalogAlignment": "cb5e9937752440ddaa039af5abc1e91f6962b231f9a813a3d3e8e01a66226dfb",
+    "catalogAlignment": "6a89c243cb3348c3acff309f50dfcd20246776eb87484f35ac974a63ee0426b1",
     "globalRulesMd": "109b8dfb16fc53c4bd16e0a56b189aff36b5e1b139e9269ca471230c9076f1af",
-    "stylesTs": "5da44e77878da9a6286e828a28a064e48486c4bf698213a8ed0d837bce8633ef",
+    "stylesTs": "aea0a8f176161a5d8e2ef9463b37eaeb07308f44b2ef7a55ce8aa2350a2b62d8",
     "globalRulesTs": "507c0f0a7453d31a34079d39e74b0e149444c7ec446bee46a89f31769a16c747",
     "rulesTs": "4f560879722a5bc5dfb38cc4d36c0ebbebeabbc3be4d4c04db486ab9b5756c82",
-    "componentsCatalogTs": "9552013a26dc59a9659ccb08f93ad1cea5da84a69d4cf00b227ff0270df6b778",
-    "templatesTs": "07e0b8e9c6ea0bdc77120b5cfa669012154b773b5417f9a789a4db455f86ba92",
-    "upstreamStylesDir": "7347a6a0ef96c7b448158b03fcc098a3c17d4203d44bf30f56aeeb6d4a55e524"
+    "componentsCatalogTs": "89f578eab54f11dfc55bf460b1014ca44887f87058c447402f0c765638c932d3",
+    "templatesTs": "7c5e015c14644198979243820f55cc8a69ae60bdf3aace8e04ad2f5c56564df8",
+    "upstreamStylesDir": "a2b6e3d1f9ee8e9af08c7e91bb81aeb0bea449975090ee071cbf918d7b815a8a"
   },
   "counts": {
     "styles": 3,
@@ -87,7 +87,6 @@
       "sourceType": "dedicated-folder",
       "baseFolder": "精雕素白-晴蓝",
       "componentsCssKey": "crafted-studio",
-      "stagingSystemId": "beautifului",
       "isDark": false,
       "tagline": "参考 beautifului.dev：序号悬停变勾选、字母徽标、8 色低饱和粉彩胶囊、底部统计栏 Records Table 与内嵌浅灰检查器表单。",
       "defaultAccentId": "sky",
@@ -149,7 +148,6 @@
       "sourceType": "dedicated-folder",
       "baseFolder": "极简黑白",
       "componentsCssKey": "minimal-bw",
-      "stagingSystemId": "vercel-geist",
       "isDark": false,
       "tagline": "参考 Vercel Geist：1px 极细建筑实线网格、黑白双极高对比、Mono 部署日志流、Copyable CLI 条与零模糊清晰边界。",
       "defaultAccentId": "ink",

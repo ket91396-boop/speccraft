@@ -6,7 +6,6 @@
   "sourceType": "dedicated-folder",
   "baseFolder": "极简黑白",
   "componentsCssKey": "minimal-bw",
-  "stagingSystemId": "vercel-geist",
   "isDark": false,
   "hasWireframeExtras": false,
   "tagline": "参考 Vercel Geist：1px 极细建筑实线网格、黑白双极高对比、Mono 部署日志流、Copyable CLI 条与零模糊清晰边界。",
