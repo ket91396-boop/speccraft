@@ -27,6 +27,28 @@
     <p>负责人：张三，参考文案 Lorem ipsum，状态备注：null，**未解析加粗**</p>
     <button type="button" onclick="window.alert('unsafe')">敬请期待</button>
 
+    <!-- R039: 侧边栏一级导航超过 12 项 -->
+    <aside data-sc-sidebar>
+      <nav class="nav">
+        <a href="#n1" class="on">概览</a><a href="#n2">订单</a><a href="#n3">节点</a><a href="#n4">告警</a>
+        <a href="#n5">策略</a><a href="#n6">日志</a><a href="#n7">审计</a><a href="#n8">账单</a>
+        <a href="#n9">成员</a><a href="#n10">权限</a><a href="#n11">配额</a><a href="#n12">密钥</a>
+        <a href="#n13">设置</a>
+      </nav>
+    </aside>
+
+    <!-- R011 / R015 / R084: 原始 ISO 时间、未脱敏手机号、无语义且过小纯图标按钮 -->
+    <p>同步时间：2026-12-09T06:30:12Z，值班手机：13812345678</p>
+    <button type="button" id="bad-icon-btn" style="width: 20px; height: 20px; padding: 0;"><svg viewBox="0 0 16 16" width="12" height="12"></svg></button>
+
+    <!-- R040: 双层嵌套 tabs -->
+    <div class="tabs">
+      <button type="button">主视角</button>
+      <div class="tabs">
+        <button type="button">子视角</button>
+      </div>
+    </div>
+
     <!-- R073: 未接管原生 select -->
     <select aria-label="未接管下拉">
       <option value="a">选项 A</option>
@@ -43,16 +65,31 @@
       <span style="white-space: nowrap; display: inline-block;">UPSTREAM_GATEWAY_CONNECTION_OVERFLOW_LONG_IDENTIFIER_STRING</span>
     </div>
 
-    <!-- R018 / R019 / R023: 操作列违规 & 复选框误触抽屉 -->
+    <!-- R018 / R019 / R022 / R023 / R024 / R028 / R082: 操作列违规、非原生主名称、标签换行、菜单非互斥 & 复选框误触抽屉 -->
     <table data-sc-table id="bad-table">
       <tbody>
         <tr data-sc-row-trigger>
           <td><input type="checkbox" id="bad-chk" /></td>
-          <td>核心网关节点</td>
-          <td data-sc-row-actions>
+          <td>
+            <span class="table-main-name">核心网关节点</span>
+            <span class="tag" style="white-space: normal; width: 48px; display: inline-block;">高优先级网关标签换行</span>
+          </td>
+          <td><button type="button" class="switch" role="switch" aria-checked="true">开关</button></td>
+          <td data-sc-row-actions style="position: relative;">
             <button type="button">查看详情</button>
             <button type="button">编辑</button>
             <button type="button">停用</button>
+            <button type="button" class="tra-more" id="bad-more-1" aria-label="更多操作" title="更多操作">···</button>
+            <div class="tra-pop" id="bad-pop-1" style="display: none;">菜单1</div>
+          </td>
+        </tr>
+        <tr>
+          <td><input type="checkbox" /></td>
+          <td><button type="button" class="table-main-name">备用网关节点</button></td>
+          <td>-</td>
+          <td style="position: relative;">
+            <button type="button" class="tra-more" id="bad-more-2" aria-label="更多操作" title="更多操作">···</button>
+            <div class="tra-pop" id="bad-pop-2" style="display: none;">菜单2</div>
           </td>
         </tr>
       </tbody>
@@ -92,6 +129,12 @@
     });
     item.addEventListener('mouseleave', function () {
       tip.style.display = 'none';
+    });
+    document.getElementById('bad-more-1').addEventListener('click', function () {
+      document.getElementById('bad-pop-1').style.display = 'block';
+    });
+    document.getElementById('bad-more-2').addEventListener('click', function () {
+      document.getElementById('bad-pop-2').style.display = 'block';
     });
   </script>
 </body>

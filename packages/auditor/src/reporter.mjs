@@ -28,8 +28,62 @@ export function sanitizeIssue(raw) {
   return iss;
 }
 
+const STYLE_FIDELITY_RULES = new Set([
+  'sc-app-contract',
+  'sc-style-tokens',
+  'sc-runtime-loaded',
+  'sc-style-fingerprint'
+]);
+
+const INTERACTION_REDLINE_RULES = new Set([
+  'R018',
+  'R019',
+  'R022',
+  'R023',
+  'R024',
+  'R072',
+  'R073',
+  'R078',
+  'R082',
+  'R084',
+  'R087',
+  'R089'
+]);
+
+const FIX_PROMPT_GROUPS = [
+  { key: 'style', title: '样式保真错误' },
+  { key: 'interaction', title: '交互红线错误' },
+  { key: 'layout', title: '布局/真实感错误' }
+];
+
+function classifyFixGroup(issue) {
+  const ruleId = String(issue.ruleId || '');
+  const category = String(issue.category || '');
+  if (STYLE_FIDELITY_RULES.has(ruleId) || category.includes('样式保真')) {
+    return 'style';
+  }
+  if (
+    INTERACTION_REDLINE_RULES.has(ruleId) ||
+    category.includes('交互') ||
+    category.includes('浮层') ||
+    category.includes('操作列')
+  ) {
+    return 'interaction';
+  }
+  return 'layout';
+}
+
+function extractMeasuredValue(item) {
+  const msg = String(item.message || '');
+  const m = msg.match(/[（(]([^（）()]*?(?:实测|scrollWidth=|width=|height=|background-color=|border-radius=|white-space=|超出|外露|出现\s+\d+)[^（）()]*)[）)]/);
+  if (m && m[1]) return m[1].trim();
+  if (item.snippet) return item.snippet.replace(/`/g, "'");
+  return msg;
+}
+
 /**
- * Generates a structured AI-ready fix instruction grouped by file/target and rule.
+ * Generates a structured AI-ready fix instruction grouped by:
+ * 样式保真错误 -> 交互红线错误 -> 布局/真实感错误.
  */
 export function buildFixPrompt(report) {
   const issues = report?.issues || [];
@@ -41,28 +95,28 @@ export function buildFixPrompt(report) {
     return `请检查 ${target} 并保持现有业务逻辑与视觉变量不变；本次审计（模式：${report?.mode || 'full'}）未发现违反 SpecCraft 规范的问题。`;
   }
 
-  const byFile = new Map();
+  const grouped = new Map(FIX_PROMPT_GROUPS.map((g) => [g.key, []]));
   for (const iss of issues) {
-    const fileKey = iss.location?.file || target;
-    if (!byFile.has(fileKey)) byFile.set(fileKey, []);
-    byFile.get(fileKey).push(iss);
+    grouped.get(classifyFixGroup(iss)).push(iss);
   }
 
   const sections = [];
   let idx = 1;
-  for (const [file, fileIssues] of byFile.entries()) {
-    const lines = [`### 文件：${file}`];
-    for (const item of fileIssues) {
-      const posParts = [];
-      if (item.location?.line) {
-        posParts.push(`第 ${item.location.line} 行` + (item.location.column ? `:${item.location.column}` : ''));
-      }
-      if (item.location?.selector) {
-        posParts.push(`选择器 \`${item.location.selector}\``);
-      }
-      const posStr = posParts.length > 0 ? posParts.join(' · ') : '全局';
+  for (const group of FIX_PROMPT_GROUPS) {
+    const groupIssues = grouped.get(group.key) || [];
+    if (groupIssues.length === 0) continue;
+    const lines = [`### ${group.title}（${groupIssues.length} 项）`];
+    for (const item of groupIssues) {
+      const file = item.location?.file || target;
+      const selector = item.location?.selector || '全局';
+      const posStr = item.location?.line
+        ? `${file}:${item.location.line}${item.location.column ? `:${item.location.column}` : ''}`
+        : file;
+      const measured = extractMeasuredValue(item);
       lines.push(
-        `${idx++}. **[${item.ruleId}/${item.severity}/${item.engine}]** ${item.message}（${posStr}）` +
+        `${idx++}. **[${item.ruleId}/${item.severity}/${item.engine}]** ${item.message}` +
+          `\n   - 位置：\`${posStr}\` | 选择器：\`${selector}\`` +
+          `\n   - 违规实测值：${measured}` +
           (item.snippet ? `\n   - 问题片段：\`${item.snippet.replace(/`/g, "'")}\`` : '') +
           `\n   - 修复建议：${item.suggestion}` +
           (item.screenshotPath ? `\n   - 现场截图：\`${item.screenshotPath}\`` : '')
@@ -72,7 +126,7 @@ export function buildFixPrompt(report) {
   }
 
   return (
-    `请修复以下 ${issues.length} 项 SpecCraft 审计问题（目标：${target}，模式：${report?.mode || 'full'}），保持现有业务逻辑、语义 CSS 变量与交互契约不变：\n\n` +
+    `请按以下分组顺序修复 ${issues.length} 项 SpecCraft 审计问题（目标：${target}，模式：${report?.mode || 'full'}），保持现有业务逻辑、语义 CSS 变量与交互契约不变：\n\n` +
     sections.join('\n\n') +
     `\n\n修复完成后请重新执行 \`speccraft audit\` 确认 errorCount 为 0。`
   );

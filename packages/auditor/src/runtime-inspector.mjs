@@ -6,14 +6,23 @@ import { pathToFileURL } from 'node:url';
 import { buildAuditReport } from './reporter.mjs';
 
 export const RUNTIME_RULE_IDS = [
+  'sc-app-contract',
+  'sc-style-tokens',
+  'sc-runtime-loaded',
+  'sc-style-fingerprint',
   'R023',
+  'R024',
+  'R028',
   'R029',
   'R036',
   'R037',
+  'R039',
   'R042',
   'R043',
   'R072',
   'R078',
+  'R082',
+  'R084',
   'R087',
   'R089'
 ];
@@ -191,9 +200,158 @@ const IN_PAGE_AUDIT_EXPR = `(() => {
     return r.width > 0 && r.height > 0;
   };
   const snippetOf = (el) => (el?.outerHTML || '').slice(0, 180);
+  const selectorOf = (el) => {
+    if (!el || !el.tagName) return 'body';
+    const tag = el.tagName.toLowerCase();
+    if (el.id) return tag + '#' + el.id;
+    const cls = typeof el.className === 'string'
+      ? el.className.trim().split(/\\s+/).filter(Boolean).slice(0, 2)
+      : [];
+    return cls.length > 0 ? tag + '.' + cls.join('.') : tag;
+  };
+  const parseRgba = (str) => {
+    const m = String(str || '').match(/rgba?\\(\\s*([\\d.]+)\\s*,\\s*([\\d.]+)\\s*,\\s*([\\d.]+)(?:\\s*,\\s*([\\d.]+))?\\s*\\)/i);
+    if (!m) return null;
+    return { r: Number(m[1]), g: Number(m[2]), b: Number(m[3]), a: m[4] === undefined ? 1 : Number(m[4]) };
+  };
+  const isSaturatedBlueBg = (rgba) => {
+    if (!rgba) return false;
+    return rgba.a >= 0.5 && rgba.b >= 130 && (rgba.b - rgba.r) >= 50 && rgba.r < 180;
+  };
+
+  // 0. Style fidelity & runtime base contract gate
+  const docEl = document.documentElement;
+  const VALID_STYLES = ['crafted-studio-blue', 'minimal-bw', 'wireframe-gray'];
+  const declaredStyle = (docEl.getAttribute('data-sc-style') || '').trim();
+
+  if (!docEl.hasAttribute('data-sc-app')) {
+    findings.push({
+      ruleId: 'sc-app-contract',
+      severity: 'error',
+      category: '样式保真与底座契约',
+      message: '文档根元素 <html> 缺少 data-sc-app 声明（实测：未声明 data-sc-app）',
+      selector: 'html',
+      snippet: '<html data-sc-style="' + declaredStyle + '">',
+      suggestion: '在 <html> 根节点补全 data-sc-app 属性，确保 SpecCraft 底座契约生效。'
+    });
+  }
+  if (!VALID_STYLES.includes(declaredStyle)) {
+    findings.push({
+      ruleId: 'sc-app-contract',
+      severity: 'error',
+      category: '样式保真与底座契约',
+      message: '文档根元素 <html> 的 data-sc-style 不合法（实测：' + (declaredStyle || '未声明') + '，仅允许 crafted-studio-blue / minimal-bw / wireframe-gray）',
+      selector: 'html',
+      snippet: '<html data-sc-style="' + declaredStyle + '">',
+      suggestion: '将 <html data-sc-style="..."> 修正为 3 套王牌风格之一并同步引入对应的 tokens.css 与 components.css。'
+    });
+  }
+
+  const rootStyle = getComputedStyle(docEl);
+  const requiredTokens = ['--bg', '--surface', '--ink', '--line', '--brand'];
+  const missingTokens = requiredTokens.filter((v) => !rootStyle.getPropertyValue(v).trim());
+  if (missingTokens.length > 0) {
+    findings.push({
+      ruleId: 'sc-style-tokens',
+      severity: 'error',
+      category: '样式保真与底座契约',
+      message: '核心语义 CSS 变量未生效（实测缺失：' + missingTokens.join(', ') + '）',
+      selector: ':root',
+      snippet: 'missing tokens: ' + missingTokens.join(', '),
+      suggestion: '引入对应风格的 tokens.css（确保 --bg / --surface / --ink / --line / --brand 均已定义生效），禁止手写平行 CSS 覆盖。'
+    });
+  }
+
+  const hasRuntime = Boolean(
+    window.SC &&
+    typeof window.SC === 'object' &&
+    (window.SC.escStack || typeof window.SC.openDrawer === 'function')
+  );
+  if (!hasRuntime) {
+    findings.push({
+      ruleId: 'sc-runtime-loaded',
+      severity: 'error',
+      category: '样式保真与底座契约',
+      message: '运行期未检测到 SpecCraft 运行时挂载（实测：typeof window.SC = ' + typeof window.SC + '）',
+      selector: 'script[src*="sc-runtime"]',
+      snippet: 'window.SC=' + typeof window.SC,
+      suggestion: '在 </body> 前正确加载 sc-runtime.js（或内联运行时脚本），确保 window.SC 正常初始化。'
+    });
+  }
+
+  // Real-browser style fingerprint check
+  if (declaredStyle === 'crafted-studio-blue') {
+    for (const btn of document.querySelectorAll('.btn.primary')) {
+      if (!isVisible(btn)) continue;
+      const cs = getComputedStyle(btn);
+      const r = btn.getBoundingClientRect();
+      const radiusVal = parseFloat(cs.borderTopLeftRadius) || 0;
+      const minPillRadius = Math.max(14, r.height / 2 - 1);
+      if (radiusVal < minPillRadius) {
+        findings.push({
+          ruleId: 'sc-style-fingerprint',
+          severity: 'error',
+          category: '样式保真与底座契约',
+          message: 'crafted-studio-blue 主按钮圆角走样，未保持胶囊态（实测 border-radius=' + cs.borderTopLeftRadius + '，预期 >= 999px 胶囊态）',
+          selector: selectorOf(btn),
+          snippet: snippetOf(btn),
+          suggestion: '恢复 crafted-studio-blue 官方 components.css 样式，保持 .btn.primary 为 border-radius: 999px 胶囊按钮。'
+        });
+        break;
+      }
+    }
+    for (const navOn of document.querySelectorAll('.nav a.on')) {
+      if (!isVisible(navOn)) continue;
+      const bg = getComputedStyle(navOn).backgroundColor;
+      const rgba = parseRgba(bg);
+      if (isSaturatedBlueBg(rgba)) {
+        findings.push({
+          ruleId: 'sc-style-fingerprint',
+          severity: 'error',
+          category: '样式保真与底座契约',
+          message: 'crafted-studio-blue 导航激活态被涂成高饱和实心蓝底（实测 background-color=' + bg + '）',
+          selector: '.nav a.on',
+          snippet: snippetOf(navOn),
+          suggestion: '移除手写的蓝色导航背景覆盖，保持 crafted-studio-blue 的素白激活态（background: var(--surface); color: var(--ink)）。'
+        });
+        break;
+      }
+    }
+  } else if (declaredStyle === 'minimal-bw') {
+    for (const btn of document.querySelectorAll('.btn.primary')) {
+      if (!isVisible(btn)) continue;
+      const cs = getComputedStyle(btn);
+      const r = btn.getBoundingClientRect();
+      const radiusVal = parseFloat(cs.borderTopLeftRadius) || 0;
+      const pillThreshold = Math.max(14, r.height / 2 - 1);
+      if (radiusVal >= pillThreshold) {
+        findings.push({
+          ruleId: 'sc-style-fingerprint',
+          severity: 'error',
+          category: '样式保真与底座契约',
+          message: 'minimal-bw 主按钮残留胶囊圆角（实测 border-radius=' + cs.borderTopLeftRadius + '，预期 <= 8px 矩形小圆角）',
+          selector: selectorOf(btn),
+          snippet: snippetOf(btn),
+          suggestion: '切换或恢复 minimal-bw 的 components.css，将 .btn.primary 圆角改为 7px（小尺寸 6px），禁止保留 999px 胶囊态。'
+        });
+        break;
+      }
+    }
+    const bodyBgImage = getComputedStyle(document.body).backgroundImage || '';
+    if (/repeating-linear-gradient/i.test(bodyBgImage)) {
+      findings.push({
+        ruleId: 'sc-style-fingerprint',
+        severity: 'error',
+        category: '样式保真与底座契约',
+        message: 'minimal-bw 页面底面残留斜线底纹（实测 body background-image 包含 repeating-linear-gradient）',
+        selector: 'body',
+        snippet: 'background-image: ' + bodyBgImage.slice(0, 120),
+        suggestion: '清除 body 上的 repeating-linear-gradient 斜线底纹（设置 background-image: none），保持 minimal-bw 极简纯色底面。'
+      });
+    }
+  }
 
   // 1. R042: Global horizontal scrollbar check
-  const docEl = document.documentElement;
   if (docEl.scrollWidth > window.innerWidth + 2) {
     findings.push({
       ruleId: 'R042',
@@ -374,6 +532,132 @@ const IN_PAGE_AUDIT_EXPR = `(() => {
         }
       }
       item.dispatchEvent(new MouseEvent('mouseleave', { bubbles: true }));
+    }
+  }
+
+  // 9. R024: Table .table-main-name must be a focusable native <button> or <a> (not plain <span>/<div>)
+  for (const nameEl of document.querySelectorAll('.table-main-name')) {
+    if (!isVisible(nameEl)) continue;
+    const tag = nameEl.tagName.toLowerCase();
+    const isFocusableNative =
+      tag === 'button' ||
+      (tag === 'a' && (nameEl.hasAttribute('href') || nameEl.tabIndex >= 0));
+    if (!isFocusableNative) {
+      findings.push({
+        ruleId: 'R024',
+        severity: 'error',
+        category: '表格与操作列',
+        message: '表格主名称 .table-main-name 未使用原生可聚焦控件（实测元素：<' + tag + '>）',
+        selector: selectorOf(nameEl),
+        snippet: snippetOf(nameEl),
+        suggestion: '将 .table-main-name 替换为原生 <button type="button" class="table-main-name"> 或带 href 的 <a>，确保支持 Tab 聚焦与 Enter 打开详情。'
+      });
+      break;
+    }
+  }
+
+  // 10. R028: Table .tag must have white-space: nowrap and single-line height <= 32px
+  for (const tagEl of document.querySelectorAll('table .tag, [data-sc-table] .tag')) {
+    if (!isVisible(tagEl)) continue;
+    const cs = getComputedStyle(tagEl);
+    const r = tagEl.getBoundingClientRect();
+    if (cs.whiteSpace !== 'nowrap' || r.height > 32) {
+      findings.push({
+        ruleId: 'R028',
+        severity: 'error',
+        category: '表格与操作列',
+        message: '表格内状态标签 .tag 存在换行或高度超标（实测：white-space=' + cs.whiteSpace + ', height=' + r.height.toFixed(1) + 'px）',
+        selector: 'table ' + selectorOf(tagEl),
+        snippet: snippetOf(tagEl),
+        suggestion: '为表格内 .tag 强制设置 white-space: nowrap; flex: none; 并保持单行渲染高度 <= 32px。'
+      });
+      break;
+    }
+  }
+
+  // 11. R039: Sidebar top-level navigation item count (>8 warning, >12 error)
+  const sidebar = document.querySelector('[data-sc-sidebar], aside.side');
+  if (sidebar && !isIgnored(sidebar)) {
+    const navRoot = sidebar.querySelector('.nav, nav');
+    if (navRoot && !isIgnored(navRoot)) {
+      const topNavLinks = [...navRoot.querySelectorAll('a')].filter(
+        (a) => !isIgnored(a) && !a.closest('.sub-nav, .nav-sub, ul ul')
+      );
+      if (topNavLinks.length > 12) {
+        findings.push({
+          ruleId: 'R039',
+          severity: 'error',
+          category: '布局与页面减法',
+          message: '侧栏一级导航项超过硬上限（实测：' + topNavLinks.length + ' 项，> 12 项报 error）',
+          selector: '[data-sc-sidebar] .nav',
+          snippet: 'navItems=' + topNavLinks.length,
+          suggestion: '合并低频入口或收拢为二级分区，将侧栏一级导航精简至 8 项以内（硬上限 12 项）。'
+        });
+      } else if (topNavLinks.length > 8) {
+        findings.push({
+          ruleId: 'R039',
+          severity: 'warning',
+          category: '布局与页面减法',
+          message: '侧栏一级导航项偏多（实测：' + topNavLinks.length + ' 项，> 8 项建议精简）',
+          selector: '[data-sc-sidebar] .nav',
+          snippet: 'navItems=' + topNavLinks.length,
+          suggestion: '收敛侧栏一级导航至 8 项以内，避免信息过载稀释主任务焦点。'
+        });
+      }
+    }
+  }
+
+  // 12. R082: Clicking two rows' .tra-more buttons sequentially must keep at most 1 menu open (strict mutual exclusion)
+  const moreButtons = [...document.querySelectorAll('.tra-more')].filter(isVisible);
+  if (moreButtons.length >= 2) {
+    const getVisibleMenus = () => {
+      const candidates = [...document.querySelectorAll('[data-sc-layer="popover"], .tra-pop, .pop, [role="menu"], .tra-menu')].filter(isVisible);
+      return candidates.filter((el) => !candidates.some((other) => other !== el && other.contains(el)));
+    };
+    moreButtons[0].click();
+    moreButtons[1].click();
+    const openMenus = getVisibleMenus();
+    if (openMenus.length > 1) {
+      findings.push({
+        ruleId: 'R082',
+        severity: 'error',
+        category: '浮层与键盘交互',
+        message: '依次点击两行 .tra-more 按钮后同时打开了多个溢出菜单（实测：同时可见 ' + openMenus.length + ' 个菜单，违反互斥）',
+        selector: '.tra-more',
+        snippet: snippetOf(moreButtons[1]),
+        suggestion: '点击任意 .tra-more 打开新菜单前先关闭其他已打开菜单（推荐使用 SC.openActionPopover 统一管理互斥状态）。'
+      });
+    }
+    // Cleanup any opened popover menus after probing
+    if (window.SC && typeof window.SC.closeActivePopover === 'function') {
+      window.SC.closeActivePopover();
+    } else {
+      document.dispatchEvent(new MouseEvent('mousedown', { bubbles: true }));
+    }
+  }
+
+  // 13. R084: Icon-only buttons must have hit area >= 28x28px
+  let smallIconBtnCount = 0;
+  for (const btn of document.querySelectorAll('button')) {
+    if (!isVisible(btn)) continue;
+    if (btn.getAttribute('role') === 'switch' || btn.classList.contains('switch')) continue;
+    const clone = btn.cloneNode(true);
+    clone.querySelectorAll('svg, style, script').forEach((n) => n.remove());
+    const visibleText = (clone.textContent || '').trim();
+    if (/[\\p{L}\\p{N}]/u.test(visibleText)) continue;
+    const r = btn.getBoundingClientRect();
+    if (r.width < 27.5 || r.height < 27.5) {
+      findings.push({
+        ruleId: 'R084',
+        severity: 'error',
+        category: '浮层与键盘交互',
+        message: '纯图标按钮实际热区小于 28×28px（实测：' + r.width.toFixed(1) + '×' + r.height.toFixed(1) + 'px）',
+        selector: selectorOf(btn),
+        snippet: snippetOf(btn),
+        suggestion: '将纯图标按钮的渲染宽高调整为至少 28×28px（推荐使用 .iconbtn 或 .tra-more 尺寸规范），防止热区过小误触。'
+      });
+      smallIconBtnCount++;
+      if (smallIconBtnCount >= 5) break;
     }
   }
 

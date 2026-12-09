@@ -26,21 +26,29 @@ const HEX_RE = /#[0-9a-f]{3,8}\b/gi;
 const RGB_RE = /\b(?:rgb|rgba|hsl|hsla)\([^)]*\)/gi;
 
 const SCANNABLE_EXTS = new Set(['.html', '.htm', '.css', '.jsx', '.tsx', '.js', '.mjs']);
+const VALID_STYLE_IDS = new Set(['crafted-studio-blue', 'minimal-bw', 'wireframe-gray']);
 
 export const STATIC_RULE_IDS = [
+  'sc-app-contract',
+  'sc-runtime-loaded',
   'R001',
   'R003',
   'R004',
   'R005',
   'R006',
   'R007',
+  'R011',
+  'R015',
   'R017',
   'R018',
   'R019',
+  'R022',
+  'R040',
   'R041',
   'R046',
   'R073',
   'R078',
+  'R084',
   'R087'
 ];
 
@@ -119,11 +127,12 @@ function maskCodeAndComments(source) {
   return out;
 }
 
-function makeIssue(source, fileName, ruleId, severity, category, message, index, suggestion) {
+function makeIssue(source, fileName, ruleId, severity, category, message, index, suggestion, selector) {
   const line = lineOf(source, index);
   const column = columnOf(source, index);
   const loc = { line, column };
   if (fileName) loc.file = fileName;
+  if (selector) loc.selector = selector;
   return {
     id: `${ruleId}:static:${fileName || 'inline'}:${line}:${column}`,
     ruleId,
@@ -135,6 +144,31 @@ function makeIssue(source, fileName, ruleId, severity, category, message, index,
     snippet: snippetAt(source, index),
     suggestion
   };
+}
+
+function findBalancedTagRanges(markup, openTagRe) {
+  const ranges = [];
+  let match;
+  openTagRe.lastIndex = 0;
+  while ((match = openTagRe.exec(markup)) !== null) {
+    const tag = match[1];
+    const startIdx = match.index;
+    const tagTokenRe = new RegExp(`<(\\/?)${tag}\\b[^>]*>`, 'gi');
+    tagTokenRe.lastIndex = startIdx;
+    let depth = 0;
+    let endIdx = match.index + match[0].length;
+    let tok;
+    while ((tok = tagTokenRe.exec(markup)) !== null) {
+      const isClose = tok[1] === '/';
+      const isSelfClose = !isClose && /\/>$/.test(tok[0]);
+      if (isClose) depth--;
+      else if (!isSelfClose) depth++;
+      endIdx = tok.index + tok[0].length;
+      if (depth <= 0) break;
+    }
+    ranges.push({ start: startIdx, end: endIdx, tag });
+  }
+  return ranges;
 }
 
 function applyRulePolicy(issues, rulesConfig) {
@@ -163,9 +197,60 @@ export function scanStaticSource(source, { fileName = '', rulesConfig = {} } = {
   const visibleMarkup = isPureCss ? '' : maskCodeAndComments(maskedAudit);
   const issues = [];
 
-  const push = (ruleId, severity, category, message, index, suggestion) => {
-    issues.push(makeIssue(source, fileName, ruleId, severity, category, message, index, suggestion));
+  const push = (ruleId, severity, category, message, index, suggestion, selector) => {
+    issues.push(makeIssue(source, fileName, ruleId, severity, category, message, index, suggestion, selector));
   };
+
+  // 0. Style fidelity & runtime base contract gate (HTML documents only)
+  const htmlOpenMatch = isPureCss ? null : /<html\b[^>]*>/i.exec(maskedAudit);
+  if (htmlOpenMatch) {
+    const htmlTag = htmlOpenMatch[0];
+    if (!/\bdata-sc-app\b/i.test(htmlTag)) {
+      push(
+        'sc-app-contract',
+        'error',
+        '样式保真与底座契约',
+        '文档根元素 <html> 缺少 data-sc-app 声明（实测：未声明 data-sc-app）',
+        htmlOpenMatch.index,
+        '在 <html> 根节点补全 data-sc-app 属性，确保 SpecCraft 底座契约生效。',
+        'html'
+      );
+    }
+
+    const styleAttr = htmlTag.match(/\bdata-sc-style\s*=\s*["']([^"']*)["']/i);
+    const actualStyle = styleAttr ? styleAttr[1].trim() : '';
+    if (!styleAttr || !VALID_STYLE_IDS.has(actualStyle)) {
+      push(
+        'sc-app-contract',
+        'error',
+        '样式保真与底座契约',
+        `文档根元素 <html> 缺少合法的 data-sc-style 声明（实测：${actualStyle || '未声明'}，仅允许 crafted-studio-blue / minimal-bw / wireframe-gray）`,
+        htmlOpenMatch.index,
+        '将 <html data-sc-style="..."> 设为 3 套王牌风格之一并同步引入对应的 tokens.css 与 components.css。',
+        'html'
+      );
+    }
+
+    // Check raw source (comments stripped, keeping inlined vendor scripts marked data-sc-ignore-audit)
+    const rawNoComments = maskSpanKeepingLines(source, /<!--[\s\S]*?-->/g);
+    const hasRuntimeScript =
+      /<script\b[^>]*\bsrc\s*=\s*["'][^"']*sc-runtime(?:\.min)?\.js(?:[?#][^"']*)?["']/i.test(rawNoComments) ||
+      /<script\b[^>]*\bdata-sc-inlined\s*=\s*["']sc-runtime(?:\.min)?\.js["']/i.test(rawNoComments) ||
+      /<script\b[^>]*>[\s\S]*?(?:root\.SC\s*=|window\.SC\s*=|SpecCraft Zero-Dependency Browser Runtime)[\s\S]*?<\/script>/i.test(
+        rawNoComments
+      );
+    if (!hasRuntimeScript) {
+      push(
+        'sc-runtime-loaded',
+        'error',
+        '样式保真与底座契约',
+        'HTML 文档未引入 sc-runtime.js 或内联 SpecCraft 运行时（实测：未检测到 sc-runtime 脚本或 window.SC 定义）',
+        htmlOpenMatch.index,
+        '在 </body> 前引入 <script src=".../sc-runtime.js"></script> 或内联运行时脚本，不得省略底座交互引擎。',
+        'script[src*="sc-runtime"]'
+      );
+    }
+  }
 
   // 1. R001: Disallowed prototype/demo copy + customDisallowedTerms
   const disallowedTerms = [...DEFAULT_DISALLOWED_COPY, ...(rulesConfig.customDisallowedTerms || [])];
@@ -450,6 +535,172 @@ export function scanStaticSource(source, { fileName = '', rulesConfig = {} } = {
       emojis[0].index ?? 0,
       '清理标题/按钮/菜单中的装饰性 Emoji，统一改用单色线性 SVG 图标。'
     );
+  }
+
+  // 13. R011: Raw ISO-8601 timestamps exposed in visible prose or table cells
+  const isoTimeRe = /\b\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:?\d{2})\b/g;
+  let itm;
+  while ((itm = isoTimeRe.exec(visibleNonCodeText)) !== null) {
+    const lineSnippet = snippetAt(source, itm.index);
+    const sel = /<td\b/i.test(lineSnippet) ? 'td' : 'body';
+    push(
+      'R011',
+      'error',
+      '禁令与真实感',
+      `可见正文或表格单元格暴露原始 ISO 时间串（实测：“${itm[0]}”）`,
+      itm.index,
+      '将原始 ISO 时间格式化为本地可读时间（如 2026-12-09 14:30 或相对时间），严禁直接渲染含 T/Z 的 ISO 字符串。',
+      sel
+    );
+  }
+
+  // 14. R015: Unmasked 11-digit mobile numbers or plaintext sk-live-/ghp_ secrets in visible text
+  const mobileRe = /(?<!\d)1[3-9]\d{9}(?!\d)/g;
+  let mbm;
+  while ((mbm = mobileRe.exec(textOnly)) !== null) {
+    const lineSnippet = snippetAt(source, mbm.index);
+    const sel = /<td\b/i.test(lineSnippet) ? 'td' : 'body';
+    push(
+      'R015',
+      'error',
+      '禁令与真实感',
+      `可见正文或表格暴露未脱敏的 11 位手机号（实测：“${mbm[0]}”）`,
+      mbm.index,
+      '将 11 位手机号脱敏为前 3 后 4 格式（如 138****5678），严禁在列表或详情正文裸露完整手机号。',
+      sel
+    );
+  }
+  const secretRe = /\b(?:sk-live-[A-Za-z0-9_-]{8,}|ghp_[A-Za-z0-9]{12,})\b/g;
+  let scm;
+  while ((scm = secretRe.exec(textOnly)) !== null) {
+    const afterChar = textOnly[scm.index + scm[0].length] || '';
+    if (afterChar === '*' || afterChar === '•') continue;
+    const lineSnippet = snippetAt(source, scm.index);
+    const sel = /<td\b/i.test(lineSnippet) ? 'td' : 'code, body';
+    push(
+      'R015',
+      'error',
+      '禁令与真实感',
+      `可见正文或表格暴露明文密钥（实测：“${scm[0].slice(0, 14)}...”）`,
+      scm.index,
+      '将 sk-live- / ghp_ 密钥脱敏为前缀+掩码+末 4 位格式（如 sk-live-••••9f2a），严禁页面明文展示完整密钥。',
+      sel
+    );
+  }
+
+  // 15. R022: Table row has both a status Switch and an enable/disable action button
+  const trRe = /<tr\b[^>]*>([\s\S]*?)<\/tr>/gi;
+  let trm;
+  while ((trm = trRe.exec(visibleMarkup)) !== null) {
+    const rowBody = trm[1];
+    const hasSwitch = /\brole\s*=\s*["']switch["']|\bclass\s*=\s*["'][^"']*\bswitch\b[^"']*["']/i.test(rowBody);
+    if (!hasSwitch) continue;
+    const btnRe = /<(?:button|a)\b([^>]*)>([\s\S]*?)<\/(?:button|a)>/gi;
+    let bm;
+    while ((bm = btnRe.exec(rowBody)) !== null) {
+      const attrs = bm[1] || '';
+      if (/\brole\s*=\s*["']switch["']|\bclass\s*=\s*["'][^"']*\bswitch\b[^"']*["']/i.test(attrs)) continue;
+      const label = (bm[2] || '').replace(/<[^>]+>/g, '').trim();
+      if (label.length > 0 && label.length <= 8 && /(?:启用|停用)/.test(label)) {
+        push(
+          'R022',
+          'error',
+          '表格与操作列',
+          `同一表格行同时存在状态 Switch 与操作列“${label}”按钮（实测：tr 内重复提供开关与启停按钮）`,
+          trm.index + bm.index,
+          '保留状态列独立 Switch 开关并删除操作列中的“启用/停用”按钮，避免同一状态控制入口重复。',
+          'tr [data-sc-row-actions]'
+        );
+        break;
+      }
+    }
+  }
+
+  // 16. R040: Double-deck nested or adjacent .tabs bars on the same page
+  const tabsRanges = findBalancedTagRanges(
+    visibleMarkup,
+    /<([a-z][a-z0-9-]*)\b[^>]*\bclass\s*=\s*["'][^"']*\btabs\b[^"']*["'][^>]*>/gi
+  );
+  if (tabsRanges.length >= 2) {
+    const openStack = [];
+    const topLevelTabs = [];
+    for (const r of tabsRanges) {
+      while (openStack.length > 0 && openStack[openStack.length - 1].end <= r.start) {
+        openStack.pop();
+      }
+      if (openStack.length > 0) {
+        push(
+          'R040',
+          'error',
+          '布局与页面减法',
+          '同页出现双层嵌套标签栏（实测：.tabs 容器内部嵌套了另一组 .tabs）',
+          r.start,
+          '合并或收敛为单层主标签栏，次级筛选改为下拉选择或轻量筛选条，严禁双层嵌套 .tabs。',
+          '.tabs .tabs'
+        );
+      } else {
+        topLevelTabs.push(r);
+      }
+      openStack.push(r);
+    }
+    for (let i = 1; i < topLevelTabs.length; i++) {
+      const prev = topLevelTabs[i - 1];
+      const curr = topLevelTabs[i];
+      const between = visibleMarkup.slice(prev.end, curr.start);
+      const betweenText = between.replace(/<[^>]+>/g, '').trim();
+      const hasSectionBreak = /<(?:section|article|main|aside|table|form|dialog)\b|<\/(?:section|article|main|aside|dialog)>/i.test(
+        between
+      );
+      if (!betweenText && !hasSectionBreak) {
+        push(
+          'R040',
+          'error',
+          '布局与页面减法',
+          '同页紧邻出现双层标签栏（实测：两组 .tabs 连续堆叠）',
+          curr.start,
+          '移除紧邻的第二组 .tabs，将次级维度改为 Segmented 分段器、筛选下拉或侧边二级分组。',
+          '.tabs + .tabs'
+        );
+      }
+    }
+  }
+
+  // 17. R084: Icon-only button missing aria-label or title
+  const buttonTagRe = /<button\b([^>]*)>([\s\S]*?)<\/button>/gi;
+  let iconBtnMatch;
+  while ((iconBtnMatch = buttonTagRe.exec(visibleMarkup)) !== null) {
+    const attrs = iconBtnMatch[1] || '';
+    const inner = iconBtnMatch[2] || '';
+    if (/\brole\s*=\s*["']switch["']|\bclass\s*=\s*["'][^"']*\bswitch\b[^"']*["']/i.test(attrs)) continue;
+    const textWithoutSvg = inner
+      .replace(/<svg\b[\s\S]*?<\/svg>/gi, '')
+      .replace(/<[^>]+>/g, '')
+      .replace(/&(?:nbsp|times|hellip|middot|copy|bull|rarr|larr|uarr|darr|#\d+|#x[0-9a-f]+);/gi, '')
+      .trim();
+    const hasReadableWord = /[\p{L}\p{N}]/u.test(textWithoutSvg);
+    if (hasReadableWord) continue;
+
+    const hasAriaLabel = /\baria-label\s*=\s*["'][^"'\s][^"']*["']/i.test(attrs);
+    const hasTitle = /\btitle\s*=\s*["'][^"'\s][^"']*["']/i.test(attrs);
+    if (!hasAriaLabel || !hasTitle) {
+      const missing = [!hasAriaLabel ? 'aria-label' : '', !hasTitle ? 'title' : ''].filter(Boolean).join(' 和 ');
+      const idMatch = attrs.match(/\bid\s*=\s*["']([^"']+)["']/i);
+      const clsMatch = attrs.match(/\bclass\s*=\s*["']([^"']+)["']/i);
+      const sel = idMatch
+        ? `button#${idMatch[1]}`
+        : clsMatch
+          ? `button.${clsMatch[1].trim().split(/\s+/)[0]}`
+          : 'button';
+      push(
+        'R084',
+        'error',
+        '浮层与键盘交互',
+        `纯图标按钮缺少无障碍与悬停说明属性（实测：缺失 ${missing}）`,
+        iconBtnMatch.index,
+        `为纯图标按钮补齐 ${missing} 属性（说明按钮语义动作），保障可访问性与悬停提示。`,
+        sel
+      );
+    }
   }
 
   const filtered = applyRulePolicy(issues, rulesConfig);
